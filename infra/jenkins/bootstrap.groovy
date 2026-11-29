@@ -63,17 +63,17 @@ def job = j.getItem('verdictops')
 if (!job) {
     job = j.createProject(WorkflowJob.class, 'verdictops')
 }
-    def scm = new GitSCM([new UserRemoteConfig(settings.repository, null, null, 'verdictops-github')],
-        [new BranchSpec('*/' + settings.branch)], false, [], null, null, [])
-    def definition = new CpsScmFlowDefinition(scm, 'Jenkinsfile')
-    definition.setLightweight(false)
-    job.setDefinition(definition)
-    job.addProperty(new hudson.model.ParametersDefinitionProperty([
-        new hudson.model.BooleanParameterDefinition('DEPLOY', true, 'Deliver to local development'),
-        new hudson.model.BooleanParameterDefinition('RUN_NIGHTLY', false, 'Run live ingestion and evaluation'),
-        new hudson.model.StringParameterDefinition('MINIMUM_RECALL', '', 'Blank uses the stored quality floor')
-    ]))
-    job.setDescription('Trusted local development delivery. Bootstrap branch: ' + settings.branch + '. Switch to protected main after teammate review.')
-    job.save()
+def scm = new GitSCM([new UserRemoteConfig(settings.repository, null, null, 'verdictops-github')],
+    [new BranchSpec('*/' + settings.branch)], false, [], null, null, [])
+def definition = new CpsScmFlowDefinition(scm, 'Jenkinsfile')
+definition.setLightweight(false)
+job.setDefinition(definition)
+job.addProperty(new hudson.model.ParametersDefinitionProperty([
+    new hudson.model.BooleanParameterDefinition('DEPLOY', true, 'Deliver to local development'),
+    new hudson.model.BooleanParameterDefinition('RUN_NIGHTLY', false, 'Run live ingestion and evaluation'),
+    new hudson.model.StringParameterDefinition('MINIMUM_RECALL', '', 'Blank uses the stored quality floor')
+]))
+job.setDescription('Trusted local development delivery. Bootstrap branch: ' + settings.branch + '. Switch to protected main after teammate review.')
+job.save()
 j.save()
 println('VerdictOps bootstrap configured: authentication, read-only SCM key, scoped delivery credentials and separate agent.')

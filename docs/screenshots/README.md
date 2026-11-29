@@ -18,3 +18,7 @@ Captured from the running local Kubernetes application using `python -m scripts.
 | [12-budget-approval.png](12-budget-approval.png) | A real source refresh pauses before exceeding the page budget. |
 | [13-source-refresh.png](13-source-refresh.png) | The approved refresh completes across three official public APIs. |
 | [14-cooking-discovery.png](14-cooking-discovery.png) | Cooking opportunities after targeted question collection; completed results automatically enter the viewport. |
+| [15-jenkins-pipeline.png](15-jenkins-pipeline.png) | Actual Jenkins pipeline history and stage results. |
+| [16-jenkins-failing-gate.png](16-jenkins-failing-gate.png) | Controlled strict retrieval gate failure, before image delivery. |
+| [17-jenkins-delivery.png](17-jenkins-delivery.png) | Successful release including image scanning, registry push, rollout and smoke test. |
+| [18-jenkins-nightly.png](18-jenkins-nightly.png) | Successful bounded ingestion and evaluation against the running KB. |

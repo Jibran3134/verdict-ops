@@ -2,7 +2,7 @@
 
 GitHub Actions verifies each implementation PR: backend tests, lint, typing, retrieval gate, manifests, frontend build/tests/audit, representative container builds and a fixable-critical image scan. Protected `main` requires those three jobs and a teammate review.
 
-Jenkins is available at **http://localhost:8090**. Username: `admin`. Its generated password is in the ignored `.secrets/jenkins/admin-password` file. The controller has zero executors; builds run on a separate agent. Jenkins and the authenticated registry bind only to loopback on ports 8090 and 5055. The existing application remains at http://localhost:8088.
+Jenkins is available at **http://localhost:8090**. Username: `admin`. Its generated password is in the ignored `.secrets/jenkins/admin-password` file. The controller has zero executors; builds run on a separate agent. Jenkins and the authenticated registry bind only to loopback on ports 8090 and 5055. The existing application remains at http://localhost:8088. Local triggers run while this machine and Docker Desktop are running.
 
 The `verdictops` job checks out the private repository with a read-only deploy key, runs backend/retrieval/frontend checks, builds all module images, scans the shared runtime image for fixable critical vulnerabilities, pushes commit-SHA tags, rolls out the existing namespace, and smoke-tests the real service graph. Failed checks stop before deployment. Failed releases restore their exact previous image references and save a rollback receipt.
 

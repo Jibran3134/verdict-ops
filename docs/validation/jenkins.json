@@ -1,0 +1,176 @@
+{
+  "checked_at_utc": "2026-11-29T10:18:18.949690+00:00",
+  "url": "http://localhost:8090",
+  "builds": {
+    "controlled_failure": {
+      "_class": "org.jenkinsci.plugins.workflow.job.WorkflowRun",
+      "artifacts": [
+        {
+          "relativePath": "data/runtime/evaluation.json"
+        }
+      ],
+      "building": false,
+      "duration": 63398,
+      "number": 1,
+      "result": "FAILURE",
+      "url": "http://localhost:8090/job/verdictops/1/",
+      "stages": [
+        {
+          "name": "Checkout",
+          "status": "SUCCESS"
+        },
+        {
+          "name": "Backend and retrieval gate",
+          "status": "FAILED"
+        },
+        {
+          "name": "Frontend",
+          "status": "FAILED"
+        },
+        {
+          "name": "Build module images",
+          "status": "FAILED"
+        },
+        {
+          "name": "Push immutable images",
+          "status": "FAILED"
+        },
+        {
+          "name": "Deploy and smoke test",
+          "status": "FAILED"
+        },
+        {
+          "name": "Nightly ingestion and live evaluation",
+          "status": "FAILED"
+        },
+        {
+          "name": "Declarative: Post Actions",
+          "status": "SUCCESS"
+        }
+      ]
+    },
+    "delivery": {
+      "_class": "org.jenkinsci.plugins.workflow.job.WorkflowRun",
+      "artifacts": [
+        {
+          "relativePath": "data/runtime/evaluation.json"
+        },
+        {
+          "relativePath": "data/runtime/release.json"
+        },
+        {
+          "relativePath": "data/runtime/security-scan.json"
+        }
+      ],
+      "building": false,
+      "duration": 260714,
+      "number": 4,
+      "result": "SUCCESS",
+      "url": "http://localhost:8090/job/verdictops/4/",
+      "stages": [
+        {
+          "name": "Checkout",
+          "status": "SUCCESS"
+        },
+        {
+          "name": "Backend and retrieval gate",
+          "status": "SUCCESS"
+        },
+        {
+          "name": "Frontend",
+          "status": "SUCCESS"
+        },
+        {
+          "name": "Build module images",
+          "status": "SUCCESS"
+        },
+        {
+          "name": "Image vulnerability gate",
+          "status": "SUCCESS"
+        },
+        {
+          "name": "Push immutable images",
+          "status": "SUCCESS"
+        },
+        {
+          "name": "Deploy and smoke test",
+          "status": "SUCCESS"
+        },
+        {
+          "name": "Nightly ingestion and live evaluation",
+          "status": "NOT_EXECUTED"
+        },
+        {
+          "name": "Declarative: Post Actions",
+          "status": "SUCCESS"
+        }
+      ]
+    },
+    "nightly": {
+      "_class": "org.jenkinsci.plugins.workflow.job.WorkflowRun",
+      "artifacts": [
+        {
+          "relativePath": "data/runtime/evaluation.json"
+        },
+        {
+          "relativePath": "data/runtime/nightly-evaluation-3.log"
+        },
+        {
+          "relativePath": "data/runtime/nightly-evaluation.json"
+        },
+        {
+          "relativePath": "data/runtime/nightly-ingest-3.log"
+        }
+      ],
+      "building": false,
+      "duration": 133304,
+      "number": 3,
+      "result": "SUCCESS",
+      "url": "http://localhost:8090/job/verdictops/3/",
+      "stages": [
+        {
+          "name": "Checkout",
+          "status": "SUCCESS"
+        },
+        {
+          "name": "Backend and retrieval gate",
+          "status": "SUCCESS"
+        },
+        {
+          "name": "Frontend",
+          "status": "SUCCESS"
+        },
+        {
+          "name": "Build module images",
+          "status": "NOT_EXECUTED"
+        },
+        {
+          "name": "Image vulnerability gate",
+          "status": "NOT_EXECUTED"
+        },
+        {
+          "name": "Push immutable images",
+          "status": "NOT_EXECUTED"
+        },
+        {
+          "name": "Deploy and smoke test",
+          "status": "NOT_EXECUTED"
+        },
+        {
+          "name": "Nightly ingestion and live evaluation",
+          "status": "SUCCESS"
+        },
+        {
+          "name": "Declarative: Post Actions",
+          "status": "SUCCESS"
+        }
+      ]
+    }
+  },
+  "jenkins_version": "2.580.3",
+  "image_gate": {
+    "fixable_critical_vulnerabilities": 0,
+    "artifact_name": "verdictops-gateway:9d6c3b67a243"
+  },
+  "anonymous_api_status": 403
+}

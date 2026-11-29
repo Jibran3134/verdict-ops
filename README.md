@@ -129,9 +129,9 @@ M1 UI/gateway; M2 profile/database/cache; M3 orchestrator; M4 scouts; M5 tools; 
 
 ## Delivery and collaboration
 
-GitHub Actions checks the backend, interface, retrieval baseline, image build/scan and manifest structure. Jenkins expects a Linux agent with Python/Node/Docker/kubectl, dependencies installed, a test URL, and credentials named `verdictops-registry-host`, `verdictops-registry`, and `verdictops-kubeconfig`. It builds immutable images, pushes, rolls out, smoke-tests and rolls back Deployments on failure. Configure the Jenkins job against `main` only. Schema-changing releases need an explicit migration/rollback strategy.
+GitHub Actions checks the backend, interface, retrieval baseline, image build/scan and manifest structure. The private local Jenkins service at http://localhost:8090 uses a separate agent, read-only repository access, an authenticated registry, and namespace-scoped deployment credentials. It builds commit-SHA images, scans, pushes, rolls out, smoke-tests, and restores previous images on failure. The nightly path ingests a bounded public-source sample and evaluates the actual cluster KB. See [setup, access and operating instructions](docs/ci-cd.md).
 
-Protect `main` with required checks and one review from the other student. Each student must author real commits and reviews; automation cannot substitute for these contribution requirements. Do not enable protection until the first required checks have been registered by GitHub.
+`main` is protected with required checks and one review from the other student. Until that review and merge, Jenkins delivers the implementation branch to the local development cluster; switch its configured branch to `main` afterward. Each student must author real commits and reviews; automation cannot substitute for these contribution requirements. Schema-changing releases need an explicit migration/rollback strategy.
 
 ## Sources and limitations
 

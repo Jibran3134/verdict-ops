@@ -10,6 +10,8 @@ Follow-up Discover correction: a real Cooking run returned no ideas because its 
 
 The live Cooking regression produced three visible opportunities from 12 newly collected questions, using one API page and zero paid-model cost. See [the cold-search receipt](validation/discovery-cold-search.json). The interface also brings completed results into view below the workflow log; [the repeat browser check](validation/discovery-fix.json) verifies visibility using the stored question evidence.
 
+CI/CD is now exercised: Jenkins #1 demonstrates a controlled retrieval-gate failure; #2 completes build/push/rollout/smoke; #3 completes three-source ingestion and live-KB nightly evaluation (Recall@5 0.95); #4 completes the final release including the fixable-critical image scan. All 68 backend tests pass. GitHub Actions has a genuine green run and an isolated controlled failing run; its demonstration PR was closed without merging. See [CI/CD operations](ci-cd.md) and [Jenkins receipts](validation/jenkins.json). This local development delivery does not replace required teammate approval of protected main.
+
 | Requirement | Status | Evidence / remaining work |
 | --- | --- | --- |
 | Profile, login, history, comparison | Implemented | API integration tests and React interface |
@@ -29,7 +31,7 @@ The live Cooking regression produced three visible opportunities from 12 newly c
 | Drift reports and replay | Implemented baseline | Coverage/distribution report; deterministic verdict replay from recorded results |
 | Containers and Kubernetes | Deployed and verified | Healthy workloads, source refresh, probes, HPA, persistent traces, egress restriction, rollback and smoke test |
 | GitHub Actions | Verified on the private implementation PR | Backend, frontend and container checks; protected main requires checks and a teammate review |
-| Jenkins | Pipeline supplied; not executed | Needs a Jenkins agent and configured registry/cluster credentials; do not claim green/failing Jenkins evidence |
+| Jenkins | Deployed and verified | Separate agent, authenticated registry, immutable delivery, image gate, smoke test, controlled failing gate and live nightly evaluation |
 | Contributions and reviews | Requires both students | No synthetic commits/reviews/signatures |
 | Report PDF and required screenshots | Requires final assembly | Checklist below |
 
@@ -37,8 +39,8 @@ The live Cooking regression produced three visible opportunities from 12 newly c
 
 - [ ] Protected main; real PR with required checks; review by the other member.
 - [ ] Deliberate merge conflict resolved in a PR.
-- [ ] Green and failing GitHub Actions runs.
-- [ ] Green and failing Jenkins runs.
+- [x] Green and failing GitHub Actions runs; isolated fault-injection PR closed without merging.
+- [x] Green and controlled failing Jenkins runs; delivery/nightly screenshots and artifacts saved.
 - [ ] All required pods; rollout and rollback.
 - [ ] NetworkPolicy: external request blocked from non-M5, allowed from M5.
 - [ ] Profile, Discover, verdict, challenge, what-if v2, insufficient evidence.
@@ -47,14 +49,14 @@ The live Cooking regression produced three visible opportunities from 12 newly c
 - [ ] Report PDF, at most 10 pages excluding screenshots.
 - [ ] Three decision records, AI-usage log, signed contribution table.
 
-The interface screenshots and machine-readable verification receipts are already saved. The remaining checklist is for the final academic submission, including actual teammate review/contributions, Jenkins execution, terminal screenshots where required, human labels and a trained-model comparison. Four decision records and the AI log are present; contribution signatures are intentionally blank.
+The interface/Jenkins screenshots and machine-readable verification receipts are already saved. The remaining checklist is for the final academic submission, including actual teammate review/contributions, merge-conflict evidence, any required terminal/GitHub screenshots, human labels and a trained-model comparison. Four decision records and the AI log are present; contribution signatures are intentionally blank.
 
 ## Next work
 
 1. Curate the profile-aware annotation tasks in `data/runtime/annotation_tasks-profiled.jsonl` (480 unlabeled rows). Refine scopes/effort, add independent evidence, and check at least 60 examples by hand. Do not call drafts training examples.
 2. Run the LoRA/QLoRA pipeline with at least 300 training examples after the idea-level holdout. Compare base/fine-tuned/hosted models and activate the validated scorer. Complete the model-driven Discover debate rather than relying on its current templates.
 3. Label separate verdict tuning/test cases, calibrate weights/thresholds, and save before/after confusion matrices.
-4. Configure and execute Jenkins delivery/nightly evaluation, collect missing platform screenshots, finish the report and obtain real teammate review/contributions.
+4. Collect remaining platform/merge-conflict evidence, finish the report and obtain real teammate review/contributions. After review and merge, switch the configured Jenkins delivery branch to protected main.
 
 ## Limits to explain
 
