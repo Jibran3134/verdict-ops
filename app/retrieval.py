@@ -42,6 +42,7 @@ def search(
     source: str | None = None,
     niche: str | None = None,
     since: str | None = None,
+    kind: str | None = None,
 ) -> dict:
     from app import embeddings
 
@@ -55,6 +56,7 @@ def search(
                 "source": source,
                 "niche": niche,
                 "since": since,
+                "kind": kind,
                 "semantic": semantic,
                 "version": "retrieval-v1",
                 "cards": sorted((r["id"], r["content_hash"], r["fetched_at"]) for r in records),
@@ -71,6 +73,8 @@ def search(
     candidates = []
     for row in records:
         card = row["data"]
+        if kind and card.get("kind", "product") != kind:
+            continue
         if source and card["source"] != source:
             continue
         if niche and not any(niche.lower() in tag.lower() for tag in card.get("niche_tags", [])):

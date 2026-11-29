@@ -688,7 +688,8 @@ function App() {
                       <div className="info-box">
                         We look for evidence-backed gaps, then check
                         competition, fit, and risk. Thin evidence leads to an
-                        explicit abstention.
+                        explicit abstention. If your topic is not covered yet,
+                        we search public questions within your page budget.
                       </div>
                       <button className="primary" disabled={busy}>
                         Explore opportunities <Sparkles size={17} />
@@ -774,7 +775,7 @@ function App() {
                     ) : (
                       <Empty
                         title="No supported gaps found"
-                        text="Try a broader niche or collect more question and complaint evidence."
+                        text={current.empty_reason || "No question or complaint evidence was found for this topic. Try a specific problem, such as cooking ingredient substitutions, or a covered topic such as Python debugging."}
                       />
                     )
                   ) : (

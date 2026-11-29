@@ -202,6 +202,22 @@ async def execute(repo: Repository, run_id: str):
                 retrieved = await call(
                     repo, "kb", "/search", {"query": idea.niche or idea.description, "limit": 12}
                 )
+                # Product-heavy rankings must not crowd out the question evidence needed by ideation.
+                query = idea.niche or idea.description
+                gaps = await call(repo, "kb", "/search", {"query": query, "limit": 6, "kind": "question"})
+                if not gaps["evidence"]:
+                    if "discover_collection" not in data:
+                        repo.trace(run_id, "orchestrator", "decision", decision="searching_topic_questions")
+                        data["discover_collection"] = await call(
+                            repo, "scouts", "/collect",
+                            {"sources": ["stackexchange"], "query": query, "limit": 12, "run_id": run_id},
+                        )
+                        checkpoint(repo, run_id, data, "topic_questions_collected")
+                    gaps = await call(
+                        repo, "kb", "/search", {"query": query, "limit": 6, "kind": "question"}
+                    )
+                combined = {e["evidence_id"]: e for e in gaps["evidence"] + retrieved["evidence"]}
+                retrieved["evidence"] = list(combined.values())
                 await call(repo, "analyst", "/trends", {})
                 proposed = await call(
                     repo,
@@ -287,7 +303,16 @@ async def execute(repo: Repository, run_id: str):
                         created_at=now(),
                     )
             results.sort(key=lambda x: (x.get("verdict") == "GO", x.get("score") or -1), reverse=True)
-            result = {"ideas": results, "note": data["discover_note"], "debate_rounds": 1}
+            result = {
+                "ideas": results, "note": data["discover_note"], "debate_rounds": 1,
+                "searched_niche": idea.niche,
+                "collection": data.get("discover_collection"),
+                "empty_reason": (
+                    "No relevant question or complaint evidence was found for this topic, even after a public "
+                    "question search. The current collection mainly covers developer tools. Try a more specific "
+                    "problem (for example, cooking ingredient substitutions), or explore a covered topic."
+                ) if not results else None,
+            }
         else:
             result = await validation(repo, run_id, data, idea, profile)
             if result is None:

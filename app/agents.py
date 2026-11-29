@@ -53,7 +53,9 @@ async def call(repo: Repository, role: str, path: str, payload: dict):
         results = []
         for source in payload.get("sources", ["hackernews", "github", "stackexchange"]):
             results.append(
-                await ingest(repo, source, min(20, payload.get("limit", 5)), payload.get("run_id"))
+                await ingest(
+                    repo, source, min(20, payload.get("limit", 5)), payload.get("run_id"), payload.get("query")
+                )
             )
         return {"sources": results}
     if role == "agentops":

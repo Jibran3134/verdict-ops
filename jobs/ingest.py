@@ -34,7 +34,24 @@ def tags(text):
     return [name for name, keys in groups.items() if any(key in lower for key in keys)] or ["general"]
 
 
-async def ingest(repo: Repository, source: str, limit: int = 100, run_id: str | None = None) -> dict:
+def question_site(query: str) -> str:
+    """Route known non-programming interests to the appropriate public Q&A community."""
+    terms = set(re.findall(r"[a-z]+", query.lower()))
+    for site, topics in {
+        "cooking": {"cooking", "recipe", "recipes", "food", "baking", "kitchen"},
+        "fitness": {"fitness", "workout", "exercise"},
+        "gardening": {"gardening", "garden", "plants"},
+        "travel": {"travel", "tourism"},
+        "photo": {"photography", "camera"},
+    }.items():
+        if terms & topics:
+            return site
+    return "stackoverflow"
+
+
+async def ingest(
+    repo: Repository, source: str, limit: int = 100, run_id: str | None = None, query: str | None = None
+) -> dict:
     added, examined, errors = 0, 0, []
 
     async def get(url):
@@ -113,19 +130,21 @@ async def ingest(repo: Repository, source: str, limit: int = 100, run_id: str | 
                     break
                 await asyncio.sleep(2)
         elif source == "stackexchange":
+            site = question_site(query) if query else "stackoverflow"
             for page in range(1, (limit + 99) // 100 + 1):
                 params = urlencode(
                     {
-                        "site": "stackoverflow",
+                        "site": site,
                         "order": "desc",
-                        "sort": "votes",
-                        "pagesize": 100,
+                        "sort": "relevance" if query else "votes",
+                        "pagesize": min(100, limit),
                         "page": page,
                         "filter": "withbody",
-                        "tagged": "python",
+                        **({"q": query} if query else {"tagged": "python"}),
                     }
                 )
-                result = await get("https://api.stackexchange.com/2.3/questions?" + params)
+                endpoint = "search/advanced" if query else "questions"
+                result = await get("https://api.stackexchange.com/2.3/" + endpoint + "?" + params)
                 if result.get("backoff"):
                     await asyncio.sleep(min(60, result["backoff"]))
                 for item in result.get("items", []):
@@ -133,15 +152,15 @@ async def ingest(repo: Repository, source: str, limit: int = 100, run_id: str | 
                         break
                     text = plain(item["title"] + "\n" + item.get("body", ""))[:12000]
                     # Public Q&A excerpts retain source attribution and license notice.
-                    text += "\nSource: Stack Overflow. License: " + item.get("content_license", "CC BY-SA")
+                    text += f"\nSource: {site}. License: " + item.get("content_license", "CC BY-SA")
                     await store(
                         dict(
                             name=plain(item["title"]),
                             text=text,
                             source=source,
                             url=item["link"],
-                            independent_key="stackoverflow:" + str(item["question_id"]),
-                            niche_tags=tags(text),
+                            independent_key=site + ":" + str(item["question_id"]),
+                            niche_tags=tags(text) + ([query.lower()] if query else []),
                             published_at=date(item.get("creation_date")),
                             kind="question",
                         )

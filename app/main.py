@@ -628,7 +628,9 @@ def create_app(repo: Repository | None = None, start_worker: bool = True) -> Fas
             results = []
             for source in payload.get("sources", ["hackernews", "github", "stackexchange"]):
                 results.append(
-                    await ingest(repo, source, min(20, payload.get("limit", 5)), payload.get("run_id"))
+                    await ingest(
+                        repo, source, min(20, payload.get("limit", 5)), payload.get("run_id"), payload.get("query")
+                    )
                 )
             return {"sources": results}
 
