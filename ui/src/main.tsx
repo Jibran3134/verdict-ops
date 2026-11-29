@@ -226,8 +226,8 @@ function App() {
     return (
       <Auth
         onSuccess={async (u) => {
-          setUser(u);
           await refresh();
+          setUser(u);
         }}
       />
     );

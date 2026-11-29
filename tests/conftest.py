@@ -7,6 +7,10 @@ from app.schemas import DIMENSIONS, DimensionScore, GateInputs, VerdictInput
 @pytest.fixture
 def repo(tmp_path, monkeypatch):
     monkeypatch.setenv("LOAD_SNAPSHOT", "false")
+    monkeypatch.setenv("SERVICE_MODE", "local")
+    monkeypatch.setenv("MODEL_MODE", "features")
+    monkeypatch.delenv("REDIS_URL", raising=False)
+    monkeypatch.delenv("SEMANTIC_MODEL", raising=False)
     result = Repository("sqlite:///" + str(tmp_path / "test.db"))
     result.migrate()
     yield result

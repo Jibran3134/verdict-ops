@@ -50,6 +50,7 @@ def main():
         "requirements.txt",
         "requirements-dev.txt",
         "requirements-ml.txt",
+        "requirements-e2e.txt",
         "rubrics",
         "schemas",
         "scripts",

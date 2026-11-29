@@ -44,6 +44,8 @@ def main():
         page.get_by_label("Password", exact=True).fill(secrets.token_urlsafe(24))
         page.get_by_role("button", name="Create your workspace").click()
         expect(page.get_by_role("heading", name="Big ideas. Clear signals.")).to_be_visible(timeout=60000)
+        expect(page.locator(".stat").nth(1).locator("strong")).to_have_text("1,545")
+        expect(page.locator(".stat").nth(2).locator("strong")).to_have_text("60h")
         capture(page, "02-overview")
         report["scenarios"].append("register_and_sign_in")
 

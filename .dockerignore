@@ -11,3 +11,7 @@ data/models
 .pytest_cache
 test-results
 docs/screenshots
+**/*.tsbuildinfo
+.mypy_cache
+.ruff_cache
+pytest-cache-files-*
