@@ -1,0 +1,50 @@
+{
+  "url": "http://localhost:8088",
+  "niche": "Cooking",
+  "run_id": "run_e46141aa65e0ad1de2ad",
+  "status": "completed",
+  "visible_opportunities": 3,
+  "titles": [
+    "Focused tool: Pasta cooking time",
+    "Focused tool: What defines cooking wine?",
+    "Focused tool: Chinese cooking wine varieties"
+  ],
+  "pages": 1,
+  "cost_usd": 0.0,
+  "collection": {
+    "sources": [
+      {
+        "source": "stackexchange",
+        "added": 12,
+        "examined": 12,
+        "errors": [],
+        "drift": {
+          "ts": "2026-11-29T09:25:34.080323+00:00",
+          "total_cards": 1563,
+          "source_counts": {
+            "hackernews": 155,
+            "github": 696,
+            "stackexchange": 712
+          },
+          "fresh_cards": 1563,
+          "niche_coverage": {
+            "developer-tools": 820,
+            "general": 498,
+            "ai-tools": 303,
+            "data-tools": 199,
+            "productivity": 88,
+            "education": 59,
+            "cooking": 12
+          },
+          "verdict_distribution": {
+            "INSUFFICIENT_EVIDENCE": 1.0
+          },
+          "distribution_total_variation": 0.0,
+          "baseline_available": true
+        }
+      }
+    ]
+  },
+  "page_errors": [],
+  "screenshot": "docs\\screenshots\\14-cooking-discovery.png"
+}

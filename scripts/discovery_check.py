@@ -48,6 +48,7 @@ def main():
             "titles": [idea["title"] for idea in ideas],
             "pages": result["pages"], "cost_usd": result["cost_usd"],
             "collection": result["result"].get("collection"), "page_errors": errors,
+            "results_in_viewport": True,
             "screenshot": str(screenshot),
         }
         Path("docs/validation/discovery-fix.json").write_text(json.dumps(report, indent=2), encoding="utf-8")

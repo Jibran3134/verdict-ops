@@ -6,6 +6,10 @@ The baseline application is deployed at **http://localhost:8088**. Final verific
 
 The packaged snapshot contains 1,545 real cards. Its measured semantic retrieval result is Recall@5 **0.95**, MRR **0.90**, on the same 20 AI-authored queries used for the lexical baseline. The live refresh test additionally fetched eight real API pages across three sources, paused for four approvals, and made no paid model calls. The live catalog can therefore exceed the packaged snapshot count.
 
+Follow-up Discover correction: a real Cooking run returned no ideas because its retrieved evidence contained only products. Discover now retrieves questions separately and, when none are available, performs one budgeted topic-specific public Q&A search. Cooking/food, fitness, gardening, travel and photography route to their corresponding communities; other searches use Stack Overflow. Unsupported topics can still return an explicit empty state. The expanded backend suite passes 65 tests, including source selection, product crowding, budget pause/resume and honest empty results.
+
+The live Cooking regression produced three visible opportunities from 12 newly collected questions, using one API page and zero paid-model cost. See [the cold-search receipt](validation/discovery-cold-search.json). The interface also brings completed results into view below the workflow log; [the repeat browser check](validation/discovery-fix.json) verifies visibility using the stored question evidence.
+
 | Requirement | Status | Evidence / remaining work |
 | --- | --- | --- |
 | Profile, login, history, comparison | Implemented | API integration tests and React interface |

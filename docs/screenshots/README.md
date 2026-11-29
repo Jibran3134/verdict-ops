@@ -17,3 +17,4 @@ Captured from the running local Kubernetes application using `python -m scripts.
 | [11-mobile-overview.png](11-mobile-overview.png) | Responsive overview at 390 pixels wide without horizontal overflow. |
 | [12-budget-approval.png](12-budget-approval.png) | A real source refresh pauses before exceeding the page budget. |
 | [13-source-refresh.png](13-source-refresh.png) | The approved refresh completes across three official public APIs. |
+| [14-cooking-discovery.png](14-cooking-discovery.png) | Cooking opportunities after targeted question collection; completed results automatically enter the viewport. |

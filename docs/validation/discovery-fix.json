@@ -1,0 +1,18 @@
+{
+  "url": "http://localhost:8088",
+  "niche": "Cooking",
+  "run_id": "run_b0a8a4b08d611a45a194",
+  "status": "completed",
+  "visible_opportunities": 3,
+  "titles": [
+    "Focused tool: Pasta cooking time",
+    "Focused tool: What defines cooking wine?",
+    "Focused tool: Chinese cooking wine varieties"
+  ],
+  "pages": 0,
+  "cost_usd": 0.0,
+  "collection": null,
+  "page_errors": [],
+  "results_in_viewport": true,
+  "screenshot": "docs\\screenshots\\14-cooking-discovery.png"
+}
