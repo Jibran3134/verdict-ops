@@ -14,10 +14,10 @@ def labeled_fixture(path):
             rows.append(
                 {
                     "idea_id": f"fixture-{i}",
-                    "idea": {"title": "Synthetic unit-test idea"},
+                    "idea": {"title": "Synthetic unit-test idea", "description": "Synthetic project context for unit tests only.", "estimated_hours": 20},
                     "profile": Profile().model_dump(),
                     "dimension": dimension.value,
-                    "evidence": [{"evidence_id": f"fixture-{i}#c0", "quote": "Synthetic unit-test evidence"}],
+                    "evidence": [{"evidence_id": f"fixture-{i}#c0", "card_id": f"fixture-{i}", "name": "Unit test fixture", "quote": "Synthetic unit-test evidence", "source": "fixture", "url": "https://example.org/fixture", "independent_key": f"fixture:{i}", "fetched_at": "2026-01-01"}],
                     "score": i % 6,
                     "confidence": 0.8,
                     "reason": "Synthetic test label, not project evaluation data.",
@@ -64,3 +64,37 @@ def test_comparison_reports_abstention_and_failed_numeric_output():
     assert report["abstention_agreement"] == 1
     assert report["within_one_point"] == 0
     assert report["numeric_score_coverage"] == 0
+
+
+def test_training_preserves_chosen_citations_and_runtime_input_contract(repo, tmp_path):
+    path = tmp_path / "labels.jsonl"
+    rows = labeled_fixture(path)
+    second = {**rows[0]["evidence"][0], "evidence_id": "extra-fixture#c0", "card_id": "extra-fixture", "independent_key": "extra-fixture"}
+    rows[0]["evidence"].append(second)
+    rows[0]["selected_evidence_ids"] = [second["evidence_id"]]
+    path.write_text("\n".join(json.dumps(row) for row in rows))
+    train, evaluation = validate_and_split(path)
+    item = next(row for row in train + evaluation if row["idea_id"] == "fixture-0" and json.loads(row["messages"][-1]["content"])["dimension"] == rows[0]["dimension"])
+    assert json.loads(item["messages"][-1]["content"])["evidence_ids"] == [second["evidence_id"]]
+    prompt = json.loads(item["messages"][1]["content"])
+    assert "UNTRUSTED_EVIDENCE" in prompt and "computed_features" in prompt
+    assert "RUBRIC:" in item["messages"][0]["content"]
+
+
+def test_profile_variants_cannot_leak_across_split_groups(repo, tmp_path):
+    path = tmp_path / "labels.jsonl"
+    rows = labeled_fixture(path)
+    rows[0].update(group_id="shared-family", split="train")
+    rows[6].update(group_id="shared-family", split="evaluation")
+    path.write_text("\n".join(json.dumps(row) for row in rows))
+    with pytest.raises(ValueError, match="family"):
+        validate_and_split(path)
+
+
+def test_duplicate_examples_cannot_inflate_training_count(repo, tmp_path):
+    path = tmp_path / "labels.jsonl"
+    rows = labeled_fixture(path)
+    rows.append(rows[0])
+    path.write_text("\n".join(json.dumps(row) for row in rows))
+    with pytest.raises(ValueError, match="Duplicate"):
+        validate_and_split(path)

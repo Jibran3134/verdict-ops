@@ -138,6 +138,28 @@ reports = Table(
     Column("data", JSON),
     Column("created_at", String),
 )
+annotation_batches = Table(
+    "annotation_batches", metadata,
+    Column("id", String, primary_key=True), Column("owner_id", String, nullable=False, index=True),
+    Column("name", String, nullable=False), Column("purpose", String, nullable=False), Column("created_at", String),
+)
+annotation_members = Table(
+    "annotation_members", metadata,
+    Column("batch_id", String, primary_key=True), Column("user_id", String, primary_key=True),
+)
+annotation_cases = Table(
+    "annotation_cases", metadata,
+    Column("id", String, primary_key=True), Column("batch_id", String, nullable=False, index=True),
+    Column("seed_id", String, nullable=False), Column("position", Integer),
+    Column("revision", Integer, nullable=False), Column("data", JSON, nullable=False),
+    UniqueConstraint("batch_id", "seed_id"),
+)
+annotation_audit = Table(
+    "annotation_audit", metadata,
+    Column("id", String, primary_key=True), Column("batch_id", String, nullable=False, index=True),
+    Column("case_id", String), Column("actor_id", String, nullable=False), Column("action", String),
+    Column("revision", Integer), Column("data", JSON), Column("created_at", String),
+)
 
 
 class Repository:

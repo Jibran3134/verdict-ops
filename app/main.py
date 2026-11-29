@@ -222,6 +222,10 @@ def create_app(repo: Repository | None = None, start_worker: bool = True) -> Fas
         return user
 
     User = Annotated[dict, Depends(current_user)]
+    if role in ("all", "gateway"):
+        from app.annotations import register_routes
+
+        register_routes(api, repo, current_user)
 
     def own_run(run_id: str, user: dict):
         run = repo.one(db.runs, id=run_id, user_id=user["id"])

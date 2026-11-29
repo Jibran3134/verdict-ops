@@ -6,6 +6,7 @@ import {
   ArrowUpRight,
   BookOpen,
   Check,
+  ClipboardCheck,
   ChevronRight,
   Compass,
   FlaskConical,
@@ -24,6 +25,7 @@ import {
   X,
 } from "lucide-react";
 import "./style.css";
+import { AnnotationLab } from "./AnnotationLab";
 
 type Any = Record<string, any>;
 const names: Record<string, string> = {
@@ -94,6 +96,7 @@ function App() {
     [evidenceQuery, setEvidenceQuery] = useState(""),
     [evidenceResults, setEvidenceResults] = useState<Any[]>([]);
   const stream = useRef<EventSource | null>(null);
+  const [annotationDirty, setAnnotationDirty] = useState(false);
   const resultsSection = useRef<HTMLDivElement | null>(null);
   useEffect(() => {
     if (run?.status === "completed" && run?.kind === "discover" && run?.result) {
@@ -191,6 +194,7 @@ function App() {
     };
   }
   function navigate(value: string) {
+    if (page === "annotations" && annotationDirty && !window.confirm("Leave without saving your annotation edits?")) return;
     setPage(value);
     setMobile(false);
     setComparison(null);
@@ -250,6 +254,7 @@ function App() {
     ["history", "Idea library", History],
     ["evidence", "Evidence explorer", BookOpen],
     ["operations", "Agent activity", Activity],
+    ["annotations", "Annotation lab", ClipboardCheck],
     ["profile", "Your profile", Settings2],
   ] as const;
   return (
@@ -822,6 +827,7 @@ function App() {
               )}
             </>
           )}
+          {page === "annotations" && <AnnotationLab api={api} user={user} onDirtyChange={setAnnotationDirty} />}
           {page === "history" && (
             <>
               <div className="eyebrow">YOUR IDEA LIBRARY</div>

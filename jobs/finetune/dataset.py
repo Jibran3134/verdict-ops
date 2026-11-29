@@ -2,56 +2,85 @@ import hashlib
 import json
 from pathlib import Path
 
-from app.schemas import DimensionScore, Profile
+from app.schemas import DimensionScore, Evidence, IdeaInput, Profile
 
 
 def validate_and_split(path: Path, verdict_idea_ids: set[str] | None = None):
     rows = [json.loads(line) for line in path.read_text(encoding="utf-8").splitlines() if line.strip()]
+    if len({(row["idea_id"], row["dimension"]) for row in rows}) != len(rows):
+        raise ValueError("Duplicate idea/dimension rows would inflate the dataset")
     forbidden = verdict_idea_ids or set()
     train, test = [], []
     dimensions = set()
     checked = 0
-    reviewed_ids = {r["idea_id"] for r in rows if r.get("human_checked")}
+    def group(row):
+        return row.get("group_id", row["idea_id"])
+    reviewed_ids = {group(row) for row in rows if row.get("human_checked")}
+    assignments = {}
     for row in rows:
-        if row["idea_id"] in forbidden:
+        if row.get("split") in ("train", "evaluation"):
+            if group(row) in assignments and assignments[group(row)] != row["split"]:
+                raise ValueError("An idea family cannot cross training and evaluation splits")
+            assignments[group(row)] = row["split"]
+    for row in rows:
+        if row["idea_id"] in forbidden or group(row) in forbidden:
             raise ValueError("Verdict evaluation ideas must never enter scoring training/evaluation data")
         if row.get("label_status") != "labeled" or "score" not in row or not row.get("reason", "").strip():
             raise ValueError("Dataset contains unlabeled tasks")
         profile = Profile.model_validate(row.get("profile"))
+        idea = IdeaInput.model_validate(row["idea"])
+        evidence = [Evidence.model_validate(item).model_dump(mode="json") for item in row["evidence"]]
+        if len(evidence) > 6 or any(len(item["quote"]) > 450 for item in evidence):
+            raise ValueError("Curate at most six excerpts of at most 450 characters to match inference")
+        if len({item["evidence_id"] for item in evidence}) != len(evidence):
+            raise ValueError("Duplicate evidence excerpts")
+        if row.get("annotation_purpose") == "practice":
+            raise ValueError("Practice annotations are never training data")
+        if row.get("annotation_schema_version"):
+            if not row.get("context_confirmed"):
+                raise ValueError("Annotation context has not been confirmed")
+            if row.get("human_checked") and (
+                not row.get("reviewer") or row["reviewer"] == row.get("annotator") or not row.get("reviewed_at")
+            ):
+                raise ValueError("Evaluation labels need a separate recorded reviewer")
         if row["score"] is None and row.get("confidence") != 0:
             raise ValueError("An explicitly labeled abstention must have confidence zero")
+        supplied = {item["evidence_id"] for item in evidence}
+        citations = row.get("selected_evidence_ids", list(supplied)) if row["score"] is not None else []
+        if not set(citations) <= supplied:
+            raise ValueError("Label cites evidence outside its supplied context")
+        if row["dimension"] == "feasibility" and row["score"] is not None and not idea.estimated_hours:
+            raise ValueError("Feasibility needs an effort estimate or an explicit abstention")
         score = DimensionScore(
             dimension=row["dimension"],
             score=row["score"],
             confidence=row["confidence"],
-            evidence_ids=[e["evidence_id"] for e in row["evidence"]] if row["score"] is not None else [],
+            evidence_ids=citations,
             reason=row["reason"],
+            model="scorer",
         )
         if row.get("human_checked") and not row.get("annotator"):
             raise ValueError("Hand-checked rows must name their annotator")
         checked += bool(row.get("human_checked"))
         dimensions.add(row["dimension"])
+        from app.agents import GROUPS, feature_scores
+        from app.scoring_context import scoring_messages
+
+        scorer_group = next(name for name, dimensions in GROUPS.items() if score.dimension in dimensions)
+        features = next(item["features"] for item in feature_scores(scorer_group, idea, profile, evidence)["scores"] if item["dimension"] == score.dimension)
         output = {
             "idea_id": row["idea_id"],
+            "group_id": group(row),
             "human_checked": row.get("human_checked", False),
-            "messages": [
-                {
-                    "role": "system",
-                    "content": f"Apply {row['dimension']}@v1. Score 0..5, higher is better. Return evidence-backed score JSON only.",
-                },
-                {
-                    "role": "user",
-                    "content": json.dumps(
-                        {"idea": row["idea"], "profile": profile.model_dump(), "evidence": row["evidence"]}
-                    ),
-                },
-                {"role": "assistant", "content": score.model_dump_json()},
-            ],
+            "messages": scoring_messages(score.dimension, idea, profile, evidence, features)
+            + [{"role": "assistant", "content": score.model_dump_json()}],
         }
         # Human-reviewed ideas are reserved for evaluation as a group, never split by dimension row.
-        is_test = (
-            row["idea_id"] in reviewed_ids
-            or int(hashlib.sha256(row["idea_id"].encode()).hexdigest()[:8], 16) % 5 == 0
+        assigned = assignments.get(group(row))
+        if assigned == "train" and group(row) in reviewed_ids:
+            raise ValueError("Hand-checked evaluation families cannot enter training")
+        is_test = assigned == "evaluation" if assigned else (
+            group(row) in reviewed_ids or int(hashlib.sha256(group(row).encode()).hexdigest()[:8], 16) % 5 == 0
         )
         (test if is_test else train).append(output)
     if len(rows) < 300 or checked < 60 or len(dimensions) != 6:
@@ -63,4 +92,5 @@ def validate_and_split(path: Path, verdict_idea_ids: set[str] | None = None):
             "Need at least 300 training examples after holding evaluation ideas out; label more ideas"
         )
     assert not {r["idea_id"] for r in train} & {r["idea_id"] for r in test}
+    assert not {row["group_id"] for row in train} & {row["group_id"] for row in test}
     return train, test

@@ -32,7 +32,7 @@ def main():
         raise SystemExit("A GPU is required for this training command. Use Colab/Kaggle.")
     held_out_path = Path("eval/verdict_labels.json")
     held_out = json.loads(held_out_path.read_text()) if held_out_path.exists() else []
-    train, test = validate_and_split(args.dataset, {r["idea_id"] for r in held_out if "idea_id" in r})
+    train, test = validate_and_split(args.dataset, {row[key] for row in held_out for key in ("idea_id", "group_id") if key in row})
     tokenizer = AutoTokenizer.from_pretrained(args.base)
     tokenizer.pad_token = tokenizer.eos_token
     tokenizer.padding_side = "right"

@@ -5,7 +5,7 @@ import json
 from pathlib import Path
 
 from app.db import Repository, cards
-from app.schemas import DIMENSIONS, Profile
+from app.schemas import DIMENSIONS, Evidence, Profile
 
 
 def main():
@@ -39,7 +39,13 @@ def main():
                     "context_status": "Synthetic student constraints; refine project scope and effort before feasibility labels.",
                     "dimension": dimension.value,
                     "evidence": [
-                        {"evidence_id": card["id"] + "#c0", "quote": card["text"][:1100], "url": card["url"]}
+                        Evidence(
+                            evidence_id=card["id"] + "#c0", card_id=card["id"], quote=card["text"][:450],
+                            name=card["name"], source=card["source"], url=card["url"],
+                            independent_key=card["independent_key"], fetched_at=card["fetched_at"],
+                            published_at=card.get("published_at"), niche_tags=card.get("niche_tags", []),
+                            kind=card.get("kind", "product"),
+                        ).model_dump(mode="json")
                     ],
                     "score": None,
                     "confidence": None,
