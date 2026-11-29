@@ -269,13 +269,13 @@ def main():
             container.pop("envFrom", None)
         if role == "kb":
             container["resources"] = {
-                "requests": {"cpu": "200m", "memory": "256Mi"},
-                "limits": {"cpu": "1000m", "memory": "1Gi"},
+                "requests": {"cpu": "500m", "memory": "512Mi"},
+                "limits": {"cpu": "2000m", "memory": "1Gi"},
             }
             container["startupProbe"] = {
                 "httpGet": {"path": "/ready", "port": 8000},
                 "periodSeconds": 5,
-                "failureThreshold": 90,
+                "failureThreshold": 180,
             }
         container.setdefault(
             "startupProbe",

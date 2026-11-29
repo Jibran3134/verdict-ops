@@ -471,10 +471,10 @@ spec:
           value: kb
         resources:
           requests:
-            cpu: 200m
-            memory: 256Mi
+            cpu: 500m
+            memory: 512Mi
           limits:
-            cpu: 1000m
+            cpu: 2000m
             memory: 1Gi
         readinessProbe:
           httpGet:
@@ -500,7 +500,7 @@ spec:
             path: /ready
             port: 8000
           periodSeconds: 5
-          failureThreshold: 90
+          failureThreshold: 180
       securityContext:
         seccompProfile:
           type: RuntimeDefault

@@ -68,6 +68,8 @@ python -m scripts.manage network-test
 
 Open http://localhost:8088. `manage deploy` writes an ignored `.secrets/kubeconfig.yaml`, imports module images, applies generated local Secrets through stdin, deploys services, and schedules ingestion/evaluation. It never prints credentials or passes secrets in process arguments.
 
+The first semantic index is built before the KB becomes ready and may take several minutes. The measured indexing footprint was about 480 MiB with batch size 16; the KB requests 512 MiB and permits two CPU cores with a 1 GiB memory limit. The startup allowance covers cold indexing. Other service defaults still need workload-specific load measurements.
+
 For repeatable releases use a commit SHA with `--tag <sha>` on both build and deploy. `dev` is a local development tag. Keep production model/API secrets in your delivery system, rather than copying local `.env` to a shared cluster. Resource defaults are starting values; record measurements before claiming tuned requests and limits.
 
 Rules live in `config/verdict.json` and mount into M11 from `verdict-config`. After changing the ConfigMap, restart M11 because Kubernetes subPath mounts do not refresh in place.
