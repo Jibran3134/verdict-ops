@@ -1,1 +1,4 @@
-{"minimum_recall_at_5": 0.75, "note": "Initial quality target; measured results saved separately. Queries are AI-authored and need student review."}
+{
+  "minimum_recall_at_5": 1.0,
+  "note": "Controlled CI failure demonstration: a stricter floor than measured recall. Isolated evidence branch; do not merge."
+}
