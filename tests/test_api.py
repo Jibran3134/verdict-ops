@@ -128,6 +128,7 @@ def test_csrf_and_internal_guard(client):
         == 403
     )
     assert client.post("/verdict", json={}).status_code == 403
+    assert client.post("/api/discover", json={"niche": "x" * 101}).status_code == 422
 
 
 def test_sse_is_owned_and_replayable(client, repo):

@@ -46,7 +46,7 @@ class Challenge(StrictModel):
 
 
 class Discover(StrictModel):
-    niche: str = Field(min_length=3, max_length=200)
+    niche: str = Field(min_length=3, max_length=100)
     estimated_hours: float | None = Field(default=None, gt=0, le=100000)
     budget_usd: float = Field(default=0.05, ge=0, le=10)
 

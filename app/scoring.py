@@ -64,7 +64,14 @@ async def score_dimensions(repo: Repository, payload: dict) -> dict:
                         {"run_id": run_id, "mode": current_mode, "messages": messages, "max_tokens": 650},
                     )
                     parsed = json.loads(response["text"])
-                    assessment = parsed.pop("assessment", {})
+                    if not isinstance(parsed, dict):
+                        raise ValueError("Expected a dimension-score JSON object")
+                    assessment = parsed.pop("assessment", None) or {}
+                    if not isinstance(assessment, dict):
+                        raise ValueError("Assessment must be an object")
+                    for field in ("risk_blocker", "duplicate_product", "claim"):
+                        if assessment.get(field) is not None and not isinstance(assessment[field], str):
+                            raise ValueError("Assessment findings must be text")
                     # Accept the same single-score contract used in fine-tuning data.
                     # A one-item envelope is accepted for OpenAI-compatible provider adapters.
                     if "scores" in parsed:
@@ -72,6 +79,8 @@ async def score_dimensions(repo: Repository, payload: dict) -> dict:
                             raise ValueError("Expected one dimension score")
                         parsed = parsed["scores"][0]
                     score = DimensionScore.model_validate(parsed)
+                    if score.rubric_version != "v1":
+                        raise ValueError("Scorer used an unregistered rubric version")
                     if score.dimension != dimension or not set(score.evidence_ids) <= {
                         e["evidence_id"] for e in evidence
                     }:

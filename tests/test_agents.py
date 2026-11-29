@@ -2,6 +2,7 @@ import asyncio
 import json
 
 import httpx
+import pytest
 
 from app import agents, db
 from app.schemas import IdeaInput, Profile
@@ -55,6 +56,21 @@ def test_invalid_json_retries_then_abstains(repo, monkeypatch):
     result = asyncio.run(agents.score_group(repo, payload))
     assert count == 2
     assert result["scores"][0]["score"] is None
+
+
+@pytest.mark.parametrize("response", ["[]", "null", '"plain text"'])
+def test_non_object_json_retries_and_abstains(repo, monkeypatch, response):
+    payload = run_payload(repo)
+    monkeypatch.setenv("MODEL_MODE", "hosted")
+    calls = []
+
+    async def recorded(*args, **kwargs):
+        calls.append(1)
+        return {"text": response, "model": "fixture"}
+
+    monkeypatch.setattr(agents, "call", recorded)
+    assert asyncio.run(agents.score_group(repo, payload))["scores"][0]["score"] is None
+    assert len(calls) == 2
 
 
 def test_tool_timeout_falls_back_without_invented_score(repo, monkeypatch):
