@@ -1,0 +1,8 @@
+{
+  "JENKINS_IMAGE": "jenkins/jenkins@sha256:161ec15b027ea80911256552191034bf2aaede1aa39dd06ca1fef60d9b585be5",
+  "JAVA_IMAGE": "jenkins/inbound-agent@sha256:38be636e3564556ded40bf0a1bcac52fd5c10e18e45997094cb4819e7bef6234",
+  "NODE_IMAGE": "node@sha256:873f586f3794f52281bd039bf02c048a0be08fde619338f9941bad1eb6b34530",
+  "DOCKER_IMAGE": "docker@sha256:4e60c31615e83523afbb59773b25d055c0da9edcd5f80a4c6a6eebad49de1a25",
+  "REGISTRY_IMAGE": "registry@sha256:82f6ff4a7f982960c8aa51617fea3aabc485df6e55cce80d22deb1de36f1bc3c",
+  "KUBECTL_SHA256": "90f75ea6ecc9ea5633262e1c0b83a40560003b30fc94a04cb099404fcef0c224"
+}

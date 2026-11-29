@@ -13,11 +13,11 @@ from app.verdict import decide
 ROOT = Path(__file__).resolve().parent.parent
 
 
-def retrieval_evaluation(repo: Repository, queries: list[dict], k: int = 5) -> dict:
+def retrieval_evaluation(repo: Repository, queries: list[dict], k: int = 5, search=None) -> dict:
     hits, reciprocal, recalls = [], [], []
     details = []
     for item in queries:
-        result = retrieval.search(repo, item["query"], limit=k)
+        result = (search or retrieval.search)(repo, item["query"], limit=k)
         retrieved = [e["card_id"] for e in result["evidence"]]
         expected = set(item["relevant_card_ids"])
         ranks = [i + 1 for i, key in enumerate(retrieved) if key in expected]
@@ -87,15 +87,36 @@ def drift_report(repo: Repository, previous: dict | None = None):
 def main():
     parser = argparse.ArgumentParser()
     parser.add_argument("--gate", action="store_true")
+    parser.add_argument("--minimum-recall", type=float)
+    parser.add_argument("--remote-kb", action="store_true")
+    parser.add_argument("--print-report", action="store_true")
     parser.add_argument("--output", type=Path, default=Path("data/runtime/evaluation.json"))
     args = parser.parse_args()
+    if args.minimum_recall is not None and not 0 <= args.minimum_recall <= 1:
+        parser.error("--minimum-recall must be between 0 and 1")
     repo = Repository()
     repo.migrate()
     from jobs.snapshot import restore
 
     restore(repo, only_if_empty=True)
     queries = json.loads((ROOT / "eval/retrieval_queries.json").read_text(encoding="utf-8"))
-    report = {"retrieval": retrieval_evaluation(repo, queries), "drift": drift_report(repo)}
+    def remote_search(repo, query, limit):
+        import os
+
+        import httpx
+
+        response = httpx.post(
+            os.getenv("KB_URL", "http://kb:8000") + "/search", json={"query": query, "limit": limit},
+            headers={"X-Internal-Token": os.environ["INTERNAL_TOKEN"]}, timeout=120, trust_env=False,
+        )
+        response.raise_for_status()
+        return response.json()
+
+    report = {
+        "backend": "live-kb" if args.remote_kb else "local-lexical",
+        "retrieval": retrieval_evaluation(repo, queries, search=remote_search if args.remote_kb else None),
+        "drift": drift_report(repo),
+    }
     cases_path = ROOT / "eval/verdict_labels.json"
     if cases_path.exists():
         cases = json.loads(cases_path.read_text(encoding="utf-8"))
@@ -112,7 +133,12 @@ def main():
         )
     )
     baseline = json.loads((ROOT / "eval/retrieval_baseline.json").read_text(encoding="utf-8"))
-    if args.gate and report["retrieval"]["recall_at_k"] < baseline["minimum_recall_at_5"]:
+    minimum = args.minimum_recall if args.minimum_recall is not None else baseline["minimum_recall_at_5"]
+    report["minimum_recall_at_5"] = minimum
+    args.output.write_text(json.dumps(report, indent=2), encoding="utf-8")
+    if args.print_report:
+        print("VERDICTOPS_EVALUATION_JSON=" + json.dumps(report))
+    if args.gate and report["retrieval"]["recall_at_k"] < minimum:
         raise SystemExit("Retrieval quality fell below the stored baseline")
 
 
