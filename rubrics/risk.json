@@ -1,0 +1,50 @@
+{
+  "dimension": "risk",
+  "version": "v1",
+  "scale": [
+    0,
+    5
+  ],
+  "higher_is_better": true,
+  "anchors": {
+    "0": "Legal or safety blocker",
+    "1": "Major privacy/safety/platform dependency",
+    "2": "Several material risks",
+    "3": "Manageable risks with mitigation",
+    "4": "Low residual risk",
+    "5": "No material concern after an explicit evidence-backed assessment"
+  },
+  "evidence_rule": "Every non-null score must cite real supplied evidence IDs. Unsupported judgments abstain.",
+  "examples": [
+    {
+      "score": 0,
+      "illustration": "Legal or safety blocker",
+      "note": "Rubric anchor illustration; not a human-labeled training example."
+    },
+    {
+      "score": 1,
+      "illustration": "Major privacy/safety/platform dependency",
+      "note": "Rubric anchor illustration; not a human-labeled training example."
+    },
+    {
+      "score": 2,
+      "illustration": "Several material risks",
+      "note": "Rubric anchor illustration; not a human-labeled training example."
+    },
+    {
+      "score": 3,
+      "illustration": "Manageable risks with mitigation",
+      "note": "Rubric anchor illustration; not a human-labeled training example."
+    },
+    {
+      "score": 4,
+      "illustration": "Low residual risk",
+      "note": "Rubric anchor illustration; not a human-labeled training example."
+    },
+    {
+      "score": 5,
+      "illustration": "No material concern after an explicit evidence-backed assessment",
+      "note": "Rubric anchor illustration; not a human-labeled training example."
+    }
+  ]
+}

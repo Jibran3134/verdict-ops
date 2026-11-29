@@ -1,0 +1,96 @@
+{
+  "additionalProperties": false,
+  "properties": {
+    "title": {
+      "maxLength": 160,
+      "minLength": 3,
+      "title": "Title",
+      "type": "string"
+    },
+    "description": {
+      "maxLength": 12000,
+      "minLength": 20,
+      "title": "Description",
+      "type": "string"
+    },
+    "niche": {
+      "default": "",
+      "maxLength": 100,
+      "title": "Niche",
+      "type": "string"
+    },
+    "estimated_hours": {
+      "anyOf": [
+        {
+          "exclusiveMinimum": 0,
+          "maximum": 100000,
+          "type": "number"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Estimated Hours"
+    },
+    "required_skills": {
+      "items": {
+        "type": "string"
+      },
+      "maxItems": 30,
+      "title": "Required Skills",
+      "type": "array"
+    },
+    "budget_usd": {
+      "default": 0.05,
+      "maximum": 10,
+      "minimum": 0,
+      "title": "Budget Usd",
+      "type": "number"
+    },
+    "max_steps": {
+      "default": 40,
+      "maximum": 100,
+      "minimum": 5,
+      "title": "Max Steps",
+      "type": "integer"
+    },
+    "max_tokens": {
+      "default": 16000,
+      "maximum": 100000,
+      "minimum": 100,
+      "title": "Max Tokens",
+      "type": "integer"
+    },
+    "max_pages": {
+      "default": 20,
+      "maximum": 100,
+      "minimum": 0,
+      "title": "Max Pages",
+      "type": "integer"
+    },
+    "deep_search": {
+      "default": false,
+      "title": "Deep Search",
+      "type": "boolean"
+    },
+    "parent_idea_id": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Parent Idea Id"
+    }
+  },
+  "required": [
+    "title",
+    "description"
+  ],
+  "title": "IdeaInput",
+  "type": "object"
+}

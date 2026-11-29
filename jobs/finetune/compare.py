@@ -1,0 +1,61 @@
+"""Measure saved model predictions against reviewed labels; never invent comparison numbers."""
+
+import argparse
+import json
+import statistics
+from pathlib import Path
+
+from app.schemas import DimensionScore
+
+
+def measure(predictions: list[dict], labels: dict[str, dict]):
+    errors, latencies, costs = [], [], []
+    valid, cited, attempted = 0, 0, len(predictions)
+    for row in predictions:
+        gold = labels[row["example_id"]]
+        try:
+            score = DimensionScore.model_validate_json(row["output"])
+            valid += 1
+            allowed = {e["evidence_id"] for e in gold["evidence"]}
+            cited += bool(score.evidence_ids) and set(score.evidence_ids) <= allowed
+            if score.score is not None:
+                errors.append(abs(score.score - gold["score"]))
+        except (ValueError, KeyError):
+            pass
+        latencies.append(row["latency_ms"])
+        costs.append(row["cost_usd"])
+    return {
+        "examples": attempted,
+        "scored_examples": len(errors),
+        "mae": statistics.mean(errors) if errors else None,
+        "within_one_point": sum(e <= 1 for e in errors) / len(errors) if errors else None,
+        "valid_json_rate": valid / attempted if attempted else None,
+        "real_evidence_rate": cited / attempted if attempted else None,
+        "mean_latency_ms": statistics.mean(latencies) if latencies else None,
+        "mean_cost_usd": statistics.mean(costs) if costs else None,
+    }
+
+
+def main():
+    p = argparse.ArgumentParser()
+    p.add_argument("labels", type=Path)
+    p.add_argument("predictions", nargs=3, type=Path, help="Base, fine-tuned, hosted prediction JSONL files")
+    p.add_argument("--output", type=Path, default=Path("data/runtime/model-comparison.json"))
+    args = p.parse_args()
+    labels = {r["example_id"]: r for r in (json.loads(line) for line in args.labels.read_text().splitlines())}
+    if not labels or any(not r.get("human_checked") for r in labels.values()):
+        raise SystemExit("Comparison requires held-out human-checked labels")
+    results = {}
+    expected = set(labels)
+    for name, path in zip(("base", "fine_tuned", "hosted"), args.predictions):
+        rows = [json.loads(line) for line in path.read_text().splitlines() if line.strip()]
+        if {r["example_id"] for r in rows} != expected or len(rows) != len(expected):
+            raise SystemExit("All models must be compared on the same examples exactly once")
+        results[name] = measure(rows, labels)
+    args.output.parent.mkdir(parents=True, exist_ok=True)
+    args.output.write_text(json.dumps(results, indent=2))
+    print(json.dumps(results, indent=2))
+
+
+if __name__ == "__main__":
+    main()

@@ -1,5 +1,138 @@
 # VerdictOps
 
-CS4032 project discovery and validation.
+Evidence-backed project discovery and validation for CS4032 Software Construction and Development.
 
-The initial implementation is developed on a feature branch for review.
+## What works
+
+- Account registration/login, HTTP-only sessions, editable student profiles.
+- Persisted Discover and Validate runs, live SSE activity, clarification, budget approval/decline.
+- Six dimension schemas; four parallel scorer roles; deterministic gates, scoring, confidence, sensitivity and what-if targets.
+- Idea history, generated ideas, comparison, version 2, extractive claim challenges.
+- A reproducible snapshot of **1,545 real public cards**: Hacker News 153, GitHub 692, Stack Exchange 700.
+- Keyword/vector fusion, reranking, date/source/niche filters, stable chunk citations; optional local BGE semantic embeddings in the KB image.
+- Traces, per-run cost/token/page/step reservations, checkpoint reuse, cache, data coverage and drift reporting.
+- Separate module Dockerfiles, Compose, Kubernetes, network policies, CI, Jenkins delivery scripts.
+
+## Important completion status
+
+The default scorer is an explicitly labeled, **uncalibrated computed baseline**. It abstains on differentiation and risk instead of inventing judgments. Configure a hosted model, or train and activate the local scorer, for complete model-backed assessments. No fine-tuning, human review, model accuracy or grading compliance is claimed merely because scripts exist.
+
+Remaining academic work: human-check the retrieval labels; create and review scoring labels; run GPU training; compare base/fine-tuned/hosted models; independently label verdict cases and tune thresholds; complete both students' PR/review history and submission evidence. See [docs/status.md](docs/status.md).
+
+## Quick local start
+
+Requires Python 3.12+ and Node 24. Container builds use a digest-pinned Python 3.12 image.
+
+```powershell
+python -m venv .venv
+.\.venv\Scripts\python -m pip install -r requirements-dev.txt
+cd ui
+npm ci
+npm run build
+cd ..
+.\.venv\Scripts\python -m scripts.manage init
+.\.venv\Scripts\python -m scripts.local
+```
+
+Open http://localhost:8000 and create an account. The snapshot imports on the first start. No paid model or public API key is needed for baseline mode. SQLite is for single-process local development; distributed deployment uses PostgreSQL.
+
+The ignored `.env` receives random local secrets. Never commit it. `.env.example` contains names only. An existing `.env` is preserved. Settings are loaded by `scripts.local`; plain `uvicorn` requires settings to already be exported.
+
+For a realistic first run, use title `Python debugging assistant`, description `A focused traceback explanation tool for students learning Python`, niche `python debugging`, estimated effort `20` hours. Baseline mode may abstain even with many records because quantity does not establish differentiation or safety.
+
+## Docker Compose
+
+```powershell
+python -m scripts.manage init
+python -m scripts.manage build
+docker compose up -d
+```
+
+Open http://localhost:8080. Compose runs the actual service graph, PostgreSQL, and Redis. It does not enforce Kubernetes NetworkPolicy. Optional collection:
+
+```powershell
+docker compose --profile jobs run --rm collector
+```
+
+## Kubernetes
+
+Requires Docker, kubectl and k3d. The commands create an isolated cluster and leave the existing default kubeconfig untouched.
+
+```powershell
+k3d cluster create verdictops --servers 1 --agents 0 --api-port 6552 -p "8088:80@loadbalancer" --wait --kubeconfig-update-default=false
+python -m scripts.manage build
+python -m scripts.manage deploy
+python -m scripts.manage status
+python -m scripts.manage network-test
+```
+
+Open http://localhost:8088. `manage deploy` writes an ignored `.secrets/kubeconfig.yaml`, imports module images, applies generated local Secrets through stdin, deploys services, and schedules ingestion/evaluation. It never prints credentials or passes secrets in process arguments.
+
+For repeatable releases use a commit SHA with `--tag <sha>` on both build and deploy. `dev` is a local development tag. Keep production model/API secrets in your delivery system, rather than copying local `.env` to a shared cluster. Resource defaults are starting values; record measurements before claiming tuned requests and limits.
+
+Rules live in `config/verdict.json` and mount into M11 from `verdict-config`. After changing the ConfigMap, restart M11 because Kubernetes subPath mounts do not refresh in place.
+
+## Model configuration
+
+Set `MODEL_MODE=hosted`, `HOSTED_API_KEY`, and `HOSTED_MODEL` in `.env` for local mode. `HOSTED_BASE_URL` defaults to an OpenAI-compatible chat endpoint. API calls occur only through M5. Set the provider's actual input/output prices using `TOKEN_PRICE_INPUT_PER_MILLION` and `TOKEN_PRICE_OUTPUT_PER_MILLION`; the example values are accounting assumptions, not a current price quotation.
+
+Kubernetes defaults remain baseline mode until its ConfigMap and Secret are updated and affected Deployments restarted. A local `.env` change alone does not change a running cluster. No provider calls are needed in automated tests.
+
+For local model serving, see [jobs/finetune/README.md](jobs/finetune/README.md). Local mode requires a separately deployed model runtime and the corresponding internal network permission. Model weights belong in a release/registry or model volume, never ordinary Git.
+
+## Tests and evaluation
+
+```powershell
+python -m pytest -q
+python -m ruff check app jobs scripts tests
+python -m mypy
+python -m jobs.evaluate --gate
+python -m scripts.validate_manifests
+cd ui
+npm test -- --maxWorkers=1
+npm run build
+npm audit --audit-level=high
+```
+
+Reproducible backend verification:
+
+```powershell
+docker build --target test -t verdictops-tests:dev .
+docker run --rm verdictops-tests:dev
+```
+
+Run `python -m scripts.smoke --url http://localhost:8088` against a deployed system. It creates its own test account. Replay the rules from a stored validation with `python -m jobs.replay <run_id>` against the same database.
+
+The 20-query initial lexical baseline achieved **Recall@5 0.90 / MRR 0.7375**. Queries and relevance labels are AI-authored and await human review. Semantic and lexical results must be reported separately; `jobs.evaluate` runs the backend selected by the current environment. The initial CI quality target is 0.75, not a fabricated measurement.
+
+## Repository structure
+
+```text
+app/                    Shared schemas, repositories, services and role-specific APIs
+services/<module>/      One Dockerfile per deployable module
+ui/                     React/TypeScript application
+jobs/                   Collection, snapshots, evaluation, replay and fine-tuning
+schemas/                Generated JSON Schema contracts
+rubrics/ config/        Versioned rubrics, weights, thresholds, base-image digests
+data/snapshots/         Compressed, attributable public-data snapshot
+eval/                   Retrieval labels, baseline and separate verdict label set
+k8s/                    Deployments, Services, storage, jobs, ingress and policies
+scripts/                Generation, local startup, build, deployment and verification
+docs/                   Decisions, AI log, implementation status and submission checklist
+```
+
+M1 UI/gateway; M2 profile/database/cache; M3 orchestrator; M4 scouts; M5 tools; M6 KB; M6i ingestion; M7 analyst; M8 ideation; M9 validators; M10 scorer; M10t training; M11 verdict; M12 critic; M13 operations; M14 platform. Services reuse implementation libraries while exposing separate role endpoints and container identities.
+
+## Delivery and collaboration
+
+GitHub Actions checks the backend, interface, retrieval baseline, image build/scan and manifest structure. Jenkins expects a Linux agent with Python/Node/Docker/kubectl, dependencies installed, a test URL, and credentials named `verdictops-registry-host`, `verdictops-registry`, and `verdictops-kubeconfig`. It builds immutable images, pushes, rolls out, smoke-tests and rolls back Deployments on failure. Configure the Jenkins job against `main` only. Schema-changing releases need an explicit migration/rollback strategy.
+
+Protect `main` with required checks and one review from the other student. Each student must author real commits and reviews; automation cannot substitute for these contribution requirements. Do not enable protection until the first required checks have been registered by GitHub.
+
+## Sources and limitations
+
+Collection uses official APIs, a clear User-Agent, per-host pacing, caching, retry/backoff, robots checks and HTML/text sanitisation. The source adapter records only selected public content and URLs, not account profiles or credentials. Stack Exchange returns a JSON `no_method`/404 error inside HTTP 400 for its absent robots route; this exact case is treated as a missing file, while other verification errors stop collection.
+
+Stack Exchange is the third accessible public source in this implementation rather than Reddit/Product Hunt, which require access arrangements. This is an architecture/source choice to disclose in the report. Q&A questions are candidate problem evidence, not automatically proof of market demand. The corpus is biased toward Python and developer tools. Independent-source identity is conservative but not a complete syndicated-content/entity resolution system.
+
+The critic currently verifies exact excerpts and citation validity. It does not establish the truth of arbitrary paraphrases. Discover baseline proposals are evidence-derived templates with one bounded critique round; a full model-driven debate remains an extension. Plain replay reproduces the deterministic verdict from recorded scorer/tool outputs, rather than rerunning every workflow transition. See the status checklist before submission.

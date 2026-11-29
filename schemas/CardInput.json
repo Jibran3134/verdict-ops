@@ -1,0 +1,69 @@
+{
+  "additionalProperties": false,
+  "properties": {
+    "name": {
+      "maxLength": 300,
+      "minLength": 1,
+      "title": "Name",
+      "type": "string"
+    },
+    "text": {
+      "maxLength": 50000,
+      "minLength": 10,
+      "title": "Text",
+      "type": "string"
+    },
+    "source": {
+      "maxLength": 40,
+      "minLength": 2,
+      "title": "Source",
+      "type": "string"
+    },
+    "url": {
+      "format": "uri",
+      "maxLength": 2083,
+      "minLength": 1,
+      "title": "Url",
+      "type": "string"
+    },
+    "independent_key": {
+      "maxLength": 500,
+      "minLength": 3,
+      "title": "Independent Key",
+      "type": "string"
+    },
+    "niche_tags": {
+      "items": {
+        "type": "string"
+      },
+      "title": "Niche Tags",
+      "type": "array"
+    },
+    "published_at": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Published At"
+    },
+    "kind": {
+      "default": "product",
+      "title": "Kind",
+      "type": "string"
+    }
+  },
+  "required": [
+    "name",
+    "text",
+    "source",
+    "url",
+    "independent_key"
+  ],
+  "title": "CardInput",
+  "type": "object"
+}

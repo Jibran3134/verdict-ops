@@ -1,0 +1,88 @@
+apiVersion: batch/v1
+kind: CronJob
+metadata:
+  name: source-ingestion
+  namespace: idea-validator
+spec:
+  schedule: 0 */6 * * *
+  concurrencyPolicy: Forbid
+  jobTemplate:
+    spec:
+      backoffLimit: 2
+      template:
+        metadata:
+          labels:
+            app: scouts
+        spec:
+          restartPolicy: OnFailure
+          containers:
+          - name: ingest
+            image: verdictops-scouts:dev
+            envFrom:
+            - configMapRef:
+                name: app-config
+            - secretRef:
+                name: app-secrets
+            command:
+            - python
+            - -m
+            - jobs.ingest
+            - --source
+            - all
+            - --limit
+            - '100'
+            resources:
+              requests:
+                cpu: 50m
+                memory: 96Mi
+              limits:
+                cpu: 500m
+                memory: 384Mi
+            securityContext:
+              runAsNonRoot: true
+              runAsUser: 10001
+              allowPrivilegeEscalation: false
+              capabilities:
+                drop:
+                - ALL
+---
+apiVersion: batch/v1
+kind: Job
+metadata:
+  name: evaluation
+  namespace: idea-validator
+spec:
+  backoffLimit: 0
+  template:
+    metadata:
+      labels:
+        app: evaluation
+    spec:
+      restartPolicy: Never
+      containers:
+      - name: evaluation
+        image: verdictops-ingestion:dev
+        envFrom:
+        - configMapRef:
+            name: app-config
+        - secretRef:
+            name: app-secrets
+        command:
+        - python
+        - -m
+        - jobs.evaluate
+        - --gate
+        resources:
+          requests:
+            cpu: 50m
+            memory: 96Mi
+          limits:
+            cpu: 500m
+            memory: 384Mi
+        securityContext:
+          runAsNonRoot: true
+          runAsUser: 10001
+          allowPrivilegeEscalation: false
+          capabilities:
+            drop:
+            - ALL
