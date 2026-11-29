@@ -154,6 +154,18 @@ def create_app(repo: Repository | None = None, start_worker: bool = True) -> Fas
     def health():
         return {"status": "ok", "role": role}
 
+    @api.exception_handler(tools.SourcePolicyError)
+    async def source_policy_error(request, exc):
+        return Response(json.dumps({"detail": str(exc)}), status_code=403, media_type="application/json")
+
+    @api.exception_handler(httpx.HTTPError)
+    async def upstream_error(request, exc):
+        return Response(
+            json.dumps({"detail": "Upstream service request failed", "error": type(exc).__name__}),
+            status_code=502,
+            media_type="application/json",
+        )
+
     @api.get("/ready")
     def ready():
         if role == "verdict":

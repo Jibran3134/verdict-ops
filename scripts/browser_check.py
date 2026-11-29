@@ -44,7 +44,9 @@ def main():
         page.get_by_label("Password", exact=True).fill(secrets.token_urlsafe(24))
         page.get_by_role("button", name="Create your workspace").click()
         expect(page.get_by_role("heading", name="Big ideas. Clear signals.")).to_be_visible(timeout=60000)
-        expect(page.locator(".stat").nth(1).locator("strong")).to_have_text("1,545")
+        system = page.request.get(args.url + "/api/system").json()
+        assert system["total_cards"] >= 1500 and system["semantic_embeddings"]
+        expect(page.locator(".stat").nth(1).locator("strong")).to_have_text(f"{system['total_cards']:,}")
         expect(page.locator(".stat").nth(2).locator("strong")).to_have_text("60h")
         capture(page, "02-overview")
         report["scenarios"].append("register_and_sign_in")
@@ -146,6 +148,59 @@ def main():
         ), "Mobile horizontal overflow"
         capture(page, "11-mobile-overview")
         report["scenarios"].append("mobile_layout")
+        if system["model_mode"] == "features":
+            page.set_viewport_size({"width": 1440, "height": 1050})
+            navigate(page, "Validate an idea")
+            page.get_by_label("Project name", exact=True).fill("Public evidence refresh check")
+            page.get_by_label("What problem does it solve?", exact=True).fill(
+                "A focused Python debugging helper, checked against refreshed public API evidence."
+            )
+            page.get_by_label("Niche or search terms", exact=True).fill("python debugging")
+            page.get_by_label("Estimated team hours", exact=True).fill("10")
+            page.get_by_label("Maximum spend (USD)", exact=True).fill("0")
+            page.get_by_text("Evidence refresh & limits", exact=True).click()
+            page.get_by_label("Refresh public evidence before scoring", exact=True).check()
+            page.get_by_label("Maximum new API pages", exact=True).fill("0")
+            page.get_by_role("button", name="Run validation", exact=True).click()
+            expect(page.get_by_role("heading", name="Approval needed before more work")).to_be_visible(
+                timeout=60000
+            )
+            capture(page, "12-budget-approval")
+            deep_id = page.locator(".run-meta code").inner_text()
+            approvals = 0
+            for _ in range(240):
+                state = page.request.get(args.url + "/api/runs/" + deep_id).json()
+                assert state["cost_usd"] == 0, "Feature-mode source refresh must make no paid model calls"
+                if state["status"] == "completed":
+                    break
+                if state["status"] == "waiting_approval":
+                    assert approvals < 6, "Unexpected number of budget pauses"
+                    assert page.request.get(args.url + "/api/system").json()["model_mode"] == "features"
+                    page.get_by_role("button", name="Approve new limits", exact=True).click()
+                    approvals += 1
+                elif state["status"] in ("failed", "cancelled"):
+                    raise AssertionError(state)
+                page.wait_for_timeout(700)
+            else:
+                raise AssertionError("Source refresh did not finish within the browser check timeout")
+            expect(page.locator(".verdict-card")).to_be_visible(timeout=30000)
+            assert approvals >= 1
+            trace = page.request.get(args.url + "/api/runs/" + deep_id + "/trace").json()
+            source_results = [e["output"] for e in trace if e.get("decision") == "refreshed_public_evidence"]
+            assert source_results and len(source_results[0]["sources"]) == 3
+            assert all(not item["errors"] for item in source_results[0]["sources"]), source_results
+            report["source_refresh"] = {
+                "run_id": deep_id,
+                "approvals": approvals,
+                "pages": state["limits"]["pages"],
+                "cost_usd": state["cost_usd"],
+                "sources": [
+                    {key: item[key] for key in ("source", "added", "examined", "errors")}
+                    for item in source_results[0]["sources"]
+                ],
+            }
+            capture(page, "13-source-refresh")
+            report["scenarios"].append("approve_budget_and_refresh_three_real_sources")
         context.close()
         browser.close()
     assert not errors, errors

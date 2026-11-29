@@ -5,9 +5,9 @@ import json
 import os
 import time
 from urllib.parse import urlsplit
-from urllib.robotparser import RobotFileParser
 
 import httpx
+from protego import Protego
 
 from app.db import Repository, cache
 from app.security import sanitize, token_hash
@@ -16,7 +16,11 @@ USER_AGENT = "VerdictOps/0.1 (academic public-data research; rate-limited)"
 ALLOWED_HOSTS = {"hacker-news.firebaseio.com", "api.github.com", "api.stackexchange.com", "oauth.reddit.com"}
 _locks: dict[str, asyncio.Lock] = {}
 _last: dict[str, float] = {}
-_robots: dict[str, tuple[float, RobotFileParser]] = {}
+_robots: dict[str, tuple[float, Protego]] = {}
+
+
+class SourcePolicyError(ValueError):
+    pass
 
 
 async def client_request(method: str, url: str, **kwargs):
@@ -30,9 +34,9 @@ async def client_request(method: str, url: str, **kwargs):
 async def fetch(repo: Repository, url: str, run_id: str | None = None) -> dict:
     parts = urlsplit(url)
     if parts.scheme != "https" or parts.hostname not in ALLOWED_HOSTS or parts.port not in (None, 443):
-        raise ValueError("URL is outside the HTTPS source allow-list")
+        raise SourcePolicyError("URL is outside the HTTPS source allow-list")
     if parts.username or parts.password:
-        raise ValueError("Credentials in URLs are forbidden")
+        raise SourcePolicyError("Credentials in URLs are forbidden")
     key = "fetch:" + token_hash(url)
     found = repo.one(cache, key=key)
     if found and found["expires_at"] > time.time():
@@ -60,7 +64,6 @@ async def fetch(repo: Repository, url: str, run_id: str | None = None) -> dict:
             response = await client_request(
                 "GET", f"https://{host}/robots.txt", headers={"User-Agent": USER_AGENT}
             )
-            parser = RobotFileParser()
             api_missing_route = False
             if host == "api.stackexchange.com" and response.status_code == 400:
                 # Stack Exchange represents a missing route as HTTP 400 + error_id 404.
@@ -73,14 +76,30 @@ async def fetch(repo: Repository, url: str, run_id: str | None = None) -> dict:
                 except ValueError:
                     pass
             if response.status_code == 404 or api_missing_route:
-                parser.parse(["User-agent: *", "Disallow:"])
+                parser = Protego.parse("User-agent: *\nDisallow:\n")
             elif response.status_code == 200:
-                parser.parse(response.text.splitlines())
+                if len(response.content) > 512000:
+                    raise SourcePolicyError("robots.txt exceeds the permitted parsing size")
+                parser = Protego.parse(response.text)
             else:
-                raise ValueError(f"Cannot verify robots.txt for {host}: HTTP {response.status_code}")
+                raise SourcePolicyError(f"Cannot verify robots.txt for {host}: HTTP {response.status_code}")
             _robots[host] = (time.time(), parser)
-        if not _robots[host][1].can_fetch(USER_AGENT, url):
-            raise ValueError("robots.txt disallows this URL")
+        if not _robots[host][1].can_fetch(url, USER_AGENT):
+            if run_id:
+                repo.trace(
+                    run_id,
+                    "tools",
+                    "decision",
+                    decision="source_blocked",
+                    input=url,
+                    error="robots.txt disallows this URL",
+                )
+            raise SourcePolicyError("robots.txt disallows this URL")
+        crawl_delay = _robots[host][1].crawl_delay(USER_AGENT) or 0
+        if crawl_delay > 30:
+            raise SourcePolicyError("Source crawl-delay exceeds the request window")
+        await asyncio.sleep(max(0, max(1.05, float(crawl_delay)) - (time.monotonic() - _last[host])))
+        _last[host] = time.monotonic()
         response = None
         for attempt in range(3):
             response = await client_request("GET", url, headers=headers)
