@@ -1,0 +1,23 @@
+{
+  "tag": "a6506fe2b728",
+  "registry": "localhost:5055",
+  "previous_images": {
+    "gateway": "localhost:5055/verdictops-gateway:81db66c50866",
+    "profile": "localhost:5055/verdictops-profile:81db66c50866",
+    "orchestrator": "localhost:5055/verdictops-orchestrator:81db66c50866",
+    "scouts": "localhost:5055/verdictops-scouts:81db66c50866",
+    "tools": "localhost:5055/verdictops-tools:81db66c50866",
+    "kb": "localhost:5055/verdictops-kb:81db66c50866",
+    "analyst": "localhost:5055/verdictops-analyst:81db66c50866",
+    "ideation": "localhost:5055/verdictops-ideation:81db66c50866",
+    "validators": "localhost:5055/verdictops-validators:81db66c50866",
+    "scorer": "localhost:5055/verdictops-scorer:81db66c50866",
+    "verdict": "localhost:5055/verdictops-verdict:81db66c50866",
+    "critic": "localhost:5055/verdictops-critic:81db66c50866",
+    "agentops": "localhost:5055/verdictops-agentops:81db66c50866",
+    "ingestion": "localhost:5055/verdictops-ingestion:81db66c50866",
+    "ui": "localhost:5055/verdictops-ui:81db66c50866"
+  },
+  "status": "deployed_and_smoke_passed",
+  "jenkins_build_url": "http://localhost:8090/job/verdictops/7/"
+}

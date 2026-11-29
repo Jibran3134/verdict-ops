@@ -49,10 +49,10 @@ def main():
         page.get_by_label("Project skills", exact=True).fill("python, sql, react")
         page.get_by_label("I reviewed the scope, student constraints and supplied excerpts.", exact=True).check()
         page.get_by_role("button", name="Confirm context", exact=True).click()
-        expect(page.get_by_label("Score for Demand & pain", exact=True)).to_have_value("")
+        expect(page.get_by_role("combobox", name="Score for Demand & pain", exact=True)).to_have_value("")
         for name in names:
             page.locator(".annotation-tabs").get_by_role("button", name=name, exact=True).click()
-            page.get_by_label("Score for " + name, exact=True).select_option("1" if name == names[0] else "abstain")
+            page.get_by_role("combobox", name="Score for " + name, exact=True).select_option("1" if name == names[0] else "abstain")
             if name == names[0]:
                 page.get_by_label("Confidence for " + name, exact=True).fill("0.5")
                 page.get_by_label("Cite evidence 1 for " + name, exact=True).check()
@@ -64,7 +64,7 @@ def main():
         page.get_by_label("Review batch", exact=True).select_option(batch_id)
         expect(page.locator(".annotation-case")).to_have_count(12)
         page.locator(".annotation-case").filter(has_text="CSV schema checker").first.click()
-        expect(page.get_by_label("Score for Demand & pain", exact=True)).to_have_value("1")
+        expect(page.get_by_role("combobox", name="Score for Demand & pain", exact=True)).to_have_value("1")
         batch = page.request.get(args.url + "/api/annotations/batches/" + batch_id).json()
         case_id = next(item["id"] for item in batch["cases"] if item["title"] == "CSV schema checker")
         case = page.request.get(args.url + "/api/annotations/cases/" + case_id).json()
@@ -89,7 +89,7 @@ def main():
         expect(reviewer.get_by_role("button", name="Save labels", exact=True)).to_be_disabled()
         reviewer.get_by_role("button", name="Approve evaluation review", exact=True).click()
         expect(reviewer.get_by_role("status")).to_contain_text("Evaluation review recorded")
-        expect(reviewer.get_by_label("Score for Demand & pain", exact=True)).to_be_disabled()
+        expect(reviewer.get_by_role("combobox", name="Score for Demand & pain", exact=True)).to_be_disabled()
         reviewer.screenshot(path="docs/screenshots/21-annotation-review.png", full_page=True)
         assert reviewer.request.get(args.url + f"/api/annotations/batches/{batch_id}/export").status == 422
         stats = reviewer.request.get(args.url + f"/api/annotations/batches/{batch_id}").json()["stats"]

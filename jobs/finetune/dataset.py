@@ -46,7 +46,7 @@ def validate_and_split(path: Path, verdict_idea_ids: set[str] | None = None):
         if row["score"] is None and row.get("confidence") != 0:
             raise ValueError("An explicitly labeled abstention must have confidence zero")
         supplied = {item["evidence_id"] for item in evidence}
-        citations = row.get("selected_evidence_ids", list(supplied)) if row["score"] is not None else []
+        citations = row.get("selected_evidence_ids", [item["evidence_id"] for item in evidence]) if row["score"] is not None else []
         if not set(citations) <= supplied:
             raise ValueError("Label cites evidence outside its supplied context")
         if row["dimension"] == "feasibility" and row["score"] is not None and not idea.estimated_hours:

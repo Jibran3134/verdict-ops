@@ -22,3 +22,7 @@ Captured from the running local Kubernetes application using `python -m scripts.
 | [16-jenkins-failing-gate.png](16-jenkins-failing-gate.png) | Controlled strict retrieval gate failure, before image delivery. |
 | [17-jenkins-delivery.png](17-jenkins-delivery.png) | Successful release including image scanning, registry push, rollout and smoke test. |
 | [18-jenkins-nightly.png](18-jenkins-nightly.png) | Successful bounded ingestion and evaluation against the running KB. |
+| [19-annotation-pilot.png](19-annotation-pilot.png) | Private 12-case pilot with empty labels, in excluded practice mode. |
+| [20-annotation-labels.png](20-annotation-labels.png) | Six saved practice labels, chosen citations and an explicit rubric. No qualifying training rows. |
+| [21-annotation-review.png](21-annotation-review.png) | Separate-account practice review locks the case; practice data remains excluded from training. |
+| [22-annotation-mobile.png](22-annotation-mobile.png) | Annotation workspace at 390 pixels without horizontal overflow. |

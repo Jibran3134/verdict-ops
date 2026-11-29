@@ -12,6 +12,7 @@ Evidence-backed project discovery and validation for CS4032 Software Constructio
 - Keyword/vector fusion, reranking, date/source/niche filters, stable chunk citations; optional local BGE semantic embeddings in the KB image.
 - Traces, per-run cost/token/page/step reservations, checkpoint reuse, cache, data coverage and drift reporting.
 - Separate module Dockerfiles, Compose, Kubernetes, network policies, CI, Jenkins delivery scripts.
+- Private Annotation lab with a 12-case pilot, source excerpts, six-dimension labels, teammate review, audit history and training-format export. The 80-case draft bank is explicitly unlabeled; [start the review workflow](docs/annotation-guide.md).
 
 ## Important completion status
 

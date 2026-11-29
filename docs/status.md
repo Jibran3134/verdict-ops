@@ -24,6 +24,7 @@ CI/CD is now exercised: Jenkins #1 demonstrates a controlled retrieval-gate fail
 | Challenge | Conservative implementation | Exact supporting excerpts; unsupported matching score reasons are removed and engine reruns |
 | Discover debate | Baseline only | Evidence-derived proposals and bounded critique; complete model-driven debate remains |
 | Fine-tuning | Pipeline implemented, not trained | Annotation export, validation, idea-level split, LoRA/QLoRA training, merge, serving and comparison |
+| Annotation workspace | Deployed and browser-verified | Private team batches, curated context, rubrics, citations, peer review and practice-data exclusion; human labeling remains |
 | 300 labels / 60 human checks | Not completed | Exported annotation tasks are explicitly unlabeled and do not satisfy this requirement |
 | Base / fine-tuned / hosted comparison | Not completed | Requires actual model predictions and human-checked held-out labels |
 | Human verdict tuning | Not completed | Separate label file intentionally empty; no fabricated matrices |
@@ -36,6 +37,8 @@ CI/CD is now exercised: Jenkins #1 demonstrates a controlled retrieval-gate fail
 | Report PDF and required screenshots | Requires final assembly | Checklist below |
 
 ## Submission evidence
+
+Annotation follow-up: Jenkins #7 delivered the private annotation workspace. The expanded suite passes 77 backend tests; seven actual Chromium annotation scenarios passed using an excluded practice batch. The committed draft bank contains 80 cases (480 potential dimension examples), with a 12-case pilot, fixed family-level splits, contextual editing, selected citations, revision checks, audit history, separate-account evaluation review and guarded JSONL export. The automated check created zero qualifying training or human-review rows. See [annotation instructions](annotation-guide.md), [browser receipt](validation/annotations.json) and [delivery receipt](validation/annotation-release.json).
 
 - [ ] Protected main; real PR with required checks; review by the other member.
 - [ ] Deliberate merge conflict resolved in a PR.
@@ -53,7 +56,7 @@ The interface/Jenkins screenshots and machine-readable verification receipts are
 
 ## Next work
 
-1. Curate the profile-aware annotation tasks in `data/runtime/annotation_tasks-profiled.jsonl` (480 unlabeled rows). Refine scopes/effort, add independent evidence, and check at least 60 examples by hand. Do not call drafts training examples.
+1. Open **Annotation lab** and create the 12-case pilot. Curate the context and relevant excerpts, label the six dimensions, and add your registered teammate for evaluation review. Expand the bank to reach at least 300 training rows and 60 independently checked evaluation rows; the full bank supports 408/72. Earlier standalone files remain unlabeled legacy drafts. Do not call drafts or practice labels training examples.
 2. Run the LoRA/QLoRA pipeline with at least 300 training examples after the idea-level holdout. Compare base/fine-tuned/hosted models and activate the validated scorer. Complete the model-driven Discover debate rather than relying on its current templates.
 3. Label separate verdict tuning/test cases, calibrate weights/thresholds, and save before/after confusion matrices.
 4. Collect remaining platform/merge-conflict evidence, finish the report and obtain real teammate review/contributions. After review and merge, switch the configured Jenkins delivery branch to protected main.
