@@ -62,6 +62,7 @@ new File(root, 'agent-secret').text = j.getComputer('verdictops-agent').getJnlpM
 def job = j.getItem('verdictops')
 if (!job) {
     job = j.createProject(WorkflowJob.class, 'verdictops')
+}
     def scm = new GitSCM([new UserRemoteConfig(settings.repository, null, null, 'verdictops-github')],
         [new BranchSpec('*/' + settings.branch)], false, [], null, null, [])
     def definition = new CpsScmFlowDefinition(scm, 'Jenkinsfile')
@@ -74,6 +75,5 @@ if (!job) {
     ]))
     job.setDescription('Trusted local development delivery. Bootstrap branch: ' + settings.branch + '. Switch to protected main after teammate review.')
     job.save()
-}
 j.save()
 println('VerdictOps bootstrap configured: authentication, read-only SCM key, scoped delivery credentials and separate agent.')

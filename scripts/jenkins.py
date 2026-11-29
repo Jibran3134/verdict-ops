@@ -97,15 +97,19 @@ def prepare(branch):
     destination = "/var/lib/rancher/k3s/agent/etc/containerd/certs.d/localhost:5055"
     run("docker", "exec", "k3d-verdictops-server-0", "mkdir", "-p", destination)
     run("docker", "cp", str(registry_hosts), "k3d-verdictops-server-0:" + destination + "/hosts.toml")
-    pins = {}
-    for name, image in IMAGES.items():
-        pins[name] = json.loads(captured("docker", "image", "inspect", image))[0]["RepoDigests"][0]
-    response = httpx.get("https://dl.k8s.io/release/v1.35.5/bin/linux/amd64/kubectl.sha256", follow_redirects=True)
-    response.raise_for_status()
-    pins["KUBECTL_SHA256"] = response.text.strip()
+    pins_path = Path("config/jenkins-images.json")
+    if pins_path.exists():
+        pins = json.loads(pins_path.read_text())
+    else:
+        pins = {}
+        for name, image in IMAGES.items():
+            pins[name] = json.loads(captured("docker", "image", "inspect", image))[0]["RepoDigests"][0]
+        response = httpx.get("https://dl.k8s.io/release/v1.35.5/bin/linux/amd64/kubectl.sha256", follow_redirects=True)
+        response.raise_for_status()
+        pins["KUBECTL_SHA256"] = response.text.strip()
     if not re.fullmatch(r"[a-f0-9]{64}", pins["KUBECTL_SHA256"]):
         raise ValueError("Invalid official kubectl checksum")
-    Path("config/jenkins-images.json").write_text(json.dumps(pins, indent=2) + "\n", encoding="utf-8")
+    pins_path.write_text(json.dumps(pins, indent=2) + "\n", encoding="utf-8")
     print("Prepared ignored credentials, read-only deploy key, namespace RBAC, registry trust, and image pins.")
 
 

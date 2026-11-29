@@ -11,7 +11,7 @@ def main():
     for role in ROLES:
         remote = f"{args.registry.rstrip('/')}/verdictops-{role}:{args.tag}"
         run(["docker", "tag", f"verdictops-{role}:{args.tag}", remote])
-        run(["docker", "push", remote])
+        run(["docker", "push", "--quiet", remote])
 
 
 if __name__ == "__main__":

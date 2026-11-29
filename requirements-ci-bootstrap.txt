@@ -1,0 +1,2 @@
+-r requirements-dev.txt
+bcrypt==5.0.0

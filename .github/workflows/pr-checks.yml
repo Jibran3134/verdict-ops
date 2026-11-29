@@ -17,13 +17,16 @@ jobs:
       - run: pip install -r requirements-dev.txt
       - run: ruff check app jobs scripts tests
       - run: mypy
-      - run: pytest -q
+      - run: pytest -q --junitxml=data/runtime/backend-tests.xml
       - run: python -m jobs.evaluate --gate
       - run: python -m scripts.validate_manifests
       - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        if: always()
         with:
           name: evaluation
-          path: data/runtime/evaluation.json
+          path: |
+            data/runtime/evaluation.json
+            data/runtime/backend-tests.xml
   frontend:
     runs-on: ubuntu-latest
     steps:

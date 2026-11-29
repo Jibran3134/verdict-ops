@@ -46,6 +46,10 @@ fi'''
       when { allOf { expression { params.DEPLOY && !params.RUN_NIGHTLY }; not { triggeredBy 'TimerTrigger' } } }
       steps { sh 'python -m scripts.manage build --tag "$TAG"' }
     }
+    stage('Image vulnerability gate') {
+      when { allOf { expression { params.DEPLOY && !params.RUN_NIGHTLY }; not { triggeredBy 'TimerTrigger' } } }
+      steps { sh 'python -m scripts.security_scan --tag "$TAG"' }
+    }
     stage('Push immutable images') {
       when { allOf { expression { params.DEPLOY && !params.RUN_NIGHTLY }; not { triggeredBy 'TimerTrigger' } } }
       steps {
