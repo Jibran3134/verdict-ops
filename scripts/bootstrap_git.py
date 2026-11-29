@@ -37,6 +37,7 @@ def main():
         ".github",
         "Dockerfile",
         "Jenkinsfile",
+        "docker-compose.yml",
         "README.md",
         "app",
         "config",

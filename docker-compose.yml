@@ -1,0 +1,536 @@
+name: verdictops
+services:
+  postgres:
+    image: pgvector/pgvector:pg17@sha256:b513c48566e4777cd3370451400000c78eda6a08131d68f4c31d4a76f27bd8fd
+    environment:
+      POSTGRES_USER: verdictops
+      POSTGRES_DB: verdictops
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?Set POSTGRES_PASSWORD}
+    volumes:
+    - postgres-data:/var/lib/postgresql/data
+    healthcheck:
+      test:
+      - CMD-SHELL
+      - pg_isready -U verdictops
+      interval: 5s
+      timeout: 5s
+      retries: 20
+  redis:
+    image: redis:7.4-alpine@sha256:7f7d30b7fdd09467bac58198a1f166dd69789d348d4fe859cccb20e0cf287fbe
+    command:
+    - redis-server
+    - --maxmemory
+    - 64mb
+    - --maxmemory-policy
+    - allkeys-lru
+    healthcheck:
+      test:
+      - CMD
+      - redis-cli
+      - ping
+      interval: 5s
+      timeout: 3s
+      retries: 10
+  gateway:
+    build:
+      context: .
+      dockerfile: services/gateway/Dockerfile
+    image: verdictops-gateway:${TAG:-dev}
+    environment:
+      DATABASE_URL: postgresql+psycopg://verdictops:${POSTGRES_PASSWORD:?Set POSTGRES_PASSWORD}@postgres:5432/verdictops
+      SERVICE_MODE: distributed
+      INTERNAL_TOKEN: ${INTERNAL_TOKEN:?Set INTERNAL_TOKEN}
+      MODEL_MODE: ${MODEL_MODE:-features}
+      REDIS_URL: redis://redis:6379/0
+      HOSTED_API_KEY: ${HOSTED_API_KEY:-}
+      HOSTED_MODEL: ${HOSTED_MODEL:-}
+      COOKIE_SECURE: ${COOKIE_SECURE:-false}
+      PUBLIC_ORIGIN: http://localhost:8080
+      SERVICE_ROLE: gateway
+    depends_on:
+      postgres:
+        condition: service_healthy
+    healthcheck:
+      test:
+      - CMD
+      - python
+      - -c
+      - import urllib.request; urllib.request.urlopen('http://127.0.0.1:8000/ready')
+      interval: 15s
+      timeout: 5s
+      retries: 10
+    restart: unless-stopped
+    security_opt:
+    - no-new-privileges:true
+    cap_drop:
+    - ALL
+  profile:
+    build:
+      context: .
+      dockerfile: services/profile/Dockerfile
+    image: verdictops-profile:${TAG:-dev}
+    environment:
+      DATABASE_URL: postgresql+psycopg://verdictops:${POSTGRES_PASSWORD:?Set POSTGRES_PASSWORD}@postgres:5432/verdictops
+      SERVICE_MODE: distributed
+      INTERNAL_TOKEN: ${INTERNAL_TOKEN:?Set INTERNAL_TOKEN}
+      MODEL_MODE: ${MODEL_MODE:-features}
+      REDIS_URL: redis://redis:6379/0
+      HOSTED_API_KEY: ${HOSTED_API_KEY:-}
+      HOSTED_MODEL: ${HOSTED_MODEL:-}
+      COOKIE_SECURE: ${COOKIE_SECURE:-false}
+      PUBLIC_ORIGIN: http://localhost:8080
+      SERVICE_ROLE: profile
+    depends_on:
+      postgres:
+        condition: service_healthy
+    healthcheck:
+      test:
+      - CMD
+      - python
+      - -c
+      - import urllib.request; urllib.request.urlopen('http://127.0.0.1:8000/ready')
+      interval: 15s
+      timeout: 5s
+      retries: 10
+    restart: unless-stopped
+    security_opt:
+    - no-new-privileges:true
+    cap_drop:
+    - ALL
+  orchestrator:
+    build:
+      context: .
+      dockerfile: services/orchestrator/Dockerfile
+    image: verdictops-orchestrator:${TAG:-dev}
+    environment:
+      DATABASE_URL: postgresql+psycopg://verdictops:${POSTGRES_PASSWORD:?Set POSTGRES_PASSWORD}@postgres:5432/verdictops
+      SERVICE_MODE: distributed
+      INTERNAL_TOKEN: ${INTERNAL_TOKEN:?Set INTERNAL_TOKEN}
+      MODEL_MODE: ${MODEL_MODE:-features}
+      REDIS_URL: redis://redis:6379/0
+      HOSTED_API_KEY: ${HOSTED_API_KEY:-}
+      HOSTED_MODEL: ${HOSTED_MODEL:-}
+      COOKIE_SECURE: ${COOKIE_SECURE:-false}
+      PUBLIC_ORIGIN: http://localhost:8080
+      SERVICE_ROLE: orchestrator
+    depends_on:
+      postgres:
+        condition: service_healthy
+    healthcheck:
+      test:
+      - CMD
+      - python
+      - -c
+      - import urllib.request; urllib.request.urlopen('http://127.0.0.1:8000/ready')
+      interval: 15s
+      timeout: 5s
+      retries: 10
+    restart: unless-stopped
+    security_opt:
+    - no-new-privileges:true
+    cap_drop:
+    - ALL
+  scouts:
+    build:
+      context: .
+      dockerfile: services/scouts/Dockerfile
+    image: verdictops-scouts:${TAG:-dev}
+    environment:
+      DATABASE_URL: postgresql+psycopg://verdictops:${POSTGRES_PASSWORD:?Set POSTGRES_PASSWORD}@postgres:5432/verdictops
+      SERVICE_MODE: distributed
+      INTERNAL_TOKEN: ${INTERNAL_TOKEN:?Set INTERNAL_TOKEN}
+      MODEL_MODE: ${MODEL_MODE:-features}
+      REDIS_URL: redis://redis:6379/0
+      HOSTED_API_KEY: ${HOSTED_API_KEY:-}
+      HOSTED_MODEL: ${HOSTED_MODEL:-}
+      COOKIE_SECURE: ${COOKIE_SECURE:-false}
+      PUBLIC_ORIGIN: http://localhost:8080
+      SERVICE_ROLE: scouts
+    depends_on:
+      postgres:
+        condition: service_healthy
+    healthcheck:
+      test:
+      - CMD
+      - python
+      - -c
+      - import urllib.request; urllib.request.urlopen('http://127.0.0.1:8000/ready')
+      interval: 15s
+      timeout: 5s
+      retries: 10
+    restart: unless-stopped
+    security_opt:
+    - no-new-privileges:true
+    cap_drop:
+    - ALL
+  tools:
+    build:
+      context: .
+      dockerfile: services/tools/Dockerfile
+    image: verdictops-tools:${TAG:-dev}
+    environment:
+      DATABASE_URL: postgresql+psycopg://verdictops:${POSTGRES_PASSWORD:?Set POSTGRES_PASSWORD}@postgres:5432/verdictops
+      SERVICE_MODE: distributed
+      INTERNAL_TOKEN: ${INTERNAL_TOKEN:?Set INTERNAL_TOKEN}
+      MODEL_MODE: ${MODEL_MODE:-features}
+      REDIS_URL: redis://redis:6379/0
+      HOSTED_API_KEY: ${HOSTED_API_KEY:-}
+      HOSTED_MODEL: ${HOSTED_MODEL:-}
+      COOKIE_SECURE: ${COOKIE_SECURE:-false}
+      PUBLIC_ORIGIN: http://localhost:8080
+      SERVICE_ROLE: tools
+    depends_on:
+      postgres:
+        condition: service_healthy
+    healthcheck:
+      test:
+      - CMD
+      - python
+      - -c
+      - import urllib.request; urllib.request.urlopen('http://127.0.0.1:8000/ready')
+      interval: 15s
+      timeout: 5s
+      retries: 10
+    restart: unless-stopped
+    security_opt:
+    - no-new-privileges:true
+    cap_drop:
+    - ALL
+  kb:
+    build:
+      context: .
+      dockerfile: services/kb/Dockerfile
+    image: verdictops-kb:${TAG:-dev}
+    environment:
+      DATABASE_URL: postgresql+psycopg://verdictops:${POSTGRES_PASSWORD:?Set POSTGRES_PASSWORD}@postgres:5432/verdictops
+      SERVICE_MODE: distributed
+      INTERNAL_TOKEN: ${INTERNAL_TOKEN:?Set INTERNAL_TOKEN}
+      MODEL_MODE: ${MODEL_MODE:-features}
+      REDIS_URL: redis://redis:6379/0
+      HOSTED_API_KEY: ${HOSTED_API_KEY:-}
+      HOSTED_MODEL: ${HOSTED_MODEL:-}
+      COOKIE_SECURE: ${COOKIE_SECURE:-false}
+      PUBLIC_ORIGIN: http://localhost:8080
+      SERVICE_ROLE: kb
+    depends_on:
+      postgres:
+        condition: service_healthy
+    healthcheck:
+      test:
+      - CMD
+      - python
+      - -c
+      - import urllib.request; urllib.request.urlopen('http://127.0.0.1:8000/ready')
+      interval: 15s
+      timeout: 5s
+      retries: 10
+    restart: unless-stopped
+    security_opt:
+    - no-new-privileges:true
+    cap_drop:
+    - ALL
+  analyst:
+    build:
+      context: .
+      dockerfile: services/analyst/Dockerfile
+    image: verdictops-analyst:${TAG:-dev}
+    environment:
+      DATABASE_URL: postgresql+psycopg://verdictops:${POSTGRES_PASSWORD:?Set POSTGRES_PASSWORD}@postgres:5432/verdictops
+      SERVICE_MODE: distributed
+      INTERNAL_TOKEN: ${INTERNAL_TOKEN:?Set INTERNAL_TOKEN}
+      MODEL_MODE: ${MODEL_MODE:-features}
+      REDIS_URL: redis://redis:6379/0
+      HOSTED_API_KEY: ${HOSTED_API_KEY:-}
+      HOSTED_MODEL: ${HOSTED_MODEL:-}
+      COOKIE_SECURE: ${COOKIE_SECURE:-false}
+      PUBLIC_ORIGIN: http://localhost:8080
+      SERVICE_ROLE: analyst
+    depends_on:
+      postgres:
+        condition: service_healthy
+    healthcheck:
+      test:
+      - CMD
+      - python
+      - -c
+      - import urllib.request; urllib.request.urlopen('http://127.0.0.1:8000/ready')
+      interval: 15s
+      timeout: 5s
+      retries: 10
+    restart: unless-stopped
+    security_opt:
+    - no-new-privileges:true
+    cap_drop:
+    - ALL
+  ideation:
+    build:
+      context: .
+      dockerfile: services/ideation/Dockerfile
+    image: verdictops-ideation:${TAG:-dev}
+    environment:
+      DATABASE_URL: postgresql+psycopg://verdictops:${POSTGRES_PASSWORD:?Set POSTGRES_PASSWORD}@postgres:5432/verdictops
+      SERVICE_MODE: distributed
+      INTERNAL_TOKEN: ${INTERNAL_TOKEN:?Set INTERNAL_TOKEN}
+      MODEL_MODE: ${MODEL_MODE:-features}
+      REDIS_URL: redis://redis:6379/0
+      HOSTED_API_KEY: ${HOSTED_API_KEY:-}
+      HOSTED_MODEL: ${HOSTED_MODEL:-}
+      COOKIE_SECURE: ${COOKIE_SECURE:-false}
+      PUBLIC_ORIGIN: http://localhost:8080
+      SERVICE_ROLE: ideation
+    depends_on:
+      postgres:
+        condition: service_healthy
+    healthcheck:
+      test:
+      - CMD
+      - python
+      - -c
+      - import urllib.request; urllib.request.urlopen('http://127.0.0.1:8000/ready')
+      interval: 15s
+      timeout: 5s
+      retries: 10
+    restart: unless-stopped
+    security_opt:
+    - no-new-privileges:true
+    cap_drop:
+    - ALL
+  validators:
+    build:
+      context: .
+      dockerfile: services/validators/Dockerfile
+    image: verdictops-validators:${TAG:-dev}
+    environment:
+      DATABASE_URL: postgresql+psycopg://verdictops:${POSTGRES_PASSWORD:?Set POSTGRES_PASSWORD}@postgres:5432/verdictops
+      SERVICE_MODE: distributed
+      INTERNAL_TOKEN: ${INTERNAL_TOKEN:?Set INTERNAL_TOKEN}
+      MODEL_MODE: ${MODEL_MODE:-features}
+      REDIS_URL: redis://redis:6379/0
+      HOSTED_API_KEY: ${HOSTED_API_KEY:-}
+      HOSTED_MODEL: ${HOSTED_MODEL:-}
+      COOKIE_SECURE: ${COOKIE_SECURE:-false}
+      PUBLIC_ORIGIN: http://localhost:8080
+      SERVICE_ROLE: validators
+    depends_on:
+      postgres:
+        condition: service_healthy
+    healthcheck:
+      test:
+      - CMD
+      - python
+      - -c
+      - import urllib.request; urllib.request.urlopen('http://127.0.0.1:8000/ready')
+      interval: 15s
+      timeout: 5s
+      retries: 10
+    restart: unless-stopped
+    security_opt:
+    - no-new-privileges:true
+    cap_drop:
+    - ALL
+  scorer:
+    build:
+      context: .
+      dockerfile: services/scorer/Dockerfile
+    image: verdictops-scorer:${TAG:-dev}
+    environment:
+      DATABASE_URL: postgresql+psycopg://verdictops:${POSTGRES_PASSWORD:?Set POSTGRES_PASSWORD}@postgres:5432/verdictops
+      SERVICE_MODE: distributed
+      INTERNAL_TOKEN: ${INTERNAL_TOKEN:?Set INTERNAL_TOKEN}
+      MODEL_MODE: ${MODEL_MODE:-features}
+      REDIS_URL: redis://redis:6379/0
+      HOSTED_API_KEY: ${HOSTED_API_KEY:-}
+      HOSTED_MODEL: ${HOSTED_MODEL:-}
+      COOKIE_SECURE: ${COOKIE_SECURE:-false}
+      PUBLIC_ORIGIN: http://localhost:8080
+      SERVICE_ROLE: scorer
+    depends_on:
+      postgres:
+        condition: service_healthy
+    healthcheck:
+      test:
+      - CMD
+      - python
+      - -c
+      - import urllib.request; urllib.request.urlopen('http://127.0.0.1:8000/ready')
+      interval: 15s
+      timeout: 5s
+      retries: 10
+    restart: unless-stopped
+    security_opt:
+    - no-new-privileges:true
+    cap_drop:
+    - ALL
+  verdict:
+    build:
+      context: .
+      dockerfile: services/verdict/Dockerfile
+    image: verdictops-verdict:${TAG:-dev}
+    environment:
+      DATABASE_URL: postgresql+psycopg://verdictops:${POSTGRES_PASSWORD:?Set POSTGRES_PASSWORD}@postgres:5432/verdictops
+      SERVICE_MODE: distributed
+      INTERNAL_TOKEN: ${INTERNAL_TOKEN:?Set INTERNAL_TOKEN}
+      MODEL_MODE: ${MODEL_MODE:-features}
+      REDIS_URL: redis://redis:6379/0
+      HOSTED_API_KEY: ${HOSTED_API_KEY:-}
+      HOSTED_MODEL: ${HOSTED_MODEL:-}
+      COOKIE_SECURE: ${COOKIE_SECURE:-false}
+      PUBLIC_ORIGIN: http://localhost:8080
+      SERVICE_ROLE: verdict
+    depends_on:
+      postgres:
+        condition: service_healthy
+    healthcheck:
+      test:
+      - CMD
+      - python
+      - -c
+      - import urllib.request; urllib.request.urlopen('http://127.0.0.1:8000/ready')
+      interval: 15s
+      timeout: 5s
+      retries: 10
+    restart: unless-stopped
+    security_opt:
+    - no-new-privileges:true
+    cap_drop:
+    - ALL
+  critic:
+    build:
+      context: .
+      dockerfile: services/critic/Dockerfile
+    image: verdictops-critic:${TAG:-dev}
+    environment:
+      DATABASE_URL: postgresql+psycopg://verdictops:${POSTGRES_PASSWORD:?Set POSTGRES_PASSWORD}@postgres:5432/verdictops
+      SERVICE_MODE: distributed
+      INTERNAL_TOKEN: ${INTERNAL_TOKEN:?Set INTERNAL_TOKEN}
+      MODEL_MODE: ${MODEL_MODE:-features}
+      REDIS_URL: redis://redis:6379/0
+      HOSTED_API_KEY: ${HOSTED_API_KEY:-}
+      HOSTED_MODEL: ${HOSTED_MODEL:-}
+      COOKIE_SECURE: ${COOKIE_SECURE:-false}
+      PUBLIC_ORIGIN: http://localhost:8080
+      SERVICE_ROLE: critic
+    depends_on:
+      postgres:
+        condition: service_healthy
+    healthcheck:
+      test:
+      - CMD
+      - python
+      - -c
+      - import urllib.request; urllib.request.urlopen('http://127.0.0.1:8000/ready')
+      interval: 15s
+      timeout: 5s
+      retries: 10
+    restart: unless-stopped
+    security_opt:
+    - no-new-privileges:true
+    cap_drop:
+    - ALL
+  agentops:
+    build:
+      context: .
+      dockerfile: services/agentops/Dockerfile
+    image: verdictops-agentops:${TAG:-dev}
+    environment:
+      DATABASE_URL: postgresql+psycopg://verdictops:${POSTGRES_PASSWORD:?Set POSTGRES_PASSWORD}@postgres:5432/verdictops
+      SERVICE_MODE: distributed
+      INTERNAL_TOKEN: ${INTERNAL_TOKEN:?Set INTERNAL_TOKEN}
+      MODEL_MODE: ${MODEL_MODE:-features}
+      REDIS_URL: redis://redis:6379/0
+      HOSTED_API_KEY: ${HOSTED_API_KEY:-}
+      HOSTED_MODEL: ${HOSTED_MODEL:-}
+      COOKIE_SECURE: ${COOKIE_SECURE:-false}
+      PUBLIC_ORIGIN: http://localhost:8080
+      SERVICE_ROLE: agentops
+    depends_on:
+      postgres:
+        condition: service_healthy
+    healthcheck:
+      test:
+      - CMD
+      - python
+      - -c
+      - import urllib.request; urllib.request.urlopen('http://127.0.0.1:8000/ready')
+      interval: 15s
+      timeout: 5s
+      retries: 10
+    restart: unless-stopped
+    security_opt:
+    - no-new-privileges:true
+    cap_drop:
+    - ALL
+  ingestion:
+    build:
+      context: .
+      dockerfile: services/ingestion/Dockerfile
+    image: verdictops-ingestion:${TAG:-dev}
+    environment:
+      DATABASE_URL: postgresql+psycopg://verdictops:${POSTGRES_PASSWORD:?Set POSTGRES_PASSWORD}@postgres:5432/verdictops
+      SERVICE_MODE: distributed
+      INTERNAL_TOKEN: ${INTERNAL_TOKEN:?Set INTERNAL_TOKEN}
+      MODEL_MODE: ${MODEL_MODE:-features}
+      REDIS_URL: redis://redis:6379/0
+      HOSTED_API_KEY: ${HOSTED_API_KEY:-}
+      HOSTED_MODEL: ${HOSTED_MODEL:-}
+      COOKIE_SECURE: ${COOKIE_SECURE:-false}
+      PUBLIC_ORIGIN: http://localhost:8080
+      SERVICE_ROLE: ingestion
+    depends_on:
+      postgres:
+        condition: service_healthy
+    healthcheck:
+      test:
+      - CMD
+      - python
+      - -c
+      - import urllib.request; urllib.request.urlopen('http://127.0.0.1:8000/ready')
+      interval: 15s
+      timeout: 5s
+      retries: 10
+    restart: unless-stopped
+    security_opt:
+    - no-new-privileges:true
+    cap_drop:
+    - ALL
+  ui:
+    build:
+      context: .
+      dockerfile: services/ui/Dockerfile
+    image: verdictops-ui:${TAG:-dev}
+    ports:
+    - 127.0.0.1:8080:8080
+    environment:
+      GATEWAY_URL: http://gateway:8000
+    depends_on:
+    - gateway
+  collector:
+    build:
+      context: .
+      dockerfile: services/scouts/Dockerfile
+    image: verdictops-scouts:${TAG:-dev}
+    environment:
+      DATABASE_URL: postgresql+psycopg://verdictops:${POSTGRES_PASSWORD:?Set POSTGRES_PASSWORD}@postgres:5432/verdictops
+      SERVICE_MODE: distributed
+      INTERNAL_TOKEN: ${INTERNAL_TOKEN:?Set INTERNAL_TOKEN}
+      MODEL_MODE: ${MODEL_MODE:-features}
+      REDIS_URL: redis://redis:6379/0
+      HOSTED_API_KEY: ${HOSTED_API_KEY:-}
+      HOSTED_MODEL: ${HOSTED_MODEL:-}
+      COOKIE_SECURE: ${COOKIE_SECURE:-false}
+      PUBLIC_ORIGIN: http://localhost:8080
+    profiles:
+    - jobs
+    command:
+    - python
+    - -m
+    - jobs.ingest
+    - --source
+    - all
+    - --limit
+    - '700'
+    depends_on:
+      postgres:
+        condition: service_healthy
+volumes:
+  postgres-data: {}

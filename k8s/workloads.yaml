@@ -23,7 +23,7 @@ data:
   verdict.json: "{\n  \"version\": \"engine-v1\",\n  \"T_go\": 70,\n  \"T_no\": 50,\n\
     \  \"floor\": 1.5,\n  \"minimum_confidence\": 0.5,\n  \"weights\": {\n    \"startup\"\
     : [25, 20, 20, 15, 15, 5],\n    \"portfolio\": [15, 15, 15, 25, 10, 20],\n   \
-    \ \"course_project\": [10, 10, 15, 35, 10, 20]\n  }\n}\n\n"
+    \ \"course_project\": [10, 10, 15, 35, 10, 20]\n  }\n}\n"
 ---
 apiVersion: apps/v1
 kind: Deployment
