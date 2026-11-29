@@ -94,6 +94,12 @@ function App() {
     [evidenceQuery, setEvidenceQuery] = useState(""),
     [evidenceResults, setEvidenceResults] = useState<Any[]>([]);
   const stream = useRef<EventSource | null>(null);
+  const resultsSection = useRef<HTMLDivElement | null>(null);
+  useEffect(() => {
+    if (run?.status === "completed" && run?.kind === "discover" && run?.result) {
+      resultsSection.current?.scrollIntoView({ behavior: "smooth", block: "start" });
+    }
+  }, [run?.run_id, run?.status, run?.result]);
   async function refresh() {
     const [p, s, i, m] = await Promise.all([
       api("/profile"),
@@ -749,7 +755,7 @@ function App() {
                 />
               )}{" "}
               {complete && current && (
-                <>
+                <div ref={resultsSection}>
                   {current.ideas ? (
                     current.ideas.length ? (
                       <div className="result-grid">
@@ -812,7 +818,7 @@ function App() {
                       }
                     />
                   )}
-                </>
+                </div>
               )}
             </>
           )}

@@ -33,6 +33,7 @@ def main():
             page.get_by_role("button", name="Explore opportunities", exact=True).click()
         run_id = response.value.json()["run_id"]
         expect(page.locator(".result-grid .panel").first).to_be_visible(timeout=180000)
+        expect(page.locator(".result-grid .panel").first).to_be_in_viewport(timeout=10000)
         result = page.request.get(args.url + "/api/runs/" + run_id).json()
         assert result["status"] == "completed"
         ideas = result["result"]["ideas"]
