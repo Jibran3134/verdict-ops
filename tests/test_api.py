@@ -137,6 +137,7 @@ def test_sse_is_owned_and_replayable(client, repo):
     response = client.get(f"/api/runs/{run_id}/events")
     assert response.status_code == 200
     assert "event: progress" in response.text and "event: status" in response.text
+    assert '"run_cost_usd"' in response.text and '"run_status"' in response.text
     assert (
         client.get(f"/api/runs/{run_id}/events", headers={"Last-Event-ID": "not-a-number"}).status_code == 400
     )

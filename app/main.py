@@ -331,10 +331,19 @@ def create_app(repo: Repository | None = None, start_worker: bool = True) -> Fas
                     if await request.is_disconnected():
                         return
                     items = sorted(repo.many(db.events, run_id=run_id), key=lambda x: x["seq"])
+                    snapshot = own_run(run_id, user)
                     for event in items:
                         if event["seq"] > cursor:
                             cursor = event["seq"]
-                            yield f"id: {cursor}\nevent: progress\ndata: {json.dumps(event['data'])}\n\n"
+                            progress = {
+                                **event["data"],
+                                "run_status": snapshot["status"],
+                                "run_cost_usd": snapshot["cost"],
+                                "run_reserved_usd": snapshot["reserved"],
+                                "run_steps": snapshot["steps"],
+                                "run_tokens": snapshot["tokens"],
+                            }
+                            yield f"id: {cursor}\nevent: progress\ndata: {json.dumps(progress)}\n\n"
                     row = own_run(run_id, user)
                     if row["status"] in (
                         "completed",

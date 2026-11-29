@@ -152,11 +152,16 @@ function App() {
     }
     const es = new EventSource("/api/runs/" + id + "/events");
     stream.current = es;
-    es.addEventListener("progress", (e) =>
-      setEvents((previous) =>
-        [...previous, JSON.parse((e as MessageEvent).data)].slice(-100),
-      ),
-    );
+    es.addEventListener("progress", (e) => {
+      const event = JSON.parse((e as MessageEvent).data);
+      setEvents(previous => [...previous, event].slice(-100));
+      setRun(previous => previous?.run_id === id ? {...previous,
+        status:event.run_status || previous.status,
+        cost_usd:event.run_cost_usd ?? previous.cost_usd,
+        reserved_usd:event.run_reserved_usd ?? previous.reserved_usd,
+        steps:event.run_steps ?? previous.steps,
+        tokens:event.run_tokens ?? previous.tokens} : previous);
+    });
     es.addEventListener("status", async () => {
       es.close();
       const final = await api("/runs/" + id);
@@ -1152,6 +1157,8 @@ function App() {
                 />
               </section>
               <section className="panel">
+                <h2>Agent latency</h2>
+                {Object.entries(metrics.agent_latency_ms || {}).length ? Object.entries(metrics.agent_latency_ms).map(([agent, ms]) => <div className="run-row" key={agent}><code>{agent}</code><span>{Math.round(Number(ms))} ms average</span></div>) : <p className="muted">Latency measurements appear after agents complete a run.</p>}
                 <h2>Recent runs</h2>
                 {metrics.recent_runs?.length ? (
                   metrics.recent_runs.map((r: Any) => (
