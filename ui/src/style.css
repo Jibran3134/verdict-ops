@@ -1808,6 +1808,7 @@ th {
 .annotation-lab { min-width: 0; }
 .annotation-lab .panel { min-width: 0; }
 .annotation-lab textarea { resize: vertical; }
+.annotation-context-fields { border: 0; padding: 0; margin: 0; min-width: 0; }
 .annotation-toolbar { display: grid; grid-template-columns: minmax(160px, 1fr) minmax(250px, 2fr); gap: 30px; align-items: start; }
 .annotation-create { display: grid; grid-template-columns: 1fr auto; gap: 0 18px; align-items: end; }
 .annotation-create > .checkbox-row { grid-column: 1 / -1; grid-row: 2; margin: 12px 0 0; }

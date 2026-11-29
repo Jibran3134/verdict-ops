@@ -80,7 +80,7 @@ export function AnnotationLab({ api, user, onDirtyChange }: Props) {
     {notice && <div className="info-box" role="status">{notice}</div>}
     <section className="panel">
       <div className="annotation-toolbar">
-        <label>Your review batches<select aria-label="Review batch" value={batch?.id || ""} onChange={event => { if (canLeave()) action(() => loadBatch(event.target.value)); }}>
+        <label>Your review batches<select aria-label="Review batch" disabled={busy} value={batch?.id || ""} onChange={event => { if (canLeave()) action(() => loadBatch(event.target.value)); }}>
           <option value="" disabled>Select a batch</option>{batches.map(item => <option key={item.id} value={item.id}>{item.name}{item.purpose === "practice" ? " (practice)" : ""}</option>)}
         </select></label>
         <form className="annotation-create" onSubmit={event => {
@@ -108,7 +108,7 @@ export function AnnotationLab({ api, user, onDirtyChange }: Props) {
       </section>
       <div className="annotation-workspace">
         <aside className="panel annotation-queue"><div className="eyebrow">REVIEW QUEUE · {batch.cases.length}</div>
-          {batch.cases.map((item: Any, index: number) => <button type="button" key={item.id} className={`annotation-case ${active?.id === item.id ? "selected" : ""}`} onClick={() => { if (canLeave()) action(async () => hydrate(await api("/annotations/cases/" + item.id))); }}>
+          {batch.cases.map((item: Any, index: number) => <button type="button" disabled={busy} key={item.id} className={`annotation-case ${active?.id === item.id ? "selected" : ""}`} onClick={() => { if (canLeave()) action(async () => hydrate(await api("/annotations/cases/" + item.id))); }}>
             <span>{String(index + 1).padStart(2, "0")} · {item.split}</span><strong>{item.title}</strong><small>{item.profile.hours_per_week * item.profile.weeks_available}h available · {item.status} · {item.saved_labels}/6</small>
           </button>)}
           {batch.cases.length < batch.total_available && batch.owner_id === user.id && <button className="text-button" disabled={busy} onClick={() => action(async () => { await api(`/annotations/batches/${batch.id}/expand`, {}); setBatch(await api(`/annotations/batches/${batch.id}`)); })}>Add remaining {batch.total_available - batch.cases.length} cases <Plus size={14} /></button>}
@@ -121,6 +121,7 @@ export function AnnotationLab({ api, user, onDirtyChange }: Props) {
               const skills = (text: string) => text.split(",").map(item => item.trim()).filter(Boolean);
               await api(`/annotations/cases/${active.id}/context`, { revision: active.revision, idea: { ...idea, required_skills: skills(projectSkills) }, profile: { ...profile, skills: skills(studentSkills) }, evidence_ids: selectedEvidence, confirmed }, "PUT"); await refreshCase(); setFocusScores(true); setNotice("Context saved. You can now label the six dimensions.");
             }); }}>
+              <fieldset className="annotation-context-fields" disabled={busy}>
               <div className="info-box">{active.context_status}</div>
               <label>Annotation project title<input required value={idea.title} maxLength={160} onChange={event => changeIdea("title", event.target.value)} /></label>
               <label>Project scope<textarea required minLength={20} rows={4} value={idea.description} onChange={event => changeIdea("description", event.target.value)} /></label>
@@ -145,6 +146,7 @@ export function AnnotationLab({ api, user, onDirtyChange }: Props) {
               </article>)}</div>
               <label className="checkbox-row"><input type="checkbox" required checked={confirmed} onChange={event => { setConfirmed(event.target.checked); setDirty(true); }} />I reviewed the scope, student constraints and supplied excerpts.</label>
               <button className="primary" disabled={busy}>Confirm context <ArrowRight size={15} /></button>
+              </fieldset>
             </form> : <>
               <p>{active.idea.description}</p><div className="info-box">Student skills: {active.profile.skills.join(", ")} · Project skills: {active.idea.required_skills.join(", ") || "Not specified"} · {active.profile.hours_per_week * active.profile.weeks_available} team hours available · {active.idea.estimated_hours ?? "Unknown"} build hours · {active.profile.compute.replaceAll("_", " ")} · {active.profile.goal.replaceAll("_", " ")}</div>
               <details className="annotation-sources" open><summary>Supplied model evidence · {active.evidence.length} excerpts</summary><div className="annotation-source-list">{active.evidence.map((item: Any, index: number) => <article key={item.evidence_id}><strong>E{index + 1} · {item.name}</strong><p>{item.quote}</p><a href={item.url} target="_blank" rel="noreferrer">{item.source} · Read source ↗</a><code>{item.evidence_id}</code></article>)}</div></details>
@@ -154,15 +156,15 @@ export function AnnotationLab({ api, user, onDirtyChange }: Props) {
           {!editContext && <section className="panel" id="annotation-scores">
             <div className="section-heading"><h2>Apply the rubric.</h2><span className="annotation-tag">{Object.keys(labels).length}/6 selected</span></div>
             <p className="muted">Higher scores are more favorable. For risk, a higher score means lower residual risk. Abstain when these excerpts cannot support a judgment.</p>
-            <div className="annotation-tabs">{Object.entries(dimensions).map(([key, name]) => <button type="button" key={key} className={dimension === key ? "active" : ""} onClick={() => setDimension(key)}>{labels[key]?.decision && <Check size={12} />}{name}</button>)}</div>
+            <div className="annotation-tabs">{Object.entries(dimensions).map(([key, name]) => <button type="button" disabled={busy} key={key} className={dimension === key ? "active" : ""} onClick={() => setDimension(key)}>{labels[key]?.decision && <Check size={12} />}{name}</button>)}</div>
             <div className="annotation-rubric"><strong>{dimensions[dimension]} · v1</strong><dl>{Object.entries(rubric.anchors).map(([score, description]) => <div key={score}><dt>{score}</dt><dd>{String(description)}</dd></div>)}</dl></div>
-            <label>Score for {dimensions[dimension]}<select disabled={locked} value={!label.decision ? "" : label.decision === "abstain" ? "abstain" : String(label.score)} onChange={event => {
+            <label>Score for {dimensions[dimension]}<select disabled={locked || busy} value={!label.decision ? "" : label.decision === "abstain" ? "abstain" : String(label.score)} onChange={event => {
               const value = event.target.value;
               if (!value) { const next = { ...labels }; delete next[dimension]; setLabels(next); setDirty(true); setLabelsDirty(true); return; }
               changeLabel(value === "abstain" ? { decision: "abstain", score: null, confidence: 0, evidence_ids: [] } : { decision: "score", score: Number(value), confidence: label.decision === "score" ? label.confidence : "", evidence_ids: label.evidence_ids || [] });
             }}><option value="">Choose a score or abstain</option><option value="abstain">Abstain — insufficient supplied evidence</option>{[0, 1, 2, 3, 4, 5].map(score => <option key={score} value={score}>{score} · {rubric.anchors[String(score)]}</option>)}</select></label>
-            {label.decision === "score" && <><label>Confidence for {dimensions[dimension]}<input disabled={locked} type="number" min="0.05" max="1" step="0.05" value={label.confidence ?? ""} onChange={event => changeLabel({ confidence: event.target.value ? Number(event.target.value) : "" })} /></label><fieldset className="annotation-citations"><legend>Which excerpts support this score?</legend>{active.evidence.map((item: Any, index: number) => <label key={item.evidence_id} className="checkbox-row"><input disabled={locked} type="checkbox" aria-label={`Cite evidence ${index + 1} for ${dimensions[dimension]}`} checked={(label.evidence_ids || []).includes(item.evidence_id)} onChange={event => changeLabel({ evidence_ids: event.target.checked ? [...(label.evidence_ids || []), item.evidence_id] : label.evidence_ids.filter((id: string) => id !== item.evidence_id) })} />E{index + 1} · {item.name}</label>)}</fieldset></>}
-            {label.decision && <label>Reason for {dimensions[dimension]}<textarea disabled={locked} rows={3} minLength={20} maxLength={2000} value={label.reason || ""} placeholder="Explain what the supplied evidence supports, or which facts are missing. At least 20 characters." onChange={event => changeLabel({ reason: event.target.value })} /></label>}
+            {label.decision === "score" && <><label>Confidence for {dimensions[dimension]}<input disabled={locked || busy} type="number" min="0.05" max="1" step="0.05" value={label.confidence ?? ""} onChange={event => changeLabel({ confidence: event.target.value ? Number(event.target.value) : "" })} /></label><fieldset className="annotation-citations"><legend>Which excerpts support this score?</legend>{active.evidence.map((item: Any, index: number) => <label key={item.evidence_id} className="checkbox-row"><input disabled={locked || busy} type="checkbox" aria-label={`Cite evidence ${index + 1} for ${dimensions[dimension]}`} checked={(label.evidence_ids || []).includes(item.evidence_id)} onChange={event => changeLabel({ evidence_ids: event.target.checked ? [...(label.evidence_ids || []), item.evidence_id] : label.evidence_ids.filter((id: string) => id !== item.evidence_id) })} />E{index + 1} · {item.name}</label>)}</fieldset></>}
+            {label.decision && <label>Reason for {dimensions[dimension]}<textarea disabled={locked || busy} rows={3} minLength={20} maxLength={2000} value={label.reason || ""} placeholder="Explain what the supplied evidence supports, or which facts are missing. At least 20 characters." onChange={event => changeLabel({ reason: event.target.value })} /></label>}
             <div className="annotation-actions">{!locked && <button className="primary" disabled={busy || !labelsDirty} onClick={() => action(async () => {
               for (const [key, item] of Object.entries(labels) as [string, Any][]) {
                 if ((item.reason || "").trim().length < 20) throw new Error(`Explain ${dimensions[key]} in at least 20 characters before saving.`);
