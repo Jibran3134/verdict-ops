@@ -31,13 +31,16 @@ async def client_request(method: str, url: str, **kwargs):
         return await client.request(method, url, **kwargs)
 
 
-async def fetch(repo: Repository, url: str, run_id: str | None = None) -> dict:
+async def fetch(repo: Repository, url: str, run_id: str | None = None, fresh: bool = False) -> dict:
     parts = urlsplit(url)
     if parts.scheme != "https" or parts.hostname not in ALLOWED_HOSTS or parts.port not in (None, 443):
         raise SourcePolicyError("URL is outside the HTTPS source allow-list")
     if parts.username or parts.password:
         raise SourcePolicyError("Credentials in URLs are forbidden")
-    key = "fetch:" + token_hash(url)
+    if fresh and not run_id:
+        raise ValueError("An explicit refresh requires a budgeted run")
+    # Explicit refreshes fetch once per run; resuming an approved run reuses its successful requests.
+    key = "fetch:" + token_hash(url) + (":" + run_id if fresh else "")
     found = repo.one(cache, key=key)
     if found and found["expires_at"] > time.time():
         if run_id:

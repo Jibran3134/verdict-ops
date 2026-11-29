@@ -51,10 +51,30 @@ class Discover(StrictModel):
     budget_usd: float = Field(default=0.05, ge=0, le=10)
 
 
+def run_view(row: dict) -> dict:
+    return {
+        "run_id": row["id"],
+        "status": row["status"],
+        "kind": row["kind"],
+        "stage": row["data"]["stage"],
+        "result": row["result"],
+        "error": row["error"],
+        "cost_usd": row["cost"],
+        "reserved_usd": row["reserved"],
+        "tokens": row["tokens"],
+        "steps": row["steps"],
+        "pages": row["pages"],
+        "limits": row["data"]["limits"],
+        "question": row["data"].get("question"),
+        "approval_request": row["data"].get("approval_request"),
+    }
+
+
 def create_app(repo: Repository | None = None, start_worker: bool = True) -> FastAPI:
     repo = repo or Repository()
     role = os.getenv("SERVICE_ROLE", "all")
-    limiter = RateLimiter()
+    limiter = RateLimiter(limit=int(os.getenv("API_RATE_LIMIT", "300")))
+    auth_limiter = RateLimiter(limit=int(os.getenv("AUTH_RATE_LIMIT", "30")))
 
     @asynccontextmanager
     async def lifespan(app):
@@ -113,11 +133,27 @@ def create_app(repo: Repository | None = None, start_worker: bool = True) -> Fas
                 return Response("Cross-origin mutation refused", status_code=403)
             if int(request.headers.get("content-length", "0")) > 100000:
                 return Response("Request too large", status_code=413)
-        if request.url.path.startswith("/api"):
+        if request.url.path.startswith("/api") and role in ("all", "gateway", "profile"):
             try:
-                limiter.check(request.client.host if request.client else "unknown")
+                address = request.client.host if request.client else "unknown"
+                if request.url.path in ("/api/auth/register", "/api/auth/login"):
+                    auth_limiter.check(address)
+                if request.url.path != "/api/auth/logout":
+                    token = request.cookies.get("verdictops_session", "")
+                    session = repo.one(db.sessions, token_hash=token_hash(token)) if token else None
+                    key = (
+                        "user:" + session["user_id"]
+                        if session and session["expires_at"] > time.time()
+                        else "ip:" + address
+                    )
+                    limiter.check(key)
             except HTTPException as exc:
-                return Response(str(exc.detail), status_code=exc.status_code, headers=exc.headers)
+                return Response(
+                    json.dumps({"detail": exc.detail}),
+                    status_code=exc.status_code,
+                    headers=exc.headers,
+                    media_type="application/json",
+                )
         # M1 gateway forwards account/profile operations to M2 in distributed deployment.
         if role == "gateway" and request.url.path.startswith(("/api/auth", "/api/profile")):
             async with httpx.AsyncClient(timeout=20, trust_env=False) as client:
@@ -313,21 +349,7 @@ def create_app(repo: Repository | None = None, start_worker: bool = True) -> Fas
         @api.get("/api/runs/{run_id}")
         def run_status(run_id: str, user: User):
             row = own_run(run_id, user)
-            return {
-                "run_id": row["id"],
-                "status": row["status"],
-                "kind": row["kind"],
-                "stage": row["data"]["stage"],
-                "result": row["result"],
-                "error": row["error"],
-                "cost_usd": row["cost"],
-                "reserved_usd": row["reserved"],
-                "tokens": row["tokens"],
-                "steps": row["steps"],
-                "limits": row["data"]["limits"],
-                "question": row["data"].get("question"),
-                "approval_request": row["data"].get("approval_request"),
-            }
+            return run_view(row)
 
         @api.get("/api/runs/{run_id}/events")
         async def live_events(run_id: str, request: Request, user: User):
@@ -354,6 +376,7 @@ def create_app(repo: Repository | None = None, start_worker: bool = True) -> Fas
                                 "run_reserved_usd": snapshot["reserved"],
                                 "run_steps": snapshot["steps"],
                                 "run_tokens": snapshot["tokens"],
+                                "run_pages": snapshot["pages"],
                             }
                             yield f"id: {cursor}\nevent: progress\ndata: {json.dumps(progress)}\n\n"
                     row = own_run(run_id, user)
@@ -364,7 +387,7 @@ def create_app(repo: Repository | None = None, start_worker: bool = True) -> Fas
                         "waiting_answer",
                         "waiting_approval",
                     ):
-                        yield f"event: status\ndata: {json.dumps({'status': row['status']})}\n\n"
+                        yield f"event: status\ndata: {json.dumps({'status': row['status'], 'run': run_view(row)})}\n\n"
                         return
                     yield ": heartbeat\n\n"
                     await asyncio.sleep(0.7)

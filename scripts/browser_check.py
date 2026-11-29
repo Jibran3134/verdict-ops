@@ -192,7 +192,8 @@ def main():
             report["source_refresh"] = {
                 "run_id": deep_id,
                 "approvals": approvals,
-                "pages": state["limits"]["pages"],
+                "pages": state["pages"],
+                "page_limit": state["limits"]["pages"],
                 "cost_usd": state["cost_usd"],
                 "sources": [
                     {key: item[key] for key in ("source", "added", "examined", "errors")}

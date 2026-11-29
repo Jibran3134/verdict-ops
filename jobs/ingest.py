@@ -38,7 +38,7 @@ async def ingest(repo: Repository, source: str, limit: int = 100, run_id: str | 
     added, examined, errors = 0, 0, []
 
     async def get(url):
-        response = await call(repo, "tools", "/fetch", {"url": url, "run_id": run_id})
+        response = await call(repo, "tools", "/fetch", {"url": url, "run_id": run_id, "fresh": bool(run_id)})
         return response["data"]
 
     async def store(card):

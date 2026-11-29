@@ -160,13 +160,17 @@ function App() {
         cost_usd:event.run_cost_usd ?? previous.cost_usd,
         reserved_usd:event.run_reserved_usd ?? previous.reserved_usd,
         steps:event.run_steps ?? previous.steps,
+        pages:event.run_pages ?? previous.pages,
         tokens:event.run_tokens ?? previous.tokens} : previous);
     });
-    es.addEventListener("status", async () => {
+    es.addEventListener("status", async (event) => {
       es.close();
-      const final = await api("/runs/" + id);
-      setRun(final);
-      await refresh();
+      try {
+        const notification = JSON.parse((event as MessageEvent).data);
+        const final = notification.run || await api("/runs/" + id);
+        setRun(final);
+        await refresh();
+      } catch(error) { setError((error as Error).message); }
     });
     es.onerror = () => {
       es.close();
