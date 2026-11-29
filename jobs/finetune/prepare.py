@@ -5,25 +5,38 @@ import json
 from pathlib import Path
 
 from app.db import Repository, cards
-from app.schemas import DIMENSIONS
+from app.schemas import DIMENSIONS, Profile
 
 
 def main():
     p = argparse.ArgumentParser()
     p.add_argument("--output", type=Path, default=Path("data/runtime/annotation_tasks.jsonl"))
-    p.add_argument("--ideas", type=int, default=60)
+    p.add_argument("--ideas", type=int, default=80)
     args = p.parse_args()
+    if args.output.exists():
+        p.error("Output already exists. Choose another --output path to preserve any annotations.")
     repo = Repository()
     repo.migrate()
     rows = repo.many(cards)[: args.ideas]
     tasks = []
-    for row in rows:
+    for index, row in enumerate(rows):
         card = row["data"]
+        scenario = index % 3
+        profile = Profile(
+            skills=["python"],
+            hours_per_week=[5, 10, 20][scenario],
+            weeks_available=[4, 6, 8][scenario],
+            team_size=[1, 2, 2][scenario],
+            goal=["course_project", "portfolio", "startup"][scenario],
+        ).model_dump()
+        idea = {"title": card["name"][:160], "description": card["text"][:700], "estimated_hours": None}
         for dimension in DIMENSIONS:
             tasks.append(
                 {
                     "idea_id": card["id"],
-                    "idea": card["name"],
+                    "idea": idea,
+                    "profile": profile,
+                    "context_status": "Synthetic student constraints; refine project scope and effort before feasibility labels.",
                     "dimension": dimension.value,
                     "evidence": [
                         {"evidence_id": card["id"] + "#c0", "quote": card["text"][:1100], "url": card["url"]}

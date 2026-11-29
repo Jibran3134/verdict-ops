@@ -2,14 +2,18 @@
 
 Date: 29 November 2026, Asia/Karachi. This document distinguishes implemented code from demonstrated outcomes.
 
+The baseline application is deployed at **http://localhost:8088**. Final verification passed **61 backend tests, 2 UI component tests and 12 real Chromium scenarios**. The saved cluster snapshot contains 19 healthy pods across 17 workload types, including gateway autoscaling to three replicas. Network isolation, a controlled failed rollout/rollback, persistent trace export and deterministic replay were verified. See [validation/verification.json](validation/verification.json), [validation/browser.json](validation/browser.json), and [screenshots](screenshots/README.md).
+
+The packaged snapshot contains 1,545 real cards. Its measured semantic retrieval result is Recall@5 **0.95**, MRR **0.90**, on the same 20 AI-authored queries used for the lexical baseline. The live refresh test additionally fetched eight real API pages across three sources, paused for four approvals, and made no paid model calls. The live catalog can therefore exceed the packaged snapshot count.
+
 | Requirement | Status | Evidence / remaining work |
 | --- | --- | --- |
 | Profile, login, history, comparison | Implemented | API integration tests and React interface |
 | Validate and Discover | Implemented baseline | Four scorer groups; default abstentions on judgment-only dimensions |
 | Deterministic verdict engine | Implemented and tested | Gate/threshold boundaries, PDF worked example, sensitivity, what-if targets |
 | Real knowledge base | Collected | 1,545 deduplicated records across HN, GitHub, Stack Exchange |
-| Retrieval evaluation | Initial baseline measured | 20 AI-authored queries, Recall@5 0.90, MRR 0.7375; human review pending |
-| Semantic retrieval | Implemented | Local BGE ONNX model in KB image; report semantic evaluation separately |
+| Retrieval evaluation | Both backends measured | Lexical Recall@5 0.90/MRR 0.7375; semantic Recall@5 0.95/MRR 0.90; human relevance review pending |
+| Semantic retrieval | Deployed and verified | Local BGE ONNX model, persisted vectors and hybrid reranking |
 | Live events, approval, clarification | Implemented and tested | SSE and persisted pause/resume; budget reservations cannot oversubscribe |
 | Challenge | Conservative implementation | Exact supporting excerpts; unsupported matching score reasons are removed and engine reruns |
 | Discover debate | Baseline only | Evidence-derived proposals and bounded critique; complete model-driven debate remains |
@@ -19,8 +23,9 @@ Date: 29 November 2026, Asia/Karachi. This document distinguishes implemented co
 | Human verdict tuning | Not completed | Separate label file intentionally empty; no fabricated matrices |
 | Traces, budgets, cache, metrics | Implemented | JSON logs + SQL persistence; Redis cache with SQL fallback; checkpoint reuse |
 | Drift reports and replay | Implemented baseline | Coverage/distribution report; deterministic verdict replay from recorded results |
-| Containers and Kubernetes | Implementation and verification in progress | See validation artifacts and current cluster status; do not infer deployment from YAML alone |
-| GitHub Actions / Jenkins | Pipeline code supplied | Account/repository checks and actual run evidence must be recorded separately |
+| Containers and Kubernetes | Deployed and verified | Healthy workloads, source refresh, probes, HPA, persistent traces, egress restriction, rollback and smoke test |
+| GitHub Actions | Verified on the private implementation PR | Backend, frontend and container checks; protected main requires checks and a teammate review |
+| Jenkins | Pipeline supplied; not executed | Needs a Jenkins agent and configured registry/cluster credentials; do not claim green/failing Jenkins evidence |
 | Contributions and reviews | Requires both students | No synthetic commits/reviews/signatures |
 | Report PDF and required screenshots | Requires final assembly | Checklist below |
 
@@ -37,6 +42,15 @@ Date: 29 November 2026, Asia/Karachi. This document distinguishes implemented co
 - [ ] Retrieval result and actual three-model comparison.
 - [ ] Report PDF, at most 10 pages excluding screenshots.
 - [ ] Three decision records, AI-usage log, signed contribution table.
+
+The interface screenshots and machine-readable verification receipts are already saved. The remaining checklist is for the final academic submission, including actual teammate review/contributions, Jenkins execution, terminal screenshots where required, human labels and a trained-model comparison. Four decision records and the AI log are present; contribution signatures are intentionally blank.
+
+## Next work
+
+1. Curate the profile-aware annotation tasks in `data/runtime/annotation_tasks-profiled.jsonl` (480 unlabeled rows). Refine scopes/effort, add independent evidence, and check at least 60 examples by hand. Do not call drafts training examples.
+2. Run the LoRA/QLoRA pipeline with at least 300 training examples after the idea-level holdout. Compare base/fine-tuned/hosted models and activate the validated scorer. Complete the model-driven Discover debate rather than relying on its current templates.
+3. Label separate verdict tuning/test cases, calibrate weights/thresholds, and save before/after confusion matrices.
+4. Configure and execute Jenkins delivery/nightly evaluation, collect missing platform screenshots, finish the report and obtain real teammate review/contributions.
 
 ## Limits to explain
 

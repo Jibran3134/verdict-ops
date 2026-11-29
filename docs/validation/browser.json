@@ -1,0 +1,47 @@
+{
+  "url": "http://localhost:8088",
+  "scenarios": [
+    "register_and_sign_in",
+    "edit_profile",
+    "validate_and_abstain_with_evidence",
+    "challenge_against_real_evidence",
+    "whatif_creates_version_two",
+    "clarification_and_resume",
+    "history_and_six_dimension_comparison",
+    "discover_evidence_backed_candidates",
+    "search_real_evidence",
+    "inspect_live_trace_and_metrics",
+    "mobile_layout",
+    "approve_budget_and_refresh_three_real_sources"
+  ],
+  "page_errors": [],
+  "api_failures": [],
+  "validation_run": "run_8df854d2bbb4964aa943",
+  "source_refresh": {
+    "run_id": "run_aaf74c851e5ed6de2347",
+    "approvals": 4,
+    "pages": 8,
+    "page_limit": 8,
+    "cost_usd": 0.0,
+    "sources": [
+      {
+        "source": "hackernews",
+        "added": 0,
+        "examined": 5,
+        "errors": []
+      },
+      {
+        "source": "github",
+        "added": 2,
+        "examined": 5,
+        "errors": []
+      },
+      {
+        "source": "stackexchange",
+        "added": 0,
+        "examined": 5,
+        "errors": []
+      }
+    ]
+  }
+}

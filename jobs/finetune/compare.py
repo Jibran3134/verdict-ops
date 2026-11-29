@@ -10,15 +10,22 @@ from app.schemas import DimensionScore
 
 def measure(predictions: list[dict], labels: dict[str, dict]):
     errors, latencies, costs = [], [], []
-    valid, cited, attempted = 0, 0, len(predictions)
+    valid, attempted = 0, len(predictions)
+    citation_total, citation_real = 0, 0
+    numeric_references = sum(labels[row["example_id"]]["score"] is not None for row in predictions)
+    abstention_references = attempted - numeric_references
+    abstention_matches = 0
     for row in predictions:
         gold = labels[row["example_id"]]
         try:
             score = DimensionScore.model_validate_json(row["output"])
             valid += 1
             allowed = {e["evidence_id"] for e in gold["evidence"]}
-            cited += bool(score.evidence_ids) and set(score.evidence_ids) <= allowed
-            if score.score is not None:
+            citation_total += len(score.evidence_ids)
+            citation_real += sum(evidence_id in allowed for evidence_id in score.evidence_ids)
+            if gold["score"] is None:
+                abstention_matches += score.score is None
+            elif score.score is not None:
                 errors.append(abs(score.score - gold["score"]))
         except (ValueError, KeyError):
             pass
@@ -28,9 +35,11 @@ def measure(predictions: list[dict], labels: dict[str, dict]):
         "examples": attempted,
         "scored_examples": len(errors),
         "mae": statistics.mean(errors) if errors else None,
-        "within_one_point": sum(e <= 1 for e in errors) / len(errors) if errors else None,
+        "within_one_point": sum(e <= 1 for e in errors) / numeric_references if numeric_references else None,
+        "numeric_score_coverage": len(errors) / numeric_references if numeric_references else None,
+        "abstention_agreement": abstention_matches / abstention_references if abstention_references else None,
         "valid_json_rate": valid / attempted if attempted else None,
-        "real_evidence_rate": cited / attempted if attempted else None,
+        "real_evidence_rate": citation_real / citation_total if citation_total else None,
         "mean_latency_ms": statistics.mean(latencies) if latencies else None,
         "mean_cost_usd": statistics.mean(costs) if costs else None,
     }

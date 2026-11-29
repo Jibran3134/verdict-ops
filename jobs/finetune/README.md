@@ -2,8 +2,8 @@
 
 This pipeline is provided for execution on a CUDA-capable Colab/Kaggle GPU. It has not been trained merely by being added to the repository.
 
-1. Export real-card annotation tasks: `python -m jobs.finetune.prepare --ideas 60`. This creates 360 **unlabeled** tasks in `data/runtime/annotation_tasks.jsonl`.
-2. Draft or manually assign rubric labels. Every row must have `label_status: labeled`, a score, confidence and evidence-backed reason. Have a student check at least 60 examples, set `human_checked: true`, and record their annotator identity. Cover all six dimensions and score levels.
+1. Export real-card annotation tasks: `python -m jobs.finetune.prepare --ideas 80`. This creates 480 **unlabeled** tasks with explicit synthetic student profiles. The command refuses to overwrite an existing annotation file; use `--output` to choose a new path.
+2. Refine each proposed project's scope/effort and profile before assigning labels. Add relevant independent evidence; a single source cannot justify every high score. Every finished row must have `label_status: labeled`, a score, confidence and evidence-backed reason. An explicit abstention uses a null score, zero confidence, and a reason. Have a student check at least 60 examples, set `human_checked: true`, and record their annotator identity. Cover all six dimensions and score levels.
 3. Keep a separate human verdict set in `eval/verdict_labels.json`. Its ideas are forbidden from model training/evaluation data. Use a separate subset for threshold tuning and a final untouched test subset.
 4. Install `requirements.txt` and `requirements-ml.txt` in the GPU environment. Run `python -m jobs.finetune.train data/runtime/annotation_tasks.jsonl --qlora`. Default base: `Qwen/Qwen2.5-1.5B-Instruct`. Record actual GPU, dependency versions, settings and elapsed time.
 5. The script splits by idea. All ideas with hand-checked rows are reserved for evaluation, plus a deterministic portion of the rest. It validates dataset minimums and masks prompt/padding tokens from the training loss. Retain an evaluation set with sufficient human-checked examples; do not review every idea and thereby leave no training set.
@@ -14,4 +14,4 @@ This pipeline is provided for execution on a CUDA-capable Colab/Kaggle GPU. It h
 
 The model produces **one dimension score**, matching the assignment's training format. M9 coordinates these calls into four agents, with competition/differentiation and feasibility/learning paired. Only M11 determines a verdict. Optional model blocker/duplicate assessments require supporting excerpts before becoming hard-gate findings.
 
-The code checks counts, idea-level separation, row validity and annotator presence. Students must also inspect class/score coverage, source relevance and label quality. A count check cannot establish that labels are correct.
+The code checks that at least 300 examples remain in training after the idea-level split, plus at least 60 hand-checked examples reserved for evaluation. It also checks profile/row validity and annotator presence. Students must inspect class/score coverage, source relevance and label quality. A count check cannot establish that labels are correct.

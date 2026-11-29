@@ -17,6 +17,8 @@ Evidence-backed project discovery and validation for CS4032 Software Constructio
 
 The default scorer is an explicitly labeled, **uncalibrated computed baseline**. It abstains on differentiation and risk instead of inventing judgments. Configure a hosted model, or train and activate the local scorer, for complete model-backed assessments. No fine-tuning, human review, model accuracy or grading compliance is claimed merely because scripts exist.
 
+The first deployed version passed 61 backend tests, 2 component tests and 12 real browser workflows, including a three-source refresh with repeated budget approvals. Saved [verification receipts](docs/validation/README.md) and [interface screenshots](docs/screenshots/README.md) document the result. The application is running locally at http://localhost:8088.
+
 Remaining academic work: human-check the retrieval labels; create and review scoring labels; run GPU training; compare base/fine-tuned/hosted models; independently label verdict cases and tune thresholds; complete both students' PR/review history and submission evidence. See [docs/status.md](docs/status.md).
 
 ## Quick local start
