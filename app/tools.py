@@ -198,7 +198,7 @@ async def model_call(repo: Repository, payload: dict) -> dict:
         settled = True
         repo.trace(
             run_id,
-            "scorer",
+            payload.get("agent", "scorer"),
             "llm_call",
             model=model,
             input=messages,

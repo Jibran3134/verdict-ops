@@ -217,7 +217,11 @@ async def validate_scores(repo: Repository, payload: dict) -> dict:
 
 
 async def ideate(repo: Repository, payload: dict) -> dict:
-    """Evidence-derived candidates; one bounded debate round in the initial implementation."""
+    """Keep the offline baseline explicit; configured models use a bounded debate."""
+    if os.getenv("MODEL_MODE", "features") != "features":
+        from app.discovery import debate
+
+        return await debate(repo, payload)
     evidence = payload["evidence"]
     profile = Profile.model_validate(payload["profile"])
     run_id = payload["run_id"]

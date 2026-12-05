@@ -233,6 +233,7 @@ async def execute(repo: Repository, run_id: str):
                 data["candidates"] = proposed["candidates"]
                 data["discover_retrieval"] = retrieved
                 data["discover_note"] = proposed["note"]
+                data["discover_debate"] = {k: v for k, v in proposed.items() if k != "candidates"}
                 checkpoint(repo, run_id, data, "validating_candidates")
             results = []
             for i, candidate in enumerate(data["candidates"]):
@@ -304,10 +305,14 @@ async def execute(repo: Repository, run_id: str):
                     )
             results.sort(key=lambda x: (x.get("verdict") == "GO", x.get("score") or -1), reverse=True)
             result = {
-                "ideas": results, "note": data["discover_note"], "debate_rounds": 1,
+                "ideas": results, "note": data["discover_note"],
+                "debate_rounds": data.get("discover_debate", {}).get("rounds", 1),
+                "debate": data.get("discover_debate", {}),
                 "searched_niche": idea.niche,
                 "collection": data.get("discover_collection"),
                 "empty_reason": (
+                    data["discover_note"] if data.get("discover_retrieval", {}).get("evidence") and
+                    data.get("discover_debate", {}).get("mode") == "model" else
                     "No relevant question or complaint evidence was found for this topic, even after a public "
                     "question search. The current collection mainly covers developer tools. Try a more specific "
                     "problem (for example, cooking ingredient substitutions), or explore a covered topic."
