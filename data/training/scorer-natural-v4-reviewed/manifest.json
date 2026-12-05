@@ -1,0 +1,14 @@
+{
+  "project_preflight_passed": true,
+  "training_performed": false,
+  "files": {
+    "annotations.jsonl": "b81c9da34c272a669135849ee1ddd1c4ce902f17b34d76ffad2adb4e8c1c948b",
+    "export/test-labels.jsonl": "b6d2f036ee0c49e76177a81e1a475e4d59c1ecf49fb024038568cbf5bb69845b",
+    "export/test.jsonl": "a9019b7f3921b803ef0335cce6dc9773f2b411c907c02c54ff387e1a0e7a35c3",
+    "export/train.jsonl": "9dfadf70df9a50a7ec6252fe7bc4eb0d06ba84bbcfbc2132264ec987bdaff48a",
+    "export/validation.jsonl": "59513c929846009af7603d4cbebf9afb755602aceb40cb02ca88f045787f6f4d",
+    "preflight.json": "be7492ae6eae803e2d2ecdf45a66d84bcdbbaedd19afb3d67cad8f6e4ef28f78",
+    "README.txt": "da1de55f052f06d83b582f28ee11463ffe42ddd749b698d1b003367f6900d06f",
+    "review-confirmation.json": "c29428446fcbe2beb22a9d8fb9854970edddf08913b0e4d693603a541503be91"
+  }
+}

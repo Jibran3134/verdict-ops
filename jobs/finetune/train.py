@@ -4,7 +4,7 @@ import argparse
 import json
 from pathlib import Path
 
-from jobs.finetune.dataset import encode_training_example, validate_and_split, validate_three_way
+from jobs.finetune.dataset import encode_training_example, validate_and_split, validate_project_three_way
 
 
 def main():
@@ -24,7 +24,7 @@ def main():
     original = [json.loads(line) for line in args.dataset.read_text(encoding="utf-8").splitlines() if line.strip()]
     three_way = any(row.get("split") in ("validation", "test") for row in original)
     if three_way:
-        train, validation, final_test = validate_three_way(args.dataset, forbidden)
+        train, validation, final_test = validate_project_three_way(args.dataset, forbidden)
     else:
         train, validation = validate_and_split(args.dataset, forbidden)
         final_test = []

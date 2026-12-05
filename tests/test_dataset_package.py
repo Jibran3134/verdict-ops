@@ -96,7 +96,7 @@ def test_unmodified_review_csv_roundtrip_never_creates_human_labels():
     assert not any(row["human_checked"] or row["context_confirmed"] for row in updated)
 
 
-def test_review_import_rejects_missing_identity_and_changed_splits():
+def test_review_import_rejects_unconfirmed_context_and_changed_splits():
     import csv
 
     from jobs.finetune.apply_reviews import apply_reviews
@@ -106,7 +106,7 @@ def test_review_import_rejects_missing_identity_and_changed_splits():
     with (directory / "review.csv").open(encoding="utf-8-sig", newline="") as stream:
         reviews = list(csv.DictReader(stream))
     example = next(row for row in reviews if row["split"] == "evaluation")
-    with pytest.raises(ValueError, match="separate reviewer"):
+    with pytest.raises(ValueError, match="confirmed context"):
         apply_reviews(rows, [{**example, "human_checked": "true"}])
     with pytest.raises(ValueError, match="cannot change"):
         apply_reviews(rows, [{**example, "split": "train"}])

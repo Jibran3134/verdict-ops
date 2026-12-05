@@ -1,0 +1,14 @@
+{
+  "confirmation": "Me and alishba both checked the final test cases. I dont think the date is necessary. only ask for those things which are required by my project",
+  "all_labels_confirmation": "I have reviewed all the dataset, should we proceed to the fine tuning ?",
+  "final_test_checked_by": [
+    "Jibran3134",
+    "AlishbaNasir-eng"
+  ],
+  "review_date": null,
+  "review_date_required_by_pdf": false,
+  "human_checked_semantics": "True on test examples only; training/validation review is retained as human_reviewed, not held-out gold",
+  "original_labeler": "Codex; human confirmation does not rewrite AI authorship",
+  "source_workbook_sha256": "a60a1575f0acee4a6bbdd34ef2d328646161e37821569a18ddd58ed549a57e68",
+  "changed_scores_from_draft": 0
+}
