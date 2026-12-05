@@ -1,5 +1,6 @@
 """Make a human-readable Excel copy without changing training or review data."""
 
+import argparse
 import csv
 import json
 from pathlib import Path
@@ -42,8 +43,8 @@ def detail(sheet, row, label, value, height=32):
     sheet.row_dimensions[row].height = height
 
 
-def main():
-    rows = [json.loads(line) for line in (DATA / "annotations.jsonl").read_text(encoding="utf-8").splitlines()]
+def build_workbook(data=DATA, target=ROOT / "artifacts/Dataset-Readable.xlsx"):
+    rows = [json.loads(line) for line in (data / "annotations.jsonl").read_text(encoding="utf-8").splitlines()]
     cases = {}
     for row in rows:
         cases.setdefault(row["idea_id"], []).append(row)
@@ -147,7 +148,7 @@ def main():
     index_sheet.row_dimensions[1].height = 40
 
     review = book.create_sheet("Review export", 2)
-    with (DATA / "review.csv").open(encoding="utf-8-sig", newline="") as stream:
+    with (data / "review.csv").open(encoding="utf-8-sig", newline="") as stream:
         for row in csv.reader(stream):
             review.append(row)
     for row in review:
@@ -166,8 +167,7 @@ def main():
     for row in range(2, review.max_row + 1):
         review.row_dimensions[row].height = 100
 
-    target = ROOT / "artifacts/Dataset-Readable.xlsx"
-    target.parent.mkdir(exist_ok=True)
+    target.parent.mkdir(parents=True, exist_ok=True)
     if target.exists():
         raise FileExistsError("Existing readable workbook preserved; choose another destination before regenerating")
     book.save(target)
@@ -178,6 +178,14 @@ def main():
     print(json.dumps({"workbook": str(target), "cases": len(cases), "labels": len(rows),
                       "human_checks_added": 0, "source_data_changed": False}))
     saved.close()
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--data", type=Path, default=DATA)
+    parser.add_argument("--output", type=Path, default=ROOT / "artifacts/Dataset-Readable.xlsx")
+    args = parser.parse_args()
+    build_workbook(args.data, args.output)
 
 
 if __name__ == "__main__":

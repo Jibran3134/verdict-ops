@@ -1,0 +1,139 @@
+{
+  "collected_at": "2026-12-05T14:15:23.385975+00:00",
+  "requests": [
+    {
+      "url": "https://yc-oss.github.io/api/tags/developer-tools.json",
+      "blocked_injections": 0
+    },
+    {
+      "url": "https://api.github.com/repos/opticdev/optic",
+      "blocked_injections": 0
+    },
+    {
+      "url": "https://api.github.com/search/issues?q=repo%3Aopticdev%2Foptic+is%3Aissue+breaking+in%3Atitle&sort=comments&order=desc&per_page=2",
+      "blocked_injections": 0
+    },
+    {
+      "url": "https://api.stackexchange.com/2.3/search/advanced?site=stackoverflow&q=openapi+breaking+changes&sort=relevance&order=desc&pagesize=2&filter=withbody",
+      "blocked_injections": 0
+    },
+    {
+      "url": "https://api.github.com/repos/svix/svix-webhooks",
+      "blocked_injections": 0
+    },
+    {
+      "url": "https://api.github.com/search/issues?q=repo%3Asvix%2Fsvix-webhooks+is%3Aissue+retry+in%3Atitle&sort=comments&order=desc&per_page=2",
+      "blocked_injections": 0
+    },
+    {
+      "url": "https://api.stackexchange.com/2.3/search/advanced?site=stackoverflow&q=webhook+retry&sort=relevance&order=desc&pagesize=2&filter=withbody",
+      "blocked_injections": 0
+    },
+    {
+      "url": "https://api.github.com/repos/DopplerHQ/cli",
+      "blocked_injections": 0
+    },
+    {
+      "url": "https://api.github.com/search/issues?q=repo%3ADopplerHQ%2Fcli+is%3Aissue+env+in%3Atitle&sort=comments&order=desc&per_page=2",
+      "blocked_injections": 0
+    },
+    {
+      "url": "https://api.stackexchange.com/2.3/search/advanced?site=stackoverflow&q=environment+variables+dotenv+missing&sort=relevance&order=desc&pagesize=2&filter=withbody",
+      "blocked_injections": 0
+    },
+    {
+      "url": "https://api.github.com/repos/mintlify/starter",
+      "blocked_injections": 0
+    },
+    {
+      "url": "https://api.github.com/search/issues?q=repo%3Amintlify%2Fstarter+is%3Aissue+link+in%3Atitle&sort=comments&order=desc&per_page=2",
+      "blocked_injections": 0
+    },
+    {
+      "url": "https://api.stackexchange.com/2.3/search/advanced?site=stackoverflow&q=markdown+relative+links&sort=relevance&order=desc&pagesize=2&filter=withbody",
+      "blocked_injections": 0
+    },
+    {
+      "url": "https://api.github.com/repos/PostHog/posthog",
+      "blocked_injections": 0
+    },
+    {
+      "url": "https://api.github.com/search/issues?q=repo%3APostHog%2Fposthog+is%3Aissue+event+properties+in%3Atitle&sort=comments&order=desc&per_page=2",
+      "blocked_injections": 0
+    },
+    {
+      "url": "https://api.stackexchange.com/2.3/search/advanced?site=stackoverflow&q=analytics&sort=relevance&order=desc&pagesize=2&filter=withbody&title=custom+events",
+      "blocked_injections": 0
+    },
+    {
+      "url": "https://api.github.com/repos/supabase/supabase",
+      "blocked_injections": 0
+    },
+    {
+      "url": "https://api.github.com/search/issues?q=repo%3Asupabase%2Fsupabase+is%3Aissue+RLS+in%3Atitle&sort=comments&order=desc&per_page=2",
+      "blocked_injections": 0
+    },
+    {
+      "url": "https://api.stackexchange.com/2.3/search/advanced?site=stackoverflow&q=postgresql+row+level+security+policy&sort=relevance&order=desc&pagesize=2&filter=withbody",
+      "blocked_injections": 0
+    },
+    {
+      "url": "https://api.github.com/repos/airbytehq/airbyte",
+      "blocked_injections": 0
+    },
+    {
+      "url": "https://api.github.com/search/issues?q=repo%3Aairbytehq%2Fairbyte+is%3Aissue+schema+in%3Atitle&sort=comments&order=desc&per_page=2",
+      "blocked_injections": 0
+    },
+    {
+      "url": "https://api.stackexchange.com/2.3/search/advanced?site=stackoverflow&q=csv+column+schema+mapping&sort=relevance&order=desc&pagesize=2&filter=withbody",
+      "blocked_injections": 0
+    },
+    {
+      "url": "https://api.github.com/repos/SigNoz/signoz",
+      "blocked_injections": 0
+    },
+    {
+      "url": "https://api.github.com/search/issues?q=repo%3ASigNoz%2Fsignoz+is%3Aissue+logs+in%3Atitle&sort=comments&order=desc&per_page=2",
+      "blocked_injections": 0
+    },
+    {
+      "url": "https://api.stackexchange.com/2.3/search/advanced?site=stackoverflow&q=logging+sensitive+data+masking&sort=relevance&order=desc&pagesize=2&filter=withbody",
+      "blocked_injections": 0
+    },
+    {
+      "url": "https://api.github.com/repos/growthbook/growthbook",
+      "blocked_injections": 0
+    },
+    {
+      "url": "https://api.github.com/search/issues?q=repo%3Agrowthbook%2Fgrowthbook+is%3Aissue+targeting+in%3Atitle&sort=comments&order=desc&per_page=2",
+      "blocked_injections": 0
+    },
+    {
+      "url": "https://api.stackexchange.com/2.3/search/advanced?site=stackoverflow&q=feature+flag&sort=relevance&order=desc&pagesize=2&filter=withbody&title=feature+flag",
+      "blocked_injections": 0
+    },
+    {
+      "url": "https://api.github.com/repos/triggerdotdev/trigger.dev",
+      "blocked_injections": 0
+    },
+    {
+      "url": "https://api.github.com/search/issues?q=repo%3Atriggerdotdev%2Ftrigger.dev+is%3Aissue+retry+in%3Atitle&sort=comments&order=desc&per_page=2",
+      "blocked_injections": 0
+    },
+    {
+      "url": "https://api.stackexchange.com/2.3/search/advanced?site=stackoverflow&q=exponential+backoff+retry&sort=relevance&order=desc&pagesize=2&filter=withbody",
+      "blocked_injections": 0
+    }
+  ],
+  "specification_sha256": "d84f5e6c48f50079b165ca857889f3f5ca6b632e232109fec11ab5940838317f",
+  "requested_sources": [
+    "github",
+    "stackexchange",
+    "yc"
+  ],
+  "yc_provider": "https://github.com/yc-oss/api (unofficial)",
+  "paid_model_calls": 0,
+  "note": "M5 robots checks, pacing, sanitization and cache applied",
+  "timestamp_note": "fetched_at is collection time; M5 may reuse cached responses up to six hours old"
+}

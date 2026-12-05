@@ -1,0 +1,227 @@
+[
+  {
+    "id": "api-change-checklist",
+    "title": "Local OpenAPI change checklist",
+    "scope": "Compare two supplied OpenAPI JSON files, list changed endpoints and required fields, and export a checklist. Do not call live APIs or claim full semantic compatibility verification.",
+    "yc_slug": "optic",
+    "github": "opticdev/optic",
+    "question": "openapi breaking changes",
+    "issue_query": "breaking",
+    "hours": 32,
+    "skills": [
+      "python"
+    ],
+    "split": "train",
+    "source_ids": [
+      "pilot_0b7f93b6642534fb",
+      "pilot_c744dc39ae85579c",
+      "pilot_fd231e37adc58d62",
+      "pilot_8f5d32f4f078a5d7",
+      "pilot_7f58ee8edb1e7d16",
+      "pilot_335311a9a9ce633c"
+    ]
+  },
+  {
+    "id": "webhook-timeline",
+    "title": "Webhook retry timeline viewer",
+    "scope": "Read a supplied JSON export of webhook attempts and display failures, retry delays and response codes. Do not send requests, retain payload secrets or manage a real webhook service.",
+    "yc_slug": "svix",
+    "github": "svix/svix-webhooks",
+    "question": "webhook retry",
+    "issue_query": "retry",
+    "hours": 40,
+    "skills": [
+      "python",
+      "javascript"
+    ],
+    "split": "train",
+    "source_ids": [
+      "pilot_e01ef3c05421e9d6",
+      "pilot_5db7a0c8806eaacd",
+      "pilot_0f20a07c2a521df7",
+      "pilot_050f5fabc6fb6610",
+      "pilot_21664cc4886465c4",
+      "pilot_319902fd30364701"
+    ]
+  },
+  {
+    "id": "environment-checklist",
+    "title": "Environment variable key checklist",
+    "scope": "Compare variable names in a supplied .env.example and local configuration, report missing keys and export a checklist. Never display values, upload files or change secrets.",
+    "yc_slug": "doppler",
+    "github": "DopplerHQ/cli",
+    "question": "environment variables dotenv missing",
+    "issue_query": "env",
+    "hours": 24,
+    "skills": [
+      "python"
+    ],
+    "split": "train",
+    "source_ids": [
+      "pilot_34ae70e20656960c",
+      "pilot_e5cc657a79692187",
+      "pilot_ecb93c73d7b64987",
+      "pilot_9e7180f25fd54445",
+      "pilot_5233fb5805285333",
+      "pilot_98db87264d61d3b1"
+    ]
+  },
+  {
+    "id": "markdown-link-checker",
+    "title": "Offline Markdown link checker",
+    "scope": "Scan a selected Markdown folder for broken relative file links and headings and produce a local report. Ignore external URLs and never modify source files.",
+    "yc_slug": "mintlify",
+    "github": "mintlify/starter",
+    "question": "markdown relative links",
+    "issue_query": "link",
+    "hours": 32,
+    "skills": [
+      "python"
+    ],
+    "split": "train",
+    "source_ids": [
+      "pilot_ebd3c8e74aa566f8",
+      "pilot_d5c6147e647626ff",
+      "pilot_c66821f309582520",
+      "pilot_8acf3e1621dfd614",
+      "pilot_f017c610d1c135df"
+    ]
+  },
+  {
+    "id": "event-schema-checker",
+    "title": "Offline analytics event schema checker",
+    "scope": "Validate a supplied JSON event export against user-defined event names and required property types. Report missing fields locally without collecting live user activity.",
+    "yc_slug": "posthog",
+    "github": "PostHog/posthog",
+    "question": "analytics",
+    "issue_query": "event properties",
+    "hours": 32,
+    "skills": [
+      "python",
+      "json"
+    ],
+    "split": "train",
+    "question_title": "custom events",
+    "source_ids": [
+      "pilot_72e2c1345f26d1c2",
+      "pilot_fbfdec28cfffc04c",
+      "pilot_7dd0ea3f1b11d9b1",
+      "pilot_103a216fd7cf1808",
+      "pilot_d8fa496aff853fdc",
+      "pilot_20906cad954f72ce"
+    ]
+  },
+  {
+    "id": "rls-study-cards",
+    "title": "SQL row-level security study cards",
+    "scope": "Parse a small supported subset of supplied PostgreSQL row-level security statements and show source-linked study cards and review questions. Do not connect to databases or certify policy safety.",
+    "yc_slug": "supabase",
+    "github": "supabase/supabase",
+    "question": "postgresql row level security policy",
+    "issue_query": "RLS",
+    "hours": 48,
+    "skills": [
+      "python",
+      "sql"
+    ],
+    "split": "train",
+    "source_ids": [
+      "pilot_0bc06b71385e62e1",
+      "pilot_2b5226bf08105545",
+      "pilot_9d58e1084ef769f7",
+      "pilot_13ce79a93f2e90e4",
+      "pilot_01bf0928b1282c8f",
+      "pilot_9a033c2ec34b935d"
+    ]
+  },
+  {
+    "id": "csv-field-mapper",
+    "title": "CSV import field mapping preview",
+    "scope": "Preview a local CSV header and user-authored target schema, let the user map columns, and report missing or incompatible fields. Do not upload data or run a production connector.",
+    "yc_slug": "airbyte",
+    "github": "airbytehq/airbyte",
+    "question": "csv column schema mapping",
+    "issue_query": "schema",
+    "hours": 32,
+    "skills": [
+      "python"
+    ],
+    "split": "train",
+    "source_ids": [
+      "pilot_b257a48b19f83e1f",
+      "pilot_abb91b5bf9da156a",
+      "pilot_edc2752acda20dbf",
+      "pilot_011729d1e3b461cf",
+      "pilot_8efa7b0feba5de62",
+      "pilot_23da2064c2b5cbe0"
+    ]
+  },
+  {
+    "id": "log-redaction-preview",
+    "title": "Local JSON log redaction preview",
+    "scope": "Preview user-configured redaction rules on a supplied sample of JSON logs and export a separate sanitized copy. Preserve originals and state that regex rules cannot guarantee removal of every secret.",
+    "yc_slug": "signoz",
+    "github": "SigNoz/signoz",
+    "question": "logging sensitive data masking",
+    "issue_query": "logs",
+    "hours": 40,
+    "skills": [
+      "python"
+    ],
+    "split": "train",
+    "source_ids": [
+      "pilot_342567baaf56b46d",
+      "pilot_94784d27d75bc9c9",
+      "pilot_a561777e2aa0e81a",
+      "pilot_ac95ad8f0d1a0602",
+      "pilot_cc87d7972d9ad367",
+      "pilot_37185244c64428ed"
+    ]
+  },
+  {
+    "id": "flag-rule-simulator",
+    "title": "Feature flag rule simulator",
+    "scope": "Evaluate a documented subset of local feature-flag JSON rules against synthetic user attributes and explain matching branches. Do not control production flags or import real user profiles.",
+    "yc_slug": "growthbook",
+    "github": "growthbook/growthbook",
+    "question": "feature flag",
+    "issue_query": "targeting",
+    "hours": 40,
+    "skills": [
+      "javascript"
+    ],
+    "split": "evaluation",
+    "question_title": "feature flag",
+    "source_ids": [
+      "pilot_dd0824c118f3645b",
+      "pilot_3ff6eedd2968b0ad",
+      "pilot_60c956cca70f685c",
+      "pilot_c45e348b749b8ff4",
+      "pilot_3db09248fb06d34c",
+      "pilot_18ef684bff1a31ad"
+    ]
+  },
+  {
+    "id": "retry-schedule-viewer",
+    "title": "Background job retry schedule viewer",
+    "scope": "Read supplied failed-job timestamps and a retry policy and visualize the next attempts under bounded exponential backoff. Do not execute tasks, contact production queues or claim delivery guarantees.",
+    "yc_slug": "trigger-dev",
+    "github": "triggerdotdev/trigger.dev",
+    "question": "exponential backoff retry",
+    "issue_query": "retry",
+    "hours": 40,
+    "skills": [
+      "python",
+      "javascript"
+    ],
+    "split": "evaluation",
+    "source_ids": [
+      "pilot_78136af9d6570615",
+      "pilot_1e05764d6f964de2",
+      "pilot_000879f88254e970",
+      "pilot_054a9c6e86880da6",
+      "pilot_a992e00cb68c79ba",
+      "pilot_1f17f5bd6fcf056f"
+    ]
+  }
+]

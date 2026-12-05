@@ -1,0 +1,90 @@
+{
+  "cases": 10,
+  "rows": 60,
+  "splits": {
+    "train": 48,
+    "evaluation": 12
+  },
+  "sources": {
+    "yc": 10,
+    "github": 29,
+    "stackexchange": 20
+  },
+  "human_checked": 0,
+  "context_confirmed": 0,
+  "training_ready": false,
+  "abstention_rows": 30,
+  "missing_numeric_anchors": {
+    "demand_pain": [
+      0,
+      3,
+      4,
+      5
+    ],
+    "competition": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "differentiation": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "feasibility": [
+      1
+    ],
+    "risk": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "learning": [
+      0,
+      1,
+      2,
+      4,
+      5
+    ]
+  },
+  "files": {
+    "annotations.jsonl": "f9e35cb4ef3e0673bfa7deeadbac6ab4d4c83e041bdd4ee2452b769f9574f17f",
+    "cases.json": "d43c8ac8366907d3d4b69c42731bad46bac530c388fd8bff157e61872c1a524a",
+    "collection.json": "fbb4775e6e6bda3a6eb2dc5a04356ae54302e92b71f67a1570a4b4baf966ae2f",
+    "evaluation.draft.jsonl": "330fbe2cbadfe83f8766ef53d4e5d7ef0b06dcf8db664258dbe8380a79bb9d56",
+    "review.csv": "cf996b8048b1c0ebaf2e5906445e5bfd96b2734a5278a4507e0c348bab9b716e",
+    "sources.jsonl": "ec26fcff4fd2f709246f47c8becc0d1a9c9a9a81a54aab36aaac67cbb4f5eb36",
+    "train.draft.jsonl": "3b56b31dd3b83f6e24a6c5c459a306efcbf6d02d5d8f42848c1f883e9eea0aae",
+    "README.txt": "fb2a0638c913fdfdf5997e1287e7d9f312d2f93637509a5820a0a1ec77a6e690"
+  },
+  "limitations": [
+    "10-case pilot only: not 300 training rows or 60 checked evaluation rows",
+    "30 competition/differentiation/risk rows abstain; all numeric drafts need human review",
+    "Profiles, scopes and effort estimates are explicitly hypothetical AI planning assumptions",
+    "YC directory content comes from yc-oss's unofficial mirror; no official API is claimed",
+    "Short excerpts may omit relevant detail; inspect original links and correct context",
+    "Three platforms do not mean three independent sources: YC and company GitHub share an entity key",
+    "Public access does not establish all training/redistribution rights; source usage review pending",
+    "Keep separate from old HN bank; check family and source overlap before any combined training"
+  ],
+  "inputs_sha256": {
+    "jobs/finetune/pilot.py": "b852191750a9e1acf65bea6be3f56a86be1844824552f34b556bb9a0d347e068",
+    "jobs/finetune/pilot_specs.json": "d84f5e6c48f50079b165ca857889f3f5ca6b632e232109fec11ab5940838317f",
+    "jobs/finetune/pilot_judgments.json": "ffc3bd96deb38b022579d91bc3dcd4f1340e1893e827cde6a9d3b58817ac013c",
+    "scripts/readable_dataset.py": "0731441c332ff940c8b20c8628f45ff1510b1dad02b1a9ef2f4409cc5e939919"
+  },
+  "workbook": {
+    "path": "artifacts/YC-Pilot-Review.xlsx",
+    "sha256": "317bcf1d7d293be5f3dc7bea612077ca2f5d5a274258c6dff8a5ed9e0c828202"
+  },
+  "inputs_hash_format": "UTF-8 text with LF line endings"
+}
