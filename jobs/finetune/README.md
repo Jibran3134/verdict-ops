@@ -1,5 +1,15 @@
 # Fine-tuning workflow
 
+## Natural proposal expansion and freeze status (6 December 2026)
+
+Do not freeze v3 for final training merely because its numeric distribution is balanced. `python -m jobs.finetune.proposal_audit data/training/scorer-balanced-v3/annotations.jsonl` reproduces a train-derived, title-suffix-only lookup: 115/144 correct final-test labels (79.86%), with 100% competition/differentiation accuracy. All abstentions occur in its thin-proposal pattern. The user reports manual review of v3; this audit concerns corpus design independently of that review, and stored reviewer identities/dates are unchanged.
+
+The [new workbook](../../artifacts/Natural-Proposals-v4-Curation.xlsx) and [curation card](../../data/curation/natural-proposals-v4/README.txt) contain 126 natural GitHub problem/feature requests across 42 topic families plus 36 existing YC company concepts, with 289 selected source/context cards from YC, GitHub and Stack Exchange. There are 972 **blank, unlabeled** dimension tasks, prospectively split 678/144/150; these are not abstentions and have no approved score distribution. Natural proposals and source context do not establish student skills, effort, deployment safety or market-wide competitor coverage. Related-source search matches still require semantic review.
+
+Use **Case design** to record a bounded implementation and explicit profile/effort/safeguards, then **Annotation tasks** for actual evidence-backed labels. Recompute global family/source grouping before combining pools; the new-only grouping does not make concatenation with v3 safe. Rerun evidence/consistency, selective abstention, shortcut and token audits on the final labeled corpus before freezing and packaging the GPU run. The ordinary training/export loader rejects the expansion as unlabeled. No new human review, labels or model outcomes are claimed.
+
+To reproduce into fresh paths: run `jobs.finetune.proposal_collect`, then `jobs.finetune.proposal_yc`, `jobs.finetune.proposal_pack` and `scripts.proposal_handoff`. Collection uses the M5 allowlist, robots, sanitization, rate limits and ignored resumable caches. Known missing sources remain recorded rather than fabricated. Source snapshot manifests and workbook hashes preserve provenance. Historical v3/pilot files are unchanged.
+
 ## Balanced three-way bank v3
 
 The current [review workbook](../../artifacts/Scorer-Balanced-v3-Review.xlsx) and [GPU bundle](../../artifacts/scorer-balanced-v3-gpu.zip) contain 1,152 AI draft dimension rows: 864 training, 144 validation and 144 final test. The 192 scenarios belong to 24 research families; they are not 192 observed startups. All six dimensions cover integer scores 0–5 in every split, abstentions are 12.5%, and no individual class exceeds the 35% gate. [The dataset card](../../data/training/scorer-balanced-v3/README.txt) distinguishes real excerpts/API observations from hypothetical scopes, profiles, effort and judgments. High competition-room labels are explicitly closed-inventory exercises; source completeness, style generalization and human label agreement are not established by balance alone.

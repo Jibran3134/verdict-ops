@@ -1,0 +1,149 @@
+{
+  "date": "2026-12-06",
+  "timezone": "Asia/Karachi",
+  "scope": "Natural proposal source expansion; not final labeled training dataset",
+  "raw_source_records": 965,
+  "raw_platforms": {
+    "github": 704,
+    "stackexchange": 216,
+    "yc": 45
+  },
+  "natural_proposals": 162,
+  "origins": {
+    "public_issue_request": 126,
+    "existing_yc_product_concept": 36
+  },
+  "unlabeled_dimension_tasks": 972,
+  "prospective_split_tasks": {
+    "test": 150,
+    "train": 678,
+    "validation": 144
+  },
+  "selected_source_cards": 289,
+  "selected_platforms": {
+    "github": 206,
+    "yc": 43,
+    "stackexchange": 40
+  },
+  "connected_leakage_groups": 76,
+  "structural_blockers": [],
+  "prior_v3_shortcut": {
+    "method": "Train majority label by dimension and last two title words; unseen suffix uses dimension majority. Includes abstentions as a class. No model training.",
+    "splits": {
+      "validation": {
+        "rows": 144,
+        "correct": 114,
+        "dimensions": {
+          "competition": {
+            "rows": 24,
+            "correct": 24,
+            "exact_accuracy": 1.0,
+            "seen_title_suffix_share": 1.0
+          },
+          "demand_pain": {
+            "rows": 24,
+            "correct": 18,
+            "exact_accuracy": 0.75,
+            "seen_title_suffix_share": 1.0
+          },
+          "differentiation": {
+            "rows": 24,
+            "correct": 24,
+            "exact_accuracy": 1.0,
+            "seen_title_suffix_share": 1.0
+          },
+          "feasibility": {
+            "rows": 24,
+            "correct": 23,
+            "exact_accuracy": 0.9583333333333334,
+            "seen_title_suffix_share": 1.0
+          },
+          "learning": {
+            "rows": 24,
+            "correct": 22,
+            "exact_accuracy": 0.9166666666666666,
+            "seen_title_suffix_share": 1.0
+          },
+          "risk": {
+            "rows": 24,
+            "correct": 3,
+            "exact_accuracy": 0.125,
+            "seen_title_suffix_share": 1.0
+          }
+        },
+        "exact_accuracy": 0.7916666666666666
+      },
+      "test": {
+        "rows": 144,
+        "correct": 115,
+        "dimensions": {
+          "competition": {
+            "rows": 24,
+            "correct": 24,
+            "exact_accuracy": 1.0,
+            "seen_title_suffix_share": 1.0
+          },
+          "demand_pain": {
+            "rows": 24,
+            "correct": 20,
+            "exact_accuracy": 0.8333333333333334,
+            "seen_title_suffix_share": 1.0
+          },
+          "differentiation": {
+            "rows": 24,
+            "correct": 24,
+            "exact_accuracy": 1.0,
+            "seen_title_suffix_share": 1.0
+          },
+          "feasibility": {
+            "rows": 24,
+            "correct": 23,
+            "exact_accuracy": 0.9583333333333334,
+            "seen_title_suffix_share": 1.0
+          },
+          "learning": {
+            "rows": 24,
+            "correct": 21,
+            "exact_accuracy": 0.875,
+            "seen_title_suffix_share": 1.0
+          },
+          "risk": {
+            "rows": 24,
+            "correct": 3,
+            "exact_accuracy": 0.125,
+            "seen_title_suffix_share": 1.0
+          }
+        },
+        "exact_accuracy": 0.7986111111111112
+      }
+    },
+    "warning": "High accuracy reveals shortcut risk; low accuracy does not establish generalization or correct labels."
+  },
+  "checks": {
+    "backend_tests_passed": 123,
+    "ruff": "passed",
+    "configured_mypy": "passed, two existing files",
+    "retrieval_gate": "passed; recall@5 0.90 / MRR 0.7375",
+    "kubernetes_structural_objects": 99,
+    "hashes_and_workbook_formula_checks": "passed",
+    "local_test_environment": "Managed sandbox denied pytest temp cleanup (WinError 5); complete rerun with normal filesystem permissions passed"
+  },
+  "v3_review": "User reports manual review; no stored reviewer identities/dates fabricated or rewritten",
+  "new_labels": 0,
+  "new_human_review_claimed": false,
+  "training_performed": false,
+  "training_ready": false,
+  "old_datasets_and_artifacts_unchanged": true,
+  "workbook": {
+    "path": "artifacts/Natural-Proposals-v4-Curation.xlsx",
+    "sha256": "19d5e5b41569ec489634995e8e1ab4afed6866dc7b3fb94fcd30a55197b7d705"
+  },
+  "limits": [
+    "Natural candidates require semantic curation and a bounded student scope/profile",
+    "All new dimension labels require evidence-backed annotation; no score distribution is yet established",
+    "Do not append to v3 without regrouping all overlapping families/sources",
+    "Independent final-test labels, shortcut and contextual consistency audits required",
+    "YC/related repositories/Q&A are candidate context, not proven direct competitors or unmet need",
+    "Source reuse terms and attribution require review"
+  ]
+}
