@@ -1,0 +1,451 @@
+{
+  "dataset_id": "scorer-natural-v4-draft",
+  "rows": 972,
+  "cases": 162,
+  "splits": {
+    "train": {
+      "rows": 672,
+      "groups": 47,
+      "dimensions": {
+        "demand_pain": {
+          "counts": {
+            "3": 1,
+            "2": 80,
+            "4": 2,
+            "1": 26,
+            "abstain": 3
+          },
+          "missing_anchors": [
+            0,
+            5
+          ],
+          "abstention_share": 0.026785714285714284,
+          "largest_class_share": 0.7142857142857143
+        },
+        "competition": {
+          "counts": {
+            "3": 43,
+            "2": 35,
+            "abstain": 23,
+            "0": 11
+          },
+          "missing_anchors": [
+            1,
+            4,
+            5
+          ],
+          "abstention_share": 0.20535714285714285,
+          "largest_class_share": 0.38392857142857145
+        },
+        "differentiation": {
+          "counts": {
+            "4": 4,
+            "2": 41,
+            "3": 47,
+            "5": 1,
+            "0": 19
+          },
+          "missing_anchors": [
+            1
+          ],
+          "abstention_share": 0.0,
+          "largest_class_share": 0.41964285714285715
+        },
+        "feasibility": {
+          "counts": {
+            "0": 38,
+            "2": 7,
+            "5": 38,
+            "4": 14,
+            "1": 7,
+            "3": 4,
+            "3.5": 4
+          },
+          "missing_anchors": [],
+          "abstention_share": 0.0,
+          "largest_class_share": 0.3392857142857143
+        },
+        "risk": {
+          "counts": {
+            "5": 30,
+            "3": 20,
+            "4": 30,
+            "0": 2,
+            "2": 4,
+            "abstain": 21,
+            "1": 5
+          },
+          "missing_anchors": [],
+          "abstention_share": 0.1875,
+          "largest_class_share": 0.26785714285714285
+        },
+        "learning": {
+          "counts": {
+            "0": 12,
+            "3": 30,
+            "4": 30,
+            "1": 6,
+            "2": 25,
+            "5": 9
+          },
+          "missing_anchors": [],
+          "abstention_share": 0.0,
+          "largest_class_share": 0.26785714285714285
+        }
+      }
+    },
+    "validation": {
+      "rows": 156,
+      "groups": 16,
+      "dimensions": {
+        "demand_pain": {
+          "counts": {
+            "2": 14,
+            "1": 10,
+            "abstain": 2
+          },
+          "missing_anchors": [
+            0,
+            3,
+            4,
+            5
+          ],
+          "abstention_share": 0.07692307692307693,
+          "largest_class_share": 0.5384615384615384
+        },
+        "competition": {
+          "counts": {
+            "abstain": 4,
+            "3": 6,
+            "2": 6,
+            "0": 10
+          },
+          "missing_anchors": [
+            1,
+            4,
+            5
+          ],
+          "abstention_share": 0.15384615384615385,
+          "largest_class_share": 0.38461538461538464
+        },
+        "differentiation": {
+          "counts": {
+            "2": 8,
+            "4": 1,
+            "3": 6,
+            "0": 11
+          },
+          "missing_anchors": [
+            1,
+            5
+          ],
+          "abstention_share": 0.0,
+          "largest_class_share": 0.4230769230769231
+        },
+        "feasibility": {
+          "counts": {
+            "0": 13,
+            "5": 8,
+            "3": 4,
+            "2": 1
+          },
+          "missing_anchors": [
+            1,
+            4
+          ],
+          "abstention_share": 0.0,
+          "largest_class_share": 0.5
+        },
+        "risk": {
+          "counts": {
+            "4": 5,
+            "5": 5,
+            "abstain": 7,
+            "3": 4,
+            "2": 1,
+            "1": 4
+          },
+          "missing_anchors": [
+            0
+          ],
+          "abstention_share": 0.2692307692307692,
+          "largest_class_share": 0.2692307692307692
+        },
+        "learning": {
+          "counts": {
+            "0": 4,
+            "2": 7,
+            "3": 4,
+            "5": 3,
+            "4": 4,
+            "1": 4
+          },
+          "missing_anchors": [],
+          "abstention_share": 0.0,
+          "largest_class_share": 0.2692307692307692
+        }
+      }
+    },
+    "test": {
+      "rows": 144,
+      "groups": 12,
+      "dimensions": {
+        "demand_pain": {
+          "counts": {
+            "2": 18,
+            "1": 3,
+            "abstain": 3
+          },
+          "missing_anchors": [
+            0,
+            3,
+            4,
+            5
+          ],
+          "abstention_share": 0.125,
+          "largest_class_share": 0.75
+        },
+        "competition": {
+          "counts": {
+            "3": 4,
+            "2": 11,
+            "abstain": 6,
+            "0": 3
+          },
+          "missing_anchors": [
+            1,
+            4,
+            5
+          ],
+          "abstention_share": 0.25,
+          "largest_class_share": 0.4583333333333333
+        },
+        "differentiation": {
+          "counts": {
+            "3": 3,
+            "1": 2,
+            "2": 12,
+            "4": 1,
+            "0": 6
+          },
+          "missing_anchors": [
+            5
+          ],
+          "abstention_share": 0.0,
+          "largest_class_share": 0.5
+        },
+        "feasibility": {
+          "counts": {
+            "0": 10,
+            "1": 4,
+            "4": 1,
+            "5": 7,
+            "3": 1,
+            "2": 1
+          },
+          "missing_anchors": [],
+          "abstention_share": 0.0,
+          "largest_class_share": 0.4166666666666667
+        },
+        "risk": {
+          "counts": {
+            "3": 5,
+            "abstain": 6,
+            "4": 5,
+            "5": 6,
+            "1": 2
+          },
+          "missing_anchors": [
+            0,
+            2
+          ],
+          "abstention_share": 0.25,
+          "largest_class_share": 0.25
+        },
+        "learning": {
+          "counts": {
+            "0": 6,
+            "3": 6,
+            "4": 5,
+            "5": 1,
+            "1": 2,
+            "2": 4
+          },
+          "missing_anchors": [],
+          "abstention_share": 0.0,
+          "largest_class_share": 0.25
+        }
+      }
+    }
+  },
+  "abstention_rows": 75,
+  "abstention_share": 0.07716049382716049,
+  "structural_blockers": [],
+  "distribution_warnings": [
+    "train/demand_pain: missing justified anchors [0, 5]; collect evidence rather than manufacture scores",
+    "train/demand_pain: class dominance 71.4%; abstention 2.7%",
+    "train/competition: missing justified anchors [1, 4, 5]; collect evidence rather than manufacture scores",
+    "train/competition: class dominance 38.4%; abstention 20.5%",
+    "train/differentiation: missing justified anchors [1]; collect evidence rather than manufacture scores",
+    "train/differentiation: class dominance 42.0%; abstention 0.0%",
+    "validation/demand_pain: missing justified anchors [0, 3, 4, 5]; collect evidence rather than manufacture scores",
+    "validation/demand_pain: class dominance 53.8%; abstention 7.7%",
+    "validation/competition: missing justified anchors [1, 4, 5]; collect evidence rather than manufacture scores",
+    "validation/competition: class dominance 38.5%; abstention 15.4%",
+    "validation/differentiation: missing justified anchors [1, 5]; collect evidence rather than manufacture scores",
+    "validation/differentiation: class dominance 42.3%; abstention 0.0%",
+    "validation/feasibility: missing justified anchors [1, 4]; collect evidence rather than manufacture scores",
+    "validation/feasibility: class dominance 50.0%; abstention 0.0%",
+    "validation/risk: missing justified anchors [0]; collect evidence rather than manufacture scores",
+    "validation/risk: class dominance 26.9%; abstention 26.9%",
+    "test/demand_pain: missing justified anchors [0, 3, 4, 5]; collect evidence rather than manufacture scores",
+    "test/demand_pain: class dominance 75.0%; abstention 12.5%",
+    "test/competition: missing justified anchors [1, 4, 5]; collect evidence rather than manufacture scores",
+    "test/competition: class dominance 45.8%; abstention 25.0%",
+    "test/differentiation: missing justified anchors [5]; collect evidence rather than manufacture scores",
+    "test/differentiation: class dominance 50.0%; abstention 0.0%",
+    "test/feasibility: class dominance 41.7%; abstention 0.0%",
+    "test/risk: missing justified anchors [0, 2]; collect evidence rather than manufacture scores",
+    "test/risk: class dominance 25.0%; abstention 25.0%"
+  ],
+  "title_shortcut": {
+    "method": "Train majority label by dimension and last two title words; unseen suffix uses dimension majority. Includes abstentions as a class. No model training.",
+    "splits": {
+      "validation": {
+        "rows": 156,
+        "correct": 48,
+        "dimensions": {
+          "competition": {
+            "rows": 26,
+            "correct": 6,
+            "exact_accuracy": 0.23076923076923078,
+            "seen_title_suffix_share": 0.0,
+            "training_majority_exact_accuracy": 0.23076923076923078,
+            "lift_over_majority": 0.0
+          },
+          "demand_pain": {
+            "rows": 26,
+            "correct": 14,
+            "exact_accuracy": 0.5384615384615384,
+            "seen_title_suffix_share": 0.0,
+            "training_majority_exact_accuracy": 0.5384615384615384,
+            "lift_over_majority": 0.0
+          },
+          "differentiation": {
+            "rows": 26,
+            "correct": 6,
+            "exact_accuracy": 0.23076923076923078,
+            "seen_title_suffix_share": 0.0,
+            "training_majority_exact_accuracy": 0.23076923076923078,
+            "lift_over_majority": 0.0
+          },
+          "feasibility": {
+            "rows": 26,
+            "correct": 13,
+            "exact_accuracy": 0.5,
+            "seen_title_suffix_share": 0.0,
+            "training_majority_exact_accuracy": 0.5,
+            "lift_over_majority": 0.0
+          },
+          "learning": {
+            "rows": 26,
+            "correct": 4,
+            "exact_accuracy": 0.15384615384615385,
+            "seen_title_suffix_share": 0.0,
+            "training_majority_exact_accuracy": 0.15384615384615385,
+            "lift_over_majority": 0.0
+          },
+          "risk": {
+            "rows": 26,
+            "correct": 5,
+            "exact_accuracy": 0.19230769230769232,
+            "seen_title_suffix_share": 0.0,
+            "training_majority_exact_accuracy": 0.19230769230769232,
+            "lift_over_majority": 0.0
+          }
+        },
+        "exact_accuracy": 0.3076923076923077
+      },
+      "test": {
+        "rows": 144,
+        "correct": 47,
+        "dimensions": {
+          "competition": {
+            "rows": 24,
+            "correct": 4,
+            "exact_accuracy": 0.16666666666666666,
+            "seen_title_suffix_share": 0.0,
+            "training_majority_exact_accuracy": 0.16666666666666666,
+            "lift_over_majority": 0.0
+          },
+          "demand_pain": {
+            "rows": 24,
+            "correct": 18,
+            "exact_accuracy": 0.75,
+            "seen_title_suffix_share": 0.0,
+            "training_majority_exact_accuracy": 0.75,
+            "lift_over_majority": 0.0
+          },
+          "differentiation": {
+            "rows": 24,
+            "correct": 3,
+            "exact_accuracy": 0.125,
+            "seen_title_suffix_share": 0.0,
+            "training_majority_exact_accuracy": 0.125,
+            "lift_over_majority": 0.0
+          },
+          "feasibility": {
+            "rows": 24,
+            "correct": 10,
+            "exact_accuracy": 0.4166666666666667,
+            "seen_title_suffix_share": 0.0,
+            "training_majority_exact_accuracy": 0.4166666666666667,
+            "lift_over_majority": 0.0
+          },
+          "learning": {
+            "rows": 24,
+            "correct": 6,
+            "exact_accuracy": 0.25,
+            "seen_title_suffix_share": 0.0,
+            "training_majority_exact_accuracy": 0.25,
+            "lift_over_majority": 0.0
+          },
+          "risk": {
+            "rows": 24,
+            "correct": 6,
+            "exact_accuracy": 0.25,
+            "seen_title_suffix_share": 0.0,
+            "training_majority_exact_accuracy": 0.25,
+            "lift_over_majority": 0.0
+          }
+        },
+        "exact_accuracy": 0.3263888888888889
+      }
+    },
+    "warning": "High accuracy reveals shortcut risk; low accuracy does not establish generalization or correct labels."
+  },
+  "new_human_checks": 0,
+  "training_ready": false,
+  "review_required": "All scores, case assumptions, citations and source relevance; at least 60 genuinely independent final-test checks. Coverage warnings also block the current training gate.",
+  "confidence": "Uncalibrated AI draft judgments, not measured probabilities",
+  "source_kind_mapping": "Source feature requests are explicitly classified as complaint/problem evidence for the runtime feature contract; original_kind is retained in the source index",
+  "tokens": {
+    "tokenizer": "Qwen/Qwen2.5-1.5B-Instruct",
+    "examples": 972,
+    "tokenizer_sha256": "c0382117ea329cdf097041132f6d735924b697924d6f6fc3945713e96ce87539",
+    "template_sha256": "5b5d4f65d0acd3b2d56a35b56d374a36cbc1c8fa5cf3b3febbbfabf22f359583",
+    "min_tokens": 849,
+    "max_tokens": 2294,
+    "mean_tokens": 1340.7222222222222,
+    "min_answer_tokens": 69,
+    "over_1536": 322,
+    "over_2048": 2,
+    "recommended_max_length": 2560
+  },
+  "source_cards": 284,
+  "source_platforms": {
+    "github": 242,
+    "yc": 36,
+    "stackexchange": 6
+  }
+}
