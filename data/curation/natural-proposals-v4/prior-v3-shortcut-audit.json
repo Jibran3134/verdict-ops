@@ -1,0 +1,92 @@
+{
+  "method": "Train majority label by dimension and last two title words; unseen suffix uses dimension majority. Includes abstentions as a class. No model training.",
+  "splits": {
+    "validation": {
+      "rows": 144,
+      "correct": 114,
+      "dimensions": {
+        "competition": {
+          "rows": 24,
+          "correct": 24,
+          "exact_accuracy": 1.0,
+          "seen_title_suffix_share": 1.0
+        },
+        "demand_pain": {
+          "rows": 24,
+          "correct": 18,
+          "exact_accuracy": 0.75,
+          "seen_title_suffix_share": 1.0
+        },
+        "differentiation": {
+          "rows": 24,
+          "correct": 24,
+          "exact_accuracy": 1.0,
+          "seen_title_suffix_share": 1.0
+        },
+        "feasibility": {
+          "rows": 24,
+          "correct": 23,
+          "exact_accuracy": 0.9583333333333334,
+          "seen_title_suffix_share": 1.0
+        },
+        "learning": {
+          "rows": 24,
+          "correct": 22,
+          "exact_accuracy": 0.9166666666666666,
+          "seen_title_suffix_share": 1.0
+        },
+        "risk": {
+          "rows": 24,
+          "correct": 3,
+          "exact_accuracy": 0.125,
+          "seen_title_suffix_share": 1.0
+        }
+      },
+      "exact_accuracy": 0.7916666666666666
+    },
+    "test": {
+      "rows": 144,
+      "correct": 115,
+      "dimensions": {
+        "competition": {
+          "rows": 24,
+          "correct": 24,
+          "exact_accuracy": 1.0,
+          "seen_title_suffix_share": 1.0
+        },
+        "demand_pain": {
+          "rows": 24,
+          "correct": 20,
+          "exact_accuracy": 0.8333333333333334,
+          "seen_title_suffix_share": 1.0
+        },
+        "differentiation": {
+          "rows": 24,
+          "correct": 24,
+          "exact_accuracy": 1.0,
+          "seen_title_suffix_share": 1.0
+        },
+        "feasibility": {
+          "rows": 24,
+          "correct": 23,
+          "exact_accuracy": 0.9583333333333334,
+          "seen_title_suffix_share": 1.0
+        },
+        "learning": {
+          "rows": 24,
+          "correct": 21,
+          "exact_accuracy": 0.875,
+          "seen_title_suffix_share": 1.0
+        },
+        "risk": {
+          "rows": 24,
+          "correct": 3,
+          "exact_accuracy": 0.125,
+          "seen_title_suffix_share": 1.0
+        }
+      },
+      "exact_accuracy": 0.7986111111111112
+    }
+  },
+  "warning": "High accuracy reveals shortcut risk; low accuracy does not establish generalization or correct labels."
+}
