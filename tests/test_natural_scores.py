@@ -32,6 +32,7 @@ def test_all_natural_proposals_have_complete_explicit_draft_scores_and_inputs():
     for row in rows:
         IdeaInput.model_validate(row["idea"])
         Profile.model_validate(row["profile"])
+        assert not any(value.startswith("yc:pilot_") for value in row["profile"]["interests"])
         DimensionScore(dimension=row["dimension"], score=row["score"], confidence=row["confidence"],
                        evidence_ids=row["selected_evidence_ids"], reason=row["reason"])
         assert row["label_status"] == "labeled" and row["assumption_provenance"].startswith("AI")
