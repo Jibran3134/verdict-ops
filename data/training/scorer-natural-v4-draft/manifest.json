@@ -1,18 +1,18 @@
 {
   "training_ready": false,
   "files": {
-    "annotations.jsonl": "0b08a0d9b7b818ca01c7fcfdc7398d73c66daa3f79fae9466fe02b2fe832035a",
-    "audit.json": "3efcba192f05763112a41ce2af3154b35b64e03b690b51a17e711a3ba67bc9aa",
-    "cases.jsonl": "0faa6c42c066ec18491056f4b908e50afb5743660fbab92d693ae4461f67aa74",
+    "annotations.jsonl": "a9b34a2ff080eca67647724d3b88c75400c7cb38f2c682d42f4cd7a5a078fbe7",
+    "audit.json": "aa8ac8b712b69a579eaf7e54a92aebc7d120a70f52b06ff7f4fb10164525a8ec",
+    "cases.jsonl": "70aab67aed7dcc8a9aef4053dd441fa30512b7d4a1aca01036e0935df82404bd",
     "README.txt": "19c3b8e5d80ef52b561ace6d553b0f520c3467d1c218904838b6e6f080ea2731",
     "review.csv": "71628268ab1c8a41347b4baa25a89bd9eb36c59f05f93539074f11564f8d2ade",
     "sources.jsonl": "3853dcc9be5c107c53a21bb3a9f0130cd1b1aca747fcad4084a416a76a790f94",
-    "test.draft.jsonl": "4df8d841e8e27ba25ab31dd191078f8c201e91a3185a0e67f6cb550d17db0473",
-    "train.draft.jsonl": "b6110a74e4f50134ba7e1317cf9eb3e961f95734f652e60e09b34241a3805869",
-    "validation.draft.jsonl": "07a2b3aecd04b6c63d84c2fab09c812d963c06d27d8077bd74e99431e35a0f8d"
+    "test.draft.jsonl": "c323cf97264da5802a27ad3db9151caff99e4fae7a5d0c400049d28e665d1770",
+    "train.draft.jsonl": "a5fa17f9b07a67dfe053d1bc4a66718990680979d02018d185f12570ca8fc30b",
+    "validation.draft.jsonl": "9a61d42e9ff708a20fb26cb4a853a16bfb625d4b05f12bde9b7246ed8a4f2864"
   },
   "workbook": {
     "path": "artifacts/Natural-Proposals-v4-Scored-Review.xlsx",
-    "sha256": "093cbad2b1b51f868d9ed49908fd80884765e93856a90e079978f62bd00417db"
+    "sha256": "aa364862952f69d62b0c9926d9b66ee68460a4aa6788c6190599d04202cd167e"
   }
 }

@@ -89,7 +89,9 @@ def planning(proposal, plan):
               required[:-1] if mode == "one_missing" else required)
     if not skills:
         skills = ["introductory-programming"]
-    interests = ["embedded-hardware"] if mode == "unrelated" else [proposal["family_id"]]
+    domain_interest = (proposal["natural_text"].splitlines()[0][:120]
+                       if proposal["family_id"].startswith("yc:") else proposal["family_id"])
+    interests = ["embedded-hardware"] if mode == "unrelated" else [domain_interest]
     profile = Profile(skills=skills, hours_per_week=available / 8, weeks_available=8,
                       team_size=1 + stable(identifier, "team", 2), compute=compute, goal=goal, interests=interests)
     compatible = ("fixture_only", "local_authorized", "sandbox_remote", "not_specified")
