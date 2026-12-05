@@ -1,0 +1,1948 @@
+{
+  "provenance": "Individual AI planning drafts for reviewer verification; original public text remains separate. No human approval, measured duration or uniqueness is claimed.",
+  "cases": {
+    "request-ec5dab1fc1fb4c7b": {
+      "estimated_hours": 48,
+      "required_skills": [
+        "javascript",
+        "accessibility",
+        "testing"
+      ],
+      "differentiation": 4,
+      "scope": "Create a keyboard-first lesson-search sandbox for accessibility students, recording focus order and speech announcements against expected interactions.",
+      "origin": "AI-authored bounded student adaptation, not an observed source implementation or measured effort"
+    },
+    "request-07ccb6804e8f30d7": {
+      "estimated_hours": 24,
+      "required_skills": [
+        "python",
+        "testing"
+      ],
+      "differentiation": 2,
+      "scope": "Add a command that exports only a channel manifest and verify that it can recreate the selected lesson list without copying content files.",
+      "origin": "AI-authored bounded student adaptation, not an observed source implementation or measured effort"
+    },
+    "request-2c101157d7fdb922": {
+      "estimated_hours": 40,
+      "required_skills": [
+        "javascript",
+        "accessibility",
+        "testing"
+      ],
+      "differentiation": 3,
+      "scope": "Provide saved high-contrast and text-display preferences for learners who need accessible lesson interfaces, with keyboard-operable controls.",
+      "origin": "AI-authored bounded student adaptation, not an observed source implementation or measured effort"
+    },
+    "request-adf7a98ff0bc8a33": {
+      "estimated_hours": 16,
+      "required_skills": [
+        "python",
+        "testing"
+      ],
+      "differentiation": 2,
+      "scope": "Add optional card-ID and note-ID columns to a study-card browser, preserving hidden defaults and sorting behavior.",
+      "origin": "AI-authored bounded student adaptation, not an observed source implementation or measured effort"
+    },
+    "request-5d0e4ae2fa9c58f7": {
+      "estimated_hours": 56,
+      "required_skills": [
+        "python",
+        "api",
+        "testing"
+      ],
+      "differentiation": 3,
+      "scope": "Expose the upcoming study-card queue to a plug-in so slow preprocessing can run before the learner requests the next card.",
+      "origin": "AI-authored bounded student adaptation, not an observed source implementation or measured effort"
+    },
+    "request-45bbcae4a52d7717": {
+      "estimated_hours": 100,
+      "required_skills": [
+        "python",
+        "algorithms",
+        "testing"
+      ],
+      "differentiation": 3,
+      "scope": "Build a scheduling comparison exercise that evaluates supplied FSRS and legacy schedules on synthetic study histories and explains their next-review decisions.",
+      "origin": "AI-authored bounded student adaptation, not an observed source implementation or measured effort"
+    },
+    "request-8f15dba32410e343": {
+      "estimated_hours": 20,
+      "required_skills": [
+        "php",
+        "sql",
+        "testing"
+      ],
+      "differentiation": 2,
+      "scope": "Add the already-stored facility fax number to a synthetic patient encounter report and test missing-value formatting.",
+      "origin": "AI-authored bounded student adaptation, not an observed source implementation or measured effort"
+    },
+    "request-d4e8bf8095983d33": {
+      "estimated_hours": 120,
+      "required_skills": [
+        "javascript",
+        "api",
+        "security",
+        "testing"
+      ],
+      "differentiation": 3,
+      "scope": "Prototype appointment-linked video sessions in a patient portal with a reviewed appointment list; exclude diagnosis and medical recommendations.",
+      "origin": "AI-authored bounded student adaptation, not an observed source implementation or measured effort",
+      "deployment_override": "permission_denied"
+    },
+    "request-f8651b2defbf9fbd": {
+      "estimated_hours": 96,
+      "required_skills": [
+        "php",
+        "security",
+        "sql",
+        "testing"
+      ],
+      "differentiation": 3,
+      "scope": "Build a patient chart portal with role and confidentiality-level permissions and document the effects of record changes.",
+      "origin": "AI-authored bounded student adaptation, not an observed source implementation or measured effort",
+      "deployment_override": "production_changes"
+    },
+    "request-84fbf2f9aaef48b7": {
+      "estimated_hours": 88,
+      "required_skills": [
+        "javascript",
+        "finance",
+        "testing"
+      ],
+      "differentiation": 3,
+      "scope": "Prototype separate home and remittance currency budgets for a migrant household using fixed sample exchange rates and explicitly labeled conversions.",
+      "origin": "AI-authored bounded student adaptation, not an observed source implementation or measured effort"
+    },
+    "request-2414379f46690889": {
+      "estimated_hours": 12,
+      "required_skills": [
+        "javascript",
+        "css",
+        "testing"
+      ],
+      "differentiation": 1,
+      "scope": "Add optional alternating row colors to a transaction-register mock-up without changing its transaction or budget behavior.",
+      "origin": "AI-authored bounded student adaptation, not an observed source implementation or measured effort"
+    },
+    "request-8da8177fcbd5c0f8": {
+      "estimated_hours": 40,
+      "required_skills": [
+        "javascript",
+        "algorithms",
+        "testing"
+      ],
+      "differentiation": 2,
+      "scope": "Match synthetic recurring payments to schedules using configurable date tolerance and show why each match was selected.",
+      "origin": "AI-authored bounded student adaptation, not an observed source implementation or measured effort"
+    },
+    "request-0fcfb04d26a1979c": {
+      "estimated_hours": 60,
+      "required_skills": [
+        "javascript",
+        "visualization",
+        "testing"
+      ],
+      "differentiation": 3,
+      "scope": "Display farm-asset logs on an interactive chronological timeline with filters for event type and selectable detail panels.",
+      "origin": "AI-authored bounded student adaptation, not an observed source implementation or measured effort"
+    },
+    "request-306786a7ad18faf7": {
+      "estimated_hours": 32,
+      "required_skills": [
+        "python",
+        "gis",
+        "testing"
+      ],
+      "differentiation": 2,
+      "scope": "Export field names, areas and sample polygon boundaries to CSV and KML with schema validation and reproducible example outputs.",
+      "origin": "AI-authored bounded student adaptation, not an observed source implementation or measured effort"
+    },
+    "request-b55b7416b45de0a5": {
+      "estimated_hours": 88,
+      "required_skills": [
+        "python",
+        "sql",
+        "testing"
+      ],
+      "differentiation": 4,
+      "scope": "Build an offline transfer ledger for volunteer-run farms that records signed receipts and reconciles stock moved between storage locations.",
+      "origin": "AI-authored bounded student adaptation, not an observed source implementation or measured effort"
+    },
+    "request-c276de4d8bfc04e7": {
+      "estimated_hours": 48,
+      "required_skills": [
+        "cpp",
+        "robotics",
+        "testing"
+      ],
+      "differentiation": 2,
+      "scope": "Render capsule geometry from a small URDF fixture and compare dimensions against the expected robot link shape without moving a physical robot.",
+      "origin": "AI-authored bounded student adaptation, not an observed source implementation or measured effort"
+    },
+    "request-aa5cc2e53376064c": {
+      "estimated_hours": 72,
+      "required_skills": [
+        "cpp",
+        "robotics",
+        "visualization",
+        "testing"
+      ],
+      "differentiation": 4,
+      "scope": "Create a transport-teaching viewer that replays the same sample camera sequence through raw and compressed image paths and compares latency and decoded frames.",
+      "origin": "AI-authored bounded student adaptation, not an observed source implementation or measured effort"
+    },
+    "request-2ce3667816260e9a": {
+      "estimated_hours": 28,
+      "required_skills": [
+        "cpp",
+        "robotics",
+        "testing"
+      ],
+      "differentiation": 2,
+      "scope": "Filter a robot-topic selection tree by namespace so one simulated robot can be isolated in a multi-robot topic list.",
+      "origin": "AI-authored bounded student adaptation, not an observed source implementation or measured effort"
+    },
+    "request-0b2345baca24f8f2": {
+      "estimated_hours": 96,
+      "required_skills": [
+        "python",
+        "accessibility",
+        "testing"
+      ],
+      "differentiation": 5,
+      "scope": "Build a synchronized accessible-reading exercise that combines keyboard table-cell navigation with a visible spoken-word highlight, with separate controls and tests for both needs.",
+      "origin": "AI-authored bounded student adaptation, not an observed source implementation or measured effort",
+      "extra_source_ids": [
+        "pilot_add92bfeb772dd87"
+      ]
+    },
+    "request-add92bfeb772dd87": {
+      "estimated_hours": 52,
+      "required_skills": [
+        "python",
+        "accessibility",
+        "testing"
+      ],
+      "differentiation": 3,
+      "scope": "Synchronize a visible reading highlight with the word or sentence currently spoken by a screen-reader sandbox.",
+      "origin": "AI-authored bounded student adaptation, not an observed source implementation or measured effort"
+    },
+    "request-4aff6284a2f00fcb": {
+      "estimated_hours": 72,
+      "required_skills": [
+        "python",
+        "accessibility",
+        "unicode",
+        "testing"
+      ],
+      "differentiation": 3,
+      "scope": "Demonstrate character-description output on a braille-display emulator for a small reviewed set of Asian characters, with no claim of language-wide coverage.",
+      "origin": "AI-authored bounded student adaptation, not an observed source implementation or measured effort"
+    },
+    "request-65e4f7cb5baed90c": {
+      "estimated_hours": 64,
+      "required_skills": [
+        "javascript",
+        "gis",
+        "testing"
+      ],
+      "differentiation": 3,
+      "scope": "Allow a community mapping team to choose authorized custom map tiles and preview their survey overlays before publication.",
+      "origin": "AI-authored bounded student adaptation, not an observed source implementation or measured effort"
+    },
+    "request-8c239ad803d7c72e": {
+      "estimated_hours": 12,
+      "required_skills": [
+        "javascript",
+        "testing"
+      ],
+      "differentiation": 2,
+      "scope": "Add an explicit open-link-in-new-tab preference for an incoming-message review screen while preserving the original message position.",
+      "origin": "AI-authored bounded student adaptation, not an observed source implementation or measured effort"
+    },
+    "request-7c242d49c78cf83e": {
+      "estimated_hours": 48,
+      "required_skills": [
+        "javascript",
+        "security",
+        "testing"
+      ],
+      "differentiation": 2,
+      "scope": "Prototype a bounded file-upload survey field with file-type and size checks on dummy attachments; inspect the original feature description before expanding scope.",
+      "origin": "AI-authored bounded student adaptation, not an observed source implementation or measured effort"
+    },
+    "request-8c2351cd79d3d60f": {
+      "estimated_hours": 64,
+      "required_skills": [
+        "python",
+        "pdf",
+        "testing"
+      ],
+      "differentiation": 2,
+      "scope": "Generate an immutable-looking sample PDF invoice from a fixed test order, retaining the order version; do not assert jurisdictional compliance.",
+      "origin": "AI-authored bounded student adaptation, not an observed source implementation or measured effort"
+    },
+    "request-6113d2b3bccb1f92": {
+      "estimated_hours": 40,
+      "required_skills": [
+        "javascript",
+        "api",
+        "testing"
+      ],
+      "differentiation": 2,
+      "scope": "Encode a sample shopping-cart selection into an expiring share link and restore the product quantities in a local storefront fixture.",
+      "origin": "AI-authored bounded student adaptation, not an observed source implementation or measured effort"
+    },
+    "request-19ad894ebc66aeca": {
+      "estimated_hours": 72,
+      "required_skills": [
+        "python",
+        "search",
+        "testing"
+      ],
+      "differentiation": 2,
+      "scope": "Add faceted counts and filters to a small product search index and compare filtered counts with a reference implementation.",
+      "origin": "AI-authored bounded student adaptation, not an observed source implementation or measured effort"
+    },
+    "request-ebacd62cbff7a7dc": {
+      "estimated_hours": 64,
+      "required_skills": [
+        "python",
+        "protocols",
+        "testing"
+      ],
+      "differentiation": 2,
+      "scope": "Implement a Modbus climate-register adapter against a simulator and verify the exact multi-register temperature command without controlling physical heating.",
+      "origin": "AI-authored bounded student adaptation, not an observed source implementation or measured effort"
+    },
+    "request-64efc02e082be0d2": {
+      "estimated_hours": 32,
+      "required_skills": [
+        "python",
+        "api",
+        "testing"
+      ],
+      "differentiation": 2,
+      "scope": "Expose a set-volume operation for a test Android-TV endpoint with bounded values, timeouts and a visible confirmation result.",
+      "origin": "AI-authored bounded student adaptation, not an observed source implementation or measured effort"
+    },
+    "request-8a8aa6194408a15b": {
+      "estimated_hours": 36,
+      "required_skills": [
+        "python",
+        "security",
+        "testing"
+      ],
+      "differentiation": 3,
+      "scope": "Remove authentication fields from robot-vacuum debug logs before export and prove that synthetic credentials never appear in the resulting report.",
+      "origin": "AI-authored bounded student adaptation, not an observed source implementation or measured effort"
+    },
+    "request-6491b1455c6dcad8": {
+      "estimated_hours": 56,
+      "required_skills": [
+        "python",
+        "api",
+        "security",
+        "testing"
+      ],
+      "differentiation": 2,
+      "scope": "Add a permission-scoped tool for attaching a selected local fixture file to a note, with path validation and overwrite protection.",
+      "origin": "AI-authored bounded student adaptation, not an observed source implementation or measured effort"
+    },
+    "request-37867443c063c0b4": {
+      "estimated_hours": 88,
+      "required_skills": [
+        "javascript",
+        "speech",
+        "testing"
+      ],
+      "differentiation": 3,
+      "scope": "Prototype note dictation with an explicit language selector and compare recognition behavior on a small consented or synthetic multilingual sample.",
+      "origin": "AI-authored bounded student adaptation, not an observed source implementation or measured effort"
+    },
+    "request-d6ecd03db40cc280": {
+      "estimated_hours": 48,
+      "required_skills": [
+        "javascript",
+        "pdf",
+        "testing"
+      ],
+      "differentiation": 2,
+      "scope": "Export a whiteboard drawing to a PDF fixture and test text, image placement and page sizing against sample boards.",
+      "origin": "AI-authored bounded student adaptation, not an observed source implementation or measured effort"
+    },
+    "request-cdd09dee573821c0": {
+      "estimated_hours": 72,
+      "required_skills": [
+        "javascript",
+        "security",
+        "api",
+        "testing"
+      ],
+      "differentiation": 3,
+      "scope": "Prototype expiring QR login between two local photo-library clients using dummy accounts and one-time tokens.",
+      "origin": "AI-authored bounded student adaptation, not an observed source implementation or measured effort"
+    },
+    "request-0271d4eef09ebf70": {
+      "estimated_hours": 64,
+      "required_skills": [
+        "javascript",
+        "security",
+        "testing"
+      ],
+      "differentiation": 3,
+      "scope": "Synchronize hidden-person preferences across photo-library accounts while preventing accidental exposure between account holders.",
+      "origin": "AI-authored bounded student adaptation, not an observed source implementation or measured effort",
+      "deployment_override": "broad_retention"
+    },
+    "request-7f5f6321751475bf": {
+      "estimated_hours": 12,
+      "required_skills": [
+        "javascript",
+        "testing"
+      ],
+      "differentiation": 2,
+      "scope": "Add a per-user option disabling long-press photo selection while retaining the other selection gestures in an iOS interaction mock-up.",
+      "origin": "AI-authored bounded student adaptation, not an observed source implementation or measured effort"
+    },
+    "request-bcb99a06b2a8cf55": {
+      "estimated_hours": 36,
+      "required_skills": [
+        "python",
+        "metadata",
+        "testing"
+      ],
+      "differentiation": 2,
+      "scope": "Read embedded song tags from public-domain sample files and populate library fields without overwriting explicit user edits.",
+      "origin": "AI-authored bounded student adaptation, not an observed source implementation or measured effort"
+    },
+    "request-b3bb6dfaeab8d322": {
+      "estimated_hours": 32,
+      "required_skills": [
+        "api",
+        "testing"
+      ],
+      "differentiation": 2,
+      "scope": "Add a playback-speed field to a media-session API fixture and test updates, defaults and unsupported values.",
+      "origin": "AI-authored bounded student adaptation, not an observed source implementation or measured effort"
+    },
+    "request-9351880a174c8262": {
+      "estimated_hours": 96,
+      "required_skills": [
+        "python",
+        "video",
+        "testing"
+      ],
+      "differentiation": 3,
+      "scope": "Generate seek thumbnails from sample-video keyframes and benchmark the trade-off against fixed-interval thumbnails without assuming the request's claimed speedup.",
+      "origin": "AI-authored bounded student adaptation, not an observed source implementation or measured effort"
+    },
+    "request-1717cff432b24db3": {
+      "estimated_hours": 80,
+      "required_skills": [
+        "javascript",
+        "webdav",
+        "security",
+        "testing"
+      ],
+      "differentiation": 3,
+      "scope": "Prototype group-library attachment synchronization against a test WebDAV service with explicit conflict and permission behavior.",
+      "origin": "AI-authored bounded student adaptation, not an observed source implementation or measured effort"
+    },
+    "request-7b4e5557977135b1": {
+      "estimated_hours": 56,
+      "required_skills": [
+        "javascript",
+        "search",
+        "testing"
+      ],
+      "differentiation": 2,
+      "scope": "Provide grouped AND/OR search expressions over a small citation library and test nesting, precedence and empty groups.",
+      "origin": "AI-authored bounded student adaptation, not an observed source implementation or measured effort"
+    },
+    "request-6d99f7c636afe238": {
+      "estimated_hours": 80,
+      "required_skills": [
+        "javascript",
+        "pdf",
+        "testing"
+      ],
+      "differentiation": 4,
+      "scope": "Build a seminar-writing workspace that links selected source annotations to draft claims and exports a citation-aware discussion outline.",
+      "origin": "AI-authored bounded student adaptation, not an observed source implementation or measured effort"
+    },
+    "request-f6306b1caf17b24b": {
+      "estimated_hours": 64,
+      "required_skills": [
+        "cpp",
+        "geometry",
+        "testing"
+      ],
+      "differentiation": 2,
+      "scope": "Expose bridge-region infill and perimeter overlap controls in a slicer fixture and compare generated toolpaths on a sample model.",
+      "origin": "AI-authored bounded student adaptation, not an observed source implementation or measured effort"
+    },
+    "request-1037666ea2865b74": {
+      "estimated_hours": 72,
+      "required_skills": [
+        "cpp",
+        "geometry",
+        "testing"
+      ],
+      "differentiation": 3,
+      "scope": "Assign simulated print-fan speeds by path type and verify that transitions do not alter unrelated extrusion settings.",
+      "origin": "AI-authored bounded student adaptation, not an observed source implementation or measured effort"
+    },
+    "request-bfbb9f524b0b4a08": {
+      "estimated_hours": 64,
+      "required_skills": [
+        "cpp",
+        "geometry",
+        "testing"
+      ],
+      "differentiation": 2,
+      "scope": "Configure temperature and fan speed for explicit layer ranges and validate the generated instructions in a simulator.",
+      "origin": "AI-authored bounded student adaptation, not an observed source implementation or measured effort"
+    },
+    "request-cbae62d2e4caff7e": {
+      "estimated_hours": 60,
+      "required_skills": [
+        "python",
+        "gis",
+        "geometry",
+        "testing"
+      ],
+      "differentiation": 2,
+      "scope": "Snap a selected map-polygon edge to a target edge with a preview and deterministic coordinate tests.",
+      "origin": "AI-authored bounded student adaptation, not an observed source implementation or measured effort"
+    },
+    "request-539566da4ed67fe8": {
+      "estimated_hours": 64,
+      "required_skills": [
+        "python",
+        "gis",
+        "sql",
+        "testing"
+      ],
+      "differentiation": 3,
+      "scope": "Quarantine invalid geometries before a database commit and show the exact failed validation rule on a sample edit.",
+      "origin": "AI-authored bounded student adaptation, not an observed source implementation or measured effort"
+    },
+    "request-647134790214f57a": {
+      "estimated_hours": 72,
+      "required_skills": [
+        "python",
+        "gis",
+        "sql",
+        "testing"
+      ],
+      "differentiation": 3,
+      "scope": "Make a sample GIS edit transaction preserve rejected features for correction instead of marking them saved or losing them.",
+      "origin": "AI-authored bounded student adaptation, not an observed source implementation or measured effort"
+    },
+    "request-ac8b4b8b3b84da0b": {
+      "estimated_hours": 96,
+      "required_skills": [
+        "rust",
+        "security",
+        "testing"
+      ],
+      "differentiation": 3,
+      "scope": "Prototype separate allowed login domains per organization in a password-vault sandbox and test cross-organization isolation.",
+      "origin": "AI-authored bounded student adaptation, not an observed source implementation or measured effort"
+    },
+    "request-c698406cd40b665d": {
+      "estimated_hours": 120,
+      "required_skills": [
+        "rust",
+        "oidc",
+        "security",
+        "testing"
+      ],
+      "differentiation": 3,
+      "scope": "Demonstrate a dummy-account OAuth login flow for a vault prototype, with issuer, audience and session checks; do not deploy it as a production password manager.",
+      "origin": "AI-authored bounded student adaptation, not an observed source implementation or measured effort"
+    },
+    "request-d52860286ddbea6a": {
+      "estimated_hours": 64,
+      "required_skills": [
+        "rust",
+        "sql",
+        "testing"
+      ],
+      "differentiation": 2,
+      "scope": "Batch synthetic vault-item insertions and deletions and compare latency and transaction correctness against individual operations.",
+      "origin": "AI-authored bounded student adaptation, not an observed source implementation or measured effort"
+    },
+    "request-abd3483bba060a9e": {
+      "estimated_hours": 88,
+      "required_skills": [
+        "go",
+        "oidc",
+        "security",
+        "testing"
+      ],
+      "differentiation": 3,
+      "scope": "Allow an identity-provider test client to switch between two authorized accounts without leaking the previous account's session state.",
+      "origin": "AI-authored bounded student adaptation, not an observed source implementation or measured effort"
+    },
+    "request-102e5ea47e1ecef0": {
+      "estimated_hours": 64,
+      "required_skills": [
+        "go",
+        "oidc",
+        "testing"
+      ],
+      "differentiation": 2,
+      "scope": "Separate the notification email from the identity email claim in a dummy OIDC directory and test both notification routing and claim output.",
+      "origin": "AI-authored bounded student adaptation, not an observed source implementation or measured effort"
+    },
+    "request-5997cd5266d523c9": {
+      "estimated_hours": 36,
+      "required_skills": [
+        "go",
+        "accessibility",
+        "security",
+        "testing"
+      ],
+      "differentiation": 3,
+      "scope": "Show a dummy TOTP enrollment secret as text for users unable to scan a QR code, with a controlled reveal and no persistent logging.",
+      "origin": "AI-authored bounded student adaptation, not an observed source implementation or measured effort"
+    },
+    "request-e00ef4947aeaa545": {
+      "estimated_hours": 64,
+      "required_skills": [
+        "cpp",
+        "mobile",
+        "testing"
+      ],
+      "differentiation": 3,
+      "scope": "Demonstrate an optional speed-limit alert using recorded routes and simulated speed; label it as an exercise rather than a driving-safety system.",
+      "origin": "AI-authored bounded student adaptation, not an observed source implementation or measured effort"
+    },
+    "request-8b3dfe23685a5a85": {
+      "estimated_hours": 56,
+      "required_skills": [
+        "cpp",
+        "gis",
+        "testing"
+      ],
+      "differentiation": 3,
+      "scope": "Provide a boating-place search filter over a local map fixture with explicit tag mappings and no navigational-safety claim.",
+      "origin": "AI-authored bounded student adaptation, not an observed source implementation or measured effort"
+    },
+    "request-1e5eaeb66083dd16": {
+      "estimated_hours": 32,
+      "required_skills": [
+        "cpp",
+        "gis",
+        "testing"
+      ],
+      "differentiation": 2,
+      "scope": "Export individually selected recorded tracks to standard files without exporting unselected tracks or private metadata by default.",
+      "origin": "AI-authored bounded student adaptation, not an observed source implementation or measured effort"
+    },
+    "request-81d83d19e3eb8150": {
+      "estimated_hours": 40,
+      "required_skills": [
+        "php",
+        "dns",
+        "testing"
+      ],
+      "differentiation": 2,
+      "scope": "Add a DNS-record editor to a local test resolver with input validation, a preview and a rollbackable configuration change.",
+      "origin": "AI-authored bounded student adaptation, not an observed source implementation or measured effort"
+    },
+    "request-1320227a9938a5bb": {
+      "estimated_hours": 88,
+      "required_skills": [
+        "linux",
+        "storage",
+        "testing"
+      ],
+      "differentiation": 3,
+      "scope": "Demonstrate a DNS appliance configuration with a read-only root filesystem and separate writable runtime state in a disposable VM.",
+      "origin": "AI-authored bounded student adaptation, not an observed source implementation or measured effort"
+    },
+    "request-643741b962dfb0af": {
+      "estimated_hours": 20,
+      "required_skills": [
+        "php",
+        "dns",
+        "testing"
+      ],
+      "differentiation": 2,
+      "scope": "Add a time-bounded pause button for a dummy DNS blocklist and automatically restore the previous blocking state.",
+      "origin": "AI-authored bounded student adaptation, not an observed source implementation or measured effort"
+    },
+    "request-ac597a9ae581f2e1": {
+      "estimated_hours": 96,
+      "required_skills": [
+        "php",
+        "security",
+        "testing"
+      ],
+      "differentiation": 3,
+      "scope": "Restrict test application passwords to selected file-sharing app permissions and show rejected requests in an audit view.",
+      "origin": "AI-authored bounded student adaptation, not an observed source implementation or measured effort"
+    },
+    "request-7c1bff9cd5dcead3": {
+      "estimated_hours": 32,
+      "required_skills": [
+        "php",
+        "filesystem",
+        "testing"
+      ],
+      "differentiation": 2,
+      "scope": "Add excluded-directory patterns to a local file-sync fixture and verify that excluded paths are neither indexed nor uploaded.",
+      "origin": "AI-authored bounded student adaptation, not an observed source implementation or measured effort"
+    },
+    "request-d540f8268e7e417f": {
+      "estimated_hours": 56,
+      "required_skills": [
+        "php",
+        "security",
+        "testing"
+      ],
+      "differentiation": 2,
+      "scope": "Allow an authorized test owner to reactivate an expired share link after an explicit expiry and recipient review.",
+      "origin": "AI-authored bounded student adaptation, not an observed source implementation or measured effort"
+    },
+    "request-426169485ad3f86d": {
+      "estimated_hours": 40,
+      "required_skills": [
+        "python",
+        "spreadsheet",
+        "testing"
+      ],
+      "differentiation": 2,
+      "scope": "Export a small public food-product fixture to XLSX, preserving types and escaping spreadsheet formulas.",
+      "origin": "AI-authored bounded student adaptation, not an observed source implementation or measured effort"
+    },
+    "request-bebeaac110f80a6f": {
+      "estimated_hours": 32,
+      "required_skills": [
+        "python",
+        "validation",
+        "testing"
+      ],
+      "differentiation": 3,
+      "scope": "Flag inconsistent soluble or insoluble fibre totals in sample food-label records and show the conflicting values without making dietary recommendations.",
+      "origin": "AI-authored bounded student adaptation, not an observed source implementation or measured effort"
+    },
+    "request-d0adca07e817336f": {
+      "estimated_hours": 88,
+      "required_skills": [
+        "python",
+        "security",
+        "api",
+        "testing"
+      ],
+      "differentiation": 3,
+      "scope": "Give an organization explicit allow/deny controls for named product-data import sources and test rejected updates on a dummy catalog.",
+      "origin": "AI-authored bounded student adaptation, not an observed source implementation or measured effort"
+    },
+    "request-3e3b18894a7c35ca": {
+      "estimated_hours": 64,
+      "required_skills": [
+        "python",
+        "sql",
+        "testing"
+      ],
+      "differentiation": 3,
+      "scope": "Maintain an opt-in event interest list, let a user withdraw, and notify only consented dummy subscribers when tickets open.",
+      "origin": "AI-authored bounded student adaptation, not an observed source implementation or measured effort"
+    },
+    "request-77ea92a028fee4a3": {
+      "estimated_hours": 20,
+      "required_skills": [
+        "python",
+        "templates",
+        "testing"
+      ],
+      "differentiation": 2,
+      "scope": "Add a payment-information placeholder to an event email template and test missing values using fictional payment instructions.",
+      "origin": "AI-authored bounded student adaptation, not an observed source implementation or measured effort"
+    },
+    "request-1adbaef81c9f507d": {
+      "estimated_hours": 40,
+      "required_skills": [
+        "python",
+        "validation",
+        "testing"
+      ],
+      "differentiation": 2,
+      "scope": "Validate a sample event-question answer against an administrator-supplied pattern with a timeout and an accessible validation message.",
+      "origin": "AI-authored bounded student adaptation, not an observed source implementation or measured effort"
+    },
+    "request-e87e6207e18df2c6": {
+      "estimated_hours": 88,
+      "required_skills": [
+        "go",
+        "oidc",
+        "security",
+        "testing"
+      ],
+      "differentiation": 3,
+      "scope": "Synchronize dummy project-team membership from explicit identity-provider groups and show pending removals before applying them.",
+      "origin": "AI-authored bounded student adaptation, not an observed source implementation or measured effort"
+    },
+    "request-2a9c4e4ae088ab4c": {
+      "estimated_hours": 28,
+      "required_skills": [
+        "javascript",
+        "testing"
+      ],
+      "differentiation": 2,
+      "scope": "Persist drag-and-drop task order in a list fixture and retain that order across reload and keyboard reordering.",
+      "origin": "AI-authored bounded student adaptation, not an observed source implementation or measured effort"
+    },
+    "request-75ed0cf5ebb17b9b": {
+      "estimated_hours": 40,
+      "required_skills": [
+        "javascript",
+        "images",
+        "testing"
+      ],
+      "differentiation": 2,
+      "scope": "Render bounded image-attachment previews on a task card without loading unauthorized attachments or executing active content.",
+      "origin": "AI-authored bounded student adaptation, not an observed source implementation or measured effort"
+    },
+    "request-af0a588c050d38cb": {
+      "estimated_hours": 64,
+      "required_skills": [
+        "javascript",
+        "json",
+        "testing"
+      ],
+      "differentiation": 2,
+      "scope": "Round-trip a survey definition through a versioned import/export format and report unsupported question types.",
+      "origin": "AI-authored bounded student adaptation, not an observed source implementation or measured effort"
+    },
+    "request-420abf327c945a5c": {
+      "estimated_hours": 28,
+      "required_skills": [
+        "javascript",
+        "validation",
+        "testing"
+      ],
+      "differentiation": 2,
+      "scope": "Enforce minimum and maximum selections on a multi-select question and explain invalid submissions accessibly.",
+      "origin": "AI-authored bounded student adaptation, not an observed source implementation or measured effort"
+    },
+    "request-21de94077d0cce29": {
+      "estimated_hours": 32,
+      "required_skills": [
+        "javascript",
+        "accessibility",
+        "testing"
+      ],
+      "differentiation": 2,
+      "scope": "Add a keyboard-operable numerical survey slider with explicit bounds, step size and a text-value alternative.",
+      "origin": "AI-authored bounded student adaptation, not an observed source implementation or measured effort"
+    },
+    "request-9e8924bb34da7342": {
+      "estimated_hours": 96,
+      "required_skills": [
+        "javascript",
+        "telephony",
+        "testing"
+      ],
+      "differentiation": 3,
+      "scope": "Simulate configurable fallback call-routing by support team when the assigned agent misses a call, using recorded dummy call events.",
+      "origin": "AI-authored bounded student adaptation, not an observed source implementation or measured effort"
+    },
+    "request-c5c2a40e5677fd49": {
+      "estimated_hours": 52,
+      "required_skills": [
+        "javascript",
+        "sql",
+        "testing"
+      ],
+      "differentiation": 2,
+      "scope": "Show a contact's earlier support conversations next to the current chat and enforce support-account boundaries.",
+      "origin": "AI-authored bounded student adaptation, not an observed source implementation or measured effort",
+      "deployment_override": "production_changes"
+    },
+    "request-06265e8d5c2332ec": {
+      "estimated_hours": 48,
+      "required_skills": [
+        "javascript",
+        "security",
+        "testing"
+      ],
+      "differentiation": 2,
+      "scope": "Add a restricted rich-text editor for saved support replies and sanitize links, pasted markup and preview output.",
+      "origin": "AI-authored bounded student adaptation, not an observed source implementation or measured effort"
+    },
+    "request-f4f0ad6e27486980": {
+      "estimated_hours": 72,
+      "required_skills": [
+        "javascript",
+        "sql",
+        "testing"
+      ],
+      "differentiation": 3,
+      "scope": "Support replace, append and only-if-empty modes for sample CRM updates and preview each field change before commit.",
+      "origin": "AI-authored bounded student adaptation, not an observed source implementation or measured effort"
+    },
+    "request-5e3c83e211fa75c9": {
+      "estimated_hours": 56,
+      "required_skills": [
+        "javascript",
+        "security",
+        "testing"
+      ],
+      "differentiation": 3,
+      "scope": "Lock shared CRM views while permitting temporary personal filters that are discarded on reload.",
+      "origin": "AI-authored bounded student adaptation, not an observed source implementation or measured effort"
+    },
+    "request-78cb8129f334794d": {
+      "estimated_hours": 80,
+      "required_skills": [
+        "javascript",
+        "security",
+        "testing"
+      ],
+      "differentiation": 3,
+      "scope": "Provide a shared/private visibility toggle per email and test whether linked contacts can override its access rule.",
+      "origin": "AI-authored bounded student adaptation, not an observed source implementation or measured effort",
+      "deployment_override": "production_changes"
+    },
+    "request-c573e0f4ec17621e": {
+      "estimated_hours": 140,
+      "required_skills": [
+        "javascript",
+        "telephony",
+        "api",
+        "testing"
+      ],
+      "differentiation": 3,
+      "scope": "Build a sandbox SIP-call node with bidirectional prerecorded audio and consent prompts; exclude real outbound dialing and autonomous persuasion.",
+      "origin": "AI-authored bounded student adaptation, not an observed source implementation or measured effort"
+    },
+    "request-7eba68499e7a2c35": {
+      "estimated_hours": 88,
+      "required_skills": [
+        "javascript",
+        "security",
+        "testing"
+      ],
+      "differentiation": 3,
+      "scope": "Separate trusted execution metadata from model-generated tool arguments and test that an agent cannot rewrite an authorization or billing field.",
+      "origin": "AI-authored bounded student adaptation, not an observed source implementation or measured effort"
+    },
+    "request-2b12f1cab03c0445": {
+      "estimated_hours": 56,
+      "required_skills": [
+        "javascript",
+        "json",
+        "security",
+        "testing"
+      ],
+      "differentiation": 2,
+      "scope": "Validate incoming test-webhook bodies against a selected schema and return bounded field-specific errors before the workflow runs.",
+      "origin": "AI-authored bounded student adaptation, not an observed source implementation or measured effort"
+    },
+    "request-d13c734268e4cae9": {
+      "estimated_hours": 96,
+      "required_skills": [
+        "javascript",
+        "algorithms",
+        "testing"
+      ],
+      "differentiation": 4,
+      "scope": "Create an explainable small-workshop BOM planner that traces multi-level stock rollups, detects cycles and shows the consequences of component substitutions.",
+      "origin": "AI-authored bounded student adaptation, not an observed source implementation or measured effort"
+    },
+    "request-e5d4f89c4b1c2443": {
+      "estimated_hours": 16,
+      "required_skills": [
+        "javascript",
+        "testing"
+      ],
+      "differentiation": 2,
+      "scope": "Show optional help text below a database select option without changing its stored value or API representation.",
+      "origin": "AI-authored bounded student adaptation, not an observed source implementation or measured effort"
+    },
+    "request-c850e4820c70a1af": {
+      "estimated_hours": 64,
+      "required_skills": [
+        "javascript",
+        "calendar",
+        "testing"
+      ],
+      "differentiation": 3,
+      "scope": "Display several labeled date ranges from each sample record on a calendar and let the user distinguish overlapping intervals.",
+      "origin": "AI-authored bounded student adaptation, not an observed source implementation or measured effort"
+    },
+    "request-b031e2cc4ec553dc": {
+      "estimated_hours": 36,
+      "required_skills": [
+        "javascript",
+        "export",
+        "testing"
+      ],
+      "differentiation": 2,
+      "scope": "Export a meeting chat with sender names and timestamps and a participant-facing export notice.",
+      "origin": "AI-authored bounded student adaptation, not an observed source implementation or measured effort",
+      "deployment_override": "permission_denied"
+    },
+    "request-0647067e523ad71b": {
+      "estimated_hours": 56,
+      "required_skills": [
+        "javascript",
+        "audio",
+        "testing"
+      ],
+      "differentiation": 3,
+      "scope": "Deduplicate virtual audio devices in a conference-settings fixture and test untruncated names and room switching.",
+      "origin": "AI-authored bounded student adaptation, not an observed source implementation or measured effort"
+    },
+    "request-aef28279b63000fb": {
+      "estimated_hours": 80,
+      "required_skills": [
+        "javascript",
+        "caldav",
+        "testing"
+      ],
+      "differentiation": 3,
+      "scope": "Create and update dummy meeting links from a test CalDAV calendar while preserving attendee and timezone data.",
+      "origin": "AI-authored bounded student adaptation, not an observed source implementation or measured effort"
+    },
+    "request-6f89f747b1511820": {
+      "estimated_hours": 28,
+      "required_skills": [
+        "javascript",
+        "geometry",
+        "testing"
+      ],
+      "differentiation": 2,
+      "scope": "Lock selected diagram elements against movement while preserving explicit unlock and keyboard selection behavior.",
+      "origin": "AI-authored bounded student adaptation, not an observed source implementation or measured effort"
+    },
+    "request-d7926cd9e6d17acb": {
+      "estimated_hours": 48,
+      "required_skills": [
+        "javascript",
+        "pdf",
+        "testing"
+      ],
+      "differentiation": 2,
+      "scope": "Export a small diagram to PDF with stable bounds, text placement and predictable multi-page behavior.",
+      "origin": "AI-authored bounded student adaptation, not an observed source implementation or measured effort"
+    },
+    "request-ae8ecca41a395bcb": {
+      "estimated_hours": 48,
+      "required_skills": [
+        "javascript",
+        "accessibility",
+        "testing"
+      ],
+      "differentiation": 3,
+      "scope": "Provide configurable diagram-editor shortcuts with conflict detection and a keyboard-only reset to defaults.",
+      "origin": "AI-authored bounded student adaptation, not an observed source implementation or measured effort"
+    },
+    "request-54d7bf8c46bd2dde": {
+      "estimated_hours": 72,
+      "required_skills": [
+        "cpp",
+        "accessibility",
+        "testing"
+      ],
+      "differentiation": 3,
+      "scope": "Make a music-image capture exercise keyboard and screen-reader operable on sample score images, with named controls and announced results.",
+      "origin": "AI-authored bounded student adaptation, not an observed source implementation or measured effort"
+    },
+    "request-1ffb430dfdf4fd61": {
+      "estimated_hours": 120,
+      "required_skills": [
+        "cpp",
+        "music",
+        "algorithms",
+        "testing"
+      ],
+      "differentiation": 3,
+      "scope": "Prototype a score-condensing preview for a limited set of instrument parts and let the user inspect exceptions before accepting the result.",
+      "origin": "AI-authored bounded student adaptation, not an observed source implementation or measured effort"
+    },
+    "request-03e98559cc28c0e8": {
+      "estimated_hours": 112,
+      "required_skills": [
+        "cpp",
+        "music",
+        "pdf",
+        "testing"
+      ],
+      "differentiation": 3,
+      "scope": "Render and export a reviewed subset of Jianpu notation in a score fixture, explicitly listing unsupported ornaments and rhythms.",
+      "origin": "AI-authored bounded student adaptation, not an observed source implementation or measured effort"
+    },
+    "request-7bb1e367bdc93f52": {
+      "estimated_hours": 12,
+      "required_skills": [
+        "javascript",
+        "testing"
+      ],
+      "differentiation": 2,
+      "scope": "Add an insert-cell-below menu action to a notebook fixture and test focus, undo and the created cell type.",
+      "origin": "AI-authored bounded student adaptation, not an observed source implementation or measured effort"
+    },
+    "request-b511cabf0e7b0279": {
+      "estimated_hours": 40,
+      "required_skills": [
+        "javascript",
+        "async",
+        "testing"
+      ],
+      "differentiation": 2,
+      "scope": "Remove a pending notebook cell from an execution queue without cancelling the running cell or corrupting later queue order.",
+      "origin": "AI-authored bounded student adaptation, not an observed source implementation or measured effort"
+    },
+    "request-6a0e81450acfe0b6": {
+      "estimated_hours": 120,
+      "required_skills": [
+        "javascript",
+        "security",
+        "testing"
+      ],
+      "differentiation": 3,
+      "scope": "Isolate scripts in shared notebook outputs in a controlled sandbox and test that a collaborator's output cannot access another session's state.",
+      "origin": "AI-authored bounded student adaptation, not an observed source implementation or measured effort"
+    },
+    "request-a3a83945e370b96e": {
+      "estimated_hours": 96,
+      "required_skills": [
+        "go",
+        "storage",
+        "visualization",
+        "testing"
+      ],
+      "differentiation": 4,
+      "scope": "Build a volunteer-admin backup-space planner that visualizes shared blocks between sample snapshots and explains which deletions would actually reclaim space.",
+      "origin": "AI-authored bounded student adaptation, not an observed source implementation or measured effort"
+    },
+    "request-ed5a1a7cdaf74040": {
+      "estimated_hours": 112,
+      "required_skills": [
+        "go",
+        "cryptography",
+        "security",
+        "testing"
+      ],
+      "differentiation": 3,
+      "scope": "Demonstrate FIDO2-derived unlock material in a disposable backup repository using a test authenticator, with a documented recovery limitation.",
+      "origin": "AI-authored bounded student adaptation, not an observed source implementation or measured effort"
+    },
+    "request-22ac8ea54c6092f4": {
+      "estimated_hours": 32,
+      "required_skills": [
+        "go",
+        "security",
+        "testing"
+      ],
+      "differentiation": 3,
+      "scope": "Redact user path segments from sample backup debug logs while retaining enough stable structure to compare failures.",
+      "origin": "AI-authored bounded student adaptation, not an observed source implementation or measured effort"
+    },
+    "request-7850d72e381e4806": {
+      "estimated_hours": 12,
+      "required_skills": [
+        "javascript",
+        "css",
+        "testing"
+      ],
+      "differentiation": 1,
+      "scope": "Add a configurable default chart-color palette to a dashboard fixture without changing queries, calculations or panel behavior.",
+      "origin": "AI-authored bounded student adaptation, not an observed source implementation or measured effort"
+    },
+    "request-d55552fd2d4273c0": {
+      "estimated_hours": 48,
+      "required_skills": [
+        "javascript",
+        "timeseries",
+        "testing"
+      ],
+      "differentiation": 2,
+      "scope": "Allow a dashboard panel to retain an explicit absolute time range while other panels follow the global time selector.",
+      "origin": "AI-authored bounded student adaptation, not an observed source implementation or measured effort"
+    },
+    "request-2cf570cd830631fb": {
+      "estimated_hours": 56,
+      "required_skills": [
+        "javascript",
+        "configuration",
+        "testing"
+      ],
+      "differentiation": 2,
+      "scope": "Save a dashboard's selected values for shared variables without modifying the centrally defined variable itself.",
+      "origin": "AI-authored bounded student adaptation, not an observed source implementation or measured effort"
+    },
+    "request-3d252498677116dc": {
+      "estimated_hours": 32,
+      "required_skills": [
+        "javascript",
+        "css",
+        "testing"
+      ],
+      "differentiation": 2,
+      "scope": "Provide plain-language labels and adjustable interface defaults for a local activity viewer while preserving the original event data.",
+      "origin": "AI-authored bounded student adaptation, not an observed source implementation or measured effort"
+    },
+    "request-55b262ecc7b0a371": {
+      "estimated_hours": 40,
+      "required_skills": [
+        "python",
+        "storage",
+        "testing"
+      ],
+      "differentiation": 2,
+      "scope": "Delete a selected dummy activity bucket only after a preview, typed confirmation and an exported recovery copy.",
+      "origin": "AI-authored bounded student adaptation, not an observed source implementation or measured effort"
+    },
+    "request-8a8e547b5ec073df": {
+      "estimated_hours": 56,
+      "required_skills": [
+        "python",
+        "api",
+        "testing"
+      ],
+      "differentiation": 2,
+      "scope": "Upload a selected activity summary to an analytics endpoint after showing its outgoing fields.",
+      "origin": "AI-authored bounded student adaptation, not an observed source implementation or measured effort",
+      "deployment_override": "broad_retention"
+    },
+    "request-ffaddb913f0d4e08": {
+      "estimated_hours": 56,
+      "required_skills": [
+        "python",
+        "translation",
+        "testing"
+      ],
+      "differentiation": 3,
+      "scope": "Route automatic translation only to explicitly approved provider/language pairs and reject a disallowed pair without silently falling back.",
+      "origin": "AI-authored bounded student adaptation, not an observed source implementation or measured effort"
+    },
+    "request-6fbd20135bbf5681": {
+      "estimated_hours": 48,
+      "required_skills": [
+        "python",
+        "sql",
+        "testing"
+      ],
+      "differentiation": 2,
+      "scope": "Aggregate translation completion by project and language from a fixture and compare each total with its contributing entries.",
+      "origin": "AI-authored bounded student adaptation, not an observed source implementation or measured effort"
+    },
+    "request-cba8cf918077b44f": {
+      "estimated_hours": 64,
+      "required_skills": [
+        "python",
+        "search",
+        "testing"
+      ],
+      "differentiation": 3,
+      "scope": "Build an accessible translation-query form with typed parameter choices and a preview of the equivalent search expression.",
+      "origin": "AI-authored bounded student adaptation, not an observed source implementation or measured effort"
+    },
+    "request-a95b9c4e971d43db": {
+      "estimated_hours": 24,
+      "required_skills": [
+        "python",
+        "sql",
+        "testing"
+      ],
+      "differentiation": 2,
+      "scope": "Show minimum and maximum stock columns in an inventory table without changing the stored thresholds.",
+      "origin": "AI-authored bounded student adaptation, not an observed source implementation or measured effort"
+    },
+    "request-f91fd92a6a11c46c": {
+      "estimated_hours": 72,
+      "required_skills": [
+        "python",
+        "algorithms",
+        "testing"
+      ],
+      "differentiation": 3,
+      "scope": "Explain remaining procurement needs after matching sample build requirements with on-hand stock and already-open purchase orders.",
+      "origin": "AI-authored bounded student adaptation, not an observed source implementation or measured effort"
+    },
+    "request-52538df9a749dce6": {
+      "estimated_hours": 72,
+      "required_skills": [
+        "python",
+        "barcode",
+        "testing"
+      ],
+      "differentiation": 3,
+      "scope": "Scan several sample item barcodes into one selected stock location with a preview and atomic confirmation of the batch.",
+      "origin": "AI-authored bounded student adaptation, not an observed source implementation or measured effort"
+    },
+    "request-cd7dbb1912f7f7ed": {
+      "estimated_hours": 80,
+      "required_skills": [
+        "python",
+        "async",
+        "testing"
+      ],
+      "differentiation": 3,
+      "scope": "Mark an email consumed only after attachment ingestion succeeds, retaining failed messages for retry.",
+      "origin": "AI-authored bounded student adaptation, not an observed source implementation or measured effort",
+      "deployment_override": "production_changes"
+    },
+    "request-e6339ace2bb7a7f3": {
+      "estimated_hours": 40,
+      "required_skills": [
+        "python",
+        "images",
+        "testing"
+      ],
+      "differentiation": 2,
+      "scope": "Rotate selected sample documents in a bulk-edit preview while retaining originals and applying changes only after confirmation.",
+      "origin": "AI-authored bounded student adaptation, not an observed source implementation or measured effort"
+    },
+    "request-fced9250f7bebb00": {
+      "estimated_hours": 96,
+      "required_skills": [
+        "python",
+        "security",
+        "testing"
+      ],
+      "differentiation": 3,
+      "scope": "Reproduce a document-access bug with dummy users and add deny-by-default tests for create, update and delete operations.",
+      "origin": "AI-authored bounded student adaptation, not an observed source implementation or measured effort"
+    },
+    "request-54b109cc64cd0542": {
+      "estimated_hours": 56,
+      "required_skills": [
+        "python",
+        "security",
+        "testing"
+      ],
+      "differentiation": 3,
+      "scope": "Control which dummy messaging roles can generate call links and test that hidden buttons are also denied at the API layer.",
+      "origin": "AI-authored bounded student adaptation, not an observed source implementation or measured effort"
+    },
+    "request-b264bac7115d9f8b": {
+      "estimated_hours": 88,
+      "required_skills": [
+        "python",
+        "security",
+        "testing"
+      ],
+      "differentiation": 3,
+      "scope": "Provide a logout-other-sessions action for a dummy messaging account and verify token invalidation across active test clients.",
+      "origin": "AI-authored bounded student adaptation, not an observed source implementation or measured effort"
+    },
+    "request-6bec023e6915b968": {
+      "estimated_hours": 72,
+      "required_skills": [
+        "python",
+        "storage",
+        "testing"
+      ],
+      "differentiation": 2,
+      "scope": "Prune selected chat messages after a retention preview, preserve protected entries and report the exact deletion scope.",
+      "origin": "AI-authored bounded student adaptation, not an observed source implementation or measured effort",
+      "deployment_override": "production_changes"
+    },
+    "request-65263ecbc916cd16": {
+      "estimated_hours": 32,
+      "required_skills": [
+        "cpp",
+        "ui",
+        "testing"
+      ],
+      "differentiation": 2,
+      "scope": "Bring the shader editor and offending line into view when a simulated shader compile error occurs, without hiding the other error details.",
+      "origin": "AI-authored bounded student adaptation, not an observed source implementation or measured effort"
+    },
+    "request-458160cc980052e3": {
+      "estimated_hours": 56,
+      "required_skills": [
+        "cpp",
+        "ui",
+        "testing"
+      ],
+      "differentiation": 2,
+      "scope": "Support selecting several existing alternative tiles in a tile-editor fixture, including keyboard selection and undo.",
+      "origin": "AI-authored bounded student adaptation, not an observed source implementation or measured effort"
+    },
+    "request-069e9b0042065367": {
+      "estimated_hours": 24,
+      "required_skills": [
+        "cpp",
+        "security",
+        "testing"
+      ],
+      "differentiation": 2,
+      "scope": "Make asset-library description links clickable after validating the URL scheme and asking before opening an external application.",
+      "origin": "AI-authored bounded student adaptation, not an observed source implementation or measured effort"
+    },
+    "request-13ee366982f01539": {
+      "estimated_hours": 56,
+      "required_skills": [
+        "javascript",
+        "ui",
+        "testing"
+      ],
+      "differentiation": 2,
+      "scope": "Swap a design component while preserving explicitly overridden text and clearly identifying properties that cannot be retained.",
+      "origin": "AI-authored bounded student adaptation, not an observed source implementation or measured effort"
+    },
+    "request-ccac875339d8e315": {
+      "estimated_hours": 96,
+      "required_skills": [
+        "javascript",
+        "graphics",
+        "testing"
+      ],
+      "differentiation": 2,
+      "scope": "Prototype background blur and bounded photo cropping on sample design objects, with an export preview and performance measurements.",
+      "origin": "AI-authored bounded student adaptation, not an observed source implementation or measured effort"
+    },
+    "request-cb4db6ae5e33f2cd": {
+      "estimated_hours": 80,
+      "required_skills": [
+        "javascript",
+        "git",
+        "testing"
+      ],
+      "differentiation": 3,
+      "scope": "Export selected design tokens to a test Git branch with a readable diff and an explicit user-created change proposal.",
+      "origin": "AI-authored bounded student adaptation, not an observed source implementation or measured effort"
+    },
+    "concept-472118d45bd2a006": {
+      "estimated_hours": 120,
+      "required_skills": [
+        "javascript",
+        "typescript",
+        "ui",
+        "testing"
+      ],
+      "differentiation": 0,
+      "publisher_pain_mention": true,
+      "scope": "Prototype the published component-editing canvas for the same web-developer users on a small fixed component library; propose no new workflow.",
+      "resource_blocked": false,
+      "origin": "AI replication/planning hypothesis; not an observed implementation, measured effort or verified product claim"
+    },
+    "concept-1b51ff8d35fdec8b": {
+      "estimated_hours": 160,
+      "required_skills": [
+        "javascript",
+        "api",
+        "security",
+        "testing"
+      ],
+      "differentiation": 0,
+      "publisher_pain_mention": true,
+      "scope": "Reproduce a small custom-app builder for a non-technical team's sample workflow using templates and a private test workspace.",
+      "resource_blocked": false,
+      "origin": "AI replication/planning hypothesis; not an observed implementation, measured effort or verified product claim"
+    },
+    "concept-009897419a95fe57": {
+      "estimated_hours": 120,
+      "required_skills": [
+        "python",
+        "images",
+        "api",
+        "testing"
+      ],
+      "differentiation": 0,
+      "publisher_pain_mention": false,
+      "scope": "Build a small ad-generation and text-refinement demo that reproduces the published user workflow on synthetic product images.",
+      "resource_blocked": false,
+      "origin": "AI replication/planning hypothesis; not an observed implementation, measured effort or verified product claim"
+    },
+    "concept-28952ecdfa38a695": {
+      "estimated_hours": 112,
+      "required_skills": [
+        "python",
+        "api",
+        "benchmarking",
+        "testing"
+      ],
+      "differentiation": 0,
+      "publisher_pain_mention": true,
+      "scope": "Copy the described model/provider selection workflow in a test inference marketplace with fixed synthetic latency and price data.",
+      "resource_blocked": false,
+      "origin": "AI replication/planning hypothesis; not an observed implementation, measured effort or verified product claim"
+    },
+    "concept-363f6ba12795110b": {
+      "estimated_hours": 140,
+      "required_skills": [
+        "python",
+        "speech",
+        "api",
+        "testing"
+      ],
+      "differentiation": 0,
+      "publisher_pain_mention": true,
+      "scope": "Reproduce a short voice-conversation language-tutor session with a fixed lesson set and explicit consent for any recorded speech.",
+      "resource_blocked": false,
+      "origin": "AI replication/planning hypothesis; not an observed implementation, measured effort or verified product claim"
+    },
+    "concept-466bf1f49d924d1e": {
+      "estimated_hours": 120,
+      "required_skills": [
+        "javascript",
+        "gamedev",
+        "education",
+        "testing"
+      ],
+      "differentiation": 0,
+      "publisher_pain_mention": true,
+      "scope": "Recreate a tiny version of the published programming-game workflow for the same school-age audience using three reviewed exercises.",
+      "resource_blocked": false,
+      "origin": "AI replication/planning hypothesis; not an observed implementation, measured effort or verified product claim"
+    },
+    "concept-610c9b24c7155fab": {
+      "estimated_hours": 120,
+      "required_skills": [
+        "python",
+        "education",
+        "api",
+        "testing"
+      ],
+      "differentiation": 0,
+      "publisher_pain_mention": true,
+      "scope": "Prototype the published exam-coach workflow with a small hand-authored question set and explanations; make no score-improvement guarantee.",
+      "resource_blocked": false,
+      "origin": "AI replication/planning hypothesis; not an observed implementation, measured effort or verified product claim"
+    },
+    "concept-0c5fc0e76a9295eb": {
+      "estimated_hours": 160,
+      "required_skills": [
+        "javascript",
+        "api",
+        "security",
+        "testing"
+      ],
+      "differentiation": 0,
+      "publisher_pain_mention": true,
+      "scope": "Reproduce a sample job-training and application-tracking workflow with dummy employers and learners, without sending real applications.",
+      "resource_blocked": false,
+      "origin": "AI replication/planning hypothesis; not an observed implementation, measured effort or verified product claim"
+    },
+    "concept-b5a82cc3d9420af1": {
+      "estimated_hours": 160,
+      "required_skills": [
+        "python",
+        "health-data",
+        "security",
+        "testing"
+      ],
+      "differentiation": 0,
+      "publisher_pain_mention": true,
+      "scope": "Reproduce the described genomic-program coordination interface using fictional lab reports; exclude genetic interpretation and clinical use.",
+      "resource_blocked": false,
+      "origin": "AI replication/planning hypothesis; not an observed implementation, measured effort or verified product claim"
+    },
+    "concept-c7b435ef7e8d9e31": {
+      "estimated_hours": 600,
+      "required_skills": [
+        "biochemistry",
+        "hardware",
+        "clinical-validation"
+      ],
+      "differentiation": 0,
+      "publisher_pain_mention": true,
+      "scope": "Attempt to reproduce the published real at-home diagnostic device and treatment-linked workflow, including physical assay validation; a software mock-up does not satisfy this scope.",
+      "resource_blocked": true,
+      "origin": "AI replication/planning hypothesis; not an observed implementation, measured effort or verified product claim"
+    },
+    "concept-53a4099f6dd3a362": {
+      "estimated_hours": 120,
+      "required_skills": [
+        "python",
+        "api",
+        "health-data",
+        "security",
+        "testing"
+      ],
+      "differentiation": 0,
+      "publisher_pain_mention": true,
+      "scope": "Copy the described wearable-and-lab-data API workflow using two fixture connectors and dummy user records.",
+      "resource_blocked": false,
+      "origin": "AI replication/planning hypothesis; not an observed implementation, measured effort or verified product claim"
+    },
+    "concept-ac74e66fada53d53": {
+      "estimated_hours": 600,
+      "required_skills": [
+        "optics",
+        "hardware",
+        "computer-vision",
+        "validation"
+      ],
+      "differentiation": 0,
+      "publisher_pain_mention": true,
+      "scope": "Attempt to reproduce the published physical multispectral skin camera and its longitudinal analysis; ordinary phone images do not satisfy the stated device scope.",
+      "resource_blocked": true,
+      "origin": "AI replication/planning hypothesis; not an observed implementation, measured effort or verified product claim"
+    },
+    "concept-02b35cbce913bb7b": {
+      "estimated_hours": 140,
+      "required_skills": [
+        "javascript",
+        "commerce",
+        "api",
+        "testing"
+      ],
+      "differentiation": 0,
+      "publisher_pain_mention": true,
+      "scope": "Recreate the published dropshipper supplier, order and payment workflow in a dummy marketplace without real transactions.",
+      "resource_blocked": false,
+      "origin": "AI replication/planning hypothesis; not an observed implementation, measured effort or verified product claim"
+    },
+    "concept-36622ed83cbd4818": {
+      "estimated_hours": 96,
+      "required_skills": [
+        "javascript",
+        "sql",
+        "testing"
+      ],
+      "differentiation": 0,
+      "publisher_pain_mention": false,
+      "scope": "Prototype a basic creatives' CRM matching the supplied historical description; feature scope remains tentative because the saved company card is very short.",
+      "resource_blocked": false,
+      "origin": "AI replication/planning hypothesis; not an observed implementation, measured effort or verified product claim"
+    },
+    "concept-a2e99f2b335e42f1": {
+      "estimated_hours": 140,
+      "required_skills": [
+        "javascript",
+        "api",
+        "security",
+        "testing"
+      ],
+      "differentiation": 0,
+      "publisher_pain_mention": true,
+      "scope": "Copy a bounded version of the described lead inbox and automated draft-response workflow on fictional business contacts.",
+      "resource_blocked": false,
+      "origin": "AI replication/planning hypothesis; not an observed implementation, measured effort or verified product claim"
+    },
+    "concept-ca3aa798fa899745": {
+      "estimated_hours": 180,
+      "required_skills": [
+        "python",
+        "finance",
+        "api",
+        "testing"
+      ],
+      "differentiation": 0,
+      "publisher_pain_mention": true,
+      "scope": "Reproduce the stated device-subscription management workflow with simulated lender decisions, billing and residual values.",
+      "resource_blocked": false,
+      "origin": "AI replication/planning hypothesis; not an observed implementation, measured effort or verified product claim"
+    },
+    "concept-583eb956ede32aea": {
+      "estimated_hours": 1000,
+      "required_skills": [
+        "molecular-biology",
+        "wet-lab",
+        "validation"
+      ],
+      "differentiation": 0,
+      "publisher_pain_mention": true,
+      "scope": "Attempt the described real engineering and validation of crop resistance genes; a sequence-list website does not meet this experimental biology scope.",
+      "resource_blocked": true,
+      "origin": "AI replication/planning hypothesis; not an observed implementation, measured effort or verified product claim"
+    },
+    "concept-7494bf10d72b4816": {
+      "estimated_hours": 800,
+      "required_skills": [
+        "robotics",
+        "agriculture",
+        "hardware",
+        "validation"
+      ],
+      "differentiation": 0,
+      "publisher_pain_mention": true,
+      "scope": "Attempt the published physically automated mushroom-farm workflow, including growth control and robot handling, rather than a dashboard-only simulation.",
+      "resource_blocked": true,
+      "origin": "AI replication/planning hypothesis; not an observed implementation, measured effort or verified product claim"
+    },
+    "concept-fd09dbe6421f3f33": {
+      "estimated_hours": 600,
+      "required_skills": [
+        "remote-sensing",
+        "aviation",
+        "gis",
+        "validation"
+      ],
+      "differentiation": 0,
+      "publisher_pain_mention": true,
+      "scope": "Attempt the described weekly agricultural aerial-imagery collection and delivery workflow; using preexisting sample images alone does not meet the collection requirement.",
+      "resource_blocked": true,
+      "origin": "AI replication/planning hypothesis; not an observed implementation, measured effort or verified product claim"
+    },
+    "concept-0e2eb40b0fbbcbdf": {
+      "estimated_hours": 600,
+      "required_skills": [
+        "electronics",
+        "hardware",
+        "lighting",
+        "validation"
+      ],
+      "differentiation": 0,
+      "publisher_pain_mention": true,
+      "scope": "Attempt the described manufacture and physical validation of agricultural LED fixtures; a software lighting calculator is outside this replication scope.",
+      "resource_blocked": true,
+      "origin": "AI replication/planning hypothesis; not an observed implementation, measured effort or verified product claim"
+    },
+    "concept-7547d176376d354c": {
+      "estimated_hours": 800,
+      "required_skills": [
+        "robotics",
+        "hardware",
+        "control",
+        "validation"
+      ],
+      "differentiation": 0,
+      "publisher_pain_mention": true,
+      "scope": "Attempt the described autonomous physical data-center inspection and manipulation workflow, rather than a non-actuating visualization.",
+      "resource_blocked": true,
+      "origin": "AI replication/planning hypothesis; not an observed implementation, measured effort or verified product claim"
+    },
+    "concept-3f6552f394184842": {
+      "estimated_hours": 1200,
+      "required_skills": [
+        "robotics",
+        "power-engineering",
+        "hardware",
+        "validation"
+      ],
+      "differentiation": 0,
+      "publisher_pain_mention": true,
+      "scope": "Attempt the described robot-assembled solar/battery infrastructure workflow at physical deployment scale; a planning mock-up does not satisfy it.",
+      "resource_blocked": true,
+      "origin": "AI replication/planning hypothesis; not an observed implementation, measured effort or verified product claim"
+    },
+    "concept-8bcdd739426853fc": {
+      "estimated_hours": 600,
+      "required_skills": [
+        "electronics",
+        "embedded",
+        "hardware",
+        "validation"
+      ],
+      "differentiation": 0,
+      "publisher_pain_mention": true,
+      "scope": "Attempt the published modular power/data backplane and plug-in hardware workflow, including physical signal and power validation.",
+      "resource_blocked": true,
+      "origin": "AI replication/planning hypothesis; not an observed implementation, measured effort or verified product claim"
+    },
+    "concept-beef50369d1ca7ad": {
+      "estimated_hours": 180,
+      "required_skills": [
+        "python",
+        "robotics",
+        "configuration",
+        "testing"
+      ],
+      "differentiation": 0,
+      "publisher_pain_mention": true,
+      "scope": "Prototype a small version of the described robot-requirement-to-deployment configuration workflow using a simulator and two preset robot tasks.",
+      "resource_blocked": false,
+      "origin": "AI replication/planning hypothesis; not an observed implementation, measured effort or verified product claim"
+    },
+    "concept-f3401f7565f399eb": {
+      "estimated_hours": 112,
+      "required_skills": [
+        "javascript",
+        "slides",
+        "testing"
+      ],
+      "differentiation": 0,
+      "publisher_pain_mention": false,
+      "scope": "Reproduce the historical web-slide editing and remix workflow on a small presentation set without claiming that the acquired product is still an active competitor.",
+      "resource_blocked": false,
+      "origin": "AI replication/planning hypothesis; not an observed implementation, measured effort or verified product claim"
+    },
+    "concept-e878672cdeb8e6d8": {
+      "estimated_hours": 112,
+      "required_skills": [
+        "python",
+        "email",
+        "api",
+        "testing"
+      ],
+      "differentiation": 0,
+      "publisher_pain_mention": true,
+      "scope": "Reproduce the described low-priority mail filtering and daily summary workflow on fictional messages with visible user rules.",
+      "resource_blocked": false,
+      "origin": "AI replication/planning hypothesis; not an observed implementation, measured effort or verified product claim"
+    },
+    "concept-c099f3a127762ab9": {
+      "estimated_hours": 112,
+      "required_skills": [
+        "python",
+        "git",
+        "api",
+        "testing"
+      ],
+      "differentiation": 0,
+      "publisher_pain_mention": true,
+      "scope": "Copy the described engineering changelog and status-report workflow using a small public or synthetic repository history.",
+      "resource_blocked": false,
+      "origin": "AI replication/planning hypothesis; not an observed implementation, measured effort or verified product claim"
+    },
+    "concept-07e01f5b79821421": {
+      "estimated_hours": 240,
+      "required_skills": [
+        "javascript",
+        "mobile",
+        "api",
+        "testing"
+      ],
+      "differentiation": 0,
+      "publisher_pain_mention": false,
+      "scope": "Attempt a small collection of the described everyday mobile-app functions; exact scope is uncertain because the source advertises a broad super-app platform.",
+      "resource_blocked": false,
+      "origin": "AI replication/planning hypothesis; not an observed implementation, measured effort or verified product claim"
+    },
+    "concept-459245be80684742": {
+      "estimated_hours": 120,
+      "required_skills": [
+        "javascript",
+        "video",
+        "testing"
+      ],
+      "differentiation": 0,
+      "publisher_pain_mention": false,
+      "scope": "Build a mobile sample-video editing workflow matching the brief published description; no distinctive new capability is proposed.",
+      "resource_blocked": false,
+      "origin": "AI replication/planning hypothesis; not an observed implementation, measured effort or verified product claim"
+    },
+    "concept-72dedb895f1be0ef": {
+      "estimated_hours": 160,
+      "required_skills": [
+        "javascript",
+        "mobile",
+        "ui",
+        "testing"
+      ],
+      "differentiation": 0,
+      "publisher_pain_mention": true,
+      "scope": "Reproduce a tiny drag-and-drop mobile-app builder with three blocks and a preview for the same non-programmer audience.",
+      "resource_blocked": false,
+      "origin": "AI replication/planning hypothesis; not an observed implementation, measured effort or verified product claim"
+    },
+    "concept-a1b478ebc4a6772f": {
+      "estimated_hours": 180,
+      "required_skills": [
+        "javascript",
+        "video",
+        "collaboration",
+        "testing"
+      ],
+      "differentiation": 0,
+      "publisher_pain_mention": false,
+      "scope": "Recreate the described collaborative cloud-video editing workflow on short public-domain clips, without claiming the inactive company is a current competitor.",
+      "resource_blocked": false,
+      "origin": "AI replication/planning hypothesis; not an observed implementation, measured effort or verified product claim"
+    },
+    "concept-4ef4ca95ece70b60": {
+      "estimated_hours": 88,
+      "required_skills": [
+        "javascript",
+        "react",
+        "testing"
+      ],
+      "differentiation": 0,
+      "publisher_pain_mention": false,
+      "scope": "Reproduce the described searchable React-component registry on a small permissively licensed component catalog.",
+      "resource_blocked": false,
+      "origin": "AI replication/planning hypothesis; not an observed implementation, measured effort or verified product claim"
+    },
+    "concept-c56694c0e67e703e": {
+      "estimated_hours": 160,
+      "required_skills": [
+        "python",
+        "git",
+        "agents",
+        "testing"
+      ],
+      "differentiation": 0,
+      "publisher_pain_mention": true,
+      "scope": "Recreate a bounded background coding-agent workflow on disposable test repositories; do not grant access to real credentials or production branches.",
+      "resource_blocked": false,
+      "origin": "AI replication/planning hypothesis; not an observed implementation, measured effort or verified product claim"
+    },
+    "concept-e7509c7fca591f12": {
+      "estimated_hours": 80,
+      "required_skills": [
+        "javascript",
+        "desktop",
+        "testing"
+      ],
+      "differentiation": 0,
+      "publisher_pain_mention": false,
+      "scope": "Reproduce a daily productivity-tracking desktop prototype; the short source does not establish a detailed differentiated workflow.",
+      "resource_blocked": false,
+      "origin": "AI replication/planning hypothesis; not an observed implementation, measured effort or verified product claim"
+    },
+    "concept-3c15fe736dec5708": {
+      "estimated_hours": 120,
+      "required_skills": [
+        "python",
+        "api",
+        "storage",
+        "testing"
+      ],
+      "differentiation": 0,
+      "publisher_pain_mention": true,
+      "scope": "Copy the published agent-memory workflow on synthetic conversations with explicit preference updates and deletions.",
+      "resource_blocked": false,
+      "origin": "AI replication/planning hypothesis; not an observed implementation, measured effort or verified product claim"
+    },
+    "concept-922b19dbb258a18a": {
+      "estimated_hours": 180,
+      "required_skills": [
+        "python",
+        "computer-vision",
+        "api",
+        "testing"
+      ],
+      "differentiation": 0,
+      "publisher_pain_mention": true,
+      "scope": "Reproduce a small perception-application build-and-deploy workflow using a fixed sample image model and synthetic inputs.",
+      "resource_blocked": false,
+      "origin": "AI replication/planning hypothesis; not an observed implementation, measured effort or verified product claim"
+    }
+  },
+  "supplementary_evidence": {
+    "request-ec5dab1fc1fb4c7b": [
+      "pilot_ab4df05bf7a48f65",
+      "pilot_add92bfeb772dd87"
+    ],
+    "request-45bbcae4a52d7717": [
+      "pilot_e188bb0be898c277",
+      "pilot_1f949f9248fbe684"
+    ],
+    "request-52538df9a749dce6": [
+      "pilot_77596f71c0407c27",
+      "pilot_6b6f0c0cc0f77754",
+      "pilot_4e5e729cc3681fa4"
+    ]
+  },
+  "demand_overrides": {
+    "request-ec5dab1fc1fb4c7b": {
+      "score": 3,
+      "reason": "The keyboard/speech-output report, an independently authored spoken-highlight request and a screen-reader logging question document repeated accessibility/testing needs. They support this bounded technical-pain judgment, not market size or proof all needs remain unmet."
+    },
+    "request-45bbcae4a52d7717": {
+      "score": 4,
+      "reason": "The Anki scheduling-integration request and independent spaced-repetition algorithm questions on Stack Exchange describe recurring scheduling implementation difficulty across two platforms. This supports strong technical pain in the stated educational scope; it does not establish growth, customer adoption or current unmet FSRS support."
+    },
+    "request-52538df9a749dce6": {
+      "score": 4,
+      "reason": "The batch-location barcode request and independent barcode-inventory questions describe repeated stock-entry difficulties across GitHub and Stack Exchange. This supports strong recurring technical pain, not willingness to pay or historical growth."
+    }
+  },
+  "weak_reports": [
+    "request-7c242d49c78cf83e",
+    "request-19ad894ebc66aeca",
+    "request-e6339ace2bb7a7f3"
+  ]
+}

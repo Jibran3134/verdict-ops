@@ -1,0 +1,172 @@
+{
+  "provenance": "AI-selected related tool candidates; exact scope and relevance require case-level judgment. Missing or adjacent tools do not establish few/no market competitors.",
+  "families": {
+    "education": [
+      "openedx/edx-platform",
+      "moodle/moodle"
+    ],
+    "flashcards": [
+      "AnkiDroid/Anki-Android",
+      "mnemosyne-proj/mnemosyne"
+    ],
+    "health-records": [
+      "openmrs/openmrs-core",
+      "Bahmni/openmrs-module-bahmnicore"
+    ],
+    "personal-finance": [
+      "gnucash/gnucash",
+      "firefly-iii/firefly-iii"
+    ],
+    "agriculture": [
+      "Tanibox/tania-core",
+      "Growstuff/growstuff"
+    ],
+    "robotics": [
+      "foxglove/studio",
+      "rerun-io/rerun"
+    ],
+    "accessibility": [
+      "GNOME/orca",
+      "google/talkback"
+    ],
+    "crisis-mapping": [
+      "qgis/QGIS",
+      "hotosm/tasking-manager"
+    ],
+    "commerce": [
+      "medusajs/medusa",
+      "woocommerce/woocommerce"
+    ],
+    "home-automation": [
+      "openhab/openhab-core",
+      "domoticz/domoticz"
+    ],
+    "notes": [
+      "AppFlowy-IO/AppFlowy",
+      "TriliumNext/Trilium"
+    ],
+    "photographs": [
+      "photoprism/photoprism",
+      "LycheeOrg/Lychee"
+    ],
+    "media-library": [
+      "xbmc/xbmc",
+      "navidrome/navidrome"
+    ],
+    "reference-manager": [
+      "JabRef/jabref"
+    ],
+    "3d-printing": [
+      "SoftFever/OrcaSlicer",
+      "Ultimaker/Cura"
+    ],
+    "geospatial": [
+      "OSGeo/grass",
+      "OSGeo/gdal"
+    ],
+    "passwords": [
+      "keepassxreboot/keepassxc",
+      "bitwarden/server"
+    ],
+    "identity": [
+      "goauthentik/authentik",
+      "keycloak/keycloak"
+    ],
+    "navigation": [
+      "osmandapp/OsmAnd",
+      "mapsme/omim"
+    ],
+    "dns": [
+      "AdguardTeam/AdGuardHome",
+      "TechnitiumSoftware/DnsServer"
+    ],
+    "file-sharing": [
+      "syncthing/syncthing",
+      "owncloud/core"
+    ],
+    "food-labels": [
+      "openfoodfacts/smooth-app",
+      "grocy/grocy"
+    ],
+    "event-ticketing": [
+      "alfio-event/alf.io",
+      "fossasia/open-event-server"
+    ],
+    "task-management": [
+      "kanboard/kanboard",
+      "makeplane/plane"
+    ],
+    "surveys": [
+      "LimeSurvey/LimeSurvey",
+      "surveyjs/survey-library"
+    ],
+    "customer-support": [
+      "freescout-help-desk/freescout",
+      "zammad/zammad"
+    ],
+    "crm": [
+      "salesagility/SuiteCRM",
+      "frappe/crm"
+    ],
+    "automation": [
+      "activepieces/activepieces",
+      "node-red/node-red"
+    ],
+    "database": [
+      "baserow/baserow",
+      "gristlabs/grist-core"
+    ],
+    "video-conferencing": [
+      "bigbluebutton/bigbluebutton",
+      "element-hq/element-call"
+    ],
+    "diagramming": [
+      "jgraph/drawio",
+      "tldraw/tldraw"
+    ],
+    "music": [
+      "audacity/audacity",
+      "frescobaldi/frescobaldi"
+    ],
+    "scientific-computing": [
+      "marimo-team/marimo",
+      "polynote/polynote"
+    ],
+    "backup": [
+      "borgbackup/borg",
+      "kopia/kopia"
+    ],
+    "observability": [
+      "netdata/netdata",
+      "metabase/metabase"
+    ],
+    "time-tracking": [
+      "kimai/kimai",
+      "hamster-dev/hamster"
+    ],
+    "translation": [
+      "translate/pootle",
+      "WeblateOrg/weblate"
+    ],
+    "inventory": [
+      "snipe/snipe-it",
+      "frappe/erpnext"
+    ],
+    "document-scanning": [
+      "docspell/docspell",
+      "mayan-edms/Mayan-EDMS"
+    ],
+    "messaging": [
+      "mattermost/mattermost",
+      "element-hq/element-web"
+    ],
+    "game-tools": [
+      "phaserjs/phaser",
+      "bevyengine/bevy"
+    ],
+    "design": [
+      "excalidraw/excalidraw",
+      "tldraw/tldraw"
+    ]
+  }
+}

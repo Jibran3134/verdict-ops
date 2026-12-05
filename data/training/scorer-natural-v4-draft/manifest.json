@@ -1,0 +1,18 @@
+{
+  "training_ready": false,
+  "files": {
+    "annotations.jsonl": "0b08a0d9b7b818ca01c7fcfdc7398d73c66daa3f79fae9466fe02b2fe832035a",
+    "audit.json": "3efcba192f05763112a41ce2af3154b35b64e03b690b51a17e711a3ba67bc9aa",
+    "cases.jsonl": "0faa6c42c066ec18491056f4b908e50afb5743660fbab92d693ae4461f67aa74",
+    "README.txt": "19c3b8e5d80ef52b561ace6d553b0f520c3467d1c218904838b6e6f080ea2731",
+    "review.csv": "71628268ab1c8a41347b4baa25a89bd9eb36c59f05f93539074f11564f8d2ade",
+    "sources.jsonl": "3853dcc9be5c107c53a21bb3a9f0130cd1b1aca747fcad4084a416a76a790f94",
+    "test.draft.jsonl": "4df8d841e8e27ba25ab31dd191078f8c201e91a3185a0e67f6cb550d17db0473",
+    "train.draft.jsonl": "b6110a74e4f50134ba7e1317cf9eb3e961f95734f652e60e09b34241a3805869",
+    "validation.draft.jsonl": "07a2b3aecd04b6c63d84c2fab09c812d963c06d27d8077bd74e99431e35a0f8d"
+  },
+  "workbook": {
+    "path": "artifacts/Natural-Proposals-v4-Scored-Review.xlsx",
+    "sha256": "093cbad2b1b51f868d9ed49908fd80884765e93856a90e079978f62bd00417db"
+  }
+}

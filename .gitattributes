@@ -9,3 +9,5 @@ data/training/scorer-balanced-v3/* -text
 data/snapshots/yc-research-v3/* -text
 data/snapshots/proposal-research-v4/* -text
 data/curation/natural-proposals-v4/* -text
+data/snapshots/natural-scoring-context-v4/* -text
+data/training/scorer-natural-v4-draft/* -text
