@@ -13,7 +13,10 @@ from app.db import Repository, cache
 from app.security import sanitize, token_hash
 
 USER_AGENT = "VerdictOps/0.1 (academic public-data research; rate-limited)"
-ALLOWED_HOSTS = {"hacker-news.firebaseio.com", "api.github.com", "api.stackexchange.com", "oauth.reddit.com"}
+ALLOWED_HOSTS = {
+    "hacker-news.firebaseio.com", "api.github.com", "api.stackexchange.com", "oauth.reddit.com",
+    "yc-oss.github.io",  # Explicitly disclosed public YC directory mirror; not an official YC API.
+}
 _locks: dict[str, asyncio.Lock] = {}
 _last: dict[str, float] = {}
 _robots: dict[str, tuple[float, Protego]] = {}

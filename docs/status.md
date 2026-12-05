@@ -1,5 +1,7 @@
 # Implementation status
 
+Dataset follow-up, 5 December: the user selected YC, GitHub and Stack Exchange. A separate [ten-case pilot](../data/training/yc-pilot-v1/README.txt) and [review workbook](../artifacts/YC-Pilot-Review.xlsx) contain 60 AI draft rows (48 training / 12 evaluation), real short source excerpts, citation/provenance records and zero human checks. YC uses the unofficial yc-oss mirror. Thirty competition/differentiation/risk rows abstain pending better evidence and assessment. The pilot does not meet full training counts, class coverage or human review requirements; the older HN bank is preserved. Alishba's account now has verified repository write access.
+
 Two-person module ownership, remaining task assignments, cross-review duties and completion criteria are recorded in [contributions.md](contributions.md). Assigned ownership is separate from the still-pending evidence of actual student contributions.
 
 ## Audit: 5 December 2026 (Asia/Karachi)
