@@ -1,0 +1,33 @@
+{
+  "files": {
+    "annotations.jsonl": "e740838367e6daf10ed7949746497cfaca3b9eb67881f53d410b5422235bcbbb",
+    "audit.json": "53fb3a2e2942ae88b3333b4ab68d796909a0f595c7312901914b1ffaa942ab05",
+    "dataset-config.json": "4772167d13c886a964777ea4a3595df5c42ac75f70fed02d08b47b980ab6bb80",
+    "final-test-review-plan.csv": "ccd84cd6697fd8507130e6a52ca72b4268f3477bb4de99bb73a4a34349bd67b6",
+    "label-policy.json": "3de31c5b887f4edfbdc46b8b14ca8b269c5e97c91477669b262891ef2b6c97fa",
+    "README.txt": "078b69886c108add0929bd5d2a6b5486ac0c0032f8b3af8abf089fa663a1ee44",
+    "review.csv": "c9d27b87f1cf57b7233e3b85c1bf91b838512c0314d86534d5a297ed61e386db",
+    "sources.jsonl": "d02504987146bea5faabd39b5814ff22cde385bd19fec578c7aa472fad9fd4d4",
+    "test.draft.jsonl": "a6435acc3a082cc37321cc9b202ab813e94bed14294f81690df84796bd2d120b",
+    "train.draft.jsonl": "86937ba5a72a8e8de05a65d0fef9633613eacbdc2b895b692594d2236a27313e",
+    "train_colab.ipynb": "419b03a86947a5c924913109e6873eb58d249be7d61d2e0f72dbe5dc3604d1fe",
+    "validation.draft.jsonl": "20e7d6d96e4faba640eb52e9d47e1dc1f4595e13f54e27ebd48826e7c3dde4a9"
+  },
+  "training_ready": false,
+  "counts": {
+    "rows": 1152,
+    "scenario_cases": 192,
+    "independent_research_families": 24,
+    "source_cards": 265
+  },
+  "source_corpus": "C:/Users/Jibran/Desktop/SCD Project/data/snapshots/yc-research-v3",
+  "workbook": {
+    "path": "artifacts/Scorer-Balanced-v3-Review.xlsx",
+    "sha256": "c5c7cadc97045577b28099b0517f97b71653ce0384db0729ad0a6f70671429fd"
+  },
+  "bundle": {
+    "path": "artifacts/scorer-balanced-v3-gpu.zip",
+    "sha256": "05fae85b9168b7e860e70790ff7c2da8a984134b7250d050007dba2f31e434b0"
+  },
+  "mandatory_test_review_rows": 60
+}

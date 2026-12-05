@@ -15,14 +15,23 @@ def measure(predictions: list[dict], labels: dict[str, dict]):
     numeric_references = sum(labels[row["example_id"]]["score"] is not None for row in predictions)
     abstention_references = attempted - numeric_references
     abstention_matches = 0
+    dimension_matches, task_valid = 0, 0
     for row in predictions:
         gold = labels[row["example_id"]]
         try:
             score = DimensionScore.model_validate_json(row["output"])
             valid += 1
+            if gold.get("dimension") and score.dimension.value != gold["dimension"]:
+                raise ValueError("Prediction is for the wrong dimension")
+            dimension_matches += 1
+            if score.score is None and (score.confidence != 0 or score.evidence_ids):
+                raise ValueError("Malformed abstention")
             allowed = {e["evidence_id"] for e in gold["evidence"]}
             citation_total += len(score.evidence_ids)
             citation_real += sum(evidence_id in allowed for evidence_id in score.evidence_ids)
+            if not set(score.evidence_ids) <= allowed:
+                raise ValueError("Prediction cites evidence outside its supplied context")
+            task_valid += 1
             if gold["score"] is None:
                 abstention_matches += score.score is None
             elif score.score is not None:
@@ -39,6 +48,8 @@ def measure(predictions: list[dict], labels: dict[str, dict]):
         "numeric_score_coverage": len(errors) / numeric_references if numeric_references else None,
         "abstention_agreement": abstention_matches / abstention_references if abstention_references else None,
         "valid_json_rate": valid / attempted if attempted else None,
+        "dimension_match_rate": dimension_matches / attempted if attempted else None,
+        "task_valid_rate": task_valid / attempted if attempted else None,
         "real_evidence_rate": citation_real / citation_total if citation_total else None,
         "mean_latency_ms": statistics.mean(latencies) if latencies else None,
         "mean_cost_usd": statistics.mean(costs) if costs else None,
@@ -54,6 +65,8 @@ def main():
     labels = {r["example_id"]: r for r in (json.loads(line) for line in args.labels.read_text().splitlines())}
     if not labels or any(not r.get("human_checked") for r in labels.values()):
         raise SystemExit("Comparison requires held-out human-checked labels")
+    if any(r.get("split") == "validation" for r in labels.values()):
+        raise SystemExit("Final comparison must not use validation labels")
     results = {}
     expected = set(labels)
     for name, path in zip(("base", "fine_tuned", "hosted"), args.predictions):

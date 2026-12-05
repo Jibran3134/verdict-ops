@@ -4,7 +4,7 @@ import argparse
 import json
 from pathlib import Path
 
-from jobs.finetune.dataset import validate_and_split
+from jobs.finetune.dataset import validate_and_split, validate_three_way
 
 
 def main():
@@ -17,18 +17,24 @@ def main():
     held_out_path = Path(__file__).resolve().parents[2] / "eval/verdict_labels.json"
     held_out = json.loads(held_out_path.read_text(encoding="utf-8"))
     forbidden = {row[key] for row in held_out for key in ("idea_id", "group_id") if key in row}
+    original = [json.loads(line) for line in args.dataset.read_text(encoding="utf-8").splitlines() if line.strip()]
+    three_way = any(row.get("split") in ("validation", "test") for row in original)
     try:
-        train, evaluation = validate_and_split(args.dataset, forbidden)
+        if three_way:
+            train, validation, evaluation = validate_three_way(args.dataset, forbidden)
+        else:
+            train, evaluation = validate_and_split(args.dataset, forbidden)
     except ValueError as exc:
         parser.exit(1, f"Dataset is not training-ready: {exc}\n")
     args.output.mkdir(parents=True)
-    for name, rows in (("train.jsonl", train), ("evaluation.jsonl", evaluation)):
+    outputs = (("train.jsonl", train), ("validation.jsonl", validation), ("test.jsonl", evaluation)) if three_way else (
+        ("train.jsonl", train), ("evaluation.jsonl", evaluation))
+    for name, rows in outputs:
         (args.output / name).write_text("".join(json.dumps(row) + "\n" for row in rows), encoding="utf-8")
-    original = [json.loads(line) for line in args.dataset.read_text(encoding="utf-8").splitlines() if line.strip()]
     evaluation_ids = {row["idea_id"] for row in evaluation}
     gold = [{**row, "example_id": row.get("example_id", f"{row['idea_id']}:{row['dimension']}")}
             for row in original if row["idea_id"] in evaluation_ids and row.get("human_checked")]
-    (args.output / "evaluation-labels.jsonl").write_text(
+    (args.output / ("test-labels.jsonl" if three_way else "evaluation-labels.jsonl")).write_text(
         "".join(json.dumps(row) + "\n" for row in gold), encoding="utf-8",
     )
     print(json.dumps({"training_rows": len(train), "evaluation_rows": len(evaluation),

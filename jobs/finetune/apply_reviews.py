@@ -38,7 +38,7 @@ def apply_reviews(rows, reviews):
         )
         if row["human_checked"] and (
             not row["context_confirmed"] or not row["annotator"] or not row["reviewer"]
-            or row["reviewer"] == row["annotator"] or not row["reviewed_at"] or row["split"] != "evaluation"
+            or row["reviewer"] == row["annotator"] or not row["reviewed_at"] or row["split"] not in ("evaluation", "test")
         ):
             raise ValueError("A checked evaluation row needs confirmed context, annotator, separate reviewer and date")
         if row["score"] is None and (row["confidence"] != 0 or row["selected_evidence_ids"]):

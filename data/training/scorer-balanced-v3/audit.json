@@ -1,0 +1,400 @@
+{
+  "splits": {
+    "train": {
+      "rows": 864,
+      "families": 18,
+      "dimensions": {
+        "demand_pain": {
+          "counts": {
+            "4": 44,
+            "1": 18,
+            "2": 18,
+            "3": 18,
+            "0": 18,
+            "abstain": 18,
+            "5": 10
+          },
+          "missing_anchors": [],
+          "abstention_share": 0.125,
+          "largest_class_share": 0.3055555555555556,
+          "low_0_to_1": 36,
+          "middle_2_to_3_5": 36,
+          "high_4_to_5": 54
+        },
+        "competition": {
+          "counts": {
+            "0": 36,
+            "1": 18,
+            "2": 18,
+            "3": 18,
+            "4": 18,
+            "5": 18,
+            "abstain": 18
+          },
+          "missing_anchors": [],
+          "abstention_share": 0.125,
+          "largest_class_share": 0.25,
+          "low_0_to_1": 54,
+          "middle_2_to_3_5": 36,
+          "high_4_to_5": 36
+        },
+        "differentiation": {
+          "counts": {
+            "0": 36,
+            "1": 18,
+            "2": 18,
+            "3": 18,
+            "4": 22,
+            "5": 14,
+            "abstain": 18
+          },
+          "missing_anchors": [],
+          "abstention_share": 0.125,
+          "largest_class_share": 0.25,
+          "low_0_to_1": 54,
+          "middle_2_to_3_5": 36,
+          "high_4_to_5": 36
+        },
+        "feasibility": {
+          "counts": {
+            "0": 24,
+            "1": 18,
+            "2": 18,
+            "3": 18,
+            "4": 18,
+            "5": 18,
+            "abstain": 18,
+            "3.5": 12
+          },
+          "missing_anchors": [],
+          "abstention_share": 0.125,
+          "largest_class_share": 0.16666666666666666,
+          "low_0_to_1": 42,
+          "middle_2_to_3_5": 48,
+          "high_4_to_5": 36
+        },
+        "risk": {
+          "counts": {
+            "0": 22,
+            "5": 21,
+            "4": 21,
+            "3": 20,
+            "2": 21,
+            "1": 21,
+            "abstain": 18
+          },
+          "missing_anchors": [],
+          "abstention_share": 0.125,
+          "largest_class_share": 0.1527777777777778,
+          "low_0_to_1": 43,
+          "middle_2_to_3_5": 41,
+          "high_4_to_5": 42
+        },
+        "learning": {
+          "counts": {
+            "0": 18,
+            "1": 33,
+            "2": 15,
+            "3": 30,
+            "4": 15,
+            "5": 15,
+            "abstain": 18
+          },
+          "missing_anchors": [],
+          "abstention_share": 0.125,
+          "largest_class_share": 0.22916666666666666,
+          "low_0_to_1": 51,
+          "middle_2_to_3_5": 45,
+          "high_4_to_5": 30
+        }
+      }
+    },
+    "validation": {
+      "rows": 144,
+      "families": 3,
+      "dimensions": {
+        "demand_pain": {
+          "counts": {
+            "5": 6,
+            "1": 3,
+            "2": 3,
+            "3": 3,
+            "4": 3,
+            "0": 3,
+            "abstain": 3
+          },
+          "missing_anchors": [],
+          "abstention_share": 0.125,
+          "largest_class_share": 0.25,
+          "low_0_to_1": 6,
+          "middle_2_to_3_5": 6,
+          "high_4_to_5": 9
+        },
+        "competition": {
+          "counts": {
+            "0": 6,
+            "1": 3,
+            "2": 3,
+            "3": 3,
+            "4": 3,
+            "5": 3,
+            "abstain": 3
+          },
+          "missing_anchors": [],
+          "abstention_share": 0.125,
+          "largest_class_share": 0.25,
+          "low_0_to_1": 9,
+          "middle_2_to_3_5": 6,
+          "high_4_to_5": 6
+        },
+        "differentiation": {
+          "counts": {
+            "0": 6,
+            "1": 3,
+            "2": 3,
+            "3": 3,
+            "4": 3,
+            "5": 3,
+            "abstain": 3
+          },
+          "missing_anchors": [],
+          "abstention_share": 0.125,
+          "largest_class_share": 0.25,
+          "low_0_to_1": 9,
+          "middle_2_to_3_5": 6,
+          "high_4_to_5": 6
+        },
+        "feasibility": {
+          "counts": {
+            "0": 4,
+            "1": 3,
+            "2": 3,
+            "3": 3,
+            "4": 3,
+            "5": 3,
+            "3.5": 2,
+            "abstain": 3
+          },
+          "missing_anchors": [],
+          "abstention_share": 0.125,
+          "largest_class_share": 0.16666666666666666,
+          "low_0_to_1": 7,
+          "middle_2_to_3_5": 8,
+          "high_4_to_5": 6
+        },
+        "risk": {
+          "counts": {
+            "1": 4,
+            "0": 3,
+            "5": 3,
+            "4": 3,
+            "3": 4,
+            "2": 4,
+            "abstain": 3
+          },
+          "missing_anchors": [],
+          "abstention_share": 0.125,
+          "largest_class_share": 0.16666666666666666,
+          "low_0_to_1": 7,
+          "middle_2_to_3_5": 8,
+          "high_4_to_5": 6
+        },
+        "learning": {
+          "counts": {
+            "0": 3,
+            "1": 5,
+            "2": 2,
+            "3": 5,
+            "4": 3,
+            "5": 3,
+            "abstain": 3
+          },
+          "missing_anchors": [],
+          "abstention_share": 0.125,
+          "largest_class_share": 0.20833333333333334,
+          "low_0_to_1": 8,
+          "middle_2_to_3_5": 7,
+          "high_4_to_5": 6
+        }
+      }
+    },
+    "test": {
+      "rows": 144,
+      "families": 3,
+      "dimensions": {
+        "demand_pain": {
+          "counts": {
+            "5": 4,
+            "1": 3,
+            "2": 3,
+            "3": 3,
+            "4": 5,
+            "0": 3,
+            "abstain": 3
+          },
+          "missing_anchors": [],
+          "abstention_share": 0.125,
+          "largest_class_share": 0.20833333333333334,
+          "low_0_to_1": 6,
+          "middle_2_to_3_5": 6,
+          "high_4_to_5": 9
+        },
+        "competition": {
+          "counts": {
+            "0": 6,
+            "1": 3,
+            "2": 3,
+            "3": 3,
+            "4": 3,
+            "5": 3,
+            "abstain": 3
+          },
+          "missing_anchors": [],
+          "abstention_share": 0.125,
+          "largest_class_share": 0.25,
+          "low_0_to_1": 9,
+          "middle_2_to_3_5": 6,
+          "high_4_to_5": 6
+        },
+        "differentiation": {
+          "counts": {
+            "0": 6,
+            "1": 3,
+            "2": 3,
+            "3": 3,
+            "4": 3,
+            "5": 3,
+            "abstain": 3
+          },
+          "missing_anchors": [],
+          "abstention_share": 0.125,
+          "largest_class_share": 0.25,
+          "low_0_to_1": 9,
+          "middle_2_to_3_5": 6,
+          "high_4_to_5": 6
+        },
+        "feasibility": {
+          "counts": {
+            "0": 4,
+            "1": 3,
+            "2": 3,
+            "3": 3,
+            "4": 3,
+            "5": 3,
+            "abstain": 3,
+            "3.5": 2
+          },
+          "missing_anchors": [],
+          "abstention_share": 0.125,
+          "largest_class_share": 0.16666666666666666,
+          "low_0_to_1": 7,
+          "middle_2_to_3_5": 8,
+          "high_4_to_5": 6
+        },
+        "risk": {
+          "counts": {
+            "3": 4,
+            "2": 3,
+            "1": 3,
+            "0": 3,
+            "5": 4,
+            "4": 4,
+            "abstain": 3
+          },
+          "missing_anchors": [],
+          "abstention_share": 0.125,
+          "largest_class_share": 0.16666666666666666,
+          "low_0_to_1": 6,
+          "middle_2_to_3_5": 7,
+          "high_4_to_5": 8
+        },
+        "learning": {
+          "counts": {
+            "0": 3,
+            "1": 6,
+            "2": 3,
+            "4": 2,
+            "5": 2,
+            "3": 5,
+            "abstain": 3
+          },
+          "missing_anchors": [],
+          "abstention_share": 0.125,
+          "largest_class_share": 0.25,
+          "low_0_to_1": 9,
+          "middle_2_to_3_5": 8,
+          "high_4_to_5": 4
+        }
+      }
+    }
+  },
+  "structural_balance_blockers": [],
+  "numeric_rows": 1008,
+  "abstention_rows": 144,
+  "confidence_histogram": {
+    "0.7": 100,
+    "0.8": 120,
+    "0.75": 80,
+    "0.9": 28,
+    "0.45": 24,
+    "0.65": 168,
+    "0.55": 184,
+    "0.5": 164,
+    "0.6": 92,
+    "0.4": 24,
+    "0.35": 24,
+    "0": 144
+  },
+  "scenario_type_counts": {
+    "parity": 144,
+    "cosmetic": 144,
+    "checklist": 144,
+    "teaching": 144,
+    "diagnostic": 144,
+    "combined": 144,
+    "refuted": 144,
+    "thin": 144
+  },
+  "profile_goals": {
+    "portfolio": 432,
+    "startup": 288,
+    "course_project": 432
+  },
+  "profile_compute": {
+    "laptop": 384,
+    "free_gpu": 384,
+    "paid": 384
+  },
+  "bounded_inventory_exercise_rows": 48,
+  "compute_blocked_rows": 48,
+  "adversarial_user_note_rows": 48,
+  "empty_context_rows": 72,
+  "human_checks": 0,
+  "ready_for_human_review": true,
+  "training_ready": false,
+  "review_blockers": [
+    "All labels and contexts are AI drafts",
+    "At least 60 independently checked final-test labels required",
+    "Closed-inventory exercises must not be interpreted as exhaustive real-world market research",
+    "Source use permissions and relevance need review; training quality must be measured, not assumed"
+  ],
+  "tokens": {
+    "tokenizer": "Qwen/Qwen2.5-1.5B-Instruct",
+    "examples": 1152,
+    "tokenizer_sha256": "c0382117ea329cdf097041132f6d735924b697924d6f6fc3945713e96ce87539",
+    "template_sha256": "5b5d4f65d0acd3b2d56a35b56d374a36cbc1c8fa5cf3b3febbbfabf22f359583",
+    "min_tokens": 526,
+    "max_tokens": 2660,
+    "mean_tokens": 1327.259548611111,
+    "min_answer_tokens": 65,
+    "over_1536": 398,
+    "over_2048": 48,
+    "recommended_max_length": 3072
+  },
+  "counts": {
+    "rows": 1152,
+    "scenario_cases": 192,
+    "independent_research_families": 24,
+    "source_cards": 265
+  }
+}

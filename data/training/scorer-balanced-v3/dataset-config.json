@@ -1,0 +1,9 @@
+{
+  "dataset_id": "scorer-balanced-v3",
+  "max_length": 3072,
+  "base_model": "Qwen/Qwen2.5-1.5B-Instruct",
+  "split_unit": "research family",
+  "provenance": "Real public source excerpts; AI-authored hypothetical proposals, profiles and rubric judgments",
+  "model_training_performed": false,
+  "human_review_performed": false
+}
