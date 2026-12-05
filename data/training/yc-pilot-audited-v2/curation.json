@@ -1,0 +1,77 @@
+{
+  "original_dataset": "data/training/yc-pilot-v1",
+  "original_manifest_sha256": "40883768a84c4b471b1c9c4780ae995309369d297964bc029b177010a68f50f8",
+  "plan": {
+    "api-change-checklist": {
+      "support": [
+        "pilot_8f5d32f4f078a5d7",
+        "pilot_335311a9a9ce633c"
+      ],
+      "reason": "The Optic issue reports an enum breaking change not being detected; the OpenAPI question describes enum-model changes on upgrading a generator. These are occasional compatibility problems, not proof of adoption of this checklist. The issue was closed in the saved response, so it cannot establish a currently unmet feature."
+    },
+    "webhook-timeline": {
+      "support": [
+        "pilot_0f20a07c2a521df7",
+        "pilot_21664cc4886465c4"
+      ],
+      "reason": "The issue discusses Retry-After handling; the question asks what happens when all payment-webhook retries fail. These support related retry difficulties, not demand specifically for a timeline viewer or a measured recurring market. Resolution/freshness must be checked before claiming an unmet gap."
+    },
+    "environment-checklist": {
+      "support": [
+        "pilot_98db87264d61d3b1",
+        "pilot_5233fb5805285333"
+      ],
+      "reason": "One question directly asks for build failure when environment variables are missing. The other concerns keeping deployment credentials out of a public repository, an adjacent configuration concern. This is limited historical problem evidence, not established recurring demand for the proposed key checklist."
+    },
+    "markdown-link-checker": {
+      "support": [
+        "pilot_c66821f309582520",
+        "pilot_8acf3e1621dfd614"
+      ],
+      "reason": "The Mintlify issue reports failed attempts to link a local PDF; the Markdown question asks about relative links within a repository. They support occasional link-management difficulties. Both are historical reports, not proof the problem remains unsolved or that an automated checker is wanted."
+    },
+    "event-schema-checker": {
+      "support": [
+        "pilot_103a216fd7cf1808",
+        "pilot_d8fa496aff853fdc"
+      ],
+      "reason": "The PostHog issue asks for descriptions/taxonomy of events and properties; the Firebase question shows custom-event parameters. These are weak adjacent signals for offline schema validation. Neither excerpt establishes demand for the proposed validator, and the saved issue is closed."
+    },
+    "rls-study-cards": {
+      "support": [
+        "pilot_9d58e1084ef769f7",
+        "pilot_9a033c2ec34b935d"
+      ],
+      "reason": "The Supabase issue reports failure to add RLS despite following examples; the PostgreSQL question describes difficulty writing an authenticated-user policy. These support occasional RLS configuration/learning problems, not demand for study cards. The closed issue and answered question may describe resolved problems."
+    },
+    "csv-field-mapper": {
+      "support": [
+        "pilot_8efa7b0feba5de62",
+        "pilot_23da2064c2b5cbe0"
+      ],
+      "reason": "One question explicitly reports incorrect CSV-column-to-schema mapping; another compares column names against CSV headers. They support occasional column-mapping difficulties, not current adoption or market growth. Airbyte integration issues were excluded from the score citations because they did not directly support this workflow."
+    },
+    "log-redaction-preview": {
+      "support": [
+        "pilot_cc87d7972d9ad367",
+        "pilot_37185244c64428ed"
+      ],
+      "reason": "The two questions explicitly ask about masking sensitive information before logging in Mule4 and log4j. They support a redaction problem but not demand specifically for a JSON preview tool. The SigNoz filtering/instrumentation issues were removed from score citations because they do not support redaction demand."
+    },
+    "flag-rule-simulator": {
+      "support": [
+        "pilot_c45e348b749b8ff4",
+        "pilot_18ef684bff1a31ad"
+      ],
+      "reason": "The GrowthBook issue describes targeting-attribute format mistakes; the Flagsmith question asks for dependencies between flags. These are related rule-understanding problems, not proof that existing products lack a simulator. The general definition question and unrelated overwrite bug were excluded from citations."
+    },
+    "retry-schedule-viewer": {
+      "support": [
+        "pilot_000879f88254e970",
+        "pilot_1f17f5bd6fcf056f"
+      ],
+      "reason": "The Trigger.dev issue requests rerun metadata, while the Kotlin question concerns exponential-backoff implementation. These are weak adjacent signals for schedule visualization. Neither excerpt requests the proposed viewer; the saved issue is closed and the question has an accepted answer."
+    }
+  },
+  "note": "Source matching used saved M5 responses; no live-state or independent truth verification claimed"
+}

@@ -271,7 +271,8 @@ def token_audit(examples, directory):
             "template_sha256": sha256(directory / "tokenizer_config.json"),
             "min_tokens": min(lengths), "max_tokens": max(lengths), "mean_tokens": statistics.mean(lengths),
             "min_answer_tokens": min(answers), "over_1536": sum(n > 1536 for n in lengths),
-            "over_2048": sum(n > 2048 for n in lengths), "recommended_max_length": 2048}
+            "over_2048": sum(n > 2048 for n in lengths),
+            "recommended_max_length": max(2048, ((max(lengths) + 511) // 512) * 512)}
 
 
 def create_notebook():
