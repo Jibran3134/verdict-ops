@@ -5,6 +5,25 @@ from pathlib import Path
 from app.schemas import DimensionScore, Evidence, IdeaInput, Profile
 
 
+def encode_training_example(row, tokenizer, max_length):
+    """Reject oversized sequences before training; never cut away the target JSON."""
+    messages = row["messages"]
+    prompt_ids = tokenizer.apply_chat_template(messages[:-1], tokenize=True, add_generation_prompt=True)
+    full_ids = tokenizer.apply_chat_template(messages, tokenize=True, add_generation_prompt=False)
+    identifier = row.get("example_id", row.get("idea_id", "unknown"))
+    if len(full_ids) > max_length:
+        raise ValueError(f"Example {identifier} needs {len(full_ids)} tokens; --max-length is {max_length}. "
+                         "Curate shorter context or increase the sequence budget; no target was truncated.")
+    if full_ids[:len(prompt_ids)] != prompt_ids or len(prompt_ids) >= len(full_ids):
+        raise ValueError(f"Example {identifier} has an invalid assistant boundary or no supervised target")
+    pad_count = max_length - len(full_ids)
+    return {
+        "input_ids": full_ids + [tokenizer.pad_token_id] * pad_count,
+        "attention_mask": [1] * len(full_ids) + [0] * pad_count,
+        "labels": [-100] * len(prompt_ids) + full_ids[len(prompt_ids):] + [-100] * pad_count,
+    }
+
+
 def validate_and_split(path: Path, verdict_idea_ids: set[str] | None = None):
     rows = [json.loads(line) for line in path.read_text(encoding="utf-8").splitlines() if line.strip()]
     if len({(row["idea_id"], row["dimension"]) for row in rows}) != len(rows):
@@ -69,7 +88,9 @@ def validate_and_split(path: Path, verdict_idea_ids: set[str] | None = None):
         scorer_group = next(name for name, dimensions in GROUPS.items() if score.dimension in dimensions)
         features = next(item["features"] for item in feature_scores(scorer_group, idea, profile, evidence)["scores"] if item["dimension"] == score.dimension)
         output = {
+            "example_id": row.get("example_id", f"{row['idea_id']}:{row['dimension']}"),
             "idea_id": row["idea_id"],
+            "dimension": row["dimension"],
             "group_id": group(row),
             "human_checked": row.get("human_checked", False),
             "messages": scoring_messages(score.dimension, idea, profile, evidence, features)

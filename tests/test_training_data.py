@@ -98,3 +98,18 @@ def test_duplicate_examples_cannot_inflate_training_count(repo, tmp_path):
     path.write_text("\n".join(json.dumps(row) for row in rows))
     with pytest.raises(ValueError, match="Duplicate"):
         validate_and_split(path)
+
+
+def test_reviewed_export_retains_comparison_ids_and_only_checked_gold(repo, tmp_path, monkeypatch):
+    from jobs.finetune import export
+
+    path = tmp_path / "synthetic-labels.jsonl"
+    rows = labeled_fixture(path)
+    target = tmp_path / "export"
+    monkeypatch.setattr("sys.argv", ["export", str(path), "--output", str(target)])
+    export.main()
+    evaluation = [json.loads(line) for line in (target / "evaluation.jsonl").read_text().splitlines()]
+    gold = [json.loads(line) for line in (target / "evaluation-labels.jsonl").read_text().splitlines()]
+    assert len(gold) == sum(bool(row["human_checked"]) for row in rows) == 60
+    assert all(row["human_checked"] and row["evidence"] for row in gold)
+    assert {row["example_id"] for row in gold} <= {row["example_id"] for row in evaluation}

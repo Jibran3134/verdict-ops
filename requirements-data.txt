@@ -1,0 +1,4 @@
+# Optional dataset packaging/token-audit tools; GPU requirements remain separate.
+-r requirements.txt
+tokenizers==0.23.3
+Jinja2==3.1.6

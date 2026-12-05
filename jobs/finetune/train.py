@@ -4,7 +4,7 @@ import argparse
 import json
 from pathlib import Path
 
-from jobs.finetune.dataset import validate_and_split
+from jobs.finetune.dataset import encode_training_example, validate_and_split
 
 
 def main():
@@ -14,7 +14,15 @@ def main():
     p.add_argument("--output", type=Path, default=Path("data/models/scorer-lora"))
     p.add_argument("--epochs", type=int, default=2)
     p.add_argument("--qlora", action="store_true")
+    p.add_argument("--max-length", type=int, default=2048)
     args = p.parse_args()
+    if args.max_length < 128:
+        p.error("--max-length must be at least 128")
+    held_out_path = Path(__file__).resolve().parents[2] / "eval/verdict_labels.json"
+    held_out = json.loads(held_out_path.read_text(encoding="utf-8"))
+    train, test = validate_and_split(
+        args.dataset, {row[key] for row in held_out for key in ("idea_id", "group_id") if key in row},
+    )
     # Imports deliberately delayed so dataset validation and app tests do not require a GPU stack.
     import torch
     from datasets import Dataset
@@ -30,12 +38,16 @@ def main():
 
     if not torch.cuda.is_available():
         raise SystemExit("A GPU is required for this training command. Use Colab/Kaggle.")
-    held_out_path = Path("eval/verdict_labels.json")
-    held_out = json.loads(held_out_path.read_text()) if held_out_path.exists() else []
-    train, test = validate_and_split(args.dataset, {row[key] for row in held_out for key in ("idea_id", "group_id") if key in row})
     tokenizer = AutoTokenizer.from_pretrained(args.base)
     tokenizer.pad_token = tokenizer.eos_token
     tokenizer.padding_side = "right"
+    # Fail token preflight before allocating model weights or starting a GPU run.
+    training = Dataset.from_list(train).map(
+        lambda row: encode_training_example(row, tokenizer, args.max_length), remove_columns=list(train[0]),
+    )
+    evaluation = Dataset.from_list(test).map(
+        lambda row: encode_training_example(row, tokenizer, args.max_length), remove_columns=list(test[0]),
+    )
     kwargs = {"device_map": "auto", "torch_dtype": torch.float16}
     if args.qlora:
         kwargs["quantization_config"] = BitsAndBytesConfig(
@@ -59,20 +71,6 @@ def main():
     )
     model.config.use_cache = False
 
-    def encode(row):
-        messages = row["messages"]
-        prompt = tokenizer.apply_chat_template(messages[:-1], tokenize=False, add_generation_prompt=True)
-        full = tokenizer.apply_chat_template(messages, tokenize=False)
-        result = tokenizer(full, truncation=True, max_length=1536, padding="max_length")
-        prompt_length = len(tokenizer(prompt, add_special_tokens=False)["input_ids"])
-        result["labels"] = [
-            -100 if i < prompt_length or mask == 0 else token
-            for i, (token, mask) in enumerate(zip(result["input_ids"], result["attention_mask"]))
-        ]
-        return result
-
-    training = Dataset.from_list(train).map(encode, remove_columns=list(train[0]))
-    evaluation = Dataset.from_list(test).map(encode, remove_columns=list(test[0]))
     settings = TrainingArguments(
         output_dir=str(args.output),
         num_train_epochs=args.epochs,
@@ -109,11 +107,12 @@ def main():
                 "train_examples": len(train),
                 "test_examples": len(test),
                 "qlora": args.qlora,
+                "max_length": args.max_length,
             },
             indent=2,
         )
     )
-    (args.output / "test.jsonl").write_text("\n".join(json.dumps(r) for r in test) + "\n")
+    (args.output / "test.jsonl").write_text("\n".join(json.dumps(r) for r in test) + "\n", encoding="utf-8")
     print("Adapter saved. Evaluate on held-out human labels before activating.")
 
 
