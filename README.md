@@ -16,6 +16,8 @@ Evidence-backed project discovery and validation for CS4032 Software Constructio
 
 ## Important completion status
 
+The [user-reviewed scorer snapshot](data/training/scorer-natural-v4-reviewed/README.txt) now passes the [PDF-based training preflight](docs/training-requirements.md): 672 train / 156 validation / 144 hand-checked test examples. Jibran and Alishba jointly checked the test set; a review date is not required. Earlier per-split coverage/percentage thresholds are retained as quality diagnostics, not additional project requirements. No GPU training has run; known distribution limitations remain documented. This current status supersedes the older draft-freeze notes below.
+
 AI draft scores are now available for all 162 natural proposals in the [scored review workbook](artifacts/Natural-Proposals-v4-Scored-Review.xlsx): 972 dimension labels, 7.7% deliberate abstention, with explicit case assumptions and citations. This is ready for label verification; human approval and evidence/distribution gaps still prevent a final training freeze. Your edited original curation workbook is preserved.
 
 Dataset freeze is pending: the balanced v3 bank has a measured title-pattern shortcut (115/144 test labels predictable without evidence). The new [natural-proposal curation workbook](artifacts/Natural-Proposals-v4-Curation.xlsx) and [source-pool card](data/curation/natural-proposals-v4/README.txt) contain 162 external proposal candidates and 972 **unlabeled** tasks. They preserve source wording and connected source groups; they do not establish a corrected label distribution or training readiness. Complete case design, evidence-backed labels and the final audit before training.
