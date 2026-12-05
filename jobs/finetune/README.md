@@ -1,5 +1,13 @@
 # Fine-tuning workflow
 
+## Current YC / GitHub / Stack Exchange review pilot
+
+Use [the audited workbook](../../artifacts/YC-Pilot-Audited-Review.xlsx), starting with **AI audit**, before manual checking. The [audited dataset](../../data/training/yc-pilot-audited-v2/README.txt) preserves the original pilot and narrows context to relevant excerpts. All 60 examples now fit 2,048 tokens (maximum 1,860); the original had 54 overlength examples, maximum 2,618. Source matching confirmed the saved excerpts, but did not establish truth or rubric correctness. Most dated evidence is historical and most issues/questions were already closed or answered. Closed does not necessarily mean fixed, and an answer does not necessarily resolve the user's need.
+
+The 48 training / 12 evaluation rows are insufficient: training needs at least 300 rows after holdout, plus at least 60 genuinely checked evaluation rows and full six-dimension score coverage. Three dimensions currently have only abstentions and learning is always 3. Do not fix this by duplicating or padding drafts. The minimum count expansion is 42 training cases plus eight evaluation cases, each with six dimensions. A practical target is 100 distinct cases: 480 training rows, 60 validation rows and 60 untouched final-test rows. That target still needs evidence quality, anchor coverage and empirical validation. The current training command uses its evaluation split as validation; isolate final-test families before the final model comparison.
+
+The older scorer-v2 bank below is preserved as historical work; do not combine it with the selected-source pilot without checking source selection and family overlap.
+
 This pipeline is provided for execution on a CUDA-capable Colab/Kaggle GPU. It has not been trained merely by being added to the repository.
 
 ## Prepared offline dataset
