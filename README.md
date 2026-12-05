@@ -16,6 +16,8 @@ Evidence-backed project discovery and validation for CS4032 Software Constructio
 
 ## Important completion status
 
+AI draft scores are now available for all 162 natural proposals in the [scored review workbook](artifacts/Natural-Proposals-v4-Scored-Review.xlsx): 972 dimension labels, 7.7% deliberate abstention, with explicit case assumptions and citations. This is ready for label verification; human approval and evidence/distribution gaps still prevent a final training freeze. Your edited original curation workbook is preserved.
+
 Dataset freeze is pending: the balanced v3 bank has a measured title-pattern shortcut (115/144 test labels predictable without evidence). The new [natural-proposal curation workbook](artifacts/Natural-Proposals-v4-Curation.xlsx) and [source-pool card](data/curation/natural-proposals-v4/README.txt) contain 162 external proposal candidates and 972 **unlabeled** tasks. They preserve source wording and connected source groups; they do not establish a corrected label distribution or training readiness. Complete case design, evidence-backed labels and the final audit before training.
 
 The default scorer is an explicitly labeled, **uncalibrated computed baseline**. It abstains on differentiation and risk instead of inventing judgments. Configure a hosted model, or train and activate the local scorer, for complete model-backed assessments. No fine-tuning, human review, model accuracy or grading compliance is claimed merely because scripts exist.
