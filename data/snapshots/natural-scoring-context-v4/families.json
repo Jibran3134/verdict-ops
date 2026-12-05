@@ -1,0 +1,166 @@
+{
+  "education": [
+    "pilot_c6f4cdabc8b23b43",
+    "pilot_a33cbc10b49c1b17"
+  ],
+  "flashcards": [
+    "pilot_f5fc459edfaf6d9d",
+    "pilot_02a8408890ead084"
+  ],
+  "health-records": [
+    "pilot_d012f2620d58144d"
+  ],
+  "personal-finance": [
+    "pilot_a69caddd4f05c98f",
+    "pilot_82754f8142ad612e"
+  ],
+  "agriculture": [
+    "pilot_b80e68f1e8342b0c",
+    "pilot_4ea6ff1389e5631d"
+  ],
+  "robotics": [
+    "pilot_991d362ecab339c8",
+    "pilot_0efcad0e0c95a313"
+  ],
+  "accessibility": [
+    "pilot_c200774dfd5ab8db",
+    "pilot_f4afbf6a431f6414"
+  ],
+  "crisis-mapping": [
+    "pilot_9ad0bedd792c27ff",
+    "pilot_ee722f80a4ab9c27"
+  ],
+  "commerce": [
+    "pilot_0096fb39d8f5defe",
+    "pilot_6e00b45264b04e54"
+  ],
+  "home-automation": [
+    "pilot_6e86b8beb50bbcfa",
+    "pilot_a38eb32c1e463a7f"
+  ],
+  "notes": [
+    "pilot_ac2eec74f99c438a",
+    "pilot_79dd24c198dba6c9"
+  ],
+  "photographs": [
+    "pilot_defe689c96e6319f",
+    "pilot_557734d982d9f622"
+  ],
+  "media-library": [
+    "pilot_fcb5016ac20ce6bc",
+    "pilot_ca6556c94cc571e9"
+  ],
+  "reference-manager": [
+    "pilot_f6576c0d5d724ae5"
+  ],
+  "3d-printing": [
+    "pilot_5a2e4fbadb68db59",
+    "pilot_5268cf98ab16530f"
+  ],
+  "geospatial": [
+    "pilot_b87242dfb5671ab2",
+    "pilot_b917c6143c4ad2b3"
+  ],
+  "passwords": [
+    "pilot_27572fdc0055d66e",
+    "pilot_2dff89c4a3ef6e17"
+  ],
+  "identity": [
+    "pilot_57ea4df37382825e",
+    "pilot_975cdfbc8cbf437b"
+  ],
+  "navigation": [
+    "pilot_6ff20000e7d38a5e",
+    "pilot_a74f4f2625240335"
+  ],
+  "dns": [
+    "pilot_bd9e447b1801df1f",
+    "pilot_12b9f33829204012"
+  ],
+  "file-sharing": [
+    "pilot_e935914e6df86e38",
+    "pilot_8eefefc6af9f2fe4"
+  ],
+  "food-labels": [
+    "pilot_ff4145afd5e44bad",
+    "pilot_921363e5e96660e7"
+  ],
+  "event-ticketing": [
+    "pilot_8818aa5288b5cd48",
+    "pilot_b5200395f7f4c76b"
+  ],
+  "task-management": [
+    "pilot_e32c861b7120b657",
+    "pilot_6bbd89da1a951eab"
+  ],
+  "surveys": [
+    "pilot_f20492172fa29ed3",
+    "pilot_b44d4827e18e70b4"
+  ],
+  "customer-support": [
+    "pilot_003ebaf83d809737",
+    "pilot_1e2f9bf7e8d8547f"
+  ],
+  "crm": [
+    "pilot_09e7dc11f75b03d4",
+    "pilot_6c7a4bc35f6179fb"
+  ],
+  "automation": [
+    "pilot_5471379ee4ff0490",
+    "pilot_caad1571e618729d"
+  ],
+  "database": [
+    "pilot_47e36850a4b81d87",
+    "pilot_0fc6fe19230f9331"
+  ],
+  "video-conferencing": [
+    "pilot_0d9c1457892e0efd",
+    "pilot_83c0ac9634bd8c70"
+  ],
+  "diagramming": [
+    "pilot_b849c6271cda1ccf",
+    "pilot_f1ad73af9bd21cc5"
+  ],
+  "music": [
+    "pilot_f3eb5346d7aebe76",
+    "pilot_b7075b205134aeaf"
+  ],
+  "scientific-computing": [
+    "pilot_83128184b0c8fba3",
+    "pilot_183baf96f0521514"
+  ],
+  "backup": [
+    "pilot_3353e1340267186d",
+    "pilot_0d4afe647562b0d3"
+  ],
+  "observability": [
+    "pilot_046d80cd7ea62016",
+    "pilot_c399eb8ce4684f56"
+  ],
+  "time-tracking": [
+    "pilot_3f66ec177cc391d3"
+  ],
+  "translation": [
+    "pilot_162da47c7b3abac4",
+    "pilot_acc4ccb6b5bacc94"
+  ],
+  "inventory": [
+    "pilot_6493c2dca970b545",
+    "pilot_edea974bee712ce3"
+  ],
+  "document-scanning": [
+    "pilot_26c8d0183e30da4e"
+  ],
+  "messaging": [
+    "pilot_9b84571b54ae6c61",
+    "pilot_aec5dbaacc5c3e54"
+  ],
+  "game-tools": [
+    "pilot_f442a14a970ae3a3",
+    "pilot_51b1bbbd573bfed6"
+  ],
+  "design": [
+    "pilot_e25d5aae975b96db",
+    "pilot_f1ad73af9bd21cc5"
+  ]
+}
