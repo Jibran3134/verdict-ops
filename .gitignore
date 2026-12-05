@@ -18,4 +18,5 @@ test-results/
 *.tsbuildinfo
 Project*.pdf
 pytest-cache-files-*/
+~$*
 

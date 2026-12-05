@@ -1,0 +1,5 @@
+# Preserve packaged artifact bytes and the dataset manifest's integrity hashes.
+*.pdf binary
+*.xlsx binary
+*.zip binary
+data/training/scorer-v2/* -text
