@@ -16,4 +16,9 @@
 - Ensure HTTPS pushes use the selected GitHub CLI credential, not a stale Windows Credential Manager account. Use per-command Git credential helper overrides (empty helper first, then `!gh auth git-credential`) when pushing. Never print tokens.
 - Keep different students' work in separate commits and preferably separate task branches/PRs. Shared tasks require a clear attribution decision; ask who is working if the task ownership is ambiguous. Do not rewrite existing history to manufacture contribution counts.
 - Account availability does not authorize simulated human reviews, annotations or signatures. The instruction to use the relevant student's account applies to development attribution, not invented academic evidence.
-- On 5 December 2026 both saved GitHub credentials authenticated successfully. Alishba initially had no access to the private `Jibran3134/verdict-ops` repository. With the user's explicit approval, a write-access invitation was sent (ID `348907525`); acceptance is pending. Recheck access before her first push; report the blocker rather than silently pushing her work through Jibran's account.
+- On 5 December 2026 both saved GitHub credentials authenticated successfully. Alishba accepted write-access invitation `348907525`; authenticated repository access now confirms `push: true`. Continue verifying the selected account before each person's push.
+
+# Dataset source selection
+
+- The user selected YC, GitHub and Stack Exchange for new dataset work. Do not add Hacker News to the new pilot. Preserve the old scorer-v2 dataset and historical snapshots separately.
+- YC collection uses the explicitly unofficial yc-oss public JSON mirror. Preserve original YC URLs, transport provenance, usage limitations and conservative entity identity. The initial ten-case pilot is an AI draft with no human checks.

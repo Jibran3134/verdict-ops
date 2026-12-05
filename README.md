@@ -93,6 +93,8 @@ The [GPU dataset bundle](artifacts/gpu-training-bundle.zip) packages 624 AI-labe
 
 ## Tests and evaluation
 
+The new **[YC / GitHub / Stack Exchange pilot workbook](artifacts/YC-Pilot-Review.xlsx)** contains ten scoped ideas and 60 AI draft scoring rows, with real source excerpts and zero human checks. It is separate from the older HN-backed bank. Start with its Case index; record actual edits in Review export. See [pilot provenance, limitations and review commands](data/training/yc-pilot-v1/README.txt). The pilot has 48 training / 12 held-out rows and is not training-ready.
+
 ```powershell
 python -m pytest -q
 python -m ruff check app jobs scripts tests

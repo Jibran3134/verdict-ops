@@ -2,6 +2,7 @@
 
 | Date | Tool | Request / generated work | Changes and checks | Reason |
 | --- | --- | --- | --- | --- |
+| 2026-12-05 | Codex | Build the selected YC/GitHub/Stack Exchange ten-idea dataset pilot | Collected short public excerpts through M5, refined noisy queries, preserved entity identity/provenance, drafted 60 rubric rows and a review workbook; scopes/profiles/effort remain hypothetical and human checks remain zero | Start real evidence review under Alishba's assigned ownership without modifying the old HN bank or claiming training completion |
 | 2026-12-05 | Codex | Invite Alishba after explicit user approval | Sent write-access repository invitation 348907525 to AlishbaNasir-eng; acceptance remains pending | Enable her own-account development without using Jibran's credentials for her work |
 | 2026-12-05 | Codex | Verify Alishba's credentials and record shared-laptop attribution | Authenticated as AlishbaNasir-eng, confirmed account ID and missing private-repository permission/invitation, then restored Jibran3134; documented per-task login, author and push-credential selection | Attribute future work correctly without reassigning historical commits or simulating human reviews |
 | 2026-12-05 | Codex | Divide the project between two students | Assigned Jibran application/verdict/platform ownership and the teammate evidence/agents/model ownership; split human checks and submission duties with cross-review and acceptance criteria in contributions.md | Make remaining work actionable without inventing past authorship, human reviews or signatures |
