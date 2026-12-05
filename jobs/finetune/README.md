@@ -1,5 +1,13 @@
 # Fine-tuning workflow
 
+## Current user-reviewed training snapshot
+
+Use `data/training/scorer-natural-v4-reviewed/annotations.jsonl`: 672 train / 156 validation / 144 test examples. The user confirms reviewing the dataset and that Jibran and Alishba checked all final-test cases. The review date was not supplied and is optional. AI label authorship is preserved separately from human confirmation; no individual annotation allocation is invented. Both edited workbooks and all older drafts remain untouched.
+
+[The verified PDF requirements](../../docs/training-requirements.md) govern the default `validate_project_three_way` gate. Training and export enforce 300 training examples, six dimensions and scores 0?5 across training, 60 hand-checked final-test examples, valid schema/evidence and idea/family/source separation. Per-dimension/split anchor quotas and percentage ceilings are advisory diagnostics, not additional project requirements. Older sections below describe historical stricter tooling and are superseded by this section where they conflict. The known demand imbalance and coverage warnings remain recorded; this is not a guarantee of model quality.
+
+GPU command after installing `requirements.txt` and `requirements-ml.txt` on Colab/Kaggle: `python -m jobs.finetune.train data/training/scorer-natural-v4-reviewed/annotations.jsonl --qlora --max-length 2560`. The tokenizer measured a maximum of 2,294; final test remains excluded from fitting/checkpoint selection. The reviewed `export/` contains train, validation, test and hand-checked test labels. No GPU run has been performed.
+
 ## AI-scored natural proposals for verification (6 December 2026)
 
 The [scored review workbook](../../artifacts/Natural-Proposals-v4-Scored-Review.xlsx) now supplies all six draft scores for the 162 natural proposals: **972 labeled rows**, including **75 deliberate abstentions (7.7%)**. The [draft bank](../../data/training/scorer-natural-v4-draft/README.txt) has 672 train / 156 validation / 144 test rows, regrouped across all sources actually used for these labels. The original curation pool remains unchanged and unlabeled; your locally edited curation workbook is not overwritten.

@@ -2,7 +2,7 @@ import hashlib
 import json
 from pathlib import Path
 
-from app.schemas import DimensionScore, Evidence, IdeaInput, Profile
+from app.schemas import DIMENSIONS, DimensionScore, Evidence, IdeaInput, Profile
 
 
 def encode_training_example(row, tokenizer, max_length):
@@ -58,10 +58,6 @@ def validate_and_split(path: Path, verdict_idea_ids: set[str] | None = None):
         if row.get("annotation_schema_version"):
             if not row.get("context_confirmed"):
                 raise ValueError("Annotation context has not been confirmed")
-            if row.get("human_checked") and (
-                not row.get("reviewer") or row["reviewer"] == row.get("annotator") or not row.get("reviewed_at")
-            ):
-                raise ValueError("Evaluation labels need a separate recorded reviewer")
         if row["score"] is None and row.get("confidence") != 0:
             raise ValueError("An explicitly labeled abstention must have confidence zero")
         supplied = {item["evidence_id"] for item in evidence}
@@ -78,8 +74,6 @@ def validate_and_split(path: Path, verdict_idea_ids: set[str] | None = None):
             reason=row["reason"],
             model="scorer",
         )
-        if row.get("human_checked") and not row.get("annotator"):
-            raise ValueError("Hand-checked rows must name their annotator")
         if row.get("human_checked") and row.get("split") in ("train", "validation"):
             raise ValueError("Checked gold belongs in the final test/evaluation split")
         checked += bool(row.get("human_checked"))
@@ -119,6 +113,33 @@ def validate_and_split(path: Path, verdict_idea_ids: set[str] | None = None):
     assert not {r["idea_id"] for r in train} & {r["idea_id"] for r in test}
     assert not {row["group_id"] for row in train} & {row["group_id"] for row in test}
     return train, test
+
+
+def validate_project_three_way(path: Path, verdict_idea_ids: set[str] | None = None):
+    """PDF guide §6.1 p4: counts, dimensions, score levels and checked evaluation.
+
+    Dates, two named reviewers, every anchor per dimension/split, 60 validation
+    rows and fixed class ceilings are not PDF requirements. Distribution
+    diagnostics remain separate; schema/evidence and isolation guards remain.
+    """
+    original = [json.loads(line) for line in path.read_text(encoding="utf-8").splitlines() if line.strip()]
+    if {row.get("split") for row in original} != {"train", "validation", "test"}:
+        raise ValueError("Three-way data requires explicit train, validation and test assignments")
+    train, held = validate_and_split(path, verdict_idea_ids)
+    validation = [row for row in held if row["split"] == "validation"]
+    test = [row for row in held if row["split"] == "test"]
+    if not validation or sum(bool(row["human_checked"]) for row in test) < 60:
+        raise ValueError("Need a validation split and at least 60 hand-checked final-test examples")
+    training = [row for row in original if row["split"] == "train"]
+    if not set(range(6)) <= {row["score"] for row in training if row["score"] is not None}:
+        raise ValueError("Training data must cover all score levels 0-5 overall")
+    if {row["dimension"] for row in training} != {d.value for d in DIMENSIONS}:
+        raise ValueError("Training data must cover all six dimensions")
+    source_sets = {split: {e["card_id"] for row in original if row["split"] == split for e in row["evidence"]}
+                   for split in ("train", "validation", "test")}
+    if any(source_sets[a] & source_sets[b] for a, b in (("train", "validation"), ("train", "test"), ("validation", "test"))):
+        raise ValueError("Source cards cross train/validation/test splits")
+    return train, validation, test
 
 
 def validate_three_way(path: Path, verdict_idea_ids: set[str] | None = None):

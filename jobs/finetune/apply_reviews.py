@@ -34,13 +34,12 @@ def apply_reviews(rows, reviews):
             selected_evidence_ids=json.loads(review["selected_evidence_ids"]),
             context_confirmed=boolean(review["context_confirmed"]),
             human_checked=boolean(review["human_checked"]), annotator=review["annotator"].strip(),
-            reviewer=review["reviewer"].strip() or None, reviewed_at=review["reviewed_at"].strip() or None,
+            reviewer=review.get("reviewer", "").strip() or None, reviewed_at=review.get("reviewed_at", "").strip() or None,
         )
         if row["human_checked"] and (
-            not row["context_confirmed"] or not row["annotator"] or not row["reviewer"]
-            or row["reviewer"] == row["annotator"] or not row["reviewed_at"] or row["split"] not in ("evaluation", "test")
+            not row["context_confirmed"] or row["split"] not in ("evaluation", "test")
         ):
-            raise ValueError("A checked evaluation row needs confirmed context, annotator, separate reviewer and date")
+            raise ValueError("A checked evaluation row needs confirmed context and an evaluation/test assignment")
         if row["score"] is None and (row["confidence"] != 0 or row["selected_evidence_ids"]):
             raise ValueError("Abstention must have zero confidence and no citations")
         supplied = {e["evidence_id"] for e in row["evidence"]}

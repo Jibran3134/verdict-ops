@@ -4,7 +4,7 @@ import argparse
 import json
 from pathlib import Path
 
-from jobs.finetune.dataset import validate_and_split, validate_three_way
+from jobs.finetune.dataset import validate_and_split, validate_project_three_way
 
 
 def main():
@@ -21,7 +21,7 @@ def main():
     three_way = any(row.get("split") in ("validation", "test") for row in original)
     try:
         if three_way:
-            train, validation, evaluation = validate_three_way(args.dataset, forbidden)
+            train, validation, evaluation = validate_project_three_way(args.dataset, forbidden)
         else:
             train, evaluation = validate_and_split(args.dataset, forbidden)
     except ValueError as exc:
