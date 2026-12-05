@@ -1,0 +1,38 @@
+{
+  "version": "yc-pilot-audited-v2",
+  "rows": 60,
+  "splits": {
+    "train": 48,
+    "evaluation": 12
+  },
+  "human_checked": 0,
+  "training_ready": false,
+  "tokens": {
+    "tokenizer": "Qwen/Qwen2.5-1.5B-Instruct",
+    "examples": 60,
+    "tokenizer_sha256": "c0382117ea329cdf097041132f6d735924b697924d6f6fc3945713e96ce87539",
+    "template_sha256": "5b5d4f65d0acd3b2d56a35b56d374a36cbc1c8fa5cf3b3febbbfabf22f359583",
+    "min_tokens": 1525,
+    "max_tokens": 1860,
+    "mean_tokens": 1714.8,
+    "min_answer_tokens": 73,
+    "over_1536": 57,
+    "over_2048": 0,
+    "recommended_max_length": 2048
+  },
+  "files": {
+    "annotations.jsonl": "10dadcbfb2b0b51e28797b2948d2dfad71a491cf4e2430cfa9c57158d4ea38bc",
+    "audit.json": "5b26540bdeb58cd474ffdccdfe01c38fff7dcf2c5d5d5ab117d604de5b406844",
+    "curation.json": "8c79354044a24e0ad3cdf7cef6ad69b76b327d41051a85fc983c4e1dfa691875",
+    "evaluation.draft.jsonl": "3534d6c4717fba2e5ce52c8eeb39ce5ba735b1708c4dd524b013cf2b352678fb",
+    "README.txt": "f1e28b15054d4dc56226c5ec07f373d33cc786d3b50f002c854f8c56bbb42e76",
+    "review.csv": "7daf6cde32b6db614f9a13b4255450a4f231f0bd3acd1119205578527fe2db1e",
+    "source-verification.json": "3346bdaa0dd7ac6a6af151684a6650877bdb6d038926df98c11ab351c936c483",
+    "sources.jsonl": "b2ad360ea1c6b36a045e581fdc3deb840b365dd214ec738359db7b2068ba8165",
+    "train.draft.jsonl": "216fadec6b92482789834f69c4b4a43eb5e9f10f279f3bce6842ef1f0514df6b"
+  },
+  "workbook": {
+    "path": "artifacts/YC-Pilot-Audited-Review.xlsx",
+    "sha256": "2468de6cce980b2163dd242caab95502ffcf8180bb4aa11e5b317297cbccbcef"
+  }
+}

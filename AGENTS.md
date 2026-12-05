@@ -22,3 +22,4 @@
 
 - The user selected YC, GitHub and Stack Exchange for new dataset work. Do not add Hacker News to the new pilot. Preserve the old scorer-v2 dataset and historical snapshots separately.
 - YC collection uses the explicitly unofficial yc-oss public JSON mirror. Preserve original YC URLs, transport provenance, usage limitations and conservative entity identity. The initial ten-case pilot is an AI draft with no human checks.
+- Start manual dataset review from `artifacts/YC-Pilot-Audited-Review.xlsx` and `data/training/yc-pilot-audited-v2`; preserve the original v1 pilot. The audited pilot fits 2,048 tokens but remains too small and lacks numeric anchors. AI audits/source matching never count as human checks. Expand diverse cases before training and reserve final-test families separately from the trainer's validation set.
