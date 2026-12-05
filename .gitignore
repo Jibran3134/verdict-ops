@@ -19,4 +19,6 @@ test-results/
 Project*.pdf
 pytest-cache-files-*/
 ~$*
+data/snapshots/yc-research-v1/
+data/snapshots/yc-research-v2/
 

@@ -1,0 +1,16 @@
+{
+  "sources": 563,
+  "research_families": 24,
+  "source_platforms": [
+    "github",
+    "stackexchange",
+    "yc"
+  ],
+  "human_reviewed": false,
+  "note": "Public candidate research, not verified labels; only selected records enter the scoring bank",
+  "files": {
+    "curation.json": "3db8bd49c6084da567d810154395439d8cc084e6024ed994f56c90b5ad2909d8",
+    "families.json": "e14b5a9a0f834c640519b82cd1ca0552fe0f40ad0d7e78d4b58647ea3971c423",
+    "sources.jsonl": "a9020397c33d7d1200597697e978eec9e5ad402e8dca58c49a33f01e2e50a36c"
+  }
+}
