@@ -2,6 +2,7 @@
 
 | Date | Tool | Request / generated work | Changes and checks | Reason |
 | --- | --- | --- | --- | --- |
+| 2026-12-05 | Codex | Divide the project between two students | Assigned Jibran application/verdict/platform ownership and the teammate evidence/agents/model ownership; split human checks and submission duties with cross-review and acceptance criteria in contributions.md | Make remaining work actionable without inventing past authorship, human reviews or signatures |
 | 2026-12-05 | Codex | Audit both project PDFs, local changes and live GitHub; establish regular commits and automatic merges | Verified 95 backend tests, two UI tests, build, lint, configured typing, retrieval and manifests; recorded gaps in status; removed required GitHub review approval only on explicit user instruction while retaining three required checks and strict protection | Preserve existing work and allow green-check merges; no human labels, peer reviews, training results or current deployment are fabricated |
 | 2026-11-29 | Codex | Read both project PDFs; design a compressed implementation plan | Compared guide interfaces, gates, deployment rules and submission minimums | Prioritize a working end-to-end system |
 | 2026-11-29 | Codex | Generate application, UI, data connectors, tests, containers, deployment and training scripts | Ran backend tests; fixed compilation/type issues; checked dependency advisories; preserved abstentions | Build the first implementation rapidly |
