@@ -1,0 +1,389 @@
+{
+  "provenance": "Research targets only; proposed matches are not competitor or relevance findings. Unavailable YC slugs and inappropriate Q&A matches are reported rather than invented.",
+  "families": [
+    {
+      "id": "education",
+      "repo": "learningequality/kolibri",
+      "yc_slug": "learningequality",
+      "site": "education",
+      "question": "offline learning",
+      "adjacent_repo": "civicrm/civicrm-core"
+    },
+    {
+      "id": "flashcards",
+      "repo": "ankitects/anki",
+      "yc_slug": "quizlet",
+      "site": "stackoverflow",
+      "question": "flashcard spaced repetition",
+      "adjacent_repo": "open-spaced-repetition/fsrs4anki"
+    },
+    {
+      "id": "health-records",
+      "repo": "openemr/openemr",
+      "yc_slug": "medplum",
+      "site": "stackoverflow",
+      "question": "FHIR patient records",
+      "adjacent_repo": "medplum/medplum"
+    },
+    {
+      "id": "personal-finance",
+      "repo": "actualbudget/actual",
+      "yc_slug": "mint",
+      "site": "money",
+      "question": "budget categories",
+      "adjacent_repo": "firefly-iii/firefly-iii"
+    },
+    {
+      "id": "agriculture",
+      "repo": "farmOS/farmOS",
+      "yc_slug": "farmers-business-network",
+      "site": "gardening",
+      "question": "harvest record",
+      "adjacent_repo": "OpenFarmCC/OpenFarm"
+    },
+    {
+      "id": "robotics",
+      "repo": "ros2/rviz",
+      "yc_slug": "openrobotics",
+      "site": "robotics",
+      "question": "robot visualization",
+      "adjacent_repo": "RobotWebTools/rosbridge_suite"
+    },
+    {
+      "id": "accessibility",
+      "repo": "nvaccess/nvda",
+      "yc_slug": "be-my-eyes",
+      "site": "superuser",
+      "question": "screen reader",
+      "adjacent_repo": "kovidgoyal/calibre"
+    },
+    {
+      "id": "crisis-mapping",
+      "repo": "ushahidi/platform",
+      "yc_slug": "ushahidi",
+      "site": "gis",
+      "question": "mapping reports",
+      "adjacent_repo": "qgis/QGIS"
+    },
+    {
+      "id": "commerce",
+      "repo": "saleor/saleor",
+      "yc_slug": "shoptiques",
+      "site": "stackoverflow",
+      "question": "ecommerce inventory",
+      "adjacent_repo": "medusajs/medusa"
+    },
+    {
+      "id": "home-automation",
+      "repo": "home-assistant/core",
+      "yc_slug": "naran",
+      "site": "iot",
+      "question": "home automation",
+      "adjacent_repo": "openhab/openhab-core"
+    },
+    {
+      "id": "notes",
+      "repo": "laurent22/joplin",
+      "yc_slug": "mem",
+      "site": "superuser",
+      "question": "notes synchronization",
+      "adjacent_repo": "AppFlowy-IO/AppFlowy"
+    },
+    {
+      "id": "photographs",
+      "repo": "immich-app/immich",
+      "yc_slug": "photopile",
+      "site": "photo",
+      "question": "photo metadata",
+      "adjacent_repo": "photoprism/photoprism"
+    },
+    {
+      "id": "media-library",
+      "repo": "jellyfin/jellyfin",
+      "yc_slug": "plex",
+      "site": "superuser",
+      "question": "media library",
+      "adjacent_repo": "xbmc/xbmc"
+    },
+    {
+      "id": "reference-manager",
+      "repo": "zotero/zotero",
+      "yc_slug": "paperpile",
+      "site": "academia",
+      "question": "reference management",
+      "adjacent_repo": "JabRef/jabref"
+    },
+    {
+      "id": "3d-printing",
+      "repo": "prusa3d/PrusaSlicer",
+      "yc_slug": "astroprint",
+      "site": "3dprinting",
+      "question": "support generation",
+      "adjacent_repo": "SoftFever/OrcaSlicer"
+    },
+    {
+      "id": "electronics",
+      "repo": "KiCad/kicad-source-mirror",
+      "yc_slug": "jlcpcb",
+      "site": "electronics",
+      "question": "PCB design",
+      "adjacent_repo": "LibrePCB/LibrePCB"
+    },
+    {
+      "id": "geospatial",
+      "repo": "qgis/QGIS",
+      "yc_slug": "felt",
+      "site": "gis",
+      "question": "coordinate reference system",
+      "adjacent_repo": "OSGeo/grass"
+    },
+    {
+      "id": "passwords",
+      "repo": "dani-garcia/vaultwarden",
+      "yc_slug": "bitwarden",
+      "site": "superuser",
+      "question": "password manager",
+      "adjacent_repo": "keepassxreboot/keepassxc"
+    },
+    {
+      "id": "identity",
+      "repo": "authelia/authelia",
+      "yc_slug": "auth0",
+      "site": "stackoverflow",
+      "question": "single sign on",
+      "adjacent_repo": "goauthentik/authentik"
+    },
+    {
+      "id": "navigation",
+      "repo": "organicmaps/organicmaps",
+      "yc_slug": "routific",
+      "site": "travel",
+      "question": "offline maps",
+      "adjacent_repo": "osmandapp/OsmAnd"
+    },
+    {
+      "id": "dns",
+      "repo": "pi-hole/pi-hole",
+      "yc_slug": "nextdns",
+      "site": "superuser",
+      "question": "DNS blocking",
+      "adjacent_repo": "AdguardTeam/AdGuardHome"
+    },
+    {
+      "id": "file-sharing",
+      "repo": "nextcloud/server",
+      "yc_slug": "filestack",
+      "site": "superuser",
+      "question": "file synchronization",
+      "adjacent_repo": "syncthing/syncthing"
+    },
+    {
+      "id": "reading",
+      "repo": "kovidgoyal/calibre",
+      "yc_slug": "scribd",
+      "site": "ebooks",
+      "question": "ebook library",
+      "adjacent_repo": "Readarr/Readarr"
+    },
+    {
+      "id": "food-labels",
+      "repo": "openfoodfacts/openfoodfacts-server",
+      "yc_slug": "yuka",
+      "site": "cooking",
+      "question": "nutrition labels",
+      "adjacent_repo": "openfoodfacts/smooth-app"
+    },
+    {
+      "id": "event-ticketing",
+      "repo": "pretix/pretix",
+      "yc_slug": "eventjoy",
+      "site": "webapps",
+      "question": "event tickets",
+      "adjacent_repo": "alfio-event/alf.io"
+    },
+    {
+      "id": "task-management",
+      "repo": "go-vikunja/vikunja",
+      "yc_slug": "todoist",
+      "site": "webapps",
+      "question": "task management",
+      "adjacent_repo": "vikunja/vikunja"
+    },
+    {
+      "id": "scheduling",
+      "repo": "calcom/cal.com",
+      "yc_slug": "cal-com",
+      "site": "webapps",
+      "question": "calendar scheduling",
+      "adjacent_repo": "easyappointments/easyappointments"
+    },
+    {
+      "id": "surveys",
+      "repo": "formbricks/formbricks",
+      "yc_slug": "formbricks",
+      "site": "webapps",
+      "question": "survey branching",
+      "adjacent_repo": "LimeSurvey/LimeSurvey"
+    },
+    {
+      "id": "customer-support",
+      "repo": "chatwoot/chatwoot",
+      "yc_slug": "chatwoot",
+      "site": "webapps",
+      "question": "customer support inbox",
+      "adjacent_repo": "freescout-help-desk/freescout"
+    },
+    {
+      "id": "crm",
+      "repo": "twentyhq/twenty",
+      "yc_slug": "twenty",
+      "site": "webapps",
+      "question": "CRM contacts",
+      "adjacent_repo": "salesagility/SuiteCRM"
+    },
+    {
+      "id": "automation",
+      "repo": "n8n-io/n8n",
+      "yc_slug": "n8n",
+      "site": "stackoverflow",
+      "question": "workflow automation",
+      "adjacent_repo": "activepieces/activepieces"
+    },
+    {
+      "id": "database",
+      "repo": "nocodb/nocodb",
+      "yc_slug": "nocodb",
+      "site": "stackoverflow",
+      "question": "spreadsheet database",
+      "adjacent_repo": "baserow/baserow"
+    },
+    {
+      "id": "video-conferencing",
+      "repo": "jitsi/jitsi-meet",
+      "yc_slug": "daily",
+      "site": "superuser",
+      "question": "video conference",
+      "adjacent_repo": "bigbluebutton/bigbluebutton"
+    },
+    {
+      "id": "diagramming",
+      "repo": "excalidraw/excalidraw",
+      "yc_slug": "eraser",
+      "site": "webapps",
+      "question": "collaborative diagram",
+      "adjacent_repo": "jgraph/drawio"
+    },
+    {
+      "id": "3d-modelling",
+      "repo": "blender/blender",
+      "yc_slug": "spline",
+      "site": "blender",
+      "question": "geometry nodes",
+      "adjacent_repo": "FreeCAD/FreeCAD"
+    },
+    {
+      "id": "music",
+      "repo": "musescore/MuseScore",
+      "yc_slug": "flat",
+      "site": "music",
+      "question": "music notation",
+      "adjacent_repo": "audacity/audacity"
+    },
+    {
+      "id": "scientific-computing",
+      "repo": "jupyterlab/jupyterlab",
+      "yc_slug": "deepnote",
+      "site": "stackoverflow",
+      "question": "notebook collaboration",
+      "adjacent_repo": "marimo-team/marimo"
+    },
+    {
+      "id": "language-learning",
+      "repo": "LibreLingo/LibreLingo",
+      "yc_slug": "duolingo",
+      "site": "languagelearning",
+      "question": "vocabulary practice",
+      "adjacent_repo": "AnkiDroid/Anki-Android"
+    },
+    {
+      "id": "backup",
+      "repo": "restic/restic",
+      "yc_slug": "backupify",
+      "site": "superuser",
+      "question": "incremental backup",
+      "adjacent_repo": "borgbackup/borg"
+    },
+    {
+      "id": "observability",
+      "repo": "grafana/grafana",
+      "yc_slug": "grafana-labs",
+      "site": "stackoverflow",
+      "question": "dashboard alert",
+      "adjacent_repo": "netdata/netdata"
+    },
+    {
+      "id": "project-planning",
+      "repo": "opf/openproject",
+      "yc_slug": "plane",
+      "site": "pm",
+      "question": "project dependencies",
+      "adjacent_repo": "makeplane/plane"
+    },
+    {
+      "id": "time-tracking",
+      "repo": "ActivityWatch/activitywatch",
+      "yc_slug": "rescuetime",
+      "site": "superuser",
+      "question": "time tracking",
+      "adjacent_repo": "kimai/kimai"
+    },
+    {
+      "id": "translation",
+      "repo": "WeblateOrg/weblate",
+      "yc_slug": "crowdin",
+      "site": "stackoverflow",
+      "question": "translation plural",
+      "adjacent_repo": "crowdin/crowdin-cli"
+    },
+    {
+      "id": "inventory",
+      "repo": "inventree/InvenTree",
+      "yc_slug": "sortly",
+      "site": "stackoverflow",
+      "question": "inventory barcode",
+      "adjacent_repo": "snipe/snipe-it"
+    },
+    {
+      "id": "document-scanning",
+      "repo": "paperless-ngx/paperless-ngx",
+      "yc_slug": "genei",
+      "site": "superuser",
+      "question": "OCR document search",
+      "adjacent_repo": "docspell/docspell"
+    },
+    {
+      "id": "messaging",
+      "repo": "zulip/zulip",
+      "yc_slug": "zulip",
+      "site": "webapps",
+      "question": "threaded chat",
+      "adjacent_repo": "mattermost/mattermost"
+    },
+    {
+      "id": "game-tools",
+      "repo": "godotengine/godot",
+      "yc_slug": "playcanvas",
+      "site": "gamedev",
+      "question": "game editor",
+      "adjacent_repo": "phaserjs/phaser"
+    },
+    {
+      "id": "design",
+      "repo": "penpot/penpot",
+      "yc_slug": "penpot",
+      "site": "graphicdesign",
+      "question": "design components",
+      "adjacent_repo": "excalidraw/excalidraw"
+    }
+  ]
+}

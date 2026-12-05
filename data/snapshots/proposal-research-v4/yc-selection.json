@@ -1,0 +1,16 @@
+{
+  "categories": {
+    "developer-tools": 4,
+    "education": 4,
+    "health-tech": 4,
+    "fintech": 4,
+    "agriculture": 4,
+    "robotics": 4,
+    "productivity": 4,
+    "design-tools": 4,
+    "open-source": 4
+  },
+  "method": "Stable source-only hash sampling; no score optimization",
+  "source": "yc-oss unofficial mirror",
+  "human_reviewed": false
+}

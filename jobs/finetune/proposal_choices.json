@@ -1,0 +1,216 @@
+{
+  "provenance": "AI source shortlist after inspecting all saved candidate titles; source-context review follows in the workbook. Not human annotation or completed semantic verification. Prioritize concrete workflows; omit release trackers, build maintenance and test submissions. Some bug reports are retained as real problem hypotheses, not promised novel products.",
+  "human_reviewed": false,
+  "choices": {
+    "education": [
+      "pilot_ec5dab1fc1fb4c7b",
+      "pilot_07ccb6804e8f30d7",
+      "pilot_2c101157d7fdb922"
+    ],
+    "flashcards": [
+      "pilot_adf7a98ff0bc8a33",
+      "pilot_5d0e4ae2fa9c58f7",
+      "pilot_45bbcae4a52d7717"
+    ],
+    "health-records": [
+      "pilot_8f15dba32410e343",
+      "pilot_d4e8bf8095983d33",
+      "pilot_f8651b2defbf9fbd"
+    ],
+    "personal-finance": [
+      "pilot_84fbf2f9aaef48b7",
+      "pilot_2414379f46690889",
+      "pilot_8da8177fcbd5c0f8"
+    ],
+    "agriculture": [
+      "pilot_0fcfb04d26a1979c",
+      "pilot_306786a7ad18faf7",
+      "pilot_b55b7416b45de0a5"
+    ],
+    "robotics": [
+      "pilot_c276de4d8bfc04e7",
+      "pilot_aa5cc2e53376064c",
+      "pilot_2ce3667816260e9a"
+    ],
+    "accessibility": [
+      "pilot_0b2345baca24f8f2",
+      "pilot_add92bfeb772dd87",
+      "pilot_4aff6284a2f00fcb"
+    ],
+    "crisis-mapping": [
+      "pilot_65e4f7cb5baed90c",
+      "pilot_8c239ad803d7c72e",
+      "pilot_7c242d49c78cf83e"
+    ],
+    "commerce": [
+      "pilot_8c2351cd79d3d60f",
+      "pilot_6113d2b3bccb1f92",
+      "pilot_19ad894ebc66aeca"
+    ],
+    "home-automation": [
+      "pilot_ebacd62cbff7a7dc",
+      "pilot_64efc02e082be0d2",
+      "pilot_8a8aa6194408a15b"
+    ],
+    "notes": [
+      "pilot_6491b1455c6dcad8",
+      "pilot_37867443c063c0b4",
+      "pilot_d6ecd03db40cc280"
+    ],
+    "photographs": [
+      "pilot_cdd09dee573821c0",
+      "pilot_0271d4eef09ebf70",
+      "pilot_7f5f6321751475bf"
+    ],
+    "media-library": [
+      "pilot_bcb99a06b2a8cf55",
+      "pilot_b3bb6dfaeab8d322",
+      "pilot_9351880a174c8262"
+    ],
+    "reference-manager": [
+      "pilot_1717cff432b24db3",
+      "pilot_7b4e5557977135b1",
+      "pilot_6d99f7c636afe238"
+    ],
+    "3d-printing": [
+      "pilot_f6306b1caf17b24b",
+      "pilot_1037666ea2865b74",
+      "pilot_bfbb9f524b0b4a08"
+    ],
+    "geospatial": [
+      "pilot_cbae62d2e4caff7e",
+      "pilot_539566da4ed67fe8",
+      "pilot_647134790214f57a"
+    ],
+    "passwords": [
+      "pilot_ac8b4b8b3b84da0b",
+      "pilot_c698406cd40b665d",
+      "pilot_d52860286ddbea6a"
+    ],
+    "identity": [
+      "pilot_abd3483bba060a9e",
+      "pilot_102e5ea47e1ecef0",
+      "pilot_5997cd5266d523c9"
+    ],
+    "navigation": [
+      "pilot_e00ef4947aeaa545",
+      "pilot_8b3dfe23685a5a85",
+      "pilot_1e5eaeb66083dd16"
+    ],
+    "dns": [
+      "pilot_81d83d19e3eb8150",
+      "pilot_1320227a9938a5bb",
+      "pilot_643741b962dfb0af"
+    ],
+    "file-sharing": [
+      "pilot_ac597a9ae581f2e1",
+      "pilot_7c1bff9cd5dcead3",
+      "pilot_d540f8268e7e417f"
+    ],
+    "food-labels": [
+      "pilot_426169485ad3f86d",
+      "pilot_bebeaac110f80a6f",
+      "pilot_d0adca07e817336f"
+    ],
+    "event-ticketing": [
+      "pilot_3e3b18894a7c35ca",
+      "pilot_77ea92a028fee4a3",
+      "pilot_1adbaef81c9f507d"
+    ],
+    "task-management": [
+      "pilot_e87e6207e18df2c6",
+      "pilot_2a9c4e4ae088ab4c",
+      "pilot_75ed0cf5ebb17b9b"
+    ],
+    "surveys": [
+      "pilot_af0a588c050d38cb",
+      "pilot_420abf327c945a5c",
+      "pilot_21de94077d0cce29"
+    ],
+    "customer-support": [
+      "pilot_9e8924bb34da7342",
+      "pilot_c5c2a40e5677fd49",
+      "pilot_06265e8d5c2332ec"
+    ],
+    "crm": [
+      "pilot_f4f0ad6e27486980",
+      "pilot_5e3c83e211fa75c9",
+      "pilot_78cb8129f334794d"
+    ],
+    "automation": [
+      "pilot_c573e0f4ec17621e",
+      "pilot_7eba68499e7a2c35",
+      "pilot_2b12f1cab03c0445"
+    ],
+    "database": [
+      "pilot_d13c734268e4cae9",
+      "pilot_e5d4f89c4b1c2443",
+      "pilot_c850e4820c70a1af"
+    ],
+    "video-conferencing": [
+      "pilot_b031e2cc4ec553dc",
+      "pilot_0647067e523ad71b",
+      "pilot_aef28279b63000fb"
+    ],
+    "diagramming": [
+      "pilot_6f89f747b1511820",
+      "pilot_d7926cd9e6d17acb",
+      "pilot_ae8ecca41a395bcb"
+    ],
+    "music": [
+      "pilot_54d7bf8c46bd2dde",
+      "pilot_1ffb430dfdf4fd61",
+      "pilot_03e98559cc28c0e8"
+    ],
+    "scientific-computing": [
+      "pilot_7bb1e367bdc93f52",
+      "pilot_b511cabf0e7b0279",
+      "pilot_6a0e81450acfe0b6"
+    ],
+    "backup": [
+      "pilot_a3a83945e370b96e",
+      "pilot_ed5a1a7cdaf74040",
+      "pilot_22ac8ea54c6092f4"
+    ],
+    "observability": [
+      "pilot_7850d72e381e4806",
+      "pilot_d55552fd2d4273c0",
+      "pilot_2cf570cd830631fb"
+    ],
+    "time-tracking": [
+      "pilot_3d252498677116dc",
+      "pilot_55b262ecc7b0a371",
+      "pilot_8a8e547b5ec073df"
+    ],
+    "translation": [
+      "pilot_ffaddb913f0d4e08",
+      "pilot_6fbd20135bbf5681",
+      "pilot_cba8cf918077b44f"
+    ],
+    "inventory": [
+      "pilot_a95b9c4e971d43db",
+      "pilot_f91fd92a6a11c46c",
+      "pilot_52538df9a749dce6"
+    ],
+    "document-scanning": [
+      "pilot_cd7dbb1912f7f7ed",
+      "pilot_e6339ace2bb7a7f3",
+      "pilot_fced9250f7bebb00"
+    ],
+    "messaging": [
+      "pilot_54b109cc64cd0542",
+      "pilot_b264bac7115d9f8b",
+      "pilot_6bec023e6915b968"
+    ],
+    "game-tools": [
+      "pilot_65263ecbc916cd16",
+      "pilot_458160cc980052e3",
+      "pilot_069e9b0042065367"
+    ],
+    "design": [
+      "pilot_13ee366982f01539",
+      "pilot_ccac875339d8e315",
+      "pilot_cb4db6ae5e33f2cd"
+    ]
+  }
+}
