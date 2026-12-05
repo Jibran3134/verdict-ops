@@ -1,0 +1,9 @@
+fastapi==0.165.0
+uvicorn==0.55.0
+pydantic==2.14.4
+sqlalchemy==2.1.9
+httpx==0.28.1
+psycopg[binary]==3.3.9
+redis==8.2.0
+PyYAML==6.0.4
+Protego==0.7.0

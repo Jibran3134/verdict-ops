@@ -1,0 +1,140 @@
+{
+  "rows": 624,
+  "ideas": 104,
+  "families": 25,
+  "train_rows": 528,
+  "evaluation_rows": 96,
+  "human_checked_rows": 0,
+  "numeric_rows": 438,
+  "abstention_rows": 186,
+  "dimension_histograms": {
+    "demand_pain": {
+      "3": 8,
+      "2": 20,
+      "1": 40,
+      "abstain": 36
+    },
+    "competition": {
+      "abstain": 64,
+      "3": 20,
+      "2": 20
+    },
+    "differentiation": {
+      "abstain": 86,
+      "0": 6,
+      "1": 6,
+      "2": 6
+    },
+    "feasibility": {
+      "0": 26,
+      "4": 8,
+      "3": 4,
+      "5": 31,
+      "2": 32,
+      "1": 3
+    },
+    "risk": {
+      "3": 84,
+      "2": 20
+    },
+    "learning": {
+      "3": 75,
+      "4": 26,
+      "2": 3
+    }
+  },
+  "missing_numeric_anchors": {
+    "demand_pain": [
+      0,
+      4,
+      5
+    ],
+    "competition": [
+      0,
+      1,
+      4,
+      5
+    ],
+    "differentiation": [
+      3,
+      4,
+      5
+    ],
+    "feasibility": [],
+    "risk": [
+      0,
+      1,
+      4,
+      5
+    ],
+    "learning": [
+      0,
+      1,
+      5
+    ]
+  },
+  "family_overlap": [],
+  "source_card_overlap": [
+    "card_be9bed8bdb606bf0"
+  ],
+  "source_cards": 51,
+  "source_platforms": {
+    "stackexchange": 27,
+    "github": 14,
+    "hackernews": 10
+  },
+  "training_ready": false,
+  "blocked_on": "At least 60 held-out rows need genuine recorded human checks; all training contexts/AI labels need inspection. This bank also lacks some per-dimension score anchors.",
+  "limitations": [
+    "Small developer-focused corpus; no strong high-demand or unique-gap labels are invented.",
+    "Family splits prevent idea/profile leakage; some public source cards occur in both splits.",
+    "Effort estimates, profiles and judgments are AI-authored assumptions, not empirical measurements.",
+    "Differentiation includes synthetic clone/cosmetic/minor-improvement contrasts. Strong independently supported unmet-feature anchors remain unavailable.",
+    "Risk scores assess stated scope only; no legal/security audit or blocker-free guarantee."
+  ],
+  "token_lengths": {
+    "tokenizer": "Qwen/Qwen2.5-1.5B-Instruct",
+    "examples": 624,
+    "tokenizer_sha256": "c0382117ea329cdf097041132f6d735924b697924d6f6fc3945713e96ce87539",
+    "template_sha256": "5b5d4f65d0acd3b2d56a35b56d374a36cbc1c8fa5cf3b3febbbfabf22f359583",
+    "min_tokens": 898,
+    "max_tokens": 1734,
+    "mean_tokens": 1245.258012820513,
+    "min_answer_tokens": 66,
+    "over_1536": 128,
+    "over_2048": 0,
+    "recommended_max_length": 2048
+  },
+  "provenance": {
+    "label_origin": "ai_draft",
+    "labeler": "Codex",
+    "specification_sha256": "48e9870e31d1dff59bb36fadd917d8b9791495ba51f6128774744921e97f01a0",
+    "contrast_specification_sha256": "58114e03fae4789f872b26fc0805eefc2360615d7d3b8e22ed210bed49aeb41a",
+    "snapshot_sha256": "b8c21a04c7a3bfaa0f61029b1ae273643b9127389e2e6c648e9c7c5a8168a9ae"
+  },
+  "pipeline_sha256": {
+    "jobs/finetune/package_data.py": "e55f10bd7a31211dd0c2bc8e5f8fd439b9dd4e6f2e258810c063c63ae329b85c",
+    "jobs/finetune/train.py": "9cc6b3587bb9aa91798c8ef52db8a87a78e11f1fad4798bbfcf5529567e36bc5",
+    "jobs/finetune/dataset.py": "3b10f95811617e9a32baaca092df58d19d98d2119aa14992d1ff5b3edd66a333",
+    "jobs/finetune/export.py": "936313685984fd06c2abd65bf38cfe00e01decbcfdf008a82f17bca7617fe302",
+    "app/scoring_context.py": "aaf12ffcae83d8d2346a71ecca63b3451e07cdbd1415599820743ad8361c588d",
+    "jobs/finetune/apply_reviews.py": "39be541b2739697545a6926efbaa1e501ca7a6a0d762aa4115ee19740096637e"
+  },
+  "rubric_sha256": {
+    "competition.json": "b43d5eaf07f602f80794b31f68951e538472369e5e7b1753b2d7969cf249154d",
+    "demand_pain.json": "cfa93539814ab595c8582f6df80dd05fd01780a3ddb4e02dd5b3e99fb465c15f",
+    "differentiation.json": "eef3d9e05824a09d976743c58f219512c987d9c6ab1a95a66d6ea50bfdb5afaa",
+    "feasibility.json": "87317b3fe778e3e7b2f80accf8fdccc6a058677251c01ae770c68592691d95ad",
+    "learning.json": "b4b99c65bac37fbc781380b399b5301116faf3241c1d81f9f6d635a785521611",
+    "risk.json": "392282d4cd3df124c5337ef2d3259375b7ea37d6cffc94e5ed277328bbac4e73"
+  },
+  "files": {
+    "annotations.jsonl": "b923d64a2a072344403dbbb7f26518eca2232015ba8ada3a1cffa1f243694256",
+    "evaluation.draft.jsonl": "8cf5fdabe7b0ed14f05c90a9aff1826206a1cc53433d9fdf1c641fee30bb88c6",
+    "README.txt": "1230b6cbe203ae373f244e9b769b330a7dc550953820a981cd0c72535e105446",
+    "review.csv": "65043dd205d6a385ba88feac4d09000e14114bb3cd55c14241eba041f41e35c9",
+    "sources.jsonl": "6af6678a71eb55840679c003658e6c7ba0a28238f73b048806a162b295e83df3",
+    "train.draft.jsonl": "2d1bbfea09901c640bbcb587bde66395e1f3318fa630c906adf63f6c11b163be",
+    "train_colab.ipynb": "7fedfe414e9aa9039bedf52fb04bf97d9613f084fae60303618046da3da0a660"
+  }
+}

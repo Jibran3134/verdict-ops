@@ -1,0 +1,157 @@
+{
+  "version": "codex-draft-v1",
+  "provenance": "AI-authored judgments and effort assumptions, not human labels or measured build estimates.",
+  "families": {
+    "traceback-tutor": {
+      "hours": 32,
+      "sources": ["card_331028ea4643f2ed", "card_5b0320140cd02193", "card_3a0b919ccc0521ef"],
+      "demand": 3,
+      "demand_reason": "Separate questions describe traceback printing, installation errors and difficulty reading Django tracebacks. These support recurring debugging confusion in this collection, but not cross-platform market demand or growth.",
+      "risk_reason": "The proposed paste-only tutor does not execute code, reducing execution risk. Tracebacks can still expose paths or secrets, and explanations can be wrong; local handling, redaction and source-linked explanations remain necessary."
+    },
+    "csv-validator": {
+      "hours": 40,
+      "sources": ["card_355148d923ac5602", "card_851a5e74b6af7f77", "card_5e822d276e91df0e"],
+      "demand": 2,
+      "demand_reason": "CSV dtype and encoding questions show concrete data-import friction. They support a related quality-checking use case, but do not directly establish demand for configurable schema validation.",
+      "risk_reason": "Local CSV processing avoids a cloud transfer dependency. Files may contain personal data, malformed input or spreadsheet formulas; bounded parsing, safe exports and deletion controls are still needed."
+    },
+    "sql-migrations": {
+      "hours": 48,
+      "sources": ["card_50c1a4cdf1b58023", "card_34400d9dfead3849"],
+      "demand": 2,
+      "demand_reason": "One question asks how to undo a migration and strong_migrations explicitly catches unsafe migrations. These show migration-safety work exists, but one question and product metadata cannot establish widespread demand for a schema-file checklist.",
+      "competition": 3,
+      "competition_reason": "strong_migrations is a named adjacent migration-safety tool. A read-only schema-file checklist has a narrower workflow, so there is a potentially reachable segment; the small corpus does not establish few competitors.",
+      "risk_reason": "The proposed checklist does not change a database. Incorrect recommendations can still cause damage if acted on; label advice as review material and test supported SQL dialects."
+    },
+    "api-diff": {
+      "hours": 32,
+      "sources": ["card_41b477125bd6e07c", "card_58ad8d2bbd5938da", "card_14fc9116e47b2adc"],
+      "demand": 1,
+      "demand_reason": "The questions concern JSON presentation, decoding and response serialization. They are weak adjacent signals; none describes compatibility-diff pain, so only a low tentative demand score is justified.",
+      "risk_reason": "Comparing saved JSON avoids live API credentials. Responses may still contain identifiers or tokens; local processing, input size limits and redacted exports are appropriate mitigations."
+    },
+    "package-compatibility": {
+      "hours": 48,
+      "sources": ["card_45ec40021da9a9ab", "card_07222b026bc9421a", "card_7922aa1a14422f5d"],
+      "demand": 2,
+      "demand_reason": "Version pinning, environment-version selection and Git-based requirements appear in separate questions. They indicate dependency setup friction, while actual constraint-conflict demand is only indirectly supported.",
+      "risk_reason": "The scope reads supplied metadata rather than installing packages. Stale metadata can mislead users and private requirement URLs can expose credentials; do not execute packages or retain embedded tokens."
+    },
+    "git-checklist": {
+      "hours": 24,
+      "sources": ["card_be9bed8bdb606bf0", "card_a4d0111ec9678d8a"],
+      "demand": null,
+      "demand_reason": "The two excerpts describe review products, not user complaints or adoption. Product existence alone is inadequate evidence of pain for a manual student checklist.",
+      "competition": 2,
+      "competition_reason": "CodeOtter and kodus-ai explicitly provide code review, with scores/merge gates and self-hosted review respectively. They demonstrate meaningful adjacent competition, although neither excerpt proves an exact manual-checklist clone.",
+      "risk_reason": "A local read-only diff checklist avoids pushing changes. Diffs can contain proprietary code and secrets; keep processing local and avoid automatic uploads or merge actions."
+    },
+    "issue-triage": {
+      "hours": 48,
+      "sources": ["card_849dafb5d0555076", "card_be9bed8bdb606bf0"],
+      "demand": null,
+      "demand_reason": "GitHub Agentic Workflows and code-review metadata do not describe issue-organization complaints. There is insufficient direct problem evidence for this proposed issue-label workflow.",
+      "risk_reason": "Using public exports and requiring manual duplicate confirmation reduces account and automation risk. Issue content can contain personal data or malicious text; sanitize it and preserve source links."
+    },
+    "notes-search": {
+      "hours": 24,
+      "sources": ["card_61cb6b7de8fd412f", "card_fe18e73a304a354b", "card_be793f916139b4f2"],
+      "demand": null,
+      "demand_reason": "These are searchable-library and note-tool descriptions. They establish existing products, not independent reports of a recurring unmet search problem.",
+      "competition": 2,
+      "competition_reason": "Nemos searches notes and links, quick-search includes files and notes, and open-knowledge is a markdown knowledge tool. These substantiate adjacent competition; desktop local text search is narrower than the described products.",
+      "risk_reason": "The local-folder design avoids sending study notes to a provider. Notes may still contain personal information; restrict folder access, avoid following unexpected links and provide index deletion."
+    },
+    "error-flashcards": {
+      "hours": 32,
+      "sources": ["card_3204c7a276fa96eb", "card_78f179ff0a74d497", "card_32a8f3883a55a441"],
+      "demand": 2,
+      "demand_reason": "Logging and import-error questions show learner debugging friction. Olumino establishes a spaced-repetition product, but none of the excerpts proves demand specifically for error flashcards.",
+      "competition": 3,
+      "competition_reason": "Olumino explicitly combines notes and spaced repetition and names Anki and Mochi as alternatives. Error-specific learner cards are a narrower segment; these excerpts do not show that competitors lack that feature.",
+      "risk_reason": "User-authored explanations and no code execution reduce execution and hallucination risk. Error snippets may reveal secrets and wrong cards can reinforce mistakes; allow edits, citations and deletion."
+    },
+    "query-explainer": {
+      "hours": 40,
+      "sources": ["card_aad392689d530734", "card_2297bb2cf336c0a5", "card_98fb92ae87e09d2d"],
+      "demand": 1,
+      "demand_reason": "Connection and transaction questions indicate SQL-related learning friction, but they do not request clause-by-clause annotation. SQLPage is an adjacent builder rather than a complaint, leaving only weak direct demand support.",
+      "risk_reason": "One dialect, annotations and no live database avoid credential and mutation risks. Queries can reveal sensitive schema details, and incorrect teaching notes need correction and reference links."
+    },
+    "log-redaction": {
+      "hours": 40,
+      "sources": ["card_3204c7a276fa96eb", "card_f71b9854cd6a0a96", "card_04dd6ed68184ab1c"],
+      "demand": 1,
+      "demand_reason": "The questions show logging and error-reporting work, but none asks for redaction or demonstrates a privacy incident. This is a weak adjacent signal, not evidence of recurring redaction pain.",
+      "risk": 2,
+      "risk_reason": "The core workflow handles potentially sensitive logs. Local preview and leaving the original untouched reduce exposure, but user patterns can miss secrets and give false assurance; residual privacy risk is material."
+    },
+    "command-reference": {
+      "hours": 24,
+      "sources": ["card_e39ca06b69339fd1", "card_34ac6f46be0d3115", "card_abfc3324aea5418a"],
+      "demand": null,
+      "demand_reason": "Documentation formatter, theme and wiki metadata do not establish complaints about locating command examples. No direct pain label can be justified from these excerpts.",
+      "risk_reason": "An imported reference searcher does not execute commands. Stale or malicious examples may still be copied by a user; display exact source excerpts, dates and cautions about destructive examples."
+    },
+    "fixture-organizer": {
+      "hours": 32,
+      "sources": ["card_d3b046b7136da5a4", "card_0a91750917a1bccf"],
+      "demand": 2,
+      "demand_reason": "The conftest question explicitly asks how fixtures should be organized and scoped. go-test demonstrates fixture tooling in another ecosystem, but does not independently show JSON-catalog demand.",
+      "risk_reason": "Cataloging JSON and editable links is bounded if fixtures are parsed as data. Avoid importing repository code, sanitize file paths and prevent overwriting original fixtures."
+    },
+    "async-monitor": {
+      "hours": 48,
+      "sources": ["card_f7c2370b25c9a308", "card_1dbbd80bcea9bd4a"],
+      "demand": null,
+      "demand_reason": "Merge-queue automation and an asynchronous coding agent are different workloads. Their product descriptions do not establish user pain for inspecting exported local job failures.",
+      "risk_reason": "A read-only dashboard over a queue export avoids rescheduling or deleting real jobs. Job payloads can contain secrets; render sanitized summaries and limit stored input."
+    },
+    "data-recipes": {
+      "hours": 24,
+      "sources": ["card_8c6069d9183c7d36", "card_84828f17815a79fc", "card_c88843ea595ff19f"],
+      "demand": 3,
+      "demand_reason": "Independent questions about constructing, counting and inspecting DataFrames show recurring basic dataframe-task friction. This supports a learning-reference problem, without proving market demand or cross-platform growth.",
+      "risk_reason": "Saved transformations and sample inputs are safer when arbitrary notebooks are not executed. Examples may include private data or incorrect transformations; use small sanitized samples and editable explanations."
+    },
+    "accessibility-review": {
+      "hours": 32,
+      "sources": ["card_c961d1752b7a1891", "card_0bd2ed200f42d112"],
+      "demand": null,
+      "demand_reason": "An accessibility-tagged UI library and a DOM extraction question do not establish complaints about manual audit tracking. The evidence is insufficient for a demand assessment.",
+      "risk_reason": "A manual findings tracker avoids claiming automatic compliance. Screenshots and URLs may expose user data, and incomplete checklists can mislead; obtain permission, redact captures and state review scope."
+    },
+    "license-inventory": {
+      "hours": 32,
+      "sources": ["card_cd19d9b25e910992", "card_2a2ea4aba90c1126"],
+      "demand": null,
+      "demand_reason": "Package setup and package-manager metadata do not demonstrate license-review pain. The collection lacks an explicit licensing complaint or inventory request.",
+      "risk": 2,
+      "risk_reason": "Displaying supplied license identifiers can aid inventory, but incomplete or stale metadata can lead to harmful conclusions. The scope flags unknowns for human review and avoids legal advice; verification remains necessary."
+    },
+    "study-planner": {
+      "hours": 32,
+      "sources": ["card_0877d10931102e1a", "card_32a8f3883a55a441"],
+      "demand": null,
+      "demand_reason": "A learning platform and a notes/flashcard app do not describe course-workload overload. Their existence is insufficient evidence of the proposed planner's target pain.",
+      "risk_reason": "Manual task entry and no external calendar integration limit platform dependency. Schedules and course details are personal; allow local storage, deletion and clear explanations of overload estimates."
+    },
+    "question-curator": {
+      "hours": 24,
+      "sources": ["card_8312495cf75f6b85", "card_0877d10931102e1a"],
+      "demand": 1,
+      "demand_reason": "One learner asks for a progression path, which weakly supports curation needs. A general learning platform does not independently establish demand for a programming-question reading-list tool.",
+      "risk_reason": "Imported public questions and preserved links reduce credential exposure. Reuse must retain attribution and licensing, and tutor notes should be distinguishable from source answers."
+    },
+    "annotation-board": {
+      "hours": 48,
+      "sources": ["card_971a84c44767d08c", "card_04aa3744e1ae44ce"],
+      "demand": null,
+      "demand_reason": "Renaming dataframe columns and computer-vision classification tooling do not describe a two-reviewer text-labeling problem. Abstain rather than equating unrelated uses of labels with annotation demand.",
+      "risk": 2,
+      "risk_reason": "Text datasets can contain personal or harmful content and reviewer disagreements can expose sensitive records. Keep inputs local, control access and separate draft from approved labels; these mitigate but do not eliminate risk."
+    }
+  }
+}

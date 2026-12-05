@@ -1,0 +1,195 @@
+{
+  "$defs": {
+    "Dimension": {
+      "enum": [
+        "demand_pain",
+        "competition",
+        "differentiation",
+        "feasibility",
+        "risk",
+        "learning"
+      ],
+      "title": "Dimension",
+      "type": "string"
+    },
+    "DimensionScore": {
+      "additionalProperties": false,
+      "properties": {
+        "dimension": {
+          "$ref": "#/$defs/Dimension"
+        },
+        "score": {
+          "anyOf": [
+            {
+              "maximum": 5,
+              "minimum": 0,
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Score"
+        },
+        "confidence": {
+          "default": 0,
+          "maximum": 1,
+          "minimum": 0,
+          "title": "Confidence",
+          "type": "number"
+        },
+        "evidence_ids": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Evidence Ids",
+          "type": "array"
+        },
+        "features": {
+          "additionalProperties": {
+            "type": "number"
+          },
+          "title": "Features",
+          "type": "object"
+        },
+        "reason": {
+          "title": "Reason",
+          "type": "string"
+        },
+        "rubric_version": {
+          "default": "v1",
+          "title": "Rubric Version",
+          "type": "string"
+        },
+        "model": {
+          "default": "computed-features-v1",
+          "title": "Model",
+          "type": "string"
+        }
+      },
+      "required": [
+        "dimension",
+        "reason"
+      ],
+      "title": "DimensionScore",
+      "type": "object"
+    }
+  },
+  "additionalProperties": true,
+  "properties": {
+    "verdict": {
+      "enum": [
+        "GO",
+        "PIVOT",
+        "NO-GO",
+        "INSUFFICIENT_EVIDENCE"
+      ],
+      "title": "Verdict",
+      "type": "string"
+    },
+    "stability": {
+      "enum": [
+        "STABLE",
+        "BORDERLINE"
+      ],
+      "title": "Stability",
+      "type": "string"
+    },
+    "score": {
+      "anyOf": [
+        {
+          "maximum": 100,
+          "minimum": 0,
+          "type": "number"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "title": "Score"
+    },
+    "confidence": {
+      "maximum": 1,
+      "minimum": 0,
+      "title": "Confidence",
+      "type": "number"
+    },
+    "gates": {
+      "additionalProperties": {
+        "additionalProperties": true,
+        "type": "object"
+      },
+      "title": "Gates",
+      "type": "object"
+    },
+    "scores": {
+      "items": {
+        "$ref": "#/$defs/DimensionScore"
+      },
+      "title": "Scores",
+      "type": "array"
+    },
+    "weights": {
+      "additionalProperties": {
+        "type": "number"
+      },
+      "title": "Weights",
+      "type": "object"
+    },
+    "thresholds": {
+      "additionalProperties": {
+        "type": "number"
+      },
+      "title": "Thresholds",
+      "type": "object"
+    },
+    "reason": {
+      "title": "Reason",
+      "type": "string"
+    },
+    "versions": {
+      "additionalProperties": {
+        "anyOf": [
+          {
+            "type": "string"
+          },
+          {
+            "type": "integer"
+          }
+        ]
+      },
+      "title": "Versions",
+      "type": "object"
+    },
+    "sensitivity": {
+      "additionalProperties": true,
+      "title": "Sensitivity",
+      "type": "object"
+    },
+    "what_would_make_go": {
+      "items": {
+        "additionalProperties": true,
+        "type": "object"
+      },
+      "title": "What Would Make Go",
+      "type": "array"
+    }
+  },
+  "required": [
+    "verdict",
+    "stability",
+    "score",
+    "confidence",
+    "gates",
+    "scores",
+    "weights",
+    "thresholds",
+    "reason",
+    "versions",
+    "sensitivity",
+    "what_would_make_go"
+  ],
+  "title": "VerdictOutput",
+  "type": "object"
+}

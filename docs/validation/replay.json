@@ -1,0 +1,170 @@
+{
+  "run_id": "run_8df854d2bbb4964aa943",
+  "replayed_verdict": {
+    "verdict": "INSUFFICIENT_EVIDENCE",
+    "stability": "STABLE",
+    "score": null,
+    "confidence": 0.0,
+    "gates": {
+      "evidence": {
+        "status": "fail",
+        "reason": "8 independent sources across 1 platforms"
+      },
+      "feasibility": {
+        "status": "not_checked",
+        "reason": "Earlier gate stopped evaluation"
+      },
+      "risk": {
+        "status": "not_checked",
+        "reason": "Earlier gate stopped evaluation"
+      },
+      "duplicate": {
+        "status": "not_checked",
+        "reason": "Earlier gate stopped evaluation"
+      }
+    },
+    "scores": [
+      {
+        "dimension": "demand_pain",
+        "score": 4.0,
+        "confidence": 0.55,
+        "evidence_ids": [
+          "card_1cea1c84035cb109#c0",
+          "card_3204c7a276fa96eb#c0",
+          "card_4c1717152a69c167#c0",
+          "card_0622e75ed812fef9#c0",
+          "card_270e6d94de87ef1f#c0",
+          "card_08fb52700043e3e7#c0"
+        ],
+        "features": {
+          "independent_sources": 8.0,
+          "products": 0.0,
+          "pain_items": 8.0
+        },
+        "reason": "Computed baseline from retrieved metadata and user profile; uncalibrated.",
+        "rubric_version": "v1",
+        "model": "computed-features-v1"
+      },
+      {
+        "dimension": "competition",
+        "score": 4.0,
+        "confidence": 0.55,
+        "evidence_ids": [
+          "card_1cea1c84035cb109#c0",
+          "card_3204c7a276fa96eb#c0",
+          "card_4c1717152a69c167#c0",
+          "card_0622e75ed812fef9#c0",
+          "card_270e6d94de87ef1f#c0",
+          "card_08fb52700043e3e7#c0"
+        ],
+        "features": {
+          "independent_sources": 8.0,
+          "products": 0.0,
+          "pain_items": 8.0
+        },
+        "reason": "Computed baseline from retrieved metadata and user profile; uncalibrated.",
+        "rubric_version": "v1",
+        "model": "computed-features-v1"
+      },
+      {
+        "dimension": "differentiation",
+        "score": null,
+        "confidence": 0.0,
+        "evidence_ids": [],
+        "features": {
+          "independent_sources": 8.0,
+          "products": 0.0,
+          "pain_items": 8.0
+        },
+        "reason": "This dimension requires a configured model assessment; baseline abstains.",
+        "rubric_version": "v1",
+        "model": "computed-features-v1"
+      },
+      {
+        "dimension": "feasibility",
+        "score": 5.0,
+        "confidence": 0.55,
+        "evidence_ids": [
+          "card_1cea1c84035cb109#c0",
+          "card_3204c7a276fa96eb#c0",
+          "card_4c1717152a69c167#c0",
+          "card_0622e75ed812fef9#c0",
+          "card_270e6d94de87ef1f#c0",
+          "card_08fb52700043e3e7#c0"
+        ],
+        "features": {
+          "independent_sources": 8.0,
+          "products": 0.0,
+          "pain_items": 8.0
+        },
+        "reason": "Computed baseline from retrieved metadata and user profile; uncalibrated.",
+        "rubric_version": "v1",
+        "model": "computed-features-v1"
+      },
+      {
+        "dimension": "risk",
+        "score": null,
+        "confidence": 0.0,
+        "evidence_ids": [],
+        "features": {
+          "independent_sources": 8.0,
+          "products": 0.0,
+          "pain_items": 8.0
+        },
+        "reason": "This dimension requires a configured model assessment; baseline abstains.",
+        "rubric_version": "v1",
+        "model": "computed-features-v1"
+      },
+      {
+        "dimension": "learning",
+        "score": 2.5,
+        "confidence": 0.55,
+        "evidence_ids": [
+          "card_1cea1c84035cb109#c0",
+          "card_3204c7a276fa96eb#c0",
+          "card_4c1717152a69c167#c0",
+          "card_0622e75ed812fef9#c0",
+          "card_270e6d94de87ef1f#c0",
+          "card_08fb52700043e3e7#c0"
+        ],
+        "features": {
+          "independent_sources": 8.0,
+          "products": 0.0,
+          "pain_items": 8.0
+        },
+        "reason": "Computed baseline from retrieved metadata and user profile; uncalibrated.",
+        "rubric_version": "v1",
+        "model": "computed-features-v1"
+      }
+    ],
+    "weights": {
+      "demand_pain": 10.0,
+      "competition": 10.0,
+      "differentiation": 15.0,
+      "feasibility": 35.0,
+      "risk": 10.0,
+      "learning": 20.0
+    },
+    "thresholds": {
+      "T_go": 70.0,
+      "T_no": 50.0,
+      "floor": 1.5
+    },
+    "reason": "Need at least 3 independent sources across at least 2 platforms.",
+    "versions": {
+      "engine": "engine-v1",
+      "rubrics": "v1"
+    },
+    "sensitivity": {
+      "runs": 0,
+      "flipped": 0,
+      "changes": []
+    },
+    "what_would_make_go": [],
+    "blocking_requirements": [
+      "Need at least 3 independent sources across at least 2 platforms."
+    ]
+  },
+  "matches": true,
+  "note": "Replays the deterministic decision using recorded scorer/tool outputs; makes no model calls."
+}

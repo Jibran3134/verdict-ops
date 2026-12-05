@@ -1,0 +1,120 @@
+{
+  "title": "VerdictOps",
+  "subtitle": "CS4032 Software Construction and Development",
+  "date": "30 November 2026 - Asia/Karachi",
+  "pages": [
+    {
+      "title": "1. Summary and demonstrated scope",
+      "paragraphs": [
+        "VerdictOps helps students discover and validate project ideas using a saved profile, a public-source knowledge base, evidence-backed dimension scores and a deterministic verdict engine. The React interface provides account sessions, editable profiles, streaming progress, budget approval, clarification, history, comparisons and versioned what-if changes.",
+        "The application follows the assignment's M1-M14 service roles. Python libraries are shared, while roles have independent endpoints, container images and Kubernetes identities. PostgreSQL persists production state; Redis accelerates caches. The knowledge base uses local BGE ONNX semantic embeddings in its deployed image. SQLite and hashed lexical vectors provide a portable development mode.",
+        "Changes from the reference architecture: Stack Exchange is the third public source alongside Hacker News and GitHub; Reddit/Product Hunt access was unavailable. The critic checks exact supporting excerpts rather than arbitrary paraphrase truth. Default scoring is an explicitly uncalibrated computed baseline that abstains on differentiation and risk. Local/hosted model scoring is configurable.",
+        "On 29 November, saved receipts recorded 19 healthy pods across 17 workload types, deterministic replay, enforced network isolation, a controlled failed rollout and rollback, and 12 real browser scenarios. Later receipts record the Cooking discovery correction, seven annotation-browser scenarios and Jenkins release #7. These are historical measurements, not a claim that the cluster is currently running.",
+        "A 30 November code follow-up adds one model-driven Discover debate round: proposals, skeptical objections, extractive critic checks, then revisions or evidence-backed defeats. Model calls pass through M5 and completed stages are cached for budget pause/resume. Recorded-response tests verify behavior; live model quality and delivery of this follow-up are not yet demonstrated.",
+        "Submission status: the software baseline and operational evidence are substantial, but the academic project is incomplete. Human labels, actual GPU training, three-model measurements, verdict calibration, teammate reviews and signed contributions remain required. This report intentionally marks those gaps rather than presenting scripts or practice labels as completed experiments."
+      ],
+      "references": "docs/status.md; docs/validation/verification.json; annotations.json; annotation-release.json; app/discovery.py"
+    },
+    {
+      "title": "2. Modules and architecture",
+      "diagram": true,
+      "paragraphs": [
+        "M1 serves the UI and public API. M2 owns profiles, sessions and persistent state. M3 runs resumable Discover/Validate state machines. M4 collects sources only through M5, the controlled HTTP/model gateway. M6 searches and reranks evidence; M6i normalizes, deduplicates, chunks and indexes collected cards.",
+        "M7 reports niche coverage and temporal trends. M8 proposes ideas from question/complaint evidence, tests objections and passes survivors into validation. M9 coordinates four scoring groups: demand; competition/differentiation; feasibility/learning; risk. M10 scores one dimension at a time under a versioned rubric. M10t contains offline training and evaluation commands.",
+        "M11 alone computes verdicts from score objects, gate inputs and versioned configuration. M12 verifies citations/excerpts and rejects unsupported claims. M13 records traces, spend, cache behavior, coverage and verdict-distribution drift. M14 supplies builds, CI, delivery, manifests, service isolation and rollback tooling.",
+        "Discover retrieves questions separately so product-heavy rankings cannot crowd out problem evidence. If no questions exist, it performs one bounded topic-specific Stack Exchange search. A real Cooking regression collected 12 questions on one API page and returned three opportunities. Empty evidence yields an explicit empty result rather than invented demand.",
+        "Hosted/local model mode uses schema-validated proposal, objection and resolution contracts, with at most three candidates and one debate round. One retry and local-to-hosted fallback are bounded by the run budget. A drop requires a critic-supported objection; a supported excerpt still needs model judgment about relevance. All survivors receive ordinary deterministic validation."
+      ],
+      "references": "app/agents.py; app/discovery.py; app/orchestrator.py; services/; docs/validation/discovery-cold-search.json"
+    },
+    {
+      "title": "3. Verdict design and calibration status",
+      "paragraphs": [
+        "Six dimensions use a 0-5 scale, with higher scores better for the student: demand/pain, competition, differentiation, feasibility, risk, and learning. Each model score includes confidence, evidence IDs, reason and rubric version. Unknown citations, malformed output and incorrect dimensions are rejected. After retries/fallback fail, the scorer abstains.",
+        "Gates run first: at least three independent sources across two platforms; estimated effort within available team hours; no assessed risk blocker; and no equivalent existing product unless differentiation reaches 3. Missing evidence or incomplete assessments produce insufficient evidence. Effort/risk/duplicate gate failures can produce NO-GO with an explicit reason.",
+        "The weighted score is sum(weight x dimension score) / 5. Initial thresholds are GO 70, NO-GO 50, floor 1.5 on the first five dimensions, minimum confidence 0.5. Overall confidence is 0.7 x mean dimension confidence + 0.3 x min(1, independent sources / 5). Presets are starting judgments, not empirically calibrated weights."
+      ],
+      "table": {
+        "headers": ["Goal", "Demand", "Compet.", "Differ.", "Feasib.", "Risk", "Learn."],
+        "rows": [["Startup", "25", "20", "20", "15", "15", "5"], ["Portfolio", "15", "15", "15", "25", "10", "20"], ["Course", "10", "10", "15", "35", "10", "20"]]
+      },
+      "after": [
+        "Worked specification example: portfolio scores 3.5, 2.0, 3.0, 4.0, 3.5, 4.5 produce 70.5 with gates passing. Lowering feasibility's weight from 25 to 20 and redistributing proportionally gives about 69.9, flipping to PIVOT; the original GO is therefore BORDERLINE. Raising competition to 3 gives 73.5. This is a worked rule example, not a measured model prediction.",
+        "Sensitivity perturbs each weight by +/-20% and the least confident score by one point. Accepted challenge objections reduce a matching score by 0.5, capped at 1, and confidence by 0.1. What-if targets show changes and create a new evaluated version when applied.",
+        "Before/after human confusion matrices: unavailable. eval/verdict_labels.json is intentionally empty. No agreement improvement or tuned threshold is claimed. Both students must independently label a separate verdict set, resolve differences, reserve an untouched test subset, tune only on the tuning subset and report unsafe GO errors separately."
+      ],
+      "references": "app/verdict.py; config/verdict.json; rubrics/; tests/test_verdict.py; eval/verdict_labels.json"
+    },
+    {
+      "title": "4. Knowledge base and retrieval",
+      "paragraphs": [
+        "The packaged reproducible snapshot has 1,545 public cards: Hacker News 153, GitHub 692 and Stack Exchange 700. Collection uses official APIs, a clear User-Agent, host pacing, retries/backoff, robots checks and sanitization. Source URLs and stable chunk IDs remain attached to evidence. Explicit refreshes cache successful requests within the run so approval resume does not refetch them.",
+        "Ingestion deduplicates cards, creates bounded excerpts and indexes representations. Retrieval combines keyword and vector similarity with reranking; filters include date, source and niche. The deployed KB uses local BGE semantic embeddings, while portable development uses lexical hashed vectors. These modes must be reported separately."
+      ],
+      "table": {
+        "headers": ["Backend", "Queries", "Recall@5", "MRR", "Label status"],
+        "rows": [["Initial lexical", "20", "0.90", "0.7375", "AI-authored; review due"], ["Deployed semantic", "20", "0.95", "0.90", "Same set; review due"]]
+      },
+      "after": [
+        "The 0.75 retrieval gate is a configured minimum target, not an achieved measurement. Jenkins nightly evaluation exercised the live KB at Recall@5 0.95 after bounded three-source ingestion. Query relevance labels still need human inspection; the small set cannot establish broad domain coverage or statistically robust generalization.",
+        "Question/complaint evidence is distinct from product metadata. Counts alone do not establish recurring pain, market demand, differentiation or safety. Independent-key counting and exact-text deduplication reduce repeated evidence, but do not fully resolve syndicated content or real-world entities.",
+        "The corpus favors Python/developer tools. Topic-specific Stack Exchange routing extends cold Discover coverage to cooking, fitness, gardening, travel and photography, with explicit empty states for unsupported topics. Coverage/freshness and verdict distribution are recorded after ingestion."
+      ],
+      "references": "data/snapshots/; jobs/ingest.py; app/retrieval.py; jobs/evaluate.py; docs/validation/semantic-evaluation.json"
+    },
+    {
+      "title": "5. Fine-tuning: tooling and missing experiment",
+      "paragraphs": [
+        "The private Annotation lab provides source excerpts, editable idea/profile context, six rubrics, citation selection, revisions, audit history and separate-account evaluation review. The draft bank has 80 cases across 20 families and four profiles. The pilot has 12 cases. Fixed family splits support 408 training rows and 72 held-out evaluation rows after real labeling. Practice batches are excluded.",
+        "No qualifying training labels or human checks were created by the recorded browser tests. The export loader rejects unlabeled rows, duplicates, incomplete scorer context and family leakage. It requires at least 300 training examples after the holdout and at least 60 independently checked evaluation examples with annotator identities. Verdict-calibration families are excluded from this dataset.",
+        "Configured training plan: Qwen2.5-1.5B-Instruct; LoRA rank 16, alpha 32, dropout 0.05 on q/k/v/o projections; learning rate 0.0002; two epochs; batch size 1 with eight-step gradient accumulation; sequence budget 1,536 tokens; seed 42. QLoRA optionally uses 4-bit NF4 with double quantization and float16 compute. Prompt and padding tokens are masked from loss. These are script settings, not an executed experiment."
+      ],
+      "table": {
+        "headers": ["Required measurement", "Base", "Fine-tuned", "Hosted"],
+        "rows": [["MAE / within one point", "Not run", "Not trained", "Not run"], ["JSON / citation validity", "Not run", "Not trained", "Not run"], ["Latency / cost per score", "Not run", "Not trained", "Not run"]]
+      },
+      "after": [
+        "The comparison command requires the same held-out human-checked cases for all three models and reports numeric coverage and abstention behavior alongside agreement. A case where training did not help cannot yet be supplied: no trained model exists. Select and explain such a case from actual saved predictions after training.",
+        "Execution sequence: finish and review labels; export JSONL; validate family split and token lengths; train on a CUDA GPU; save settings, dependency versions, GPU and elapsed time; merge adapter; collect all three prediction files; run jobs.finetune.compare; then decide whether to activate the local scorer. Weights belong in a model registry or mounted volume."
+      ],
+      "references": "docs/annotation-guide.md; jobs/finetune/README.md; dataset.py; train.py; compare.py; services/model-runtime/"
+    },
+    {
+      "title": "6. AgenticOps and behavioral evidence",
+      "paragraphs": [
+        "Each workflow records role decisions, tool/model calls, input/output, latency, tokens, cost, retries, cache hits and errors under a run ID. SQL holds searchable traces and a persistent volume stores JSON exports. Saved verification counted 20 trace files. Deterministic replay reproduced the verdict from recorded scorer/tool outputs; it does not repeat every workflow transition.",
+        "Budgets cap steps, tokens, API pages and dollars. Reservations occur before work; exceeding a cap persists a waiting-approval state. The browser shows the reason and proposed limits, and accepts approval or decline. Parallel scorers finish before a pause is exposed, preventing background calls after the prompt. Unknown provider charges remain conservatively charged.",
+        "The real three-source refresh used eight API pages, paused for four approvals and made zero paid-model calls. Recorded-response tests exercise invalid model JSON, unknown citations and timeouts, while source tests cover empty and malicious content. New Discover tests cover rejected objections, evidence-backed drops, retries/fallback and checkpoint reuse after a budget pause.",
+        "The dashboard exposes recorded cost/latency, cache activity, approvals and coverage. Drift reports include source counts, freshness, niche coverage, verdict distribution and total-variation distance when a previous report exists. These are descriptive operational signals, not proof of model accuracy.",
+        "Saved browser evidence includes 12 original Chromium scenarios, the Cooking correction and seven annotation scenarios. Annotation scenarios cover save/reload, citation selection, self-review rejection, separate-account review, export exclusion and mobile layout. Practice labels are visibly excluded from training totals.",
+        "Failure handling persists checkpoints. Gracefully interrupted runs requeue; forced interruptions become reclaimable after 15 minutes without a checkpoint. Cache fingerprints include profile, evidence, rubric/model/configuration versions. A configured model failure does not silently turn into a successful model-backed score."
+      ],
+      "references": "app/agentops.py; app/db.py; app/trace_export.py; app/orchestrator.py; tests/; docs/validation/browser.json; replay.json; annotations.json"
+    },
+    {
+      "title": "7. Platform, delivery and resource evidence",
+      "paragraphs": [
+        "Modules have separate Dockerfiles, pinned multi-stage bases and non-root execution. Kubernetes defines probes, requests/limits, persistent data, service identities, ingress, gateway HPA, ingestion CronJobs, an evaluation Job and versioned rule configuration. Default-deny network policies permit public egress only from M5. Compose offers a development graph without enforcing Kubernetes network policies.",
+        "The saved network test blocked external requests from M11 and allowed them from M5. A deliberately unreachable verdict image caused rollout failure while one prior replica stayed available; rollback restored the recorded original image. The saved workload snapshot had 19 ready pods and gateway scaling to three replicas.",
+        "GitHub Actions runs backend/UI checks, retrieval gating, image build/scan and manifest validation. A genuine green run and an isolated strict-gate failing run are saved; the fault-injection PR was closed without merging. Protected main requires checks and one teammate review.",
+        "Jenkins uses a separate agent, read-only repository access, an authenticated registry and namespace-scoped credentials. Delivery builds commit-SHA images, scans, pushes, rolls out and smoke-tests, restoring previous images on failure. Nightly mode ingests a bounded public sample and evaluates the actual cluster KB. Saved green delivery and nightly receipts plus a controlled failing gate demonstrate both paths.",
+        "The recorded image gate found zero fixable critical vulnerabilities; it does not assert zero vulnerabilities at all severities. KB cold indexing initially exceeded memory, so batch size was reduced to 16. Measured indexing footprint was about 480 MiB; the KB requests 512 MiB, permits 1 GiB memory and two CPU cores, with a cold-start probe allowance. Other module defaults still need representative load measurements.",
+        "The local development delivery branch remains separate from protected main pending genuine teammate review. A local environment-file change does not update a running cluster; model ConfigMap/Secret changes and rollout are required. The 30 November debate follow-up must pass CI and be deployed before its behavior is claimed for the running application."
+      ],
+      "references": "Jenkinsfile; .github/workflows/; k8s/; docs/ci-cd.md; docs/validation/rollback.json; resources.txt; jenkins.json; github-ci.json"
+    },
+    {
+      "title": "8. Limits and submission handoff",
+      "paragraphs": [
+        "The default computed scorer remains uncalibrated and deliberately abstains on judgment-only dimensions. A large collection cannot replace relevant evidence. Exact excerpt checking verifies support text/citations, not the truth of a claim or whether a complaint defeats a proposed product. Model debate has recorded-response coverage but still needs actual model evaluation.",
+        "Immediate human work: both students must inspect the retrieval labels, curate annotation contexts, assign evidence-backed scores and independently review at least 60 held-out rows. The draft bank has sufficient potential capacity, but no automatic count proves label quality. Do not relabel practice rows or AI drafts as human-checked data.",
+        "Model work: execute the GPU training plan and retain actual artifacts. Measure base/fine-tuned/hosted performance on the same cases. Add a real failure case, serving resource measurements and a justified activation decision. Report any degradation as well as improvements.",
+        "Calibration work: independently label a separate set of verdict cases, retain tuning/test separation, record before/after matrices and unsafe GO counts, then justify final thresholds/weights. The currently empty label file prevents any honest claim of tuned verdict accuracy.",
+        "Collaboration work: both students author real contributions and review one another's PRs. Resolve a deliberate merge conflict in a PR and save its evidence. Fill names, roll numbers, actual hours and signatures in docs/contributions.md from real history. Existing AI-generated changes and automated checks cannot substitute for individual student work.",
+        "Submission packaging: this report is eight pages, within the ten-page limit. The separate screenshot appendix contains existing actual UI/Jenkins captures with captions. Missing captures include protected-main/review and merge-conflict evidence, Actions views, terminal platform/network evidence, dashboard/drift views and the future model comparison. Machine-readable receipts support several of these but do not replace required screenshots.",
+        "Four decision records and the AI-usage log already exist. Include the repository link and ensure graders have access. Before final submission, replace pending experimental sections with measured results, regenerate both PDFs, check all required screenshots, obtain signatures and confirm the final release and smoke test."
+      ],
+      "references": "Project (1).pdf section 6; Project_Guide.pdf sections 6, 10, 11; docs/status.md; docs/contributions.md; docs/ai-usage-log.md; docs/decisions/"
+    }
+  ]
+}

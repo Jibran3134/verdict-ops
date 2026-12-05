@@ -1,0 +1,46 @@
+{
+  "checked_at_utc": "2026-11-30T18:29:58.160502+00:00",
+  "scope": "Local source verification; no new deployment or live model evaluation",
+  "python": "3.14; pinned requirements-dev installed in isolated .venv",
+  "backend": {
+    "passed": 87,
+    "warnings": [
+      "Starlette httpx TestClient deprecation"
+    ],
+    "command": "python -m pytest -q -p no:cacheprovider"
+  },
+  "ui": {
+    "component_tests_passed": 2,
+    "production_build": "passed"
+  },
+  "ruff": "passed",
+  "mypy": "passed; configured two-file scope",
+  "manifests": {
+    "objects": 99,
+    "status": "passed"
+  },
+  "retrieval": {
+    "queries": 20,
+    "k": 5,
+    "hit_at_k": 0.9,
+    "recall_at_k": 0.9,
+    "mrr": 0.7375
+  },
+  "pdfs": {
+    "report": {
+      "pages": 8,
+      "sha256": "290efab7ca70d139d23ad199618576791dcb1f039de3c475d3adbc75511254d2"
+    },
+    "screenshot-appendix": {
+      "pages": 22,
+      "sha256": "e400828816a9c67d5a20951279bcc65ee511585641e0fe54a96f18be4a6224ee"
+    }
+  },
+  "limitations": [
+    "Docker daemon unavailable; changes not deployed",
+    "No live model calls made",
+    "No qualifying human labels created",
+    "No training or model comparison performed",
+    "Report remains incomplete until real experimental results and contribution evidence are supplied"
+  ]
+}

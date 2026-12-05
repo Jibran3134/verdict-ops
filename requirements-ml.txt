@@ -1,0 +1,7 @@
+# Offline training environment only; use Python 3.12 and a CUDA-capable GPU.
+torch==2.15.0
+transformers==5.24.1
+peft==0.22.0
+datasets==5.2.0
+accelerate==1.16.0
+bitsandbytes==0.50.2

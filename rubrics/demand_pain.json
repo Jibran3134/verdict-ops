@@ -1,0 +1,50 @@
+{
+  "dimension": "demand_pain",
+  "version": "v1",
+  "scale": [
+    0,
+    5
+  ],
+  "higher_is_better": true,
+  "anchors": {
+    "0": "No supported problem",
+    "1": "One weak mention",
+    "2": "Occasional problem",
+    "3": "Recurring problem in several independent records",
+    "4": "Strong recurring pain across platforms",
+    "5": "Widespread recurring pain with historical growth evidence"
+  },
+  "evidence_rule": "Every non-null score must cite real supplied evidence IDs. Unsupported judgments abstain.",
+  "examples": [
+    {
+      "score": 0,
+      "illustration": "No supported problem",
+      "note": "Rubric anchor illustration; not a human-labeled training example."
+    },
+    {
+      "score": 1,
+      "illustration": "One weak mention",
+      "note": "Rubric anchor illustration; not a human-labeled training example."
+    },
+    {
+      "score": 2,
+      "illustration": "Occasional problem",
+      "note": "Rubric anchor illustration; not a human-labeled training example."
+    },
+    {
+      "score": 3,
+      "illustration": "Recurring problem in several independent records",
+      "note": "Rubric anchor illustration; not a human-labeled training example."
+    },
+    {
+      "score": 4,
+      "illustration": "Strong recurring pain across platforms",
+      "note": "Rubric anchor illustration; not a human-labeled training example."
+    },
+    {
+      "score": 5,
+      "illustration": "Widespread recurring pain with historical growth evidence",
+      "note": "Rubric anchor illustration; not a human-labeled training example."
+    }
+  ]
+}

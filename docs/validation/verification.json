@@ -1,0 +1,236 @@
+{
+  "checked_at_utc": "2026-11-29T08:48:26.237860+00:00",
+  "url": "http://localhost:8088",
+  "ready_pods": 19,
+  "module_count": 17,
+  "workloads": [
+    {
+      "name": "agentops-56dfd6ccbc-s2mlv",
+      "module": "agentops",
+      "phase": "Running",
+      "ready": true,
+      "images": [
+        "docker.io/library/verdictops-agentops:3ab67fac9ace"
+      ],
+      "restarts": 0
+    },
+    {
+      "name": "analyst-7775c7fcc-kpjtw",
+      "module": "analyst",
+      "phase": "Running",
+      "ready": true,
+      "images": [
+        "docker.io/library/verdictops-analyst:3ab67fac9ace"
+      ],
+      "restarts": 0
+    },
+    {
+      "name": "critic-55c67bc699-7xmg7",
+      "module": "critic",
+      "phase": "Running",
+      "ready": true,
+      "images": [
+        "docker.io/library/verdictops-critic:3ab67fac9ace"
+      ],
+      "restarts": 0
+    },
+    {
+      "name": "gateway-7d4bbc6587-5pplj",
+      "module": "gateway",
+      "phase": "Running",
+      "ready": true,
+      "images": [
+        "docker.io/library/verdictops-gateway:5e8852f3bdb9"
+      ],
+      "restarts": 0
+    },
+    {
+      "name": "gateway-7d4bbc6587-hkpw8",
+      "module": "gateway",
+      "phase": "Running",
+      "ready": true,
+      "images": [
+        "docker.io/library/verdictops-gateway:5e8852f3bdb9"
+      ],
+      "restarts": 0
+    },
+    {
+      "name": "gateway-7d4bbc6587-ntdsz",
+      "module": "gateway",
+      "phase": "Running",
+      "ready": true,
+      "images": [
+        "docker.io/library/verdictops-gateway:5e8852f3bdb9"
+      ],
+      "restarts": 0
+    },
+    {
+      "name": "ideation-7f56d66f59-x524r",
+      "module": "ideation",
+      "phase": "Running",
+      "ready": true,
+      "images": [
+        "docker.io/library/verdictops-ideation:3ab67fac9ace"
+      ],
+      "restarts": 0
+    },
+    {
+      "name": "ingestion-546fbcd9cc-n8zns",
+      "module": "ingestion",
+      "phase": "Running",
+      "ready": true,
+      "images": [
+        "docker.io/library/verdictops-ingestion:3ab67fac9ace"
+      ],
+      "restarts": 0
+    },
+    {
+      "name": "kb-7f4748ffc6-mcmr5",
+      "module": "kb",
+      "phase": "Running",
+      "ready": true,
+      "images": [
+        "docker.io/library/verdictops-kb:3ab67fac9ace"
+      ],
+      "restarts": 0
+    },
+    {
+      "name": "orchestrator-8dd9fb8cf-cl42m",
+      "module": "orchestrator",
+      "phase": "Running",
+      "ready": true,
+      "images": [
+        "docker.io/library/verdictops-orchestrator:3ab67fac9ace"
+      ],
+      "restarts": 0
+    },
+    {
+      "name": "postgres-0",
+      "module": "postgres",
+      "phase": "Running",
+      "ready": true,
+      "images": [
+        "sha256:8bce63b3aa8181e9c040468016e7df9c82fb9400c40df9e731752bed2965d8ef"
+      ],
+      "restarts": 0
+    },
+    {
+      "name": "profile-75dcccfccc-qwcf5",
+      "module": "profile",
+      "phase": "Running",
+      "ready": true,
+      "images": [
+        "docker.io/library/verdictops-profile:3ab67fac9ace"
+      ],
+      "restarts": 0
+    },
+    {
+      "name": "redis-0",
+      "module": "redis",
+      "phase": "Running",
+      "ready": true,
+      "images": [
+        "sha256:bb8953020f6597e47d5d699a9910a25d77a69608dbd58e0f722940598ed85fc0"
+      ],
+      "restarts": 0
+    },
+    {
+      "name": "scorer-69b98cb455-95rgg",
+      "module": "scorer",
+      "phase": "Running",
+      "ready": true,
+      "images": [
+        "docker.io/library/verdictops-scorer:3ab67fac9ace"
+      ],
+      "restarts": 0
+    },
+    {
+      "name": "scouts-78666c9f77-n5bzw",
+      "module": "scouts",
+      "phase": "Running",
+      "ready": true,
+      "images": [
+        "docker.io/library/verdictops-scouts:5e8852f3bdb9"
+      ],
+      "restarts": 0
+    },
+    {
+      "name": "tools-859bcd5879-hjtqz",
+      "module": "tools",
+      "phase": "Running",
+      "ready": true,
+      "images": [
+        "docker.io/library/verdictops-tools:5e8852f3bdb9"
+      ],
+      "restarts": 0
+    },
+    {
+      "name": "ui-5c9cbbdfb7-s8mc9",
+      "module": "ui",
+      "phase": "Running",
+      "ready": true,
+      "images": [
+        "docker.io/library/verdictops-ui:5e8852f3bdb9"
+      ],
+      "restarts": 0
+    },
+    {
+      "name": "validators-66f6f7c8d7-472v9",
+      "module": "validators",
+      "phase": "Running",
+      "ready": true,
+      "images": [
+        "docker.io/library/verdictops-validators:3ab67fac9ace"
+      ],
+      "restarts": 0
+    },
+    {
+      "name": "verdict-5cd98874b8-6qk4f",
+      "module": "verdict",
+      "phase": "Running",
+      "ready": true,
+      "images": [
+        "docker.io/library/verdictops-verdict:3ab67fac9ace"
+      ],
+      "restarts": 0
+    }
+  ],
+  "trace_files_on_persistent_volume": 20,
+  "network_policy": {
+    "verdict_public_egress": "blocked",
+    "tools_public_egress": "allowed"
+  },
+  "rules_replay_matches": true,
+  "browser_scenarios": 12,
+  "source_refresh": {
+    "run_id": "run_aaf74c851e5ed6de2347",
+    "approvals": 4,
+    "pages": 8,
+    "page_limit": 8,
+    "cost_usd": 0.0,
+    "sources": [
+      {
+        "source": "hackernews",
+        "added": 0,
+        "examined": 5,
+        "errors": []
+      },
+      {
+        "source": "github",
+        "added": 2,
+        "examined": 5,
+        "errors": []
+      },
+      {
+        "source": "stackexchange",
+        "added": 0,
+        "examined": 5,
+        "errors": []
+      }
+    ]
+  },
+  "backend_tests": 61,
+  "ui_component_tests": 2,
+  "semantic_recall_at_5": 0.95,
+  "semantic_mrr": 0.9
+}

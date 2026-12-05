@@ -1,0 +1,50 @@
+{
+  "dimension": "learning",
+  "version": "v1",
+  "scale": [
+    0,
+    5
+  ],
+  "higher_is_better": true,
+  "anchors": {
+    "0": "No alignment or demonstrable outcome",
+    "1": "Minimal new learning",
+    "2": "Some relevant skills",
+    "3": "Relevant skills and a demonstrable artifact",
+    "4": "Strong skill development and portfolio story",
+    "5": "Excellent goal alignment and distinctive demonstrable work"
+  },
+  "evidence_rule": "Every non-null score must cite real supplied evidence IDs. Unsupported judgments abstain.",
+  "examples": [
+    {
+      "score": 0,
+      "illustration": "No alignment or demonstrable outcome",
+      "note": "Rubric anchor illustration; not a human-labeled training example."
+    },
+    {
+      "score": 1,
+      "illustration": "Minimal new learning",
+      "note": "Rubric anchor illustration; not a human-labeled training example."
+    },
+    {
+      "score": 2,
+      "illustration": "Some relevant skills",
+      "note": "Rubric anchor illustration; not a human-labeled training example."
+    },
+    {
+      "score": 3,
+      "illustration": "Relevant skills and a demonstrable artifact",
+      "note": "Rubric anchor illustration; not a human-labeled training example."
+    },
+    {
+      "score": 4,
+      "illustration": "Strong skill development and portfolio story",
+      "note": "Rubric anchor illustration; not a human-labeled training example."
+    },
+    {
+      "score": 5,
+      "illustration": "Excellent goal alignment and distinctive demonstrable work",
+      "note": "Rubric anchor illustration; not a human-labeled training example."
+    }
+  ]
+}

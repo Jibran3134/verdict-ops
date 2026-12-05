@@ -1,0 +1,120 @@
+"""Offline GPU training. Run in Colab/Kaggle with requirements-ml.txt, not the web image."""
+
+import argparse
+import json
+from pathlib import Path
+
+from jobs.finetune.dataset import encode_training_example, validate_and_split
+
+
+def main():
+    p = argparse.ArgumentParser()
+    p.add_argument("dataset", type=Path)
+    p.add_argument("--base", default="Qwen/Qwen2.5-1.5B-Instruct")
+    p.add_argument("--output", type=Path, default=Path("data/models/scorer-lora"))
+    p.add_argument("--epochs", type=int, default=2)
+    p.add_argument("--qlora", action="store_true")
+    p.add_argument("--max-length", type=int, default=2048)
+    args = p.parse_args()
+    if args.max_length < 128:
+        p.error("--max-length must be at least 128")
+    held_out_path = Path(__file__).resolve().parents[2] / "eval/verdict_labels.json"
+    held_out = json.loads(held_out_path.read_text(encoding="utf-8"))
+    train, test = validate_and_split(
+        args.dataset, {row[key] for row in held_out for key in ("idea_id", "group_id") if key in row},
+    )
+    # Imports deliberately delayed so dataset validation and app tests do not require a GPU stack.
+    import torch
+    from datasets import Dataset
+    from peft import LoraConfig, get_peft_model, prepare_model_for_kbit_training
+    from transformers import (
+        AutoModelForCausalLM,
+        AutoTokenizer,
+        BitsAndBytesConfig,
+        Trainer,
+        TrainingArguments,
+        default_data_collator,
+    )
+
+    if not torch.cuda.is_available():
+        raise SystemExit("A GPU is required for this training command. Use Colab/Kaggle.")
+    tokenizer = AutoTokenizer.from_pretrained(args.base)
+    tokenizer.pad_token = tokenizer.eos_token
+    tokenizer.padding_side = "right"
+    # Fail token preflight before allocating model weights or starting a GPU run.
+    training = Dataset.from_list(train).map(
+        lambda row: encode_training_example(row, tokenizer, args.max_length), remove_columns=list(train[0]),
+    )
+    evaluation = Dataset.from_list(test).map(
+        lambda row: encode_training_example(row, tokenizer, args.max_length), remove_columns=list(test[0]),
+    )
+    kwargs = {"device_map": "auto", "torch_dtype": torch.float16}
+    if args.qlora:
+        kwargs["quantization_config"] = BitsAndBytesConfig(
+            load_in_4bit=True,
+            bnb_4bit_quant_type="nf4",
+            bnb_4bit_compute_dtype=torch.float16,
+            bnb_4bit_use_double_quant=True,
+        )
+    model = AutoModelForCausalLM.from_pretrained(args.base, **kwargs)
+    if args.qlora:
+        model = prepare_model_for_kbit_training(model)
+    model = get_peft_model(
+        model,
+        LoraConfig(
+            r=16,
+            lora_alpha=32,
+            lora_dropout=0.05,
+            target_modules=["q_proj", "k_proj", "v_proj", "o_proj"],
+            task_type="CAUSAL_LM",
+        ),
+    )
+    model.config.use_cache = False
+
+    settings = TrainingArguments(
+        output_dir=str(args.output),
+        num_train_epochs=args.epochs,
+        per_device_train_batch_size=1,
+        gradient_accumulation_steps=8,
+        learning_rate=2e-4,
+        fp16=True,
+        logging_steps=10,
+        eval_strategy="epoch",
+        save_strategy="epoch",
+        report_to="none",
+        seed=42,
+        gradient_checkpointing=True,
+    )
+    trainer = Trainer(
+        model=model,
+        args=settings,
+        train_dataset=training,
+        eval_dataset=evaluation,
+        data_collator=default_data_collator,
+    )
+    trainer.train()
+    trainer.save_model(str(args.output))
+    tokenizer.save_pretrained(str(args.output))
+    (args.output / "training-settings.json").write_text(
+        json.dumps(
+            {
+                "base": args.base,
+                "rank": 16,
+                "learning_rate": 2e-4,
+                "epochs": args.epochs,
+                "batch_size": 1,
+                "gradient_accumulation": 8,
+                "train_examples": len(train),
+                "test_examples": len(test),
+                "qlora": args.qlora,
+                "max_length": args.max_length,
+            },
+            indent=2,
+        )
+    )
+    (args.output / "test.jsonl").write_text("\n".join(json.dumps(r) for r in test) + "\n", encoding="utf-8")
+    print("Adapter saved. Evaluate on held-out human labels before activating.")
+
+
+if __name__ == "__main__":
+    main()

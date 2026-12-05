@@ -1,0 +1,280 @@
+{
+  "backend": "live-kb",
+  "retrieval": {
+    "queries": 20,
+    "k": 5,
+    "hit_at_k": 0.95,
+    "recall_at_k": 0.95,
+    "mrr": 0.9,
+    "details": [
+      {
+        "query": "python generators yield values",
+        "retrieved": [
+          "card_af11bfff45a4254e",
+          "card_abfb32df625a1cf1",
+          "card_2a60281959994fde",
+          "card_a5bf2e481867906f",
+          "card_bead1c54e7a11e49"
+        ],
+        "hit": true
+      },
+      {
+        "query": "python script main entry point",
+        "retrieved": [
+          "card_dcf5423c954d84b2",
+          "card_795c92afd652635b",
+          "card_6a9d12ed5618510f",
+          "card_563589c749cb6a89",
+          "card_c82b38f96f9afc50"
+        ],
+        "hit": true
+      },
+      {
+        "query": "python conditional expression ternary",
+        "retrieved": [
+          "card_638394bbb656c4be",
+          "card_8b806ad5b57978b9",
+          "card_1cea1c84035cb109",
+          "card_747fb8bbbf620808",
+          "card_13374bc46726d05d"
+        ],
+        "hit": true
+      },
+      {
+        "query": "python class metaclass behavior",
+        "retrieved": [
+          "card_a1f36c050b2e358e",
+          "card_71582c6269134840",
+          "card_2729c6e14edf2931",
+          "card_a7bab334847d2355",
+          "card_af9a3c3ad95c0557"
+        ],
+        "hit": false
+      },
+      {
+        "query": "check file exists python",
+        "retrieved": [
+          "card_367b653a913ce6e8",
+          "card_9611b1ef20742d5f",
+          "card_20e0465743684106",
+          "card_e32491e22974f5a9",
+          "card_5651a23daa8d0597"
+        ],
+        "hit": true
+      },
+      {
+        "query": "merge dictionaries python",
+        "retrieved": [
+          "card_747fb8bbbf620808",
+          "card_1dcdb74d66d3204e",
+          "card_5eaa88370d0b01c8",
+          "card_da3eb04c8239d068",
+          "card_2563832c6daf2d3b"
+        ],
+        "hit": true
+      },
+      {
+        "query": "python execute system command subprocess",
+        "retrieved": [
+          "card_574f87952336d119",
+          "card_daa9b0b4f9bbfc17",
+          "card_01b99db16e8bc55d",
+          "card_696cfad59415f90a",
+          "card_49b7d56580ef2242"
+        ],
+        "hit": true
+      },
+      {
+        "query": "create parent directories python",
+        "retrieved": [
+          "card_7e863c7f6ef1f538",
+          "card_5528fd71fe7d6317",
+          "card_4d097eb73874cdc2",
+          "card_71582c6269134840",
+          "card_f349f614243f7cb5"
+        ],
+        "hit": true
+      },
+      {
+        "query": "enumerate loop index python",
+        "retrieved": [
+          "card_f26db023f19ba762",
+          "card_779670d1bf780a73",
+          "card_4a6226a0c839a159",
+          "card_0d0d7e93d9476d1b",
+          "card_fb76984fc500bd0c"
+        ],
+        "hit": true
+      },
+      {
+        "query": "flatten nested list python",
+        "retrieved": [
+          "card_7e3deaceedb39904",
+          "card_20a52518f704889c",
+          "card_ebcecdcb924434d4",
+          "card_939df3fb3900fb05",
+          "card_779670d1bf780a73"
+        ],
+        "hit": true
+      },
+      {
+        "query": "staticmethod classmethod difference",
+        "retrieved": [
+          "card_31d368b862268714",
+          "card_d8c3127d4dc154b1",
+          "card_2729c6e14edf2931",
+          "card_ab03cd5dd52068ac",
+          "card_44cadcd45f246b0e"
+        ],
+        "hit": true
+      },
+      {
+        "query": "python list slicing",
+        "retrieved": [
+          "card_be089866db6184c2",
+          "card_535c034b6719fbf9",
+          "card_779670d1bf780a73",
+          "card_ebcecdcb924434d4",
+          "card_20a52518f704889c"
+        ],
+        "hit": true
+      },
+      {
+        "query": "pandas iterate dataframe rows",
+        "retrieved": [
+          "card_c8bf3198059471c4",
+          "card_188e1049ee656d4f",
+          "card_a8aa7006067e1200",
+          "card_0f5bbe40e3ba55f4",
+          "card_38a53fac6d114041"
+        ],
+        "hit": true
+      },
+      {
+        "query": "python current time",
+        "retrieved": [
+          "card_e31aa514774774fc",
+          "card_feb95fb93aa5ab6d",
+          "card_11e2ff17362a7f04",
+          "card_35d7d09ee9479349",
+          "card_3c2a73edb0a6d5ca"
+        ],
+        "hit": true
+      },
+      {
+        "query": "copy file python",
+        "retrieved": [
+          "card_48de0f69f506b3a9",
+          "card_e09235c972f530f6",
+          "card_bc8f80ea6df862fb",
+          "card_ad838542f1e1ee95",
+          "card_20e0465743684106"
+        ],
+        "hit": true
+      },
+      {
+        "query": "python catch multiple exceptions",
+        "retrieved": [
+          "card_faff1cb4754e6391",
+          "card_331028ea4643f2ed",
+          "card_a5bf2e481867906f",
+          "card_d902c756e3e71b31",
+          "card_6b138b69d2a9bdef"
+        ],
+        "hit": true
+      },
+      {
+        "query": "python bytes string conversion",
+        "retrieved": [
+          "card_07db1599219f65c1",
+          "card_cb54db6ef08bb183",
+          "card_75fd3b43a0d10442",
+          "card_039a6f6658cce355",
+          "card_78da4edfd5153f61"
+        ],
+        "hit": true
+      },
+      {
+        "query": "python str repr difference",
+        "retrieved": [
+          "card_6856d606a9d13ab1",
+          "card_a7325c71164cd33b",
+          "card_67a6e8ad40e4ba50",
+          "card_63604197e573bdcc",
+          "card_b101699deb835521"
+        ],
+        "hit": true
+      },
+      {
+        "query": "python environment variables",
+        "retrieved": [
+          "card_0622e75ed812fef9",
+          "card_5fbeba89c4d06890",
+          "card_f03e7919ce91367d",
+          "card_4c1717152a69c167",
+          "card_5de9c9b2a3db26e9"
+        ],
+        "hit": true
+      },
+      {
+        "query": "python sort dictionary by value",
+        "retrieved": [
+          "card_5eaa88370d0b01c8",
+          "card_9c84169afb945a71",
+          "card_36c632e0e7c7b5c2",
+          "card_6a7a58f76d37f624",
+          "card_d2d196a7c22acda0"
+        ],
+        "hit": true
+      }
+    ]
+  },
+  "drift": {
+    "ts": "2026-11-29T10:13:34.730348+00:00",
+    "total_cards": 1569,
+    "source_counts": {
+      "hackernews": 158,
+      "github": 699,
+      "stackexchange": 712
+    },
+    "fresh_cards": 1569,
+    "niche_coverage": {
+      "developer-tools": 824,
+      "general": 500,
+      "ai-tools": 306,
+      "data-tools": 201,
+      "productivity": 88,
+      "education": 59,
+      "cooking": 12
+    },
+    "verdict_distribution": {
+      "INSUFFICIENT_EVIDENCE": 1.0
+    },
+    "distribution_total_variation": null,
+    "baseline_available": false
+  },
+  "verdicts": {
+    "status": "awaiting_human_labels"
+  },
+  "minimum_recall_at_5": 0.75,
+  "ingestion": [
+    {
+      "source": "hackernews",
+      "added": 3,
+      "examined": 10,
+      "errors": []
+    },
+    {
+      "source": "github",
+      "added": 3,
+      "examined": 10,
+      "errors": []
+    },
+    {
+      "source": "stackexchange",
+      "added": 0,
+      "examined": 10,
+      "errors": []
+    }
+  ]
+}

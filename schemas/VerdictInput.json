@@ -1,0 +1,220 @@
+{
+  "$defs": {
+    "Dimension": {
+      "enum": [
+        "demand_pain",
+        "competition",
+        "differentiation",
+        "feasibility",
+        "risk",
+        "learning"
+      ],
+      "title": "Dimension",
+      "type": "string"
+    },
+    "DimensionScore": {
+      "additionalProperties": false,
+      "properties": {
+        "dimension": {
+          "$ref": "#/$defs/Dimension"
+        },
+        "score": {
+          "anyOf": [
+            {
+              "maximum": 5,
+              "minimum": 0,
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Score"
+        },
+        "confidence": {
+          "default": 0,
+          "maximum": 1,
+          "minimum": 0,
+          "title": "Confidence",
+          "type": "number"
+        },
+        "evidence_ids": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Evidence Ids",
+          "type": "array"
+        },
+        "features": {
+          "additionalProperties": {
+            "type": "number"
+          },
+          "title": "Features",
+          "type": "object"
+        },
+        "reason": {
+          "title": "Reason",
+          "type": "string"
+        },
+        "rubric_version": {
+          "default": "v1",
+          "title": "Rubric Version",
+          "type": "string"
+        },
+        "model": {
+          "default": "computed-features-v1",
+          "title": "Model",
+          "type": "string"
+        }
+      },
+      "required": [
+        "dimension",
+        "reason"
+      ],
+      "title": "DimensionScore",
+      "type": "object"
+    },
+    "GateInputs": {
+      "additionalProperties": false,
+      "properties": {
+        "independent_sources": {
+          "minimum": 0,
+          "title": "Independent Sources",
+          "type": "integer"
+        },
+        "platforms": {
+          "minimum": 0,
+          "title": "Platforms",
+          "type": "integer"
+        },
+        "estimated_hours": {
+          "anyOf": [
+            {
+              "exclusiveMinimum": 0,
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Estimated Hours"
+        },
+        "available_hours": {
+          "exclusiveMinimum": 0,
+          "title": "Available Hours",
+          "type": "number"
+        },
+        "risk_blocker": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Risk Blocker"
+        },
+        "duplicate_product": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Duplicate Product"
+        },
+        "risk_assessed": {
+          "default": false,
+          "title": "Risk Assessed",
+          "type": "boolean"
+        },
+        "duplicate_assessed": {
+          "default": false,
+          "title": "Duplicate Assessed",
+          "type": "boolean"
+        }
+      },
+      "required": [
+        "independent_sources",
+        "platforms",
+        "available_hours"
+      ],
+      "title": "GateInputs",
+      "type": "object"
+    },
+    "Objection": {
+      "additionalProperties": false,
+      "properties": {
+        "dimension": {
+          "$ref": "#/$defs/Dimension"
+        },
+        "claim": {
+          "title": "Claim",
+          "type": "string"
+        },
+        "evidence_ids": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Evidence Ids",
+          "type": "array"
+        },
+        "accepted": {
+          "default": false,
+          "title": "Accepted",
+          "type": "boolean"
+        }
+      },
+      "required": [
+        "dimension",
+        "claim",
+        "evidence_ids"
+      ],
+      "title": "Objection",
+      "type": "object"
+    }
+  },
+  "additionalProperties": false,
+  "properties": {
+    "scores": {
+      "items": {
+        "$ref": "#/$defs/DimensionScore"
+      },
+      "title": "Scores",
+      "type": "array"
+    },
+    "gates": {
+      "$ref": "#/$defs/GateInputs"
+    },
+    "goal": {
+      "default": "course_project",
+      "enum": [
+        "startup",
+        "portfolio",
+        "course_project"
+      ],
+      "title": "Goal",
+      "type": "string"
+    },
+    "objections": {
+      "items": {
+        "$ref": "#/$defs/Objection"
+      },
+      "title": "Objections",
+      "type": "array"
+    }
+  },
+  "required": [
+    "scores",
+    "gates"
+  ],
+  "title": "VerdictInput",
+  "type": "object"
+}

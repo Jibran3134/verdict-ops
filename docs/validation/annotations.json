@@ -1,0 +1,19 @@
+{
+  "url": "http://localhost:8088",
+  "practice_only": true,
+  "scenarios": [
+    "create_private_practice_pilot_with_unlabeled_cases",
+    "curate_context_and_save_six_dimension_labels",
+    "reload_preserves_labels_and_selected_citations",
+    "reject_self_review",
+    "teammate_membership_and_separate_account_review",
+    "practice_labels_excluded_from_training_export",
+    "mobile_layout_without_horizontal_overflow"
+  ],
+  "page_errors": [],
+  "api_5xx": [],
+  "batch_id": "batch_f6fe372f3b0d9f1d10e3",
+  "saved_practice_labels": 6,
+  "actual_training_rows_created": 0,
+  "actual_human_evaluation_rows_created": 0
+}
