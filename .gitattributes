@@ -7,3 +7,5 @@ data/training/yc-pilot-v1/* -text
 data/training/yc-pilot-audited-v2/* -text
 data/training/scorer-balanced-v3/* -text
 data/snapshots/yc-research-v3/* -text
+data/snapshots/proposal-research-v4/* -text
+data/curation/natural-proposals-v4/* -text

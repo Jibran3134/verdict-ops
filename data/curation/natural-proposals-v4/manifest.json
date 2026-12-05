@@ -1,0 +1,15 @@
+{
+  "training_ready": false,
+  "files": {
+    "annotation-tasks.jsonl": "8aedf9699e4243941bc4bfd0170032ae453f30ed4e031d8ee806c29eaa69e8ac",
+    "audit.json": "635d513a68f8dbca4f817ec84594d6ceaf57aa6a6616aa5a8ad9029431034b0b",
+    "prior-v3-shortcut-audit.json": "351ad75e8474295095fd68e487ce136ebd36b34c2fac91782dc06f21e9434dbf",
+    "proposals.jsonl": "699b91fc92fefffe898632ca5f4f5c2eda7ca2eb737ecfd3d0de32ee6a1c674e",
+    "README.txt": "a40179c4cdb055056b01ff5b844dbfc8de3bd70f6d4b78067c9164bd053dc9bf",
+    "sources.jsonl": "98ce1103176537e305d2b22a6def21b085383c67b33382c8ac76bdc9305567e4"
+  },
+  "workbook": {
+    "path": "artifacts/Natural-Proposals-v4-Curation.xlsx",
+    "sha256": "19d5e5b41569ec489634995e8e1ab4afed6866dc7b3fb94fcd30a55197b7d705"
+  }
+}

@@ -16,6 +16,8 @@ Evidence-backed project discovery and validation for CS4032 Software Constructio
 
 ## Important completion status
 
+Dataset freeze is pending: the balanced v3 bank has a measured title-pattern shortcut (115/144 test labels predictable without evidence). The new [natural-proposal curation workbook](artifacts/Natural-Proposals-v4-Curation.xlsx) and [source-pool card](data/curation/natural-proposals-v4/README.txt) contain 162 external proposal candidates and 972 **unlabeled** tasks. They preserve source wording and connected source groups; they do not establish a corrected label distribution or training readiness. Complete case design, evidence-backed labels and the final audit before training.
+
 The default scorer is an explicitly labeled, **uncalibrated computed baseline**. It abstains on differentiation and risk instead of inventing judgments. Configure a hosted model, or train and activate the local scorer, for complete model-backed assessments. No fine-tuning, human review, model accuracy or grading compliance is claimed merely because scripts exist.
 
 The first deployed version passed 61 backend tests, 2 component tests and 12 real browser workflows, including a three-source refresh with repeated budget approvals. Saved [verification receipts](docs/validation/README.md) and [interface screenshots](docs/screenshots/README.md) document the result. The application is running locally at http://localhost:8088.

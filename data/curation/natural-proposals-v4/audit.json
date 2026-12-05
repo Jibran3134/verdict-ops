@@ -1,0 +1,121 @@
+{
+  "natural_proposals": 162,
+  "annotation_tasks": 972,
+  "origin_kinds": {
+    "public_issue_request": 126,
+    "existing_yc_product_concept": 36
+  },
+  "topic_families": 78,
+  "connected_leakage_groups": 76,
+  "split_proposals": {
+    "test": 25,
+    "train": 113,
+    "validation": 24
+  },
+  "split_tasks": {
+    "test": 150,
+    "train": 678,
+    "validation": 144
+  },
+  "selected_source_platforms": {
+    "github": 206,
+    "yc": 43,
+    "stackexchange": 40
+  },
+  "structural_blockers": [],
+  "training_ready": false,
+  "unlabeled_rows_are_not_abstentions": true,
+  "new_human_review_claimed": false,
+  "freeze_blockers": [
+    "Natural candidates require semantic curation and a bounded student scope/profile",
+    "All new dimension labels require evidence-backed annotation; no score distribution is yet established",
+    "Do not append to v3 without regrouping all overlapping families/sources",
+    "Independent final-test labels, shortcut and contextual consistency audits required",
+    "YC/related repositories/Q&A are candidate context, not proven direct competitors or unmet need",
+    "Source reuse terms and attribution require review"
+  ],
+  "excluded_candidates": [
+    {
+      "id": "pilot_4d24d579af48766e",
+      "reason": "Too little non-template text"
+    },
+    {
+      "id": "pilot_2876ebddade29149",
+      "reason": "Meta/test submission"
+    },
+    {
+      "id": "pilot_2138fd5485e0f8be",
+      "reason": "Meta/test submission"
+    },
+    {
+      "id": "pilot_6022064590c9f64c",
+      "reason": "Meta/test submission"
+    },
+    {
+      "id": "pilot_dce17bbbd4a9f925",
+      "reason": "Too little non-template text"
+    },
+    {
+      "id": "pilot_0835045b2bd74397",
+      "reason": "Too little non-template text"
+    },
+    {
+      "id": "pilot_49127bf6668d7855",
+      "reason": "Too little non-template text"
+    },
+    {
+      "id": "pilot_ed3a4e384390efcc",
+      "reason": "Too little non-template text"
+    },
+    {
+      "id": "pilot_954147fd965df520",
+      "reason": "Too little non-template text"
+    },
+    {
+      "id": "pilot_df42af4192fefba6",
+      "reason": "Too little non-template text"
+    },
+    {
+      "id": "pilot_a94e93297595e95c",
+      "reason": "Too little non-template text"
+    },
+    {
+      "id": "pilot_a229bdf0717588c1",
+      "reason": "Too little non-template text"
+    }
+  ],
+  "source_shortfalls": [
+    {
+      "family": "electronics",
+      "selected": 0,
+      "reason": "Insufficient substantive natural requests; not padded"
+    },
+    {
+      "family": "reading",
+      "selected": 0,
+      "reason": "Insufficient substantive natural requests; not padded"
+    },
+    {
+      "family": "scheduling",
+      "selected": 0,
+      "reason": "Insufficient substantive natural requests; not padded"
+    },
+    {
+      "family": "3d-modelling",
+      "selected": 0,
+      "reason": "Insufficient substantive natural requests; not padded"
+    },
+    {
+      "family": "language-learning",
+      "selected": 0,
+      "reason": "Insufficient substantive natural requests; not padded"
+    },
+    {
+      "family": "project-planning",
+      "selected": 0,
+      "reason": "Insufficient substantive natural requests; not padded"
+    }
+  ],
+  "unselected_requests": 488,
+  "shortlist_origin": "Explicit AI selection of concrete workflows/problems after title inspection; not human semantic verification"
+}
