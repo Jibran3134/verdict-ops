@@ -1,5 +1,7 @@
 # Implementation status
 
+Two-person module ownership, remaining task assignments, cross-review duties and completion criteria are recorded in [contributions.md](contributions.md). Assigned ownership is separate from the still-pending evidence of actual student contributions.
+
 ## Audit: 5 December 2026 (Asia/Karachi)
 
 Compared against all six pages of `Project (1).pdf` and all eight pages of `Project_Guide.pdf`. This audit separates source implementation, saved deployment evidence, and still-missing academic results.
