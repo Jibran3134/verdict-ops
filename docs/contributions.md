@@ -1,6 +1,8 @@
 # Two-person work allocation and contribution record
 
-Assigned on 5 December 2026. Member 1 is Jibran; Member 2 is the teammate. Full names and roll numbers remain to be entered by the students. These are responsibilities for development, verification and explanation, not claims of past authorship. The existing implementation and AI assistance remain recorded in the AI-usage log.
+Assigned on 5 December 2026. Member 1 is Jibran (`Jibran3134`); Member 2 is Alishba (`AlishbaNasir-eng`). Full submission names and roll numbers remain to be entered by the students. These are responsibilities for development, verification and explanation, not claims of past authorship. The existing implementation and AI assistance remain recorded in the AI-usage log.
+
+Both students share this laptop and assistant. Select the relevant GitHub login and commit author for each person's work, as detailed in `AGENTS.md`. Both credentials were verified on 5 December; Alishba's private repository access was missing, with no pending invitation. Her first push requires repository write access. Existing commits are not reassigned.
 
 ## Ownership
 

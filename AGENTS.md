@@ -7,3 +7,13 @@
 - GitHub review approval is not a merge requirement at the user's request. Real teammate reviews and contributions remain separate academic requirements; never fabricate them or use the teammate's credentials to simulate review.
 - Keep secrets, local runtime state, and model weights out of Git. Preserve existing work and record evidence accurately; scripts and AI drafts do not establish completed experiments or human review.
 - After the initial merge, configure Jenkins delivery to track `main` when the local Jenkins and Kubernetes services are available. Report unavailable services honestly.
+
+# Shared laptop and GitHub identities
+
+- Both students use this laptop and assistant. Attribute Jibran's assigned work to `Jibran3134` and Alishba's assigned work to `AlishbaNasir-eng`, following the ownership in `docs/contributions.md` and any explicit instruction about who is working.
+- Before committing or pushing, verify the intended account with `gh auth switch --hostname github.com --user <login>` followed by `gh api user --jq .login`. A GitHub login and a Git commit author are separate settings: set both correctly.
+- Use per-command Git author/committer configuration rather than changing the machine-wide identity. Jibran's existing identity is `Muhammad Jibran <muhammad.jibran.sqb@gmail.com>`. Alishba's verified account ID is `353711503`; use `AlishbaNasir-eng <353711503+AlishbaNasir-eng@users.noreply.github.com>` unless she supplies another verified identity.
+- Ensure HTTPS pushes use the selected GitHub CLI credential, not a stale Windows Credential Manager account. Use per-command Git credential helper overrides (empty helper first, then `!gh auth git-credential`) when pushing. Never print tokens.
+- Keep different students' work in separate commits and preferably separate task branches/PRs. Shared tasks require a clear attribution decision; ask who is working if the task ownership is ambiguous. Do not rewrite existing history to manufacture contribution counts.
+- Account availability does not authorize simulated human reviews, annotations or signatures. The instruction to use the relevant student's account applies to development attribution, not invented academic evidence.
+- On 5 December 2026 both saved GitHub credentials authenticated successfully. Alishba had no access to the private `Jibran3134/verdict-ops` repository and no pending invitation. Recheck access before her first push; report the blocker rather than silently pushing her work through Jibran's account.
