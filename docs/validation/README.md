@@ -2,6 +2,10 @@
 
 These artifacts record tests against the local Kubernetes deployment, not a claim that the final academic project is complete.
 
+`completion.json` is a separate **30 November local-source check**, not a cluster receipt: 87 backend tests, two UI tests, production build, Ruff, configured mypy checks, 99 manifest objects and lexical retrieval Recall@5 0.90/MRR 0.7375 passed. It records hashes for the eight-page report and 22-page screenshot appendix. The new model-driven debate uses recorded responses in tests. Docker was unavailable, so this follow-up makes no new deployment, live-model, training or human-label claims.
+
+`dataset.json` records the offline GPU handoff: 624 AI-labeled draft rows (528 training / 96 held-out), exact source-excerpt checks, family isolation, hashes, Qwen token lengths and a CSV roundtrip that retains zero human checks. All 95 backend tests, Ruff and configured mypy checks passed. The exporter refused unreviewed data as expected. The notebook's JSON structure was checked; it was not executed on a GPU. Missing per-dimension anchors remain explicit in the dataset manifest.
+
 - `verification.json`: healthy workloads and their actual image tags, persistent trace count, replay result and browser/source-refresh summary.
 - `browser.json`: 12 real Chromium scenarios, API/JavaScript errors, and the source refresh's four approvals/eight API pages/zero paid-model cost.
 - `semantic-evaluation.json`: semantic retrieval on the packaged 1,545-card snapshot; 20 AI-authored queries, Recall@5 0.95, MRR 0.90. Human relevance review remains required.

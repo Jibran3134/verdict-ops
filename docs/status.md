@@ -1,6 +1,31 @@
 # Implementation status
 
-Date: 29 November 2026, Asia/Karachi. This document distinguishes implemented code from demonstrated outcomes.
+## Audit: 5 December 2026 (Asia/Karachi)
+
+Compared against all six pages of `Project (1).pdf` and all eight pages of `Project_Guide.pdf`. This audit separates source implementation, saved deployment evidence, and still-missing academic results.
+
+Current local verification: **95 backend tests and 2 UI component tests pass**; production UI build, Ruff, configured mypy (two files), retrieval gate, and structural validation of 99 Kubernetes objects pass. Dependency audit reports zero vulnerabilities. Lexical retrieval reproduces Recall@5 **0.90**, MRR **0.7375** on 20 AI-authored queries. These are local checks, not a new Kubernetes deployment or live-model experiment.
+
+| PDF requirement | Verified state | Work still required |
+| --- | --- | --- |
+| U1-U10: accounts, profiles, Discover/Validate, live progress, approval, verdicts, what-if, challenge, history/comparison | Implemented baseline, with saved browser receipts | Recheck against the final deployed model; extractive challenge and model-free default remain limited |
+| M1-M9, M11-M14 service architecture, deterministic rules, AgenticOps and delivery | Source present; historical Kubernetes, network isolation, rollout/rollback and Jenkins receipts exist | Refresh final deployment evidence; verify current Jenkins service and delivery branch |
+| M6/M6i: at least 1,500 cards / three sources | 1,545 packaged cards: HN 153, GitHub 692, Stack Exchange 700 | Disclose alternate third source and developer-topic bias |
+| At least 20 retrieval queries | 20 AI-authored queries; lexical 0.90 / 0.7375, historical semantic 0.95 / 0.90 | Human-check relevance; guide requests hand-written queries; current 0.75 gate is below the measured baseline and needs a justified policy |
+| M8 bounded model debate | Local source and recorded-response tests pass | Deploy follow-up and evaluate with a real configured model |
+| M10/M10t training data | 624 AI draft rows, 528 train / 96 evaluation, disjoint families; export/training safety checks present | Confirm context, fill missing score anchors and genuinely check at least 60 held-out rows; **zero human checks exist**, including in `reviewed-annotations.jsonl` |
+| Fine-tuned 1B-3B scorer in its own container | Training/serving pipeline only | Run GPU LoRA/QLoRA, record settings/losses, merge and serve weights, measure resources, deploy and verify fallback |
+| Base / fine-tuned / hosted comparison | Not performed | Report MAE, within-one accuracy, JSON/citation validity, latency/cost and one failure case on checked held-out data |
+| Human verdict calibration | `eval/verdict_labels.json` is empty | Independently label separate ideas, tune on a disjoint set, retain before/after confusion matrices and false-GO errors |
+| Protected main, PRs and green CI | PR #1 open at audit start; main at bootstrap `69e3a62`, feature at `0e94c86`; latest feature CI green | Publish verified local changes, merge after all checks, verify main CI; Jenkins must then track main |
+| Two real contributors / peer reviews / deliberate conflict | Contribution table pending; no conflict PR evidence found | Both students must contribute and review; link tasks to PRs, resolve a real deliberate conflict in a PR and capture it |
+| Final submission | Eight-page report draft, 22-page screenshot appendix, four decision records and AI log present | Insert actual experiments, refresh missing GitHub/platform captures, complete signed contribution table and grader access |
+
+The user authorized regular development commits and automatic feature-to-main merging after green checks, and explicitly removed review approval as a merge condition. Required CI checks must remain enabled. This differs from Guide section 4.2's teammate-review merge rule; genuine peer review remains outstanding for academic compliance. Future agents should follow `AGENTS.md` and never invent reviews or experimental results.
+
+Priority order: (1) preserve and publish verified local work and establish green main; (2) real annotation checks and score coverage; (3) GPU training, serving and three-model evaluation; (4) independent verdict calibration; (5) final deployment and submission evidence. The sections below retain historical evidence and dates.
+
+Date: 30 November 2026, Asia/Karachi. This document distinguishes implemented code from demonstrated outcomes.
 
 The baseline application is deployed at **http://localhost:8088**. Final verification passed **61 backend tests, 2 UI component tests and 12 real Chromium scenarios**. The saved cluster snapshot contains 19 healthy pods across 17 workload types, including gateway autoscaling to three replicas. Network isolation, a controlled failed rollout/rollback, persistent trace export and deterministic replay were verified. See [validation/verification.json](validation/verification.json), [validation/browser.json](validation/browser.json), and [screenshots](screenshots/README.md).
 
@@ -22,7 +47,7 @@ CI/CD is now exercised: Jenkins #1 demonstrates a controlled retrieval-gate fail
 | Semantic retrieval | Deployed and verified | Local BGE ONNX model, persisted vectors and hybrid reranking |
 | Live events, approval, clarification | Implemented and tested | SSE and persisted pause/resume; budget reservations cannot oversubscribe |
 | Challenge | Conservative implementation | Exact supporting excerpts; unsupported matching score reasons are removed and engine reruns |
-| Discover debate | Baseline only | Evidence-derived proposals and bounded critique; complete model-driven debate remains |
+| Discover debate | Implemented; live model evaluation pending | Offline templates remain the default. Configured model mode proposes, checks objections, revises/drops; one round, bounded retries/fallback and resumable stages |
 | Fine-tuning | Pipeline implemented, not trained | Annotation export, validation, idea-level split, LoRA/QLoRA training, merge, serving and comparison |
 | Annotation workspace | Deployed and browser-verified | Private team batches, curated context, rubrics, citations, peer review and practice-data exclusion; human labeling remains |
 | 300 labels / 60 human checks | Not completed | Exported annotation tasks are explicitly unlabeled and do not satisfy this requirement |
@@ -34,7 +59,7 @@ CI/CD is now exercised: Jenkins #1 demonstrates a controlled retrieval-gate fail
 | GitHub Actions | Verified on the private implementation PR | Backend, frontend and container checks; protected main requires checks and a teammate review |
 | Jenkins | Deployed and verified | Separate agent, authenticated registry, immutable delivery, image gate, smoke test, controlled failing gate and live nightly evaluation |
 | Contributions and reviews | Requires both students | No synthetic commits/reviews/signatures |
-| Report PDF and required screenshots | Requires final assembly | Checklist below |
+| Report PDF and required screenshots | Draft assembled; final evidence incomplete | Eight-page report and separate 22-page captioned screenshot appendix; missing experiments/captures are explicit |
 
 ## Submission evidence
 
@@ -49,7 +74,7 @@ Annotation follow-up: Jenkins #7 delivered the private annotation workspace. The
 - [ ] Profile, Discover, verdict, challenge, what-if v2, insufficient evidence.
 - [ ] Trace, metrics dashboard, drift report.
 - [ ] Retrieval result and actual three-model comparison.
-- [ ] Report PDF, at most 10 pages excluding screenshots.
+- [x] Report PDF draft, at most 10 pages excluding screenshots (eight pages; experiment gaps explicitly marked).
 - [ ] Three decision records, AI-usage log, signed contribution table.
 
 The interface/Jenkins screenshots and machine-readable verification receipts are already saved. The remaining checklist is for the final academic submission, including actual teammate review/contributions, merge-conflict evidence, any required terminal/GitHub screenshots, human labels and a trained-model comparison. Four decision records and the AI log are present; contribution signatures are intentionally blank.
@@ -57,11 +82,21 @@ The interface/Jenkins screenshots and machine-readable verification receipts are
 ## Next work
 
 1. Open **Annotation lab** and create the 12-case pilot. Curate the context and relevant excerpts, label the six dimensions, and add your registered teammate for evaluation review. Expand the bank to reach at least 300 training rows and 60 independently checked evaluation rows; the full bank supports 408/72. Earlier standalone files remain unlabeled legacy drafts. Do not call drafts or practice labels training examples.
-2. Run the LoRA/QLoRA pipeline with at least 300 training examples after the idea-level holdout. Compare base/fine-tuned/hosted models and activate the validated scorer. Complete the model-driven Discover debate rather than relying on its current templates.
+2. Run the LoRA/QLoRA pipeline with at least 300 training examples after the idea-level holdout. Compare base/fine-tuned/hosted models and activate the validated scorer. Deploy and evaluate the new model-driven Discover debate against an actual configured model.
 3. Label separate verdict tuning/test cases, calibrate weights/thresholds, and save before/after confusion matrices.
 4. Collect remaining platform/merge-conflict evidence, finish the report and obtain real teammate review/contributions. After review and merge, switch the configured Jenkins delivery branch to protected main.
 
+## 30 November follow-up
+
+M8 now supports a single model-driven debate round in hosted/local modes. Proposal, objection and resolution schemas reject unknown citations and invalid candidates. Only extractively supported objections can justify dropping an idea. Revisions retain real gap citations; models never set verdicts. Successful stages are saved under run/profile/evidence/model/prompt fingerprints and reused after budget pauses. Local calls retry once before hosted fallback. Ten recorded-response tests cover orchestration, empty/defeated results, malformed responses, unsupported objections, citation rejection, fallback and pause/resume. Actual live-model quality and delivery of this change remain unverified.
+
+Local verification passed **87 backend tests**, **two UI tests**, the production build, Ruff, the configured mypy checks and basic validation of **99 Kubernetes objects**. Lexical retrieval reproduced Recall@5 **0.90**, MRR **0.7375** on 20 queries. See [the local-source receipt](validation/completion.json); these checks do not replace the historical cluster/browser receipts.
+
+The report is [report.pdf](report.pdf), with editable prose in `report-source.json`; the separate [screenshot appendix](screenshot-appendix.pdf) packages 22 existing captures with captions. Rebuild using `python -m scripts.build_report` after installing `requirements-report.txt`. Its eight body pages satisfy the page limit, but missing training, human calibration, signatures and final screenshots still prevent a complete academic submission. Existing platform receipts describe 29 November. Docker was unavailable during this follow-up, so no new deployment or live-cluster verification is claimed.
+
 ## Limits to explain
+
+Offline dataset follow-up: [the GPU bundle](../artifacts/gpu-training-bundle.zip) contains 624 AI-labeled drafts (528 train / 96 evaluation; 104 cases across 25 disjoint families). It includes an editable review CSV, raw annotations, source provenance, chat-format previews and a Colab notebook. There are **zero human checks**. At least 60 genuine held-out checks and context inspection remain required. The manifest lists missing score anchors; the new bank is not evidence of complete class coverage or human labeling. See [the training guide](../jobs/finetune/README.md). Qwen token audit measured a maximum of 1,734 tokens; the trainer now defaults to 2,048 and refuses silent target truncation. The original UI draft bank is preserved.
 
 The source corpus favors Python/developer tools and includes metadata-only product cards. Source count is not relevance or truth. Stack Exchange is an explicitly disclosed alternative third public source. Independent keys and exact-text deduplication do not fully identify cross-platform syndication.
 

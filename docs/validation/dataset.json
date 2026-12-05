@@ -1,0 +1,37 @@
+{
+  "checked_at_utc": "2026-11-30T18:56:53.998716+00:00",
+  "dataset": "data/training/scorer-v2",
+  "bundle": "artifacts/gpu-training-bundle.zip",
+  "bundle_sha256": "126c2416cbd66cc66a729c2c815396f8ba7b307b55b93c3e401dbbaa290777fa",
+  "manifest_sha256": "04c26a031583101a07fef062518642905138212c805e2f35d9ef9355dbe2504b",
+  "examples": 624,
+  "train": 528,
+  "evaluation": 96,
+  "human_checked": 0,
+  "token_lengths": {
+    "tokenizer": "Qwen/Qwen2.5-1.5B-Instruct",
+    "examples": 624,
+    "tokenizer_sha256": "c0382117ea329cdf097041132f6d735924b697924d6f6fc3945713e96ce87539",
+    "template_sha256": "5b5d4f65d0acd3b2d56a35b56d374a36cbc1c8fa5cf3b3febbbfabf22f359583",
+    "min_tokens": 898,
+    "max_tokens": 1734,
+    "mean_tokens": 1245.258012820513,
+    "min_answer_tokens": 66,
+    "over_1536": 128,
+    "over_2048": 0,
+    "recommended_max_length": 2048
+  },
+  "checks": {
+    "backend_tests_passed": 95,
+    "ruff": "passed",
+    "configured_mypy": "passed",
+    "family_leakage": "none",
+    "source_excerpts": "exact public snapshot prefixes",
+    "file_and_bundle_hashes": "verified",
+    "unmodified_csv_roundtrip": "624 rows, zero human checks",
+    "unreviewed_training_gate": "refused as expected",
+    "notebook_json_structure": "verified; not executed on GPU"
+  },
+  "readiness": "AI-labeled draft; genuine context review and at least 60 held-out human checks pending. Missing per-dimension score anchors are listed in the manifest.",
+  "gpu_training_performed": false
+}

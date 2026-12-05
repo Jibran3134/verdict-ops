@@ -1,0 +1,2 @@
+# Optional tooling for python -m scripts.build_report
+reportlab==5.1.0

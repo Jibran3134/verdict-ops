@@ -1,6 +1,6 @@
 # Local CI/CD
 
-GitHub Actions verifies each implementation PR: backend tests, lint, typing, retrieval gate, manifests, frontend build/tests/audit, representative container builds and a fixable-critical image scan. Protected `main` requires those three jobs and a teammate review.
+GitHub Actions verifies each implementation PR: backend tests, lint, typing, retrieval gate, manifests, frontend build/tests/audit, representative container builds and a fixable-critical image scan. Protected `main` requires the `backend`, `frontend`, and `containers` jobs, strict branch freshness and resolved conversations. On 5 December 2026 the user explicitly requested removal of review approval as a merge condition. Repository auto-merge is enabled; use `gh pr merge <number> --auto --merge` after pushing a feature PR. Do not bypass failing checks. Genuine peer review remains required by the project guide for academic submission.
 
 Jenkins is available at **http://localhost:8090**. Username: `admin`. Its generated password is in the ignored `.secrets/jenkins/admin-password` file. The controller has zero executors; builds run on a separate agent. Jenkins and the authenticated registry bind only to loopback on ports 8090 and 5055. The existing application remains at http://localhost:8088. Local triggers run while this machine and Docker Desktop are running.
 
@@ -14,7 +14,7 @@ Bootstrap targets `feat/initial-implementation`, because protected `main` still 
 
 SCM is polled every five minutes. The nightly trigger runs around 02:00 Asia/Karachi and skips image building/deployment. It instead collects a bounded sample of ten records per public source, indexes the KB, and evaluates the actual running retrieval service. Reports retain the pending human-label status; no model training or human verdict results are invented.
 
-After teammate approval and merge, run `prepare --branch main`, then restart the idle controller to select protected `main` as the delivery source. Do not restart Jenkins during a build.
+After the initial merge, run `prepare --branch main`, then restart the idle controller to select protected `main` as the delivery source. Do not restart Jenkins during a build. At the 5 December audit Docker Desktop's Linux engine was unavailable; historical Jenkins receipts do not establish current delivery health.
 
 ## Reproduce on this machine
 
