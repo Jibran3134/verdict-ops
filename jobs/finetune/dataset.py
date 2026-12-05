@@ -37,7 +37,7 @@ def validate_and_split(path: Path, verdict_idea_ids: set[str] | None = None):
     reviewed_ids = {group(row) for row in rows if row.get("human_checked")}
     assignments = {}
     for row in rows:
-        if row.get("split") in ("train", "evaluation"):
+        if row.get("split") in ("train", "evaluation", "validation", "test"):
             if group(row) in assignments and assignments[group(row)] != row["split"]:
                 raise ValueError("An idea family cannot cross training and evaluation splits")
             assignments[group(row)] = row["split"]
@@ -80,6 +80,8 @@ def validate_and_split(path: Path, verdict_idea_ids: set[str] | None = None):
         )
         if row.get("human_checked") and not row.get("annotator"):
             raise ValueError("Hand-checked rows must name their annotator")
+        if row.get("human_checked") and row.get("split") in ("train", "validation"):
+            raise ValueError("Checked gold belongs in the final test/evaluation split")
         checked += bool(row.get("human_checked"))
         dimensions.add(row["dimension"])
         from app.agents import GROUPS, feature_scores
@@ -93,6 +95,7 @@ def validate_and_split(path: Path, verdict_idea_ids: set[str] | None = None):
             "dimension": row["dimension"],
             "group_id": group(row),
             "human_checked": row.get("human_checked", False),
+            "split": assignments.get(group(row), "evaluation" if group(row) in reviewed_ids else "train"),
             "messages": scoring_messages(score.dimension, idea, profile, evidence, features)
             + [{"role": "assistant", "content": score.model_dump_json()}],
         }
@@ -100,9 +103,10 @@ def validate_and_split(path: Path, verdict_idea_ids: set[str] | None = None):
         assigned = assignments.get(group(row))
         if assigned == "train" and group(row) in reviewed_ids:
             raise ValueError("Hand-checked evaluation families cannot enter training")
-        is_test = assigned == "evaluation" if assigned else (
+        is_test = assigned != "train" if assigned else (
             group(row) in reviewed_ids or int(hashlib.sha256(group(row).encode()).hexdigest()[:8], 16) % 5 == 0
         )
+        output["split"] = assigned or ("evaluation" if is_test else "train")
         (test if is_test else train).append(output)
     if len(rows) < 300 or checked < 60 or len(dimensions) != 6:
         raise ValueError("Need 300 labeled examples, 60 hand-checked examples, and all six dimensions")
@@ -115,3 +119,37 @@ def validate_and_split(path: Path, verdict_idea_ids: set[str] | None = None):
     assert not {r["idea_id"] for r in train} & {r["idea_id"] for r in test}
     assert not {row["group_id"] for row in train} & {row["group_id"] for row in test}
     return train, test
+
+
+def validate_three_way(path: Path, verdict_idea_ids: set[str] | None = None):
+    """Keep final-test labels out of model fitting, validation loss and checkpoint selection."""
+    original = [json.loads(line) for line in path.read_text(encoding="utf-8").splitlines() if line.strip()]
+    if {row.get("split") for row in original} != {"train", "validation", "test"}:
+        raise ValueError("Three-way data requires explicit train, validation and test assignments")
+    train, held = validate_and_split(path, verdict_idea_ids)
+    validation = [r for r in held if r["split"] == "validation"]
+    test = [r for r in held if r["split"] == "test"]
+    if len(validation) < 60 or len(test) < 60 or sum(bool(r["human_checked"]) for r in test) < 60:
+        raise ValueError("Need 60 validation rows and 60 independently checked final-test rows")
+    for split in ("train", "validation", "test"):
+        rows = [r for r in original if r["split"] == split]
+        for dimension in ("demand_pain", "competition", "differentiation", "feasibility", "risk", "learning"):
+            labels = [r for r in rows if r["dimension"] == dimension]
+            if not labels or not set(range(6)) <= {r["score"] for r in labels if r["score"] is not None}:
+                raise ValueError(f"{split}/{dimension} lacks numeric score anchors 0-5")
+            if sum(r["score"] is None for r in labels) / len(labels) > 0.20:
+                raise ValueError(f"{split}/{dimension} has too many abstentions")
+            from collections import Counter
+            if max(Counter(r["score"] for r in labels).values()) / len(labels) > .35:
+                raise ValueError(f"{split}/{dimension} has a dominant score class above 35%")
+    for dimension in ("demand_pain", "competition", "differentiation", "feasibility", "risk", "learning"):
+        gold = [r for r in original if r["split"] == "test" and r.get("human_checked") and r["dimension"] == dimension]
+        if not set(range(6)) <= {r["score"] for r in gold if r["score"] is not None}:
+            raise ValueError(f"Checked final-test labels lack score coverage for {dimension}")
+    source_sets = {
+        split: {e["card_id"] for r in original if r["split"] == split for e in r["evidence"]}
+        for split in ("train", "validation", "test")
+    }
+    if any(source_sets[a] & source_sets[b] for a, b in (("train", "validation"), ("train", "test"), ("validation", "test"))):
+        raise ValueError("Source cards cross train/validation/test splits")
+    return train, validation, test

@@ -1,0 +1,2096 @@
+[
+  {
+    "id": "optic",
+    "yc_slug": "optic",
+    "repo": "opticdev/optic",
+    "topic": "api change checklist",
+    "question": "openapi breaking changes",
+    "issue_term": "breaking",
+    "repository_query": "openapi breaking changes",
+    "skills": [
+      "python"
+    ],
+    "source_ids": [
+      "pilot_0b7f93b6642534fb",
+      "pilot_c744dc39ae85579c",
+      "pilot_2e86f9c5b8192d54",
+      "pilot_a0a5fbb062a5e3fd",
+      "pilot_774eb7d5683e4f2b",
+      "pilot_941f992ee144e859",
+      "pilot_fd231e37adc58d62",
+      "pilot_8f5d32f4f078a5d7",
+      "pilot_7f58ee8edb1e7d16",
+      "pilot_335311a9a9ce633c",
+      "pilot_181ca5a961465c7b",
+      "pilot_8ab83d05e83c4266",
+      "pilot_06e43aaae74a9fce",
+      "pilot_0abff41661124323",
+      "pilot_5533efc9d292fc04",
+      "pilot_ee5de474256bee72"
+    ],
+    "yc_id": "pilot_0b7f93b6642534fb",
+    "repo_id": "pilot_c744dc39ae85579c",
+    "competitor_ids": [
+      "pilot_2e86f9c5b8192d54",
+      "pilot_a0a5fbb062a5e3fd",
+      "pilot_774eb7d5683e4f2b"
+    ],
+    "issue_ids": [
+      "pilot_941f992ee144e859",
+      "pilot_fd231e37adc58d62",
+      "pilot_8f5d32f4f078a5d7"
+    ],
+    "question_ids": [
+      "pilot_7f58ee8edb1e7d16",
+      "pilot_335311a9a9ce633c",
+      "pilot_181ca5a961465c7b",
+      "pilot_8ab83d05e83c4266",
+      "pilot_06e43aaae74a9fce",
+      "pilot_0abff41661124323"
+    ],
+    "response_ids": [],
+    "trend_ids": [
+      "pilot_5533efc9d292fc04",
+      "pilot_ee5de474256bee72"
+    ],
+    "trend": {
+      "2025": {
+        "total_count": 0,
+        "incomplete_results": false
+      },
+      "2026": {
+        "total_count": 0,
+        "incomplete_results": false
+      }
+    },
+    "competitor_search": {
+      "query": "openapi breaking changes",
+      "total_count": 4,
+      "incomplete_results": false
+    },
+    "comparison_note": "AI-selected related products; direct/adjacent fit and market completeness require human review"
+  },
+  {
+    "id": "svix",
+    "yc_slug": "svix",
+    "repo": "svix/svix-webhooks",
+    "topic": "webhook timeline",
+    "question": "webhook retry",
+    "issue_term": "retry",
+    "repository_query": "webhook retry",
+    "skills": [
+      "python",
+      "javascript"
+    ],
+    "source_ids": [
+      "pilot_e01ef3c05421e9d6",
+      "pilot_5db7a0c8806eaacd",
+      "pilot_6aa4000bbe78d940",
+      "pilot_3bc79f847a563adf",
+      "pilot_8cbb5a7bc97277b2",
+      "pilot_4c9152b45dd9b047",
+      "pilot_0f20a07c2a521df7",
+      "pilot_c3e7fc2be22ed7e4",
+      "pilot_050f5fabc6fb6610",
+      "pilot_8dbe9ec13fb1da5f",
+      "pilot_c23325730f390b8d",
+      "pilot_21664cc4886465c4",
+      "pilot_319902fd30364701",
+      "pilot_92d57eb18dfbd8e0",
+      "pilot_f86daa1fce77592a",
+      "pilot_56e57edbe2259b33",
+      "pilot_d2988b5560e4dde9",
+      "pilot_0f7282c03c80bece",
+      "pilot_0f0bf9c1873f0130",
+      "pilot_6bbea18ad2076b4b",
+      "pilot_9905fe190193d5d6"
+    ],
+    "yc_id": "pilot_e01ef3c05421e9d6",
+    "repo_id": "pilot_5db7a0c8806eaacd",
+    "competitor_ids": [
+      "pilot_6aa4000bbe78d940",
+      "pilot_3bc79f847a563adf",
+      "pilot_8cbb5a7bc97277b2"
+    ],
+    "issue_ids": [
+      "pilot_4c9152b45dd9b047",
+      "pilot_0f20a07c2a521df7",
+      "pilot_c3e7fc2be22ed7e4",
+      "pilot_050f5fabc6fb6610",
+      "pilot_8dbe9ec13fb1da5f",
+      "pilot_c23325730f390b8d"
+    ],
+    "question_ids": [
+      "pilot_21664cc4886465c4",
+      "pilot_319902fd30364701",
+      "pilot_92d57eb18dfbd8e0",
+      "pilot_f86daa1fce77592a",
+      "pilot_56e57edbe2259b33",
+      "pilot_d2988b5560e4dde9"
+    ],
+    "response_ids": [
+      "pilot_0f7282c03c80bece",
+      "pilot_0f0bf9c1873f0130"
+    ],
+    "trend_ids": [
+      "pilot_6bbea18ad2076b4b",
+      "pilot_9905fe190193d5d6"
+    ],
+    "trend": {
+      "2025": {
+        "total_count": 0,
+        "incomplete_results": false
+      },
+      "2026": {
+        "total_count": 2,
+        "incomplete_results": false
+      }
+    },
+    "competitor_search": {
+      "query": "webhook retry",
+      "total_count": 9,
+      "incomplete_results": false
+    },
+    "comparison_note": "AI-selected related products; direct/adjacent fit and market completeness require human review"
+  },
+  {
+    "id": "doppler",
+    "yc_slug": "doppler",
+    "repo": "DopplerHQ/cli",
+    "topic": "environment checklist",
+    "question": "environment variables dotenv missing",
+    "issue_term": "env",
+    "repository_query": "environment variables dotenv missing",
+    "skills": [
+      "python"
+    ],
+    "source_ids": [
+      "pilot_34ae70e20656960c",
+      "pilot_e5cc657a79692187",
+      "pilot_f94e4409cf2df127",
+      "pilot_5ee6f9a3bff2abff",
+      "pilot_0cd296d7f819858e",
+      "pilot_78c5bb528dc4d937",
+      "pilot_348f1ed12fd27c57",
+      "pilot_9e7180f25fd54445",
+      "pilot_93d2f821f0d4cfe1",
+      "pilot_4d3a26ee2a2ce996",
+      "pilot_0378280f0c886542",
+      "pilot_ecb93c73d7b64987",
+      "pilot_8a294d5d0d7ffb13",
+      "pilot_5233fb5805285333",
+      "pilot_98db87264d61d3b1",
+      "pilot_a6f7872d2aec26f1",
+      "pilot_a108466ad1921e49",
+      "pilot_23f13235791f8b6a",
+      "pilot_2e3d98df91ce3dd7",
+      "pilot_5ed046598478b31b",
+      "pilot_6040543f82f3ba2e",
+      "pilot_a0f4c943214ac7ca"
+    ],
+    "yc_id": "pilot_34ae70e20656960c",
+    "repo_id": "pilot_e5cc657a79692187",
+    "competitor_ids": [
+      "pilot_f94e4409cf2df127",
+      "pilot_5ee6f9a3bff2abff",
+      "pilot_0cd296d7f819858e",
+      "pilot_78c5bb528dc4d937"
+    ],
+    "issue_ids": [
+      "pilot_348f1ed12fd27c57",
+      "pilot_9e7180f25fd54445",
+      "pilot_93d2f821f0d4cfe1",
+      "pilot_4d3a26ee2a2ce996",
+      "pilot_0378280f0c886542",
+      "pilot_ecb93c73d7b64987",
+      "pilot_8a294d5d0d7ffb13"
+    ],
+    "question_ids": [
+      "pilot_5233fb5805285333",
+      "pilot_98db87264d61d3b1",
+      "pilot_a6f7872d2aec26f1",
+      "pilot_a108466ad1921e49",
+      "pilot_23f13235791f8b6a",
+      "pilot_2e3d98df91ce3dd7"
+    ],
+    "response_ids": [
+      "pilot_5ed046598478b31b"
+    ],
+    "trend_ids": [
+      "pilot_6040543f82f3ba2e",
+      "pilot_a0f4c943214ac7ca"
+    ],
+    "trend": {
+      "2025": {
+        "total_count": 2,
+        "incomplete_results": false
+      },
+      "2026": {
+        "total_count": 3,
+        "incomplete_results": false
+      }
+    },
+    "competitor_search": {
+      "query": "environment variables dotenv missing",
+      "total_count": 0,
+      "incomplete_results": false
+    },
+    "comparison_note": "AI-selected related products; direct/adjacent fit and market completeness require human review"
+  },
+  {
+    "id": "mintlify",
+    "yc_slug": "mintlify",
+    "repo": "mintlify/starter",
+    "topic": "markdown link checker",
+    "question": "markdown relative links",
+    "issue_term": "link",
+    "repository_query": "markdown relative links",
+    "skills": [
+      "python"
+    ],
+    "source_ids": [
+      "pilot_ebd3c8e74aa566f8",
+      "pilot_d5c6147e647626ff",
+      "pilot_18825350577bdaee",
+      "pilot_e15b9042f50a6c39",
+      "pilot_de2bd517c66985e6",
+      "pilot_c66821f309582520",
+      "pilot_8acf3e1621dfd614",
+      "pilot_f017c610d1c135df",
+      "pilot_09a9bd0d68222abd",
+      "pilot_baaabbd2f13b4c3d",
+      "pilot_610c8e4aaa73d1bc",
+      "pilot_8646db4fa2aef6c5",
+      "pilot_c9271031e83eb03d",
+      "pilot_6a7c3de37c371dcd"
+    ],
+    "yc_id": "pilot_ebd3c8e74aa566f8",
+    "repo_id": "pilot_d5c6147e647626ff",
+    "competitor_ids": [
+      "pilot_18825350577bdaee",
+      "pilot_e15b9042f50a6c39",
+      "pilot_de2bd517c66985e6"
+    ],
+    "issue_ids": [
+      "pilot_c66821f309582520"
+    ],
+    "question_ids": [
+      "pilot_8acf3e1621dfd614",
+      "pilot_f017c610d1c135df",
+      "pilot_09a9bd0d68222abd",
+      "pilot_baaabbd2f13b4c3d",
+      "pilot_610c8e4aaa73d1bc",
+      "pilot_8646db4fa2aef6c5"
+    ],
+    "response_ids": [],
+    "trend_ids": [
+      "pilot_c9271031e83eb03d",
+      "pilot_6a7c3de37c371dcd"
+    ],
+    "trend": {
+      "2025": {
+        "total_count": 0,
+        "incomplete_results": false
+      },
+      "2026": {
+        "total_count": 0,
+        "incomplete_results": false
+      }
+    },
+    "competitor_search": {
+      "query": "markdown relative links",
+      "total_count": 5,
+      "incomplete_results": false
+    },
+    "comparison_note": "AI-selected related products; direct/adjacent fit and market completeness require human review"
+  },
+  {
+    "id": "posthog",
+    "yc_slug": "posthog",
+    "repo": "PostHog/posthog",
+    "topic": "event schema checker",
+    "question": "analytics",
+    "issue_term": "event properties",
+    "repository_query": "analytics",
+    "skills": [
+      "python",
+      "json"
+    ],
+    "source_ids": [
+      "pilot_72e2c1345f26d1c2",
+      "pilot_fbfdec28cfffc04c",
+      "pilot_1322cd90adeb0862",
+      "pilot_8bd06fdb87821dd0",
+      "pilot_c399eb8ce4684f56",
+      "pilot_a762c84501454305",
+      "pilot_822966145ebfeda1",
+      "pilot_41d95293bd3711e4",
+      "pilot_1baf213967034c93",
+      "pilot_a7907407a5293dcd",
+      "pilot_26eda16b9b4a5350",
+      "pilot_f8019ac79d97e896",
+      "pilot_3b9869b09dfb29b8",
+      "pilot_aee1a365db1b8de9",
+      "pilot_7fda2ca40aab6c9e",
+      "pilot_1b9bfebb5399be42",
+      "pilot_a2da95910e65803f",
+      "pilot_757129c78f8f57a7",
+      "pilot_2ee784c98adc1b09",
+      "pilot_9bc919f9e174f5a9",
+      "pilot_08f0a07a6d4fd32f",
+      "pilot_1c1c0d5c1cf2d06c",
+      "pilot_73b57ac66c84984f",
+      "pilot_07468821631a1029",
+      "pilot_31d608f33520412a"
+    ],
+    "yc_id": "pilot_72e2c1345f26d1c2",
+    "repo_id": "pilot_fbfdec28cfffc04c",
+    "competitor_ids": [
+      "pilot_1322cd90adeb0862",
+      "pilot_8bd06fdb87821dd0",
+      "pilot_c399eb8ce4684f56"
+    ],
+    "issue_ids": [
+      "pilot_a762c84501454305",
+      "pilot_822966145ebfeda1",
+      "pilot_41d95293bd3711e4",
+      "pilot_1baf213967034c93",
+      "pilot_a7907407a5293dcd",
+      "pilot_26eda16b9b4a5350",
+      "pilot_f8019ac79d97e896",
+      "pilot_3b9869b09dfb29b8",
+      "pilot_aee1a365db1b8de9",
+      "pilot_7fda2ca40aab6c9e",
+      "pilot_1b9bfebb5399be42",
+      "pilot_a2da95910e65803f"
+    ],
+    "question_ids": [
+      "pilot_757129c78f8f57a7",
+      "pilot_2ee784c98adc1b09",
+      "pilot_9bc919f9e174f5a9",
+      "pilot_08f0a07a6d4fd32f",
+      "pilot_1c1c0d5c1cf2d06c",
+      "pilot_73b57ac66c84984f"
+    ],
+    "response_ids": [],
+    "trend_ids": [
+      "pilot_07468821631a1029",
+      "pilot_31d608f33520412a"
+    ],
+    "trend": {
+      "2025": {
+        "total_count": 14,
+        "incomplete_results": false
+      },
+      "2026": {
+        "total_count": 7,
+        "incomplete_results": false
+      }
+    },
+    "competitor_search": {
+      "query": "analytics",
+      "total_count": 2771,
+      "incomplete_results": false
+    },
+    "comparison_note": "AI-selected related products; direct/adjacent fit and market completeness require human review"
+  },
+  {
+    "id": "supabase",
+    "yc_slug": "supabase",
+    "repo": "supabase/supabase",
+    "topic": "rls study cards",
+    "question": "postgresql row level security policy",
+    "issue_term": "RLS",
+    "repository_query": "postgresql row level security policy",
+    "skills": [
+      "python",
+      "sql"
+    ],
+    "source_ids": [
+      "pilot_0bc06b71385e62e1",
+      "pilot_2b5226bf08105545",
+      "pilot_6968183a54d90120",
+      "pilot_d8cd1778e5067988",
+      "pilot_172c7fef456b67c7",
+      "pilot_71b01dbec5e1eac5",
+      "pilot_d642131a448ea930",
+      "pilot_2d891e0acbbd0774",
+      "pilot_8a83242505f39fc4",
+      "pilot_9ae10ebf217c8af4",
+      "pilot_c2044825eeaea651",
+      "pilot_2cae4995db097d3b",
+      "pilot_44cc73696688545e",
+      "pilot_58f0e2a94a20b0cf",
+      "pilot_5304f0f527e8fd34",
+      "pilot_63e45cd415ddc2a5",
+      "pilot_c1dcdfa12fe62b02",
+      "pilot_01bf0928b1282c8f",
+      "pilot_9a033c2ec34b935d",
+      "pilot_0f39ec7679db45ea",
+      "pilot_c630f92afd6035be",
+      "pilot_9033191eabaa59dd",
+      "pilot_127a9c941c2c5965",
+      "pilot_6735244fc6bc4e8a",
+      "pilot_a0e772aabec85470"
+    ],
+    "yc_id": "pilot_0bc06b71385e62e1",
+    "repo_id": "pilot_2b5226bf08105545",
+    "competitor_ids": [
+      "pilot_6968183a54d90120",
+      "pilot_d8cd1778e5067988",
+      "pilot_172c7fef456b67c7"
+    ],
+    "issue_ids": [
+      "pilot_71b01dbec5e1eac5",
+      "pilot_d642131a448ea930",
+      "pilot_2d891e0acbbd0774",
+      "pilot_8a83242505f39fc4",
+      "pilot_9ae10ebf217c8af4",
+      "pilot_c2044825eeaea651",
+      "pilot_2cae4995db097d3b",
+      "pilot_44cc73696688545e",
+      "pilot_58f0e2a94a20b0cf",
+      "pilot_5304f0f527e8fd34",
+      "pilot_63e45cd415ddc2a5",
+      "pilot_c1dcdfa12fe62b02"
+    ],
+    "question_ids": [
+      "pilot_01bf0928b1282c8f",
+      "pilot_9a033c2ec34b935d",
+      "pilot_0f39ec7679db45ea",
+      "pilot_c630f92afd6035be",
+      "pilot_9033191eabaa59dd",
+      "pilot_127a9c941c2c5965"
+    ],
+    "response_ids": [],
+    "trend_ids": [
+      "pilot_6735244fc6bc4e8a",
+      "pilot_a0e772aabec85470"
+    ],
+    "trend": {
+      "2025": {
+        "total_count": 24,
+        "incomplete_results": false
+      },
+      "2026": {
+        "total_count": 23,
+        "incomplete_results": false
+      }
+    },
+    "competitor_search": {
+      "query": "postgresql row level security policy",
+      "total_count": 1,
+      "incomplete_results": false
+    },
+    "comparison_note": "AI-selected related products; direct/adjacent fit and market completeness require human review"
+  },
+  {
+    "id": "airbyte",
+    "yc_slug": "airbyte",
+    "repo": "airbytehq/airbyte",
+    "topic": "csv field mapper",
+    "question": "csv column schema mapping",
+    "issue_term": "schema",
+    "repository_query": "csv column schema mapping",
+    "skills": [
+      "python"
+    ],
+    "source_ids": [
+      "pilot_b257a48b19f83e1f",
+      "pilot_abb91b5bf9da156a",
+      "pilot_6d1f8e085bd1e665",
+      "pilot_698c87b17317395b",
+      "pilot_6fb498526fb9ed76",
+      "pilot_3ef1b3308049f7d7",
+      "pilot_ec07f78b1fb37c79",
+      "pilot_53c8de54e1fd083b",
+      "pilot_557e2548c116446a",
+      "pilot_7a041ac7baada500",
+      "pilot_056c2af510389aab",
+      "pilot_06c1bafa23f8a627",
+      "pilot_acb4346f9fe42af9",
+      "pilot_c750a18c81011574",
+      "pilot_ee75ee4830d5a81d",
+      "pilot_65a8e3c9d763eaa6",
+      "pilot_7b5c98e190f0ea39",
+      "pilot_8efa7b0feba5de62",
+      "pilot_23da2064c2b5cbe0",
+      "pilot_5edfae771f627782",
+      "pilot_62a2cc063e10a683",
+      "pilot_174ee7b07c8060f6",
+      "pilot_5f70637ac844f96c",
+      "pilot_815d48342a91e71d",
+      "pilot_dad25cf75dace28f"
+    ],
+    "yc_id": "pilot_b257a48b19f83e1f",
+    "repo_id": "pilot_abb91b5bf9da156a",
+    "competitor_ids": [
+      "pilot_6d1f8e085bd1e665",
+      "pilot_698c87b17317395b",
+      "pilot_6fb498526fb9ed76"
+    ],
+    "issue_ids": [
+      "pilot_3ef1b3308049f7d7",
+      "pilot_ec07f78b1fb37c79",
+      "pilot_53c8de54e1fd083b",
+      "pilot_557e2548c116446a",
+      "pilot_7a041ac7baada500",
+      "pilot_056c2af510389aab",
+      "pilot_06c1bafa23f8a627",
+      "pilot_acb4346f9fe42af9",
+      "pilot_c750a18c81011574",
+      "pilot_ee75ee4830d5a81d",
+      "pilot_65a8e3c9d763eaa6",
+      "pilot_7b5c98e190f0ea39"
+    ],
+    "question_ids": [
+      "pilot_8efa7b0feba5de62",
+      "pilot_23da2064c2b5cbe0",
+      "pilot_5edfae771f627782",
+      "pilot_62a2cc063e10a683",
+      "pilot_174ee7b07c8060f6",
+      "pilot_5f70637ac844f96c"
+    ],
+    "response_ids": [],
+    "trend_ids": [
+      "pilot_815d48342a91e71d",
+      "pilot_dad25cf75dace28f"
+    ],
+    "trend": {
+      "2025": {
+        "total_count": 31,
+        "incomplete_results": false
+      },
+      "2026": {
+        "total_count": 24,
+        "incomplete_results": false
+      }
+    },
+    "competitor_search": {
+      "query": "csv column schema mapping",
+      "total_count": 0,
+      "incomplete_results": false
+    },
+    "comparison_note": "AI-selected related products; direct/adjacent fit and market completeness require human review"
+  },
+  {
+    "id": "signoz",
+    "yc_slug": "signoz",
+    "repo": "SigNoz/signoz",
+    "topic": "log redaction preview",
+    "question": "logging sensitive data masking",
+    "issue_term": "logs",
+    "repository_query": "logging sensitive data masking",
+    "skills": [
+      "python"
+    ],
+    "source_ids": [
+      "pilot_342567baaf56b46d",
+      "pilot_94784d27d75bc9c9",
+      "pilot_8d1401d46c9088a9",
+      "pilot_3e466ffd2d1a0077",
+      "pilot_f95ed07ac3c66e6d",
+      "pilot_6ca2539a41cae327",
+      "pilot_e8ea8f444f74795c",
+      "pilot_84777586226d5a14",
+      "pilot_9ed91f101795cfb0",
+      "pilot_c1221ada1bc9e459",
+      "pilot_4a666f3c601c5dc3",
+      "pilot_9350b4d93745faae",
+      "pilot_70af506e73bc2109",
+      "pilot_59c9cff0ee9c98bc",
+      "pilot_137e39fee3340538",
+      "pilot_3505a3a552d49b37",
+      "pilot_b96590b7da71035e",
+      "pilot_cc87d7972d9ad367",
+      "pilot_37185244c64428ed",
+      "pilot_ba577b2f8b8349e7",
+      "pilot_8a38bf2e248c4d45",
+      "pilot_13415fffd181f0db",
+      "pilot_f0aea244adc9d2b3",
+      "pilot_74c122c2734701f8",
+      "pilot_d5b1625c898d79d7",
+      "pilot_0e239c9c753a4ec8",
+      "pilot_7f87188318adbb7c"
+    ],
+    "yc_id": "pilot_342567baaf56b46d",
+    "repo_id": "pilot_94784d27d75bc9c9",
+    "competitor_ids": [
+      "pilot_8d1401d46c9088a9",
+      "pilot_3e466ffd2d1a0077",
+      "pilot_f95ed07ac3c66e6d"
+    ],
+    "issue_ids": [
+      "pilot_6ca2539a41cae327",
+      "pilot_e8ea8f444f74795c",
+      "pilot_84777586226d5a14",
+      "pilot_9ed91f101795cfb0",
+      "pilot_c1221ada1bc9e459",
+      "pilot_4a666f3c601c5dc3",
+      "pilot_9350b4d93745faae",
+      "pilot_70af506e73bc2109",
+      "pilot_59c9cff0ee9c98bc",
+      "pilot_137e39fee3340538",
+      "pilot_3505a3a552d49b37",
+      "pilot_b96590b7da71035e"
+    ],
+    "question_ids": [
+      "pilot_cc87d7972d9ad367",
+      "pilot_37185244c64428ed",
+      "pilot_ba577b2f8b8349e7",
+      "pilot_8a38bf2e248c4d45",
+      "pilot_13415fffd181f0db",
+      "pilot_f0aea244adc9d2b3"
+    ],
+    "response_ids": [
+      "pilot_74c122c2734701f8",
+      "pilot_d5b1625c898d79d7"
+    ],
+    "trend_ids": [
+      "pilot_0e239c9c753a4ec8",
+      "pilot_7f87188318adbb7c"
+    ],
+    "trend": {
+      "2025": {
+        "total_count": 118,
+        "incomplete_results": false
+      },
+      "2026": {
+        "total_count": 21,
+        "incomplete_results": false
+      }
+    },
+    "competitor_search": {
+      "query": "logging sensitive data masking",
+      "total_count": 3,
+      "incomplete_results": false
+    },
+    "comparison_note": "AI-selected related products; direct/adjacent fit and market completeness require human review"
+  },
+  {
+    "id": "growthbook",
+    "yc_slug": "growthbook",
+    "repo": "growthbook/growthbook",
+    "topic": "flag rule simulator",
+    "question": "feature flag",
+    "issue_term": "targeting",
+    "repository_query": "feature flag",
+    "skills": [
+      "javascript"
+    ],
+    "source_ids": [
+      "pilot_dd0824c118f3645b",
+      "pilot_3ff6eedd2968b0ad",
+      "pilot_326192d5dae9cf1a",
+      "pilot_a03ca84a5f3deba2",
+      "pilot_d46871d0ab1a0a2a",
+      "pilot_b213ff5242e23b7f",
+      "pilot_2d544b8718aa1980",
+      "pilot_c45e348b749b8ff4",
+      "pilot_b85fc73243c9b6ff",
+      "pilot_9f2462556a615e43",
+      "pilot_87b0445928070b0c",
+      "pilot_b10c19cfe36c3e9f",
+      "pilot_fe92ceb60af59683",
+      "pilot_77ca7fc6fcba4c0a",
+      "pilot_3b4544547c8a87c4",
+      "pilot_60c956cca70f685c",
+      "pilot_d65b893e38ff11c3",
+      "pilot_18ef684bff1a31ad",
+      "pilot_e722b6e024407e80",
+      "pilot_dea27735c9d1f6c8",
+      "pilot_79df98f2f975a60a",
+      "pilot_90daa1bb3b4c16b2",
+      "pilot_57177320896e89d5",
+      "pilot_f1a6edd548f5ed9c",
+      "pilot_8701e27e370606e9"
+    ],
+    "yc_id": "pilot_dd0824c118f3645b",
+    "repo_id": "pilot_3ff6eedd2968b0ad",
+    "competitor_ids": [
+      "pilot_326192d5dae9cf1a",
+      "pilot_a03ca84a5f3deba2",
+      "pilot_d46871d0ab1a0a2a"
+    ],
+    "issue_ids": [
+      "pilot_b213ff5242e23b7f",
+      "pilot_2d544b8718aa1980",
+      "pilot_c45e348b749b8ff4",
+      "pilot_b85fc73243c9b6ff",
+      "pilot_9f2462556a615e43",
+      "pilot_87b0445928070b0c",
+      "pilot_b10c19cfe36c3e9f",
+      "pilot_fe92ceb60af59683",
+      "pilot_77ca7fc6fcba4c0a",
+      "pilot_3b4544547c8a87c4",
+      "pilot_60c956cca70f685c",
+      "pilot_d65b893e38ff11c3"
+    ],
+    "question_ids": [
+      "pilot_18ef684bff1a31ad",
+      "pilot_e722b6e024407e80",
+      "pilot_dea27735c9d1f6c8",
+      "pilot_79df98f2f975a60a",
+      "pilot_90daa1bb3b4c16b2"
+    ],
+    "response_ids": [
+      "pilot_57177320896e89d5"
+    ],
+    "trend_ids": [
+      "pilot_f1a6edd548f5ed9c",
+      "pilot_8701e27e370606e9"
+    ],
+    "trend": {
+      "2025": {
+        "total_count": 6,
+        "incomplete_results": false
+      },
+      "2026": {
+        "total_count": 4,
+        "incomplete_results": false
+      }
+    },
+    "competitor_search": {
+      "query": "feature flag",
+      "total_count": 126,
+      "incomplete_results": false
+    },
+    "comparison_note": "AI-selected related products; direct/adjacent fit and market completeness require human review"
+  },
+  {
+    "id": "trigger-dev",
+    "yc_slug": "trigger-dev",
+    "repo": "triggerdotdev/trigger.dev",
+    "topic": "retry schedule viewer",
+    "question": "exponential backoff retry",
+    "issue_term": "retry",
+    "repository_query": "exponential backoff retry",
+    "skills": [
+      "python",
+      "javascript"
+    ],
+    "source_ids": [
+      "pilot_78136af9d6570615",
+      "pilot_1e05764d6f964de2",
+      "pilot_67acaf6a88460639",
+      "pilot_232d8b150966bc06",
+      "pilot_3e9eeaabd8667150",
+      "pilot_9f56235664b48d8f",
+      "pilot_a5ee6456052b0c25",
+      "pilot_8e573f06ee50a34d",
+      "pilot_3016dae0cec596e5",
+      "pilot_0c77e205aed9a83f",
+      "pilot_8fe5bb826767dec2",
+      "pilot_c629f7098d7d154d",
+      "pilot_b55914360dcfdea4",
+      "pilot_0b9ac859df375490",
+      "pilot_349d0da76aefaefe",
+      "pilot_054a9c6e86880da6",
+      "pilot_0f885d2d85afd50b",
+      "pilot_a992e00cb68c79ba",
+      "pilot_1f17f5bd6fcf056f",
+      "pilot_24da3d1900192305",
+      "pilot_d36aa29537eefd6e",
+      "pilot_5a30d55f5a216412",
+      "pilot_54f87d1c8b852d27",
+      "pilot_fc2be453fc0fa8a6",
+      "pilot_95b9d8660e76782d",
+      "pilot_188682ff7033cd03",
+      "pilot_8cd6c65a832eabed"
+    ],
+    "yc_id": "pilot_78136af9d6570615",
+    "repo_id": "pilot_1e05764d6f964de2",
+    "competitor_ids": [
+      "pilot_67acaf6a88460639",
+      "pilot_232d8b150966bc06",
+      "pilot_3e9eeaabd8667150"
+    ],
+    "issue_ids": [
+      "pilot_9f56235664b48d8f",
+      "pilot_a5ee6456052b0c25",
+      "pilot_8e573f06ee50a34d",
+      "pilot_3016dae0cec596e5",
+      "pilot_0c77e205aed9a83f",
+      "pilot_8fe5bb826767dec2",
+      "pilot_c629f7098d7d154d",
+      "pilot_b55914360dcfdea4",
+      "pilot_0b9ac859df375490",
+      "pilot_349d0da76aefaefe",
+      "pilot_054a9c6e86880da6",
+      "pilot_0f885d2d85afd50b"
+    ],
+    "question_ids": [
+      "pilot_a992e00cb68c79ba",
+      "pilot_1f17f5bd6fcf056f",
+      "pilot_24da3d1900192305",
+      "pilot_d36aa29537eefd6e",
+      "pilot_5a30d55f5a216412",
+      "pilot_54f87d1c8b852d27"
+    ],
+    "response_ids": [
+      "pilot_fc2be453fc0fa8a6",
+      "pilot_95b9d8660e76782d"
+    ],
+    "trend_ids": [
+      "pilot_188682ff7033cd03",
+      "pilot_8cd6c65a832eabed"
+    ],
+    "trend": {
+      "2025": {
+        "total_count": 2,
+        "incomplete_results": false
+      },
+      "2026": {
+        "total_count": 3,
+        "incomplete_results": false
+      }
+    },
+    "competitor_search": {
+      "query": "exponential backoff retry",
+      "total_count": 11,
+      "incomplete_results": false
+    },
+    "comparison_note": "AI-selected related products; direct/adjacent fit and market completeness require human review"
+  },
+  {
+    "id": "windmill",
+    "yc_slug": "windmill",
+    "repo": "windmill-labs/windmill",
+    "topic": "Python TypeScript workflow tools",
+    "question": "workflow retry",
+    "issue_term": "workflow",
+    "repository_query": "workflow automation",
+    "skills": [
+      "python",
+      "javascript"
+    ],
+    "source_ids": [
+      "pilot_ddf846650c5ec89f",
+      "pilot_87f6288e77b4fb62",
+      "pilot_c37165a31cd3fc39",
+      "pilot_5471379ee4ff0490",
+      "pilot_b5af821c185ec6e7",
+      "pilot_c44f39c731a455b6",
+      "pilot_f1b5a914fbad621f",
+      "pilot_3776c5e9aee33b57",
+      "pilot_cd3c6540c7d9f117",
+      "pilot_c9fdb36381173638",
+      "pilot_400d5d3c503de444",
+      "pilot_68e94d06494c97ab",
+      "pilot_2ab2c2586d22c7ac",
+      "pilot_286b994a4864dc5a",
+      "pilot_9da65ee030a1bf02",
+      "pilot_48bf4708f8cb0f32",
+      "pilot_a19b0576b6a43c34",
+      "pilot_86831efc88ac7e15",
+      "pilot_fe435e8e4e94b859",
+      "pilot_2940685b5f822b6d",
+      "pilot_b8203ec5118c9c2a",
+      "pilot_1b8134ab8783bc8e",
+      "pilot_1e51f7cec8642933",
+      "pilot_af2c222a5d2236d5",
+      "pilot_00f5d227f3184a80"
+    ],
+    "yc_id": "pilot_ddf846650c5ec89f",
+    "repo_id": "pilot_87f6288e77b4fb62",
+    "competitor_ids": [
+      "pilot_c37165a31cd3fc39",
+      "pilot_5471379ee4ff0490",
+      "pilot_b5af821c185ec6e7"
+    ],
+    "issue_ids": [
+      "pilot_c44f39c731a455b6",
+      "pilot_f1b5a914fbad621f",
+      "pilot_3776c5e9aee33b57",
+      "pilot_cd3c6540c7d9f117",
+      "pilot_c9fdb36381173638",
+      "pilot_400d5d3c503de444",
+      "pilot_68e94d06494c97ab",
+      "pilot_2ab2c2586d22c7ac",
+      "pilot_286b994a4864dc5a",
+      "pilot_9da65ee030a1bf02",
+      "pilot_48bf4708f8cb0f32",
+      "pilot_a19b0576b6a43c34"
+    ],
+    "question_ids": [
+      "pilot_86831efc88ac7e15",
+      "pilot_fe435e8e4e94b859",
+      "pilot_2940685b5f822b6d",
+      "pilot_b8203ec5118c9c2a",
+      "pilot_1b8134ab8783bc8e",
+      "pilot_1e51f7cec8642933"
+    ],
+    "response_ids": [],
+    "trend_ids": [
+      "pilot_af2c222a5d2236d5",
+      "pilot_00f5d227f3184a80"
+    ],
+    "trend": {
+      "2025": {
+        "total_count": 2,
+        "incomplete_results": false
+      },
+      "2026": {
+        "total_count": 9,
+        "incomplete_results": false
+      }
+    },
+    "competitor_search": {
+      "query": "workflow automation",
+      "total_count": 375,
+      "incomplete_results": false
+    },
+    "comparison_note": "AI-selected related products; direct/adjacent fit and market completeness require human review"
+  },
+  {
+    "id": "evidence",
+    "yc_slug": "evidence",
+    "repo": "evidence-dev/evidence",
+    "topic": "SQL reporting tools",
+    "question": "sql markdown dashboard",
+    "issue_term": "chart",
+    "repository_query": "SQL dashboard",
+    "skills": [
+      "sql",
+      "javascript"
+    ],
+    "source_ids": [
+      "pilot_394486f134a02fe8",
+      "pilot_ec0c999ace533c6e",
+      "pilot_dffbb846389f9a26",
+      "pilot_d42c2fdc04dc0e20",
+      "pilot_c399eb8ce4684f56",
+      "pilot_d797494645419f69",
+      "pilot_aad6fef370e3e618",
+      "pilot_ebd63b1e142e66d6",
+      "pilot_8a11402b9540d445",
+      "pilot_e30f68688f1f41bc",
+      "pilot_371ad11636c4d6bc",
+      "pilot_766ff57c17ac7521",
+      "pilot_e3faf78c64e5ddee",
+      "pilot_672e9d02cba06519",
+      "pilot_d9a219d65b7f1fbf",
+      "pilot_c5ef1923546dc7d8",
+      "pilot_3801b9786957deea",
+      "pilot_423281d6aba4e766",
+      "pilot_f6eb73fa5c1b94da",
+      "pilot_4a0e8a6c6a22ad56"
+    ],
+    "yc_id": "pilot_394486f134a02fe8",
+    "repo_id": "pilot_ec0c999ace533c6e",
+    "competitor_ids": [
+      "pilot_dffbb846389f9a26",
+      "pilot_d42c2fdc04dc0e20",
+      "pilot_c399eb8ce4684f56"
+    ],
+    "issue_ids": [
+      "pilot_d797494645419f69",
+      "pilot_aad6fef370e3e618",
+      "pilot_ebd63b1e142e66d6",
+      "pilot_8a11402b9540d445",
+      "pilot_e30f68688f1f41bc",
+      "pilot_371ad11636c4d6bc",
+      "pilot_766ff57c17ac7521",
+      "pilot_e3faf78c64e5ddee",
+      "pilot_672e9d02cba06519",
+      "pilot_d9a219d65b7f1fbf",
+      "pilot_c5ef1923546dc7d8",
+      "pilot_3801b9786957deea"
+    ],
+    "question_ids": [
+      "pilot_423281d6aba4e766"
+    ],
+    "response_ids": [],
+    "trend_ids": [
+      "pilot_f6eb73fa5c1b94da",
+      "pilot_4a0e8a6c6a22ad56"
+    ],
+    "trend": {
+      "2025": {
+        "total_count": 4,
+        "incomplete_results": false
+      },
+      "2026": {
+        "total_count": 1,
+        "incomplete_results": false
+      }
+    },
+    "competitor_search": {
+      "query": "SQL dashboard",
+      "total_count": 52,
+      "incomplete_results": false
+    },
+    "comparison_note": "AI-selected related products; direct/adjacent fit and market completeness require human review"
+  },
+  {
+    "id": "langfuse",
+    "yc_slug": "langfuse",
+    "repo": "langfuse/langfuse",
+    "topic": "LLM trace analysis",
+    "question": "llm tracing evaluation",
+    "issue_term": "trace",
+    "repository_query": "LLM tracing",
+    "skills": [
+      "python",
+      "javascript"
+    ],
+    "source_ids": [
+      "pilot_66bc027b762540e1",
+      "pilot_a5d406dab37933d6",
+      "pilot_580ca860ba1f4d76",
+      "pilot_ea35bf0377fbffae",
+      "pilot_9dd1adbb78c7beea",
+      "pilot_b7e0f528a5a9368b",
+      "pilot_dd4c9313fa3487a5",
+      "pilot_2eef509cf3c936eb",
+      "pilot_50df3908945821e6",
+      "pilot_400c549080dcd3e6",
+      "pilot_f61bd334a1c8e188",
+      "pilot_8dd57b4b933738d0",
+      "pilot_896d3935907bacca",
+      "pilot_c7b627a5a41b1fd5",
+      "pilot_135c64feb672f9f5",
+      "pilot_835c37af6541d6a1",
+      "pilot_c9c3e3fe20f3d53b",
+      "pilot_c99d335ffc75e3bd",
+      "pilot_c796060a0c030c6b",
+      "pilot_e7b09dbf547875b0",
+      "pilot_204f9f5fff984227",
+      "pilot_45de6dd8e791364c",
+      "pilot_2219ff238cb05f49"
+    ],
+    "yc_id": "pilot_66bc027b762540e1",
+    "repo_id": "pilot_a5d406dab37933d6",
+    "competitor_ids": [
+      "pilot_580ca860ba1f4d76",
+      "pilot_ea35bf0377fbffae",
+      "pilot_9dd1adbb78c7beea"
+    ],
+    "issue_ids": [
+      "pilot_b7e0f528a5a9368b",
+      "pilot_dd4c9313fa3487a5",
+      "pilot_2eef509cf3c936eb",
+      "pilot_50df3908945821e6",
+      "pilot_400c549080dcd3e6",
+      "pilot_f61bd334a1c8e188",
+      "pilot_8dd57b4b933738d0",
+      "pilot_896d3935907bacca",
+      "pilot_c7b627a5a41b1fd5",
+      "pilot_135c64feb672f9f5",
+      "pilot_835c37af6541d6a1",
+      "pilot_c9c3e3fe20f3d53b"
+    ],
+    "question_ids": [
+      "pilot_c99d335ffc75e3bd",
+      "pilot_c796060a0c030c6b",
+      "pilot_e7b09dbf547875b0"
+    ],
+    "response_ids": [
+      "pilot_204f9f5fff984227"
+    ],
+    "trend_ids": [
+      "pilot_45de6dd8e791364c",
+      "pilot_2219ff238cb05f49"
+    ],
+    "trend": {
+      "2025": {
+        "total_count": 226,
+        "incomplete_results": false
+      },
+      "2026": {
+        "total_count": 163,
+        "incomplete_results": false
+      }
+    },
+    "competitor_search": {
+      "query": "LLM tracing",
+      "total_count": 21,
+      "incomplete_results": false
+    },
+    "comparison_note": "AI-selected related products; direct/adjacent fit and market completeness require human review"
+  },
+  {
+    "id": "helicone",
+    "yc_slug": "helicone",
+    "repo": "Helicone/helicone",
+    "topic": "LLM cost monitoring",
+    "question": "llm api monitoring",
+    "issue_term": "cost",
+    "repository_query": "LLM observability",
+    "skills": [
+      "python",
+      "javascript"
+    ],
+    "source_ids": [
+      "pilot_d68bb9abafab5439",
+      "pilot_1eedc9a60741055c",
+      "pilot_dab460140f5c7122",
+      "pilot_ea427dc396fed8d2",
+      "pilot_8d1401d46c9088a9",
+      "pilot_49ec452f9a69081e",
+      "pilot_e434fcdb7b67089c",
+      "pilot_c7999f30b813fed0",
+      "pilot_52cb3c0db7d7f16c",
+      "pilot_5201da29748a422a",
+      "pilot_f022099e3904851a",
+      "pilot_8288222bc2d81062",
+      "pilot_085ef76e8e106523",
+      "pilot_0b02817a92dd0c0a",
+      "pilot_bff16045b86b84df",
+      "pilot_0eb5fa1e29571d1d",
+      "pilot_51ad6b9ddf2002e1",
+      "pilot_b7fac58f312206c3",
+      "pilot_6081377897c84c21",
+      "pilot_1bf84be95fa0f818",
+      "pilot_f7a57245c08643f8",
+      "pilot_ec5af53aeaea5479",
+      "pilot_72b9d90a1c778ada",
+      "pilot_5c3b41806994a9f8",
+      "pilot_a927d9c440df8561"
+    ],
+    "yc_id": "pilot_d68bb9abafab5439",
+    "repo_id": "pilot_1eedc9a60741055c",
+    "competitor_ids": [
+      "pilot_dab460140f5c7122",
+      "pilot_ea427dc396fed8d2",
+      "pilot_8d1401d46c9088a9"
+    ],
+    "issue_ids": [
+      "pilot_49ec452f9a69081e",
+      "pilot_e434fcdb7b67089c",
+      "pilot_c7999f30b813fed0",
+      "pilot_52cb3c0db7d7f16c",
+      "pilot_5201da29748a422a",
+      "pilot_f022099e3904851a",
+      "pilot_8288222bc2d81062",
+      "pilot_085ef76e8e106523",
+      "pilot_0b02817a92dd0c0a",
+      "pilot_bff16045b86b84df",
+      "pilot_0eb5fa1e29571d1d",
+      "pilot_51ad6b9ddf2002e1"
+    ],
+    "question_ids": [
+      "pilot_b7fac58f312206c3",
+      "pilot_6081377897c84c21",
+      "pilot_1bf84be95fa0f818",
+      "pilot_f7a57245c08643f8",
+      "pilot_ec5af53aeaea5479",
+      "pilot_72b9d90a1c778ada"
+    ],
+    "response_ids": [],
+    "trend_ids": [
+      "pilot_5c3b41806994a9f8",
+      "pilot_a927d9c440df8561"
+    ],
+    "trend": {
+      "2025": {
+        "total_count": 5,
+        "incomplete_results": false
+      },
+      "2026": {
+        "total_count": 9,
+        "incomplete_results": false
+      }
+    },
+    "competitor_search": {
+      "query": "LLM observability",
+      "total_count": 62,
+      "incomplete_results": false
+    },
+    "comparison_note": "AI-selected related products; direct/adjacent fit and market completeness require human review"
+  },
+  {
+    "id": "litellm",
+    "yc_slug": "litellm",
+    "repo": "BerriAI/litellm",
+    "topic": "LLM request routing",
+    "question": "openai api rate limit",
+    "issue_term": "rate limit",
+    "repository_query": "LLM gateway",
+    "skills": [
+      "python"
+    ],
+    "source_ids": [
+      "pilot_e5009a3a8aeb424e",
+      "pilot_dab892839df45099",
+      "pilot_9c88a1dca9a2a043",
+      "pilot_fe5a114d3682ec97",
+      "pilot_53f916a5ea4c7588",
+      "pilot_1512e4dd048cd50b",
+      "pilot_9665af707155434d",
+      "pilot_66da3430964af7e7",
+      "pilot_5ddaecc5127835ae",
+      "pilot_1acf2f3bd2896457",
+      "pilot_abdfed627139190f",
+      "pilot_94262c5f3a01af3b",
+      "pilot_c228b19d19e16feb",
+      "pilot_5d6b9709178469b3",
+      "pilot_c5afa83750ea869b",
+      "pilot_6b87f91269c9d8b4",
+      "pilot_5bf1af7ac423eb96",
+      "pilot_7e0b2ffa3ec618c6",
+      "pilot_27e570e5a826f342",
+      "pilot_3064c97ee357c640",
+      "pilot_154c9445b940f621",
+      "pilot_1a05a2abcc44fc83",
+      "pilot_1771e1702ffc4aff",
+      "pilot_32d11f1a7533f9a0",
+      "pilot_002ddf9fc4487e7a",
+      "pilot_d0316a6e73af0161"
+    ],
+    "yc_id": "pilot_e5009a3a8aeb424e",
+    "repo_id": "pilot_dab892839df45099",
+    "competitor_ids": [
+      "pilot_9c88a1dca9a2a043",
+      "pilot_fe5a114d3682ec97",
+      "pilot_53f916a5ea4c7588"
+    ],
+    "issue_ids": [
+      "pilot_1512e4dd048cd50b",
+      "pilot_9665af707155434d",
+      "pilot_66da3430964af7e7",
+      "pilot_5ddaecc5127835ae",
+      "pilot_1acf2f3bd2896457",
+      "pilot_abdfed627139190f",
+      "pilot_94262c5f3a01af3b",
+      "pilot_c228b19d19e16feb",
+      "pilot_5d6b9709178469b3",
+      "pilot_c5afa83750ea869b",
+      "pilot_6b87f91269c9d8b4",
+      "pilot_5bf1af7ac423eb96"
+    ],
+    "question_ids": [
+      "pilot_7e0b2ffa3ec618c6",
+      "pilot_27e570e5a826f342",
+      "pilot_3064c97ee357c640",
+      "pilot_154c9445b940f621",
+      "pilot_1a05a2abcc44fc83",
+      "pilot_1771e1702ffc4aff"
+    ],
+    "response_ids": [
+      "pilot_32d11f1a7533f9a0"
+    ],
+    "trend_ids": [
+      "pilot_002ddf9fc4487e7a",
+      "pilot_d0316a6e73af0161"
+    ],
+    "trend": {
+      "2025": {
+        "total_count": 8,
+        "incomplete_results": false
+      },
+      "2026": {
+        "total_count": 40,
+        "incomplete_results": false
+      }
+    },
+    "competitor_search": {
+      "query": "LLM gateway",
+      "total_count": 1551,
+      "incomplete_results": false
+    },
+    "comparison_note": "AI-selected related products; direct/adjacent fit and market completeness require human review"
+  },
+  {
+    "id": "firecrawl",
+    "yc_slug": "firecrawl",
+    "repo": "firecrawl/firecrawl",
+    "topic": "web document extraction",
+    "question": "web scraping markdown",
+    "issue_term": "markdown",
+    "repository_query": "web extraction",
+    "skills": [
+      "python",
+      "javascript"
+    ],
+    "source_ids": [
+      "pilot_04a4f73de40a398e",
+      "pilot_e9dbf459bd01dca3",
+      "pilot_d46d1480c37c463a",
+      "pilot_aa8ca5206f8b6963",
+      "pilot_3d84eaa1b5d942a6",
+      "pilot_24203e5a083c6824",
+      "pilot_a5b9095270d4ef73",
+      "pilot_9780847722dd1cdf",
+      "pilot_c12d9fa25aed23d6",
+      "pilot_55d67857df82c335",
+      "pilot_7a0a074df5d7d200",
+      "pilot_b45bfca4fffb4d57",
+      "pilot_eab6d284e9b43eff",
+      "pilot_5b7ad9743e832800",
+      "pilot_91deabefbefab788",
+      "pilot_3d01a47c117b37e6",
+      "pilot_c6450ef6414c7e47",
+      "pilot_af4ce17d92362432",
+      "pilot_034e23dc5f2c0e2d",
+      "pilot_af2c440ca92c719a",
+      "pilot_d87aeac9944e25cc"
+    ],
+    "yc_id": "pilot_04a4f73de40a398e",
+    "repo_id": "pilot_e9dbf459bd01dca3",
+    "competitor_ids": [
+      "pilot_d46d1480c37c463a",
+      "pilot_aa8ca5206f8b6963",
+      "pilot_3d84eaa1b5d942a6"
+    ],
+    "issue_ids": [
+      "pilot_24203e5a083c6824",
+      "pilot_a5b9095270d4ef73",
+      "pilot_9780847722dd1cdf",
+      "pilot_c12d9fa25aed23d6",
+      "pilot_55d67857df82c335",
+      "pilot_7a0a074df5d7d200",
+      "pilot_b45bfca4fffb4d57",
+      "pilot_eab6d284e9b43eff",
+      "pilot_5b7ad9743e832800",
+      "pilot_91deabefbefab788",
+      "pilot_3d01a47c117b37e6",
+      "pilot_c6450ef6414c7e47"
+    ],
+    "question_ids": [
+      "pilot_af4ce17d92362432",
+      "pilot_034e23dc5f2c0e2d"
+    ],
+    "response_ids": [],
+    "trend_ids": [
+      "pilot_af2c440ca92c719a",
+      "pilot_d87aeac9944e25cc"
+    ],
+    "trend": {
+      "2025": {
+        "total_count": 3,
+        "incomplete_results": false
+      },
+      "2026": {
+        "total_count": 9,
+        "incomplete_results": false
+      }
+    },
+    "competitor_search": {
+      "query": "web extraction",
+      "total_count": 119,
+      "incomplete_results": false
+    },
+    "comparison_note": "AI-selected related products; direct/adjacent fit and market completeness require human review"
+  },
+  {
+    "id": "infisical",
+    "yc_slug": "infisical",
+    "repo": "Infisical/infisical",
+    "topic": "configuration security",
+    "question": "environment secrets configuration",
+    "issue_term": "secret",
+    "repository_query": "secrets management",
+    "skills": [
+      "python",
+      "javascript"
+    ],
+    "source_ids": [
+      "pilot_8d241676d8def180",
+      "pilot_5ee6f9a3bff2abff",
+      "pilot_f94e4409cf2df127",
+      "pilot_0cd296d7f819858e",
+      "pilot_5b663711228e186c",
+      "pilot_f1c8b5742ac383b2",
+      "pilot_242ffc8143676ae3",
+      "pilot_98d8cbdf9fa08398",
+      "pilot_8ca80141f4c93998",
+      "pilot_fb706ea5f72caad5",
+      "pilot_03bbe5f7e3e3727a",
+      "pilot_73b5b1e0e9382d7d",
+      "pilot_b4f98a9bf2798b7d",
+      "pilot_49d3f6fd858c46c6",
+      "pilot_b68f0739c28d8898",
+      "pilot_b384a9b2740d9e71",
+      "pilot_9c041fd72c672198",
+      "pilot_631c98475d1cd2d1",
+      "pilot_fde6ab09c6b452f6",
+      "pilot_156c8fc177ed6268",
+      "pilot_e79ce2b825c4a8de",
+      "pilot_02982b66e7dbd424",
+      "pilot_0a133954f89fd26d",
+      "pilot_837b3f852082931e",
+      "pilot_50f3d2a55e4f1a43"
+    ],
+    "yc_id": "pilot_8d241676d8def180",
+    "repo_id": "pilot_5ee6f9a3bff2abff",
+    "competitor_ids": [
+      "pilot_f94e4409cf2df127",
+      "pilot_0cd296d7f819858e",
+      "pilot_5b663711228e186c"
+    ],
+    "issue_ids": [
+      "pilot_f1c8b5742ac383b2",
+      "pilot_242ffc8143676ae3",
+      "pilot_98d8cbdf9fa08398",
+      "pilot_8ca80141f4c93998",
+      "pilot_fb706ea5f72caad5",
+      "pilot_03bbe5f7e3e3727a",
+      "pilot_73b5b1e0e9382d7d",
+      "pilot_b4f98a9bf2798b7d",
+      "pilot_49d3f6fd858c46c6",
+      "pilot_b68f0739c28d8898",
+      "pilot_b384a9b2740d9e71",
+      "pilot_9c041fd72c672198"
+    ],
+    "question_ids": [
+      "pilot_631c98475d1cd2d1",
+      "pilot_fde6ab09c6b452f6",
+      "pilot_156c8fc177ed6268",
+      "pilot_e79ce2b825c4a8de",
+      "pilot_02982b66e7dbd424",
+      "pilot_0a133954f89fd26d"
+    ],
+    "response_ids": [],
+    "trend_ids": [
+      "pilot_837b3f852082931e",
+      "pilot_50f3d2a55e4f1a43"
+    ],
+    "trend": {
+      "2025": {
+        "total_count": 52,
+        "incomplete_results": false
+      },
+      "2026": {
+        "total_count": 60,
+        "incomplete_results": false
+      }
+    },
+    "competitor_search": {
+      "query": "secrets management",
+      "total_count": 57,
+      "incomplete_results": false
+    },
+    "comparison_note": "AI-selected related products; direct/adjacent fit and market completeness require human review"
+  },
+  {
+    "id": "nango",
+    "yc_slug": "nango",
+    "repo": "NangoHQ/nango",
+    "topic": "OAuth integration tooling",
+    "question": "oauth token refresh",
+    "issue_term": "oauth",
+    "repository_query": "OAuth integrations",
+    "skills": [
+      "javascript"
+    ],
+    "source_ids": [
+      "pilot_7f691d3ff4afaba5",
+      "pilot_1465c10cf95061cd",
+      "pilot_afe9464f0dcc1305",
+      "pilot_902fc1e66eb4b4b4",
+      "pilot_1425b35102e7dfcf",
+      "pilot_2b3a51bd3e2cf97c",
+      "pilot_48ce1465c7f777e3",
+      "pilot_89d7e02f635fc090",
+      "pilot_8116659758510388",
+      "pilot_30ce6aa656d21ab2",
+      "pilot_128c9ca2eb97a9f1",
+      "pilot_ac80c57f3e03a1e3",
+      "pilot_11606324f0a0845c",
+      "pilot_27b467a8e08d89d9",
+      "pilot_ad188967b31be6df",
+      "pilot_289811d5e899cb73",
+      "pilot_e5f52eaa8a21dc97",
+      "pilot_8172227fd4691bec",
+      "pilot_49bdce12520dd4dc",
+      "pilot_d01e839c5a079205",
+      "pilot_9a76494ffb27cf6d",
+      "pilot_7f25c6dfc5726385",
+      "pilot_5229bbd99ee5db75",
+      "pilot_fd0b372637160b3f",
+      "pilot_16ce9f60abad94bf"
+    ],
+    "yc_id": "pilot_7f691d3ff4afaba5",
+    "repo_id": "pilot_1465c10cf95061cd",
+    "competitor_ids": [
+      "pilot_afe9464f0dcc1305",
+      "pilot_902fc1e66eb4b4b4",
+      "pilot_1425b35102e7dfcf"
+    ],
+    "issue_ids": [
+      "pilot_2b3a51bd3e2cf97c",
+      "pilot_48ce1465c7f777e3",
+      "pilot_89d7e02f635fc090",
+      "pilot_8116659758510388",
+      "pilot_30ce6aa656d21ab2",
+      "pilot_128c9ca2eb97a9f1",
+      "pilot_ac80c57f3e03a1e3",
+      "pilot_11606324f0a0845c",
+      "pilot_27b467a8e08d89d9",
+      "pilot_ad188967b31be6df",
+      "pilot_289811d5e899cb73",
+      "pilot_e5f52eaa8a21dc97"
+    ],
+    "question_ids": [
+      "pilot_8172227fd4691bec",
+      "pilot_49bdce12520dd4dc",
+      "pilot_d01e839c5a079205",
+      "pilot_9a76494ffb27cf6d",
+      "pilot_7f25c6dfc5726385",
+      "pilot_5229bbd99ee5db75"
+    ],
+    "response_ids": [],
+    "trend_ids": [
+      "pilot_fd0b372637160b3f",
+      "pilot_16ce9f60abad94bf"
+    ],
+    "trend": {
+      "2025": {
+        "total_count": 1,
+        "incomplete_results": false
+      },
+      "2026": {
+        "total_count": 16,
+        "incomplete_results": false
+      }
+    },
+    "competitor_search": {
+      "query": "OAuth integrations",
+      "total_count": 49,
+      "incomplete_results": false
+    },
+    "comparison_note": "AI-selected related products; direct/adjacent fit and market completeness require human review"
+  },
+  {
+    "id": "continue",
+    "yc_slug": "continue",
+    "repo": "continuedev/continue",
+    "topic": "coding assistant configuration",
+    "question": "code completion context",
+    "issue_term": "context",
+    "repository_query": "coding assistant",
+    "skills": [
+      "python",
+      "javascript"
+    ],
+    "source_ids": [
+      "pilot_207d50e8da75f8aa",
+      "pilot_508ea0cfd549d6b8",
+      "pilot_533d51d9d3dea76f",
+      "pilot_52d44a68888243ff",
+      "pilot_ed2f687a3182c848",
+      "pilot_da1f791c94197433",
+      "pilot_a5ad219ff0dedbb4",
+      "pilot_363edca727c8aee4",
+      "pilot_7594ca5e17beaa64",
+      "pilot_1b3082c23e24d89c",
+      "pilot_6ad4007dbacae027",
+      "pilot_02175800dacc49b3",
+      "pilot_5d4646de5dcf9589",
+      "pilot_03335052f3884909",
+      "pilot_6b7d0149cf81737d",
+      "pilot_e16804425547ce9d",
+      "pilot_8804005b2f88bf0a",
+      "pilot_a5896403251031c4",
+      "pilot_61158691205337f2",
+      "pilot_b7ce69562018cda8",
+      "pilot_9a7b74c60d3a7a16",
+      "pilot_54837afa1607fc78",
+      "pilot_8f597cd2160d58ee",
+      "pilot_cf4aac4794e9422f",
+      "pilot_84805ef46abb3c1e"
+    ],
+    "yc_id": "pilot_207d50e8da75f8aa",
+    "repo_id": "pilot_508ea0cfd549d6b8",
+    "competitor_ids": [
+      "pilot_533d51d9d3dea76f",
+      "pilot_52d44a68888243ff",
+      "pilot_ed2f687a3182c848"
+    ],
+    "issue_ids": [
+      "pilot_da1f791c94197433",
+      "pilot_a5ad219ff0dedbb4",
+      "pilot_363edca727c8aee4",
+      "pilot_7594ca5e17beaa64",
+      "pilot_1b3082c23e24d89c",
+      "pilot_6ad4007dbacae027",
+      "pilot_02175800dacc49b3",
+      "pilot_5d4646de5dcf9589",
+      "pilot_03335052f3884909",
+      "pilot_6b7d0149cf81737d",
+      "pilot_e16804425547ce9d",
+      "pilot_8804005b2f88bf0a"
+    ],
+    "question_ids": [
+      "pilot_a5896403251031c4",
+      "pilot_61158691205337f2",
+      "pilot_b7ce69562018cda8",
+      "pilot_9a7b74c60d3a7a16",
+      "pilot_54837afa1607fc78",
+      "pilot_8f597cd2160d58ee"
+    ],
+    "response_ids": [],
+    "trend_ids": [
+      "pilot_cf4aac4794e9422f",
+      "pilot_84805ef46abb3c1e"
+    ],
+    "trend": {
+      "2025": {
+        "total_count": 82,
+        "incomplete_results": false
+      },
+      "2026": {
+        "total_count": 15,
+        "incomplete_results": false
+      }
+    },
+    "competitor_search": {
+      "query": "coding assistant",
+      "total_count": 618,
+      "incomplete_results": false
+    },
+    "comparison_note": "AI-selected related products; direct/adjacent fit and market completeness require human review"
+  },
+  {
+    "id": "wasp",
+    "yc_slug": "wasp",
+    "repo": "wasp-lang/wasp",
+    "topic": "full-stack application scaffolding",
+    "question": "web authentication configuration",
+    "issue_term": "auth",
+    "repository_query": "fullstack framework",
+    "skills": [
+      "javascript",
+      "sql"
+    ],
+    "source_ids": [
+      "pilot_e7f79892cc1a151e",
+      "pilot_fe45b4d29b4af93a",
+      "pilot_27c6da48cff37baf",
+      "pilot_12f4c2e376400bb0",
+      "pilot_26cb771af108232d",
+      "pilot_641446964591b0c7",
+      "pilot_5e62badfac1c1a9c",
+      "pilot_62d6c4c03936f27b",
+      "pilot_651fee4b2db3a38e",
+      "pilot_f5576abe784244dd",
+      "pilot_e551881ef59d74eb",
+      "pilot_9fa5b2aca290aedf",
+      "pilot_21b388ff28533cb5",
+      "pilot_ef8c3d827c358823",
+      "pilot_7b7b0bf30f449ab8",
+      "pilot_dfee70a103136cf8",
+      "pilot_93e7f804a69b8814",
+      "pilot_829f70caece44d2c",
+      "pilot_0a2dc3b45984dddd",
+      "pilot_d4dd801c653be20a",
+      "pilot_fece032b4d8502ca",
+      "pilot_354600e50337af1b",
+      "pilot_019cf109c0a9b9df",
+      "pilot_adba9d8cc32403fa",
+      "pilot_8e590b41468c0ffc",
+      "pilot_2c9e75088e558e60"
+    ],
+    "yc_id": "pilot_e7f79892cc1a151e",
+    "repo_id": "pilot_fe45b4d29b4af93a",
+    "competitor_ids": [
+      "pilot_27c6da48cff37baf",
+      "pilot_12f4c2e376400bb0",
+      "pilot_26cb771af108232d"
+    ],
+    "issue_ids": [
+      "pilot_641446964591b0c7",
+      "pilot_5e62badfac1c1a9c",
+      "pilot_62d6c4c03936f27b",
+      "pilot_651fee4b2db3a38e",
+      "pilot_f5576abe784244dd",
+      "pilot_e551881ef59d74eb",
+      "pilot_9fa5b2aca290aedf",
+      "pilot_21b388ff28533cb5",
+      "pilot_ef8c3d827c358823",
+      "pilot_7b7b0bf30f449ab8",
+      "pilot_dfee70a103136cf8",
+      "pilot_93e7f804a69b8814"
+    ],
+    "question_ids": [
+      "pilot_829f70caece44d2c",
+      "pilot_0a2dc3b45984dddd",
+      "pilot_d4dd801c653be20a",
+      "pilot_fece032b4d8502ca",
+      "pilot_354600e50337af1b",
+      "pilot_019cf109c0a9b9df"
+    ],
+    "response_ids": [
+      "pilot_adba9d8cc32403fa"
+    ],
+    "trend_ids": [
+      "pilot_8e590b41468c0ffc",
+      "pilot_2c9e75088e558e60"
+    ],
+    "trend": {
+      "2025": {
+        "total_count": 16,
+        "incomplete_results": false
+      },
+      "2026": {
+        "total_count": 18,
+        "incomplete_results": false
+      }
+    },
+    "competitor_search": {
+      "query": "fullstack framework",
+      "total_count": 41,
+      "incomplete_results": false
+    },
+    "comparison_note": "AI-selected related products; direct/adjacent fit and market completeness require human review"
+  },
+  {
+    "id": "medplum",
+    "yc_slug": "medplum",
+    "repo": "medplum/medplum",
+    "topic": "healthcare data interoperability",
+    "question": "fhir patient access",
+    "issue_term": "access",
+    "repository_query": "FHIR healthcare",
+    "skills": [
+      "javascript",
+      "sql"
+    ],
+    "source_ids": [
+      "pilot_1786b84ed9d68466",
+      "pilot_cb90e31eb27d4917",
+      "pilot_01473bc5c3eb60bb",
+      "pilot_9159c5afcbcedd57",
+      "pilot_9a212662da7634dc",
+      "pilot_2be1998c1ba82750",
+      "pilot_9e8d4405f0efe9a1",
+      "pilot_9ab6de8388183d90",
+      "pilot_ce329ccddba996ac",
+      "pilot_81cf3dd335ee94c6",
+      "pilot_8617c538da829f79",
+      "pilot_01c2525454de75f9",
+      "pilot_6a42dbb1f6314696",
+      "pilot_ae3b7ece6a5755fd",
+      "pilot_a76e26417ae87382",
+      "pilot_8037ffe0157d9356",
+      "pilot_47ccb609a34f7e53",
+      "pilot_1c9b7d54f1730e67",
+      "pilot_6f46f55a9c706f06",
+      "pilot_2ccaf7286aecff82",
+      "pilot_3c76408a4a9b3eab",
+      "pilot_5f97c27fb6b29837",
+      "pilot_d41dc1880a8c0f1a",
+      "pilot_f423e7808d3d8272",
+      "pilot_3e067470a4bbf999"
+    ],
+    "yc_id": "pilot_1786b84ed9d68466",
+    "repo_id": "pilot_cb90e31eb27d4917",
+    "competitor_ids": [
+      "pilot_01473bc5c3eb60bb",
+      "pilot_9159c5afcbcedd57",
+      "pilot_9a212662da7634dc"
+    ],
+    "issue_ids": [
+      "pilot_2be1998c1ba82750",
+      "pilot_9e8d4405f0efe9a1",
+      "pilot_9ab6de8388183d90",
+      "pilot_ce329ccddba996ac",
+      "pilot_81cf3dd335ee94c6",
+      "pilot_8617c538da829f79",
+      "pilot_01c2525454de75f9",
+      "pilot_6a42dbb1f6314696",
+      "pilot_ae3b7ece6a5755fd",
+      "pilot_a76e26417ae87382",
+      "pilot_8037ffe0157d9356",
+      "pilot_47ccb609a34f7e53"
+    ],
+    "question_ids": [
+      "pilot_1c9b7d54f1730e67",
+      "pilot_6f46f55a9c706f06",
+      "pilot_2ccaf7286aecff82",
+      "pilot_3c76408a4a9b3eab",
+      "pilot_5f97c27fb6b29837",
+      "pilot_d41dc1880a8c0f1a"
+    ],
+    "response_ids": [],
+    "trend_ids": [
+      "pilot_f423e7808d3d8272",
+      "pilot_3e067470a4bbf999"
+    ],
+    "trend": {
+      "2025": {
+        "total_count": 7,
+        "incomplete_results": false
+      },
+      "2026": {
+        "total_count": 9,
+        "incomplete_results": false
+      }
+    },
+    "competitor_search": {
+      "query": "FHIR healthcare",
+      "total_count": 9,
+      "incomplete_results": false
+    },
+    "comparison_note": "AI-selected related products; direct/adjacent fit and market completeness require human review"
+  },
+  {
+    "id": "reflex",
+    "yc_slug": "reflex",
+    "repo": "reflex-dev/reflex",
+    "topic": "Python web interfaces",
+    "question": "python reactive state web",
+    "issue_term": "state",
+    "repository_query": "Python web framework",
+    "skills": [
+      "python"
+    ],
+    "source_ids": [
+      "pilot_3e924998e78b7867",
+      "pilot_7284c589192c5315",
+      "pilot_bb69cc12b4b06266",
+      "pilot_16ace8f06b0c8ab5",
+      "pilot_15ca719fc0c329a5",
+      "pilot_a7bc727298b5b255",
+      "pilot_9628f1b7cb7c6646",
+      "pilot_57565b9ae4bbb2fc",
+      "pilot_66d2a67616eef1a7",
+      "pilot_dd182b4fe19bf746",
+      "pilot_c52fe099ce042a08",
+      "pilot_217036dad31f8193",
+      "pilot_5b39a67fc7714625",
+      "pilot_bb8edae61f41130b",
+      "pilot_6b097347cbc82e31",
+      "pilot_66a244a83ac19327",
+      "pilot_090829b497e1d800",
+      "pilot_a55ce4258d4ba126",
+      "pilot_1d38f9a05d4456c0",
+      "pilot_60f4a51b767f9e71",
+      "pilot_ca1e559abf2be8d2",
+      "pilot_b2d4de0779e3e75b",
+      "pilot_f53e0933910080aa",
+      "pilot_4da0145582ecf287",
+      "pilot_11ed05b2c8d72f3f"
+    ],
+    "yc_id": "pilot_3e924998e78b7867",
+    "repo_id": "pilot_7284c589192c5315",
+    "competitor_ids": [
+      "pilot_bb69cc12b4b06266",
+      "pilot_16ace8f06b0c8ab5",
+      "pilot_15ca719fc0c329a5"
+    ],
+    "issue_ids": [
+      "pilot_a7bc727298b5b255",
+      "pilot_9628f1b7cb7c6646",
+      "pilot_57565b9ae4bbb2fc",
+      "pilot_66d2a67616eef1a7",
+      "pilot_dd182b4fe19bf746",
+      "pilot_c52fe099ce042a08",
+      "pilot_217036dad31f8193",
+      "pilot_5b39a67fc7714625",
+      "pilot_bb8edae61f41130b",
+      "pilot_6b097347cbc82e31",
+      "pilot_66a244a83ac19327",
+      "pilot_090829b497e1d800"
+    ],
+    "question_ids": [
+      "pilot_a55ce4258d4ba126",
+      "pilot_1d38f9a05d4456c0",
+      "pilot_60f4a51b767f9e71",
+      "pilot_ca1e559abf2be8d2",
+      "pilot_b2d4de0779e3e75b",
+      "pilot_f53e0933910080aa"
+    ],
+    "response_ids": [],
+    "trend_ids": [
+      "pilot_4da0145582ecf287",
+      "pilot_11ed05b2c8d72f3f"
+    ],
+    "trend": {
+      "2025": {
+        "total_count": 22,
+        "incomplete_results": false
+      },
+      "2026": {
+        "total_count": 82,
+        "incomplete_results": false
+      }
+    },
+    "competitor_search": {
+      "query": "Python web framework",
+      "total_count": 188,
+      "incomplete_results": false
+    },
+    "comparison_note": "AI-selected related products; direct/adjacent fit and market completeness require human review"
+  },
+  {
+    "id": "tiptap",
+    "yc_slug": "tiptap",
+    "repo": "ueberdosis/tiptap",
+    "topic": "document editing",
+    "question": "prosemirror editor extension",
+    "issue_term": "extension",
+    "repository_query": "rich text editor",
+    "skills": [
+      "javascript"
+    ],
+    "source_ids": [
+      "pilot_bdd95042556df32d",
+      "pilot_12de0b46082b68b8",
+      "pilot_9d9074f647f76a14",
+      "pilot_fdda8be767c89864",
+      "pilot_a33058e6a8f4b706",
+      "pilot_e6b9068cac6c96cc",
+      "pilot_ddbcdce4b1015a0a",
+      "pilot_f07ecbc8b81559db",
+      "pilot_779cd6b6ceb65520",
+      "pilot_8ecfd8e768a6927d",
+      "pilot_48368c273bf338e7",
+      "pilot_f9e68136e2a5c5d3",
+      "pilot_848d314890fe2f42",
+      "pilot_ce8618be1ec7f731",
+      "pilot_221c6ab7514e9bd3",
+      "pilot_6e3c18fe7cc550ce",
+      "pilot_1188f40cca28d171",
+      "pilot_9dd7a40fabfc923a",
+      "pilot_8c701abd148cebdd",
+      "pilot_688148f8229424c7",
+      "pilot_f3a7a85a4a0710b6",
+      "pilot_8cf8562672e15473",
+      "pilot_b64ab618251ebeee",
+      "pilot_2d39cf9ccfe7fe32",
+      "pilot_c57b6cf21dff8f5d"
+    ],
+    "yc_id": "pilot_bdd95042556df32d",
+    "repo_id": "pilot_12de0b46082b68b8",
+    "competitor_ids": [
+      "pilot_9d9074f647f76a14",
+      "pilot_fdda8be767c89864",
+      "pilot_a33058e6a8f4b706"
+    ],
+    "issue_ids": [
+      "pilot_e6b9068cac6c96cc",
+      "pilot_ddbcdce4b1015a0a",
+      "pilot_f07ecbc8b81559db",
+      "pilot_779cd6b6ceb65520",
+      "pilot_8ecfd8e768a6927d",
+      "pilot_48368c273bf338e7",
+      "pilot_f9e68136e2a5c5d3",
+      "pilot_848d314890fe2f42",
+      "pilot_ce8618be1ec7f731",
+      "pilot_221c6ab7514e9bd3",
+      "pilot_6e3c18fe7cc550ce",
+      "pilot_1188f40cca28d171"
+    ],
+    "question_ids": [
+      "pilot_9dd7a40fabfc923a",
+      "pilot_8c701abd148cebdd",
+      "pilot_688148f8229424c7",
+      "pilot_f3a7a85a4a0710b6",
+      "pilot_8cf8562672e15473",
+      "pilot_b64ab618251ebeee"
+    ],
+    "response_ids": [],
+    "trend_ids": [
+      "pilot_2d39cf9ccfe7fe32",
+      "pilot_c57b6cf21dff8f5d"
+    ],
+    "trend": {
+      "2025": {
+        "total_count": 70,
+        "incomplete_results": false
+      },
+      "2026": {
+        "total_count": 42,
+        "incomplete_results": false
+      }
+    },
+    "competitor_search": {
+      "query": "rich text editor",
+      "total_count": 259,
+      "incomplete_results": false
+    },
+    "comparison_note": "AI-selected related products; direct/adjacent fit and market completeness require human review"
+  },
+  {
+    "id": "paradedb",
+    "yc_slug": "paradedb",
+    "repo": "paradedb/paradedb",
+    "topic": "database text search",
+    "question": "postgresql full text search",
+    "issue_term": "search",
+    "repository_query": "Postgres search",
+    "skills": [
+      "sql",
+      "python"
+    ],
+    "source_ids": [
+      "pilot_d1884c88f62c441c",
+      "pilot_b3e7f226bd6c223d",
+      "pilot_84df05c8f6b2ea8b",
+      "pilot_c5f2c6c39c63757b",
+      "pilot_84caaaf9def2f9b7",
+      "pilot_9c75b19a8d647597",
+      "pilot_b52e42d2ae0b449a",
+      "pilot_478934653d6ae609",
+      "pilot_d3945798c41d8eef",
+      "pilot_3b74bea995652724",
+      "pilot_348a02889d6c8955",
+      "pilot_8652f2b2f01b1d87",
+      "pilot_0b73701dfb9d34a0",
+      "pilot_c7acf649ee351c84",
+      "pilot_a5e43ccf2add1787",
+      "pilot_e610fe18f23a4c64",
+      "pilot_0f701f15a81ba03c",
+      "pilot_07af01b308453a61",
+      "pilot_15328853501b5d47",
+      "pilot_0798e1da82291a15",
+      "pilot_8d74d17c8b5c5413",
+      "pilot_a4ffe583997149af",
+      "pilot_76dde2e23bedf74b",
+      "pilot_7612653fba03266a",
+      "pilot_de6684695cce36e5"
+    ],
+    "yc_id": "pilot_d1884c88f62c441c",
+    "repo_id": "pilot_b3e7f226bd6c223d",
+    "competitor_ids": [
+      "pilot_84df05c8f6b2ea8b",
+      "pilot_c5f2c6c39c63757b",
+      "pilot_84caaaf9def2f9b7"
+    ],
+    "issue_ids": [
+      "pilot_9c75b19a8d647597",
+      "pilot_b52e42d2ae0b449a",
+      "pilot_478934653d6ae609",
+      "pilot_d3945798c41d8eef",
+      "pilot_3b74bea995652724",
+      "pilot_348a02889d6c8955",
+      "pilot_8652f2b2f01b1d87",
+      "pilot_0b73701dfb9d34a0",
+      "pilot_c7acf649ee351c84",
+      "pilot_a5e43ccf2add1787",
+      "pilot_e610fe18f23a4c64",
+      "pilot_0f701f15a81ba03c"
+    ],
+    "question_ids": [
+      "pilot_07af01b308453a61",
+      "pilot_15328853501b5d47",
+      "pilot_0798e1da82291a15",
+      "pilot_8d74d17c8b5c5413",
+      "pilot_a4ffe583997149af",
+      "pilot_76dde2e23bedf74b"
+    ],
+    "response_ids": [],
+    "trend_ids": [
+      "pilot_7612653fba03266a",
+      "pilot_de6684695cce36e5"
+    ],
+    "trend": {
+      "2025": {
+        "total_count": 22,
+        "incomplete_results": false
+      },
+      "2026": {
+        "total_count": 58,
+        "incomplete_results": false
+      }
+    },
+    "competitor_search": {
+      "query": "Postgres search",
+      "total_count": 34,
+      "incomplete_results": false
+    },
+    "comparison_note": "AI-selected related products; direct/adjacent fit and market completeness require human review"
+  }
+]

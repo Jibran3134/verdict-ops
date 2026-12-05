@@ -1,0 +1,17 @@
+{
+  "provenance": "AI draft interpretation of the project's locked v1 rubrics; not human gold or empirical calibration",
+  "scope": "Public-source-grounded hypothetical student proposals and deployment/resource conditions",
+  "score_policy": {
+    "demand_pain": "Refuted absence claims get zero only when a supplied published capability contradicts that specific claim. Other scores depend on the number/platforms of independently authored technical reports; five additionally requires an increase in the same recorded issue query over equivalent 2025/2026 windows. Counts are not market size, customer adoption or proof of current unmet demand.",
+    "competition": "Known core reproduction, crowded alternatives, narrow teaching segments and bounded inventory exercises are distinguished. Four/five labels are explicitly conditional closed-inventory/primary-workflow comparisons, never global competitor-absence claims. Human reviewers must judge direct/adjacent relevance and whether that comparison scope is appropriate.",
+    "differentiation": "Declared functional parity, cosmetic changes, minor additions, narrower teaching users, diagnostic workflows and independently reported combined needs map to the rubric anchors. Five requires two separately authored open/unanswered reports; closed-only context cannot supply it. Proposed effectiveness and market uniqueness are not verified.",
+    "feasibility": "The hypotheses state effort, hours and prerequisites. Cases include exceeded time, missing skills, unavailable stipulated GPU, exact fit, comfortable margin and fractional boundaries. Source documents describe the domain; they do not establish measured build effort.",
+    "risk": "Scores follow explicit counterfactual consent, access, retention, write, mitigation and fixture-only conditions. Zero names a consent/privacy blocker. Five is confined to a stipulated non-sensitive bounded exercise; no deployed system is certified safe.",
+    "learning": "Scores follow explicit student goals/interests and the artifact's planned learning/demonstration scope. Non-consensual publication cases cannot receive a strong portfolio label. These are hypothetical educational judgments, not measured learning gains."
+  },
+  "confidence_policy": "Varied uncalibrated draft estimates reflect strength of explicit conditions and evidence. They are not probabilities validated against humans.",
+  "distribution_checks": {"all_integer_anchors_each_dimension_each_split": true, "maximum_abstention_share": 0.2, "maximum_single_class_share": 0.35},
+  "review_required": ["All contexts and labels", "At least 60 independently checked test rows with all six dimensions and anchors", "Source relevance, resolution status and usage permissions", "Appropriateness of bounded inventory exercises", "Natural-language/style generalization beyond the generated scenario blueprints"],
+  "human_checks_performed": 0,
+  "training_performed": false
+}

@@ -1,0 +1,144 @@
+{
+  "corrections": [
+    {
+      "family": "posthog",
+      "old_ids": [
+        "pilot_6f268926193ebf69",
+        "pilot_35b2ea74e6f2d1e9",
+        "pilot_8c3e8ee2c089f0c3",
+        "pilot_47fa596f96789d34",
+        "pilot_8aa184240712244a",
+        "pilot_4e3b803ad0a6271f"
+      ],
+      "new_ids": [
+        "pilot_757129c78f8f57a7",
+        "pilot_2ee784c98adc1b09",
+        "pilot_9bc919f9e174f5a9",
+        "pilot_08f0a07a6d4fd32f",
+        "pilot_1c1c0d5c1cf2d06c",
+        "pilot_73b57ac66c84984f"
+      ],
+      "query_url": "https://api.stackexchange.com/2.3/search/advanced?site=stackoverflow&q=analytics&title=event&sort=relevance&filter=withbody&pagesize=6"
+    },
+    {
+      "family": "growthbook",
+      "old_ids": [
+        "pilot_3db09248fb06d34c",
+        "pilot_18ef684bff1a31ad",
+        "pilot_e722b6e024407e80",
+        "pilot_dea27735c9d1f6c8",
+        "pilot_79df98f2f975a60a",
+        "pilot_3004815466c592fe"
+      ],
+      "new_ids": [
+        "pilot_18ef684bff1a31ad",
+        "pilot_e722b6e024407e80",
+        "pilot_dea27735c9d1f6c8",
+        "pilot_79df98f2f975a60a",
+        "pilot_90daa1bb3b4c16b2"
+      ],
+      "query_url": "https://api.stackexchange.com/2.3/search/advanced?site=stackoverflow&q=feature+flag&title=feature+flag&sort=relevance&filter=withbody&pagesize=6"
+    },
+    {
+      "family": "langfuse",
+      "old_ids": [],
+      "new_ids": [
+        "pilot_c99d335ffc75e3bd",
+        "pilot_c796060a0c030c6b",
+        "pilot_e7b09dbf547875b0"
+      ],
+      "query_url": "https://api.stackexchange.com/2.3/search/advanced?site=stackoverflow&q=langchain&title=trace&sort=relevance&filter=withbody&pagesize=6"
+    },
+    {
+      "family": "helicone",
+      "old_ids": [
+        "pilot_12d092e4accb77cb",
+        "pilot_97bddfd75486dde3",
+        "pilot_f6cc1f64ea1d6ba7",
+        "pilot_e81bfb09c096b018",
+        "pilot_42411d697f91e8de"
+      ],
+      "new_ids": [
+        "pilot_b7fac58f312206c3",
+        "pilot_6081377897c84c21",
+        "pilot_1bf84be95fa0f818",
+        "pilot_f7a57245c08643f8",
+        "pilot_ec5af53aeaea5479",
+        "pilot_72b9d90a1c778ada"
+      ],
+      "query_url": "https://api.stackexchange.com/2.3/search/advanced?site=stackoverflow&q=openai&title=usage&sort=relevance&filter=withbody&pagesize=6"
+    },
+    {
+      "family": "firecrawl",
+      "old_ids": [
+        "pilot_22a0e3c8c45fd390",
+        "pilot_b1b11fed2c5a99e6"
+      ],
+      "new_ids": [
+        "pilot_af4ce17d92362432",
+        "pilot_034e23dc5f2c0e2d"
+      ],
+      "query_url": "https://api.stackexchange.com/2.3/search/advanced?site=stackoverflow&q=python&title=html+to+markdown&sort=relevance&filter=withbody&pagesize=6"
+    },
+    {
+      "family": "continue",
+      "old_ids": [
+        "pilot_5982fe4ddaa02d7a",
+        "pilot_edca0aaa16451137",
+        "pilot_9199ed011122a5f9",
+        "pilot_55a5cb72406de254",
+        "pilot_8f0205fa315f4afc",
+        "pilot_a4faa2b5ca6f8025"
+      ],
+      "new_ids": [
+        "pilot_a5896403251031c4",
+        "pilot_61158691205337f2",
+        "pilot_b7ce69562018cda8",
+        "pilot_9a7b74c60d3a7a16",
+        "pilot_54837afa1607fc78",
+        "pilot_8f597cd2160d58ee"
+      ],
+      "query_url": "https://api.stackexchange.com/2.3/search/advanced?site=stackoverflow&q=code+completion&title=completion&sort=relevance&filter=withbody&pagesize=6"
+    },
+    {
+      "family": "wasp",
+      "old_ids": [
+        "pilot_8d1a801ac15b03a8",
+        "pilot_10bed94343b386ed",
+        "pilot_d8d9057b5e4b56a4",
+        "pilot_7b8d48d600bcc362",
+        "pilot_77f632e5595859da",
+        "pilot_9d3c815f055f3396"
+      ],
+      "new_ids": [
+        "pilot_829f70caece44d2c",
+        "pilot_0a2dc3b45984dddd",
+        "pilot_d4dd801c653be20a",
+        "pilot_fece032b4d8502ca",
+        "pilot_354600e50337af1b",
+        "pilot_019cf109c0a9b9df"
+      ],
+      "query_url": "https://api.stackexchange.com/2.3/search/advanced?site=stackoverflow&q=javascript&title=authentication&sort=relevance&filter=withbody&pagesize=6"
+    },
+    {
+      "family": "reflex",
+      "old_ids": [
+        "pilot_53f1ec37e6f0ea75",
+        "pilot_1d38f9a05d4456c0",
+        "pilot_62f031b701fe0472",
+        "pilot_0cc1c17da371bc55"
+      ],
+      "new_ids": [
+        "pilot_a55ce4258d4ba126",
+        "pilot_1d38f9a05d4456c0",
+        "pilot_60f4a51b767f9e71",
+        "pilot_ca1e559abf2be8d2",
+        "pilot_b2d4de0779e3e75b",
+        "pilot_f53e0933910080aa"
+      ],
+      "query_url": "https://api.stackexchange.com/2.3/search/advanced?site=stackoverflow&q=python&title=reactive&sort=relevance&filter=withbody&pagesize=6"
+    }
+  ],
+  "origin": "C:/Users/Jibran/Desktop/SCD Project/data/snapshots/yc-research-v2",
+  "note": "Targeted public queries and definition/noise removal; no human review claimed"
+}

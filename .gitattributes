@@ -5,3 +5,5 @@
 data/training/scorer-v2/* -text
 data/training/yc-pilot-v1/* -text
 data/training/yc-pilot-audited-v2/* -text
+data/training/scorer-balanced-v3/* -text
+data/snapshots/yc-research-v3/* -text

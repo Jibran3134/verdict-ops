@@ -1,0 +1,93 @@
+{
+  "date": "2026-12-05",
+  "timezone": "Asia/Karachi",
+  "dataset": "scorer-balanced-v3",
+  "counts": {
+    "rows": 1152,
+    "scenario_cases": 192,
+    "independent_research_families": 24,
+    "source_cards": 265
+  },
+  "split_rows": {
+    "train": 864,
+    "validation": 144,
+    "test": 144
+  },
+  "abstention_share": 0.125,
+  "all_integer_anchors_per_dimension_per_split": true,
+  "largest_class_share": 0.3055555555555556,
+  "tokens": {
+    "tokenizer": "Qwen/Qwen2.5-1.5B-Instruct",
+    "examples": 1152,
+    "tokenizer_sha256": "c0382117ea329cdf097041132f6d735924b697924d6f6fc3945713e96ce87539",
+    "template_sha256": "5b5d4f65d0acd3b2d56a35b56d374a36cbc1c8fa5cf3b3febbbfabf22f359583",
+    "min_tokens": 526,
+    "max_tokens": 2660,
+    "mean_tokens": 1327.259548611111,
+    "min_answer_tokens": 65,
+    "over_1536": 398,
+    "over_2048": 48,
+    "recommended_max_length": 3072
+  },
+  "backend_tests_passed": 117,
+  "ruff": "passed",
+  "configured_mypy": "passed (existing two-file scope)",
+  "retrieval_gate": "passed; lexical recall@5 0.90 / MRR 0.7375",
+  "kubernetes_objects_structurally_validated": 99,
+  "human_checks": 0,
+  "training_performed": false,
+  "training_ready": false,
+  "legacy_data_unchanged": true,
+  "workbook": {
+    "path": "artifacts/Scorer-Balanced-v3-Review.xlsx",
+    "sha256": "c5c7cadc97045577b28099b0517f97b71653ce0384db0729ad0a6f70671429fd"
+  },
+  "bundle": {
+    "path": "artifacts/scorer-balanced-v3-gpu.zip",
+    "sha256": "05fae85b9168b7e860e70790ff7c2da8a984134b7250d050007dba2f31e434b0"
+  },
+  "gpu_dependency_pins_available_on_pypi": [
+    {
+      "package": "torch",
+      "version": "2.15.0",
+      "available": true,
+      "requires_python": ">=3.11"
+    },
+    {
+      "package": "transformers",
+      "version": "5.24.1",
+      "available": true,
+      "requires_python": ">=3.11.0"
+    },
+    {
+      "package": "peft",
+      "version": "0.22.0",
+      "available": true,
+      "requires_python": ">=3.11.0"
+    },
+    {
+      "package": "datasets",
+      "version": "5.2.0",
+      "available": true,
+      "requires_python": ">=3.10.0"
+    },
+    {
+      "package": "accelerate",
+      "version": "1.16.0",
+      "available": true,
+      "requires_python": ">=3.11.0"
+    },
+    {
+      "package": "bitsandbytes",
+      "version": "0.50.2",
+      "available": true,
+      "requires_python": ">=3.10"
+    }
+  ],
+  "limitations": [
+    "Source-grounded counterfactual cases, not observed startup outcomes",
+    "Closed-inventory comparisons are conditional, not exhaustive market research",
+    "Human label/context/source-use review remains required",
+    "No GPU compatibility run, model training or accuracy improvement is claimed"
+  ]
+}

@@ -4,7 +4,7 @@ import argparse
 import json
 from pathlib import Path
 
-from jobs.finetune.dataset import encode_training_example, validate_and_split
+from jobs.finetune.dataset import encode_training_example, validate_and_split, validate_three_way
 
 
 def main():
@@ -20,9 +20,14 @@ def main():
         p.error("--max-length must be at least 128")
     held_out_path = Path(__file__).resolve().parents[2] / "eval/verdict_labels.json"
     held_out = json.loads(held_out_path.read_text(encoding="utf-8"))
-    train, test = validate_and_split(
-        args.dataset, {row[key] for row in held_out for key in ("idea_id", "group_id") if key in row},
-    )
+    forbidden = {row[key] for row in held_out for key in ("idea_id", "group_id") if key in row}
+    original = [json.loads(line) for line in args.dataset.read_text(encoding="utf-8").splitlines() if line.strip()]
+    three_way = any(row.get("split") in ("validation", "test") for row in original)
+    if three_way:
+        train, validation, final_test = validate_three_way(args.dataset, forbidden)
+    else:
+        train, validation = validate_and_split(args.dataset, forbidden)
+        final_test = []
     # Imports deliberately delayed so dataset validation and app tests do not require a GPU stack.
     import torch
     from datasets import Dataset
@@ -45,8 +50,8 @@ def main():
     training = Dataset.from_list(train).map(
         lambda row: encode_training_example(row, tokenizer, args.max_length), remove_columns=list(train[0]),
     )
-    evaluation = Dataset.from_list(test).map(
-        lambda row: encode_training_example(row, tokenizer, args.max_length), remove_columns=list(test[0]),
+    evaluation = Dataset.from_list(validation).map(
+        lambda row: encode_training_example(row, tokenizer, args.max_length), remove_columns=list(validation[0]),
     )
     kwargs = {"device_map": "auto", "torch_dtype": torch.float16}
     if args.qlora:
@@ -105,14 +110,18 @@ def main():
                 "batch_size": 1,
                 "gradient_accumulation": 8,
                 "train_examples": len(train),
-                "test_examples": len(test),
+                "validation_examples": len(validation),
+                "final_test_examples_not_used_for_fitting": len(final_test),
+                "split_mode": "three_way" if three_way else "legacy_two_way_no_independent_final_test",
                 "qlora": args.qlora,
                 "max_length": args.max_length,
             },
             indent=2,
         )
     )
-    (args.output / "test.jsonl").write_text("\n".join(json.dumps(r) for r in test) + "\n", encoding="utf-8")
+    (args.output / "validation.jsonl").write_text("\n".join(json.dumps(r) for r in validation) + "\n", encoding="utf-8")
+    if final_test:
+        (args.output / "final-test.jsonl").write_text("\n".join(json.dumps(r) for r in final_test) + "\n", encoding="utf-8")
     print("Adapter saved. Evaluate on held-out human labels before activating.")
 
 

@@ -1,6 +1,14 @@
 # Fine-tuning workflow
 
-## Current YC / GitHub / Stack Exchange review pilot
+## Balanced three-way bank v3
+
+The current [review workbook](../../artifacts/Scorer-Balanced-v3-Review.xlsx) and [GPU bundle](../../artifacts/scorer-balanced-v3-gpu.zip) contain 1,152 AI draft dimension rows: 864 training, 144 validation and 144 final test. The 192 scenarios belong to 24 research families; they are not 192 observed startups. All six dimensions cover integer scores 0–5 in every split, abstentions are 12.5%, and no individual class exceeds the 35% gate. [The dataset card](../../data/training/scorer-balanced-v3/README.txt) distinguishes real excerpts/API observations from hypothetical scopes, profiles, effort and judgments. High competition-room labels are explicitly closed-inventory exercises; source completeness, style generalization and human label agreement are not established by balance alone.
+
+After actual context review, apply Review export's UTF-8 CSV with `jobs.finetune.apply_reviews` to a fresh JSONL file. The 60-row Final test queue suggests 30 annotations per student with independent cross-review; suggested names are not completed review fields. Train/validation rows require confirmed context; test gold requires an actual separate reviewer/date. `jobs.finetune.export` produces `train.jsonl`, `validation.jsonl`, `test.jsonl` and the checked `test-labels.jsonl`. `jobs.finetune.train <reviewed.jsonl> --qlora --max-length 3072` fits train and uses only validation for model selection. Final test is not supplied to Trainer. All shipped labels remain unreviewed and deliberately fail this gate.
+
+The same Qwen tokenizer measured a maximum of 2,660 tokens; 48 rows exceed 2,048, and all fit 3,072. No answer is silently truncated. The notebook and bundle are prepared but no GPU training, calibrated confidence or model improvement is claimed. Legacy two-way files remain supported with explicit legacy labeling in training settings; they do not establish an independent final test.
+
+## Historical YC / GitHub / Stack Exchange review pilot
 
 Use [the audited workbook](../../artifacts/YC-Pilot-Audited-Review.xlsx), starting with **AI audit**, before manual checking. The [audited dataset](../../data/training/yc-pilot-audited-v2/README.txt) preserves the original pilot and narrows context to relevant excerpts. All 60 examples now fit 2,048 tokens (maximum 1,860); the original had 54 overlength examples, maximum 2,618. Source matching confirmed the saved excerpts, but did not establish truth or rubric correctness. Most dated evidence is historical and most issues/questions were already closed or answered. Closed does not necessarily mean fixed, and an answer does not necessarily resolve the user's need.
 

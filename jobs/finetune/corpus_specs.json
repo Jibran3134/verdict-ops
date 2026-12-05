@@ -1,0 +1,307 @@
+{
+  "provenance": "AI research queries and proposed topic scopes; no fabricated source text or labels",
+  "families": [
+    {
+      "id": "optic",
+      "yc_slug": "optic",
+      "repo": "opticdev/optic",
+      "topic": "api change checklist",
+      "question": "openapi breaking changes",
+      "issue_term": "breaking",
+      "repository_query": "openapi breaking changes",
+      "skills": [
+        "python"
+      ]
+    },
+    {
+      "id": "svix",
+      "yc_slug": "svix",
+      "repo": "svix/svix-webhooks",
+      "topic": "webhook timeline",
+      "question": "webhook retry",
+      "issue_term": "retry",
+      "repository_query": "webhook retry",
+      "skills": [
+        "python",
+        "javascript"
+      ]
+    },
+    {
+      "id": "doppler",
+      "yc_slug": "doppler",
+      "repo": "DopplerHQ/cli",
+      "topic": "environment checklist",
+      "question": "environment variables dotenv missing",
+      "issue_term": "env",
+      "repository_query": "environment variables dotenv missing",
+      "skills": [
+        "python"
+      ]
+    },
+    {
+      "id": "mintlify",
+      "yc_slug": "mintlify",
+      "repo": "mintlify/starter",
+      "topic": "markdown link checker",
+      "question": "markdown relative links",
+      "issue_term": "link",
+      "repository_query": "markdown relative links",
+      "skills": [
+        "python"
+      ]
+    },
+    {
+      "id": "posthog",
+      "yc_slug": "posthog",
+      "repo": "PostHog/posthog",
+      "topic": "event schema checker",
+      "question": "analytics",
+      "issue_term": "event properties",
+      "repository_query": "analytics",
+      "skills": [
+        "python",
+        "json"
+      ]
+    },
+    {
+      "id": "supabase",
+      "yc_slug": "supabase",
+      "repo": "supabase/supabase",
+      "topic": "rls study cards",
+      "question": "postgresql row level security policy",
+      "issue_term": "RLS",
+      "repository_query": "postgresql row level security policy",
+      "skills": [
+        "python",
+        "sql"
+      ]
+    },
+    {
+      "id": "airbyte",
+      "yc_slug": "airbyte",
+      "repo": "airbytehq/airbyte",
+      "topic": "csv field mapper",
+      "question": "csv column schema mapping",
+      "issue_term": "schema",
+      "repository_query": "csv column schema mapping",
+      "skills": [
+        "python"
+      ]
+    },
+    {
+      "id": "signoz",
+      "yc_slug": "signoz",
+      "repo": "SigNoz/signoz",
+      "topic": "log redaction preview",
+      "question": "logging sensitive data masking",
+      "issue_term": "logs",
+      "repository_query": "logging sensitive data masking",
+      "skills": [
+        "python"
+      ]
+    },
+    {
+      "id": "growthbook",
+      "yc_slug": "growthbook",
+      "repo": "growthbook/growthbook",
+      "topic": "flag rule simulator",
+      "question": "feature flag",
+      "issue_term": "targeting",
+      "repository_query": "feature flag",
+      "skills": [
+        "javascript"
+      ]
+    },
+    {
+      "id": "trigger-dev",
+      "yc_slug": "trigger-dev",
+      "repo": "triggerdotdev/trigger.dev",
+      "topic": "retry schedule viewer",
+      "question": "exponential backoff retry",
+      "issue_term": "retry",
+      "repository_query": "exponential backoff retry",
+      "skills": [
+        "python",
+        "javascript"
+      ]
+    },
+    {
+      "id": "windmill",
+      "yc_slug": "windmill",
+      "repo": "windmill-labs/windmill",
+      "topic": "Python TypeScript workflow tools",
+      "question": "workflow retry",
+      "issue_term": "workflow",
+      "repository_query": "workflow automation",
+      "skills": [
+        "python",
+        "javascript"
+      ]
+    },
+    {
+      "id": "evidence",
+      "yc_slug": "evidence",
+      "repo": "evidence-dev/evidence",
+      "topic": "SQL reporting tools",
+      "question": "sql markdown dashboard",
+      "issue_term": "chart",
+      "repository_query": "SQL dashboard",
+      "skills": [
+        "sql",
+        "javascript"
+      ]
+    },
+    {
+      "id": "langfuse",
+      "yc_slug": "langfuse",
+      "repo": "langfuse/langfuse",
+      "topic": "LLM trace analysis",
+      "question": "llm tracing evaluation",
+      "issue_term": "trace",
+      "repository_query": "LLM tracing",
+      "skills": [
+        "python",
+        "javascript"
+      ]
+    },
+    {
+      "id": "helicone",
+      "yc_slug": "helicone",
+      "repo": "Helicone/helicone",
+      "topic": "LLM cost monitoring",
+      "question": "llm api monitoring",
+      "issue_term": "cost",
+      "repository_query": "LLM observability",
+      "skills": [
+        "python",
+        "javascript"
+      ]
+    },
+    {
+      "id": "litellm",
+      "yc_slug": "litellm",
+      "repo": "BerriAI/litellm",
+      "topic": "LLM request routing",
+      "question": "openai api rate limit",
+      "issue_term": "rate limit",
+      "repository_query": "LLM gateway",
+      "skills": [
+        "python"
+      ]
+    },
+    {
+      "id": "firecrawl",
+      "yc_slug": "firecrawl",
+      "repo": "firecrawl/firecrawl",
+      "topic": "web document extraction",
+      "question": "web scraping markdown",
+      "issue_term": "markdown",
+      "repository_query": "web extraction",
+      "skills": [
+        "python",
+        "javascript"
+      ]
+    },
+    {
+      "id": "infisical",
+      "yc_slug": "infisical",
+      "repo": "Infisical/infisical",
+      "topic": "configuration security",
+      "question": "environment secrets configuration",
+      "issue_term": "secret",
+      "repository_query": "secrets management",
+      "skills": [
+        "python",
+        "javascript"
+      ]
+    },
+    {
+      "id": "nango",
+      "yc_slug": "nango",
+      "repo": "NangoHQ/nango",
+      "topic": "OAuth integration tooling",
+      "question": "oauth token refresh",
+      "issue_term": "oauth",
+      "repository_query": "OAuth integrations",
+      "skills": [
+        "javascript"
+      ]
+    },
+    {
+      "id": "continue",
+      "yc_slug": "continue",
+      "repo": "continuedev/continue",
+      "topic": "coding assistant configuration",
+      "question": "code completion context",
+      "issue_term": "context",
+      "repository_query": "coding assistant",
+      "skills": [
+        "python",
+        "javascript"
+      ]
+    },
+    {
+      "id": "wasp",
+      "yc_slug": "wasp",
+      "repo": "wasp-lang/wasp",
+      "topic": "full-stack application scaffolding",
+      "question": "web authentication configuration",
+      "issue_term": "auth",
+      "repository_query": "fullstack framework",
+      "skills": [
+        "javascript",
+        "sql"
+      ]
+    },
+    {
+      "id": "medplum",
+      "yc_slug": "medplum",
+      "repo": "medplum/medplum",
+      "topic": "healthcare data interoperability",
+      "question": "fhir patient access",
+      "issue_term": "access",
+      "repository_query": "FHIR healthcare",
+      "skills": [
+        "javascript",
+        "sql"
+      ]
+    },
+    {
+      "id": "reflex",
+      "yc_slug": "reflex",
+      "repo": "reflex-dev/reflex",
+      "topic": "Python web interfaces",
+      "question": "python reactive state web",
+      "issue_term": "state",
+      "repository_query": "Python web framework",
+      "skills": [
+        "python"
+      ]
+    },
+    {
+      "id": "tiptap",
+      "yc_slug": "tiptap",
+      "repo": "ueberdosis/tiptap",
+      "topic": "document editing",
+      "question": "prosemirror editor extension",
+      "issue_term": "extension",
+      "repository_query": "rich text editor",
+      "skills": [
+        "javascript"
+      ]
+    },
+    {
+      "id": "paradedb",
+      "yc_slug": "paradedb",
+      "repo": "paradedb/paradedb",
+      "topic": "database text search",
+      "question": "postgresql full text search",
+      "issue_term": "search",
+      "repository_query": "Postgres search",
+      "skills": [
+        "sql",
+        "python"
+      ]
+    }
+  ]
+}
