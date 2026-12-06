@@ -182,10 +182,16 @@ async def model_call(repo: Repository, payload: dict) -> dict:
 
         dimension = payload.get("dimension")
         if not dimension:
-            prompt = json.dumps(messages)
-            match = re.search(r"Apply the locked ([a-z_]+)@v1 rubric", prompt)
-            dimension = match.group(1) if match else None
-        request_body["response_format"] = groq_json_schema(dimension, include_assessment=True)
+            # Only a trusted scorer system instruction selects this contract.
+            # Ideation and quoted source content must not be forced into scores.
+            for message in messages:
+                if message.get("role") == "system":
+                    match = re.match(r"Apply the locked ([a-z_]+)@v1 rubric", message.get("content", ""))
+                    if match:
+                        dimension = match.group(1)
+                        break
+        if dimension:
+            request_body["response_format"] = groq_json_schema(dimension, include_assessment=True)
         request_body.update(max_completion_tokens=max_output, reasoning_effort="low")
     else:
         request_body["max_tokens"] = max_output
