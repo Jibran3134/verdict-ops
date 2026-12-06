@@ -327,14 +327,21 @@ class Repository:
             if conn.execute(query).rowcount != 1:
                 raise BudgetExceeded("Next step exceeds approved cost, token, page, or step limit")
 
-    def settle(self, run_id: str, reserved: float, actual: float):
+    def settle(self, run_id: str, reserved: float, actual: float,
+               reserved_tokens: int = 0, actual_tokens: int | None = None):
         if actual > reserved + 1e-9:
             raise ValueError("Actual cost exceeded reservation")
+        refund = 0
+        if actual_tokens is not None:
+            if not 0 <= actual_tokens <= reserved_tokens:
+                raise ValueError("Actual tokens exceeded reservation")
+            refund = reserved_tokens - actual_tokens
         with self.engine.begin() as conn:
             conn.execute(
                 update(runs)
                 .where(runs.c.id == run_id)
-                .values(reserved=runs.c.reserved - reserved, cost=runs.c.cost + actual)
+                .values(reserved=runs.c.reserved - reserved, cost=runs.c.cost + actual,
+                        tokens=runs.c.tokens - refund)
             )
 
 
