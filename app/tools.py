@@ -205,7 +205,7 @@ async def model_call(repo: Repository, payload: dict) -> dict:
             except (KeyError, ValueError):
                 match = re.search(r"try again in ([0-9.]+)s", response.text)
                 delay = float(match.group(1)) if match else 2.0
-            if not 0 <= delay <= 30:
+            if not 0 <= delay <= 59.5:
                 response.raise_for_status()
             repo.trace(run_id, payload.get("agent", "scorer"), "decision",
                        decision="provider_rate_limit_wait", model=model, wait_seconds=delay + 0.5)
