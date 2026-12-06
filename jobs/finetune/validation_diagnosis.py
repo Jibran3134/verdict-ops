@@ -82,6 +82,9 @@ def main():
     selection = json.loads(args.selection.read_text(encoding="utf-8"))
     if hashlib.sha256(args.examples.read_bytes()).hexdigest() != selection["examples_sha256"]:
         parser.error("Validation data does not match the precommitted selection")
+    if (selection["policy_sha256"] != hashlib.sha256(POLICY.encode()).hexdigest()
+            or selection["variants"] != ["original", "clarified"]):
+        parser.error("Prompt contract differs from the precommitted experiment")
     identifiers = selection["example_ids"]
     if len(set(identifiers)) != len(identifiers) or not set(identifiers) <= {r["example_id"] for r in rows}:
         parser.error("Invalid validation selection")
@@ -92,6 +95,8 @@ def main():
     from peft import PeftModel
     from transformers import AutoTokenizer, AutoModelForCausalLM, BitsAndBytesConfig
 
+    if not torch.cuda.is_available():
+        parser.error("This quantized validation experiment requires a GPU")
     base = "Qwen/Qwen2.5-1.5B-Instruct"
     tokenizer = AutoTokenizer.from_pretrained(base)
     tokenizer.pad_token = tokenizer.eos_token
@@ -106,6 +111,8 @@ def main():
         "examples_sha256": selection["examples_sha256"],
         "selection_sha256": hashlib.sha256(args.selection.read_bytes()).hexdigest(),
         "policy_sha256": hashlib.sha256(POLICY.encode()).hexdigest(),
+        "implementation_sha256": hashlib.sha256(Path(__file__).read_bytes()).hexdigest(),
+        "adapter_sha256": hashlib.sha256((args.adapter / "adapter_model.safetensors").read_bytes()).hexdigest(),
         "adapter": str(args.adapter), "base": base, "variants": ["original", "clarified"],
         "cases_per_variant": len(rows), "max_new_tokens": 512, "do_sample": False,
         "gpu": torch.cuda.get_device_name(0), "gold_assistant_messages_sent_to_model": False,
