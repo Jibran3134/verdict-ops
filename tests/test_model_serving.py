@@ -5,7 +5,7 @@ import pytest
 import httpx
 from fastapi import HTTPException
 
-from app import agents, tools
+from app import agents, db, tools
 from jobs.finetune import merge, serve
 from tests.test_agents import run_payload
 
@@ -151,6 +151,21 @@ def test_local_inference_counts_tokens_without_hosted_api_charges(monkeypatch):
     assert settled == [0]
     assert traces[0]["cost_usd"] == 0
     assert traces[0]["tokens_in"] == 902 and traces[0]["tokens_out"] == 70
+
+
+def test_busy_local_admission_refunds_unprocessed_tokens(repo, monkeypatch):
+    payload = run_payload(repo)
+
+    async def busy(method, url, **kwargs):
+        request = httpx.Request(method, url)
+        return httpx.Response(503, request=request)
+
+    monkeypatch.setattr(tools, "client_request", busy)
+    with pytest.raises(httpx.HTTPStatusError):
+        asyncio.run(tools.model_call(repo, {"run_id": payload["run_id"], "mode": "local",
+                                           "messages": [{"role": "user", "content": "Fixture"}]}))
+    row = repo.one(db.runs, id=payload["run_id"])
+    assert row["tokens"] == 0 and row["cost"] == 0 and row["reserved"] == 0
 
 
 @pytest.mark.parametrize("role,path,minimum", [("scorer", "/score", 560),

@@ -224,8 +224,13 @@ async def model_call(repo: Repository, payload: dict) -> dict:
             latency_ms=round((time.perf_counter() - started) * 1000),
         )
         return {"text": output["choices"][0]["message"]["content"], "model": model}
-    except Exception:
+    except Exception as exc:
         # A timeout can occur after the provider processed a call. Keep its reservation charged.
         if not settled:
-            repo.settle(run_id, reservation, reservation)
+            if mode == "local" and isinstance(exc, httpx.HTTPStatusError) and exc.response.status_code == 503:
+                # Our runtime's admission guard rejects before generation; no
+                # inference occurred, unlike an ambiguous timeout/provider error.
+                repo.settle(run_id, reservation, 0, reserved_tokens=input_upper + max_output, actual_tokens=0)
+            else:
+                repo.settle(run_id, reservation, reservation)
         raise
