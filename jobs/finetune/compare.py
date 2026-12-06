@@ -61,12 +61,19 @@ def main():
     p.add_argument("labels", type=Path)
     p.add_argument("predictions", nargs=3, type=Path, help="Base, fine-tuned, hosted prediction JSONL files")
     p.add_argument("--output", type=Path, default=Path("data/runtime/model-comparison.json"))
+    p.add_argument("--selection", type=Path, help="Use the same frozen comparison subset as inference")
     args = p.parse_args()
     labels = {r["example_id"]: r for r in (json.loads(line) for line in args.labels.read_text().splitlines())}
     if not labels or any(not r.get("human_checked") for r in labels.values()):
         raise SystemExit("Comparison requires held-out human-checked labels")
     if any(r.get("split") == "validation" for r in labels.values()):
         raise SystemExit("Final comparison must not use validation labels")
+    if args.selection:
+        selection = json.loads(args.selection.read_text(encoding="utf-8"))
+        identifiers = selection["example_ids"]
+        if len(set(identifiers)) != len(identifiers) or not set(identifiers) <= set(labels):
+            raise SystemExit("Comparison selection contains duplicate or unknown labels")
+        labels = {identifier: labels[identifier] for identifier in identifiers}
     results = {}
     expected = set(labels)
     for name, path in zip(("base", "fine_tuned", "hosted"), args.predictions):
@@ -75,6 +82,8 @@ def main():
             raise SystemExit("All models must be compared on the same examples exactly once")
         results[name] = measure(rows, labels)
     args.output.parent.mkdir(parents=True, exist_ok=True)
+    if args.output.exists():
+        raise SystemExit("Preserve existing comparison results; choose a fresh output path")
     args.output.write_text(json.dumps(results, indent=2))
     print(json.dumps(results, indent=2))
 
