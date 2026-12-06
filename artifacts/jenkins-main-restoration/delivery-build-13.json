@@ -1,0 +1,230 @@
+{
+  "build": {
+    "_class": "org.jenkinsci.plugins.workflow.job.WorkflowRun",
+    "actions": [
+      {
+        "_class": "hudson.model.ParametersAction"
+      },
+      {
+        "_class": "hudson.model.CauseAction"
+      },
+      {},
+      {
+        "_class": "hudson.plugins.git.util.BuildData",
+        "lastBuiltRevision": {
+          "SHA1": "3af6afbf684d3737b3d1f1a3e64db0b60657b080"
+        }
+      },
+      {},
+      {
+        "_class": "org.jenkinsci.plugins.workflow.libs.LibrariesAction"
+      },
+      {},
+      {
+        "_class": "org.jenkinsci.plugins.workflow.cps.EnvActionImpl"
+      },
+      {
+        "_class": "hudson.plugins.git.util.BuildData",
+        "lastBuiltRevision": {
+          "SHA1": "9bcb22428e7c17e654b482474594460bbae90f72"
+        }
+      },
+      {
+        "_class": "hudson.tasks.junit.TestResultAction"
+      },
+      {},
+      {},
+      {},
+      {},
+      {
+        "_class": "org.jenkinsci.plugins.displayurlapi.actions.RunDisplayAction"
+      },
+      {
+        "_class": "org.jenkinsci.plugins.pipeline.modeldefinition.actions.RestartDeclarativePipelineAction"
+      },
+      {},
+      {
+        "_class": "org.jenkinsci.plugins.workflow.job.views.FlowGraphAction"
+      },
+      {},
+      {}
+    ],
+    "building": false,
+    "number": 13,
+    "result": "SUCCESS",
+    "url": "http://localhost:8090/job/verdictops/13/"
+  },
+  "stages": {
+    "_links": {
+      "self": {
+        "href": "/job/verdictops/13/wfapi/describe"
+      },
+      "changesets": {
+        "href": "/job/verdictops/13/wfapi/changesets"
+      },
+      "artifacts": {
+        "href": "/job/verdictops/13/wfapi/artifacts"
+      }
+    },
+    "id": "13",
+    "name": "#13",
+    "status": "SUCCESS",
+    "startTimeMillis": 1796574807080,
+    "endTimeMillis": 1796575224925,
+    "durationMillis": 417845,
+    "queueDurationMillis": 6,
+    "pauseDurationMillis": 0,
+    "stages": [
+      {
+        "_links": {
+          "self": {
+            "href": "/job/verdictops/13/execution/node/12/wfapi/describe"
+          }
+        },
+        "id": "12",
+        "name": "Checkout",
+        "execNode": "",
+        "status": "SUCCESS",
+        "startTimeMillis": 1796574811239,
+        "durationMillis": 7930,
+        "pauseDurationMillis": 0
+      },
+      {
+        "_links": {
+          "self": {
+            "href": "/job/verdictops/13/execution/node/23/wfapi/describe"
+          }
+        },
+        "id": "23",
+        "name": "Backend and retrieval gate",
+        "execNode": "",
+        "status": "SUCCESS",
+        "startTimeMillis": 1796574819199,
+        "durationMillis": 71499,
+        "pauseDurationMillis": 0
+      },
+      {
+        "_links": {
+          "self": {
+            "href": "/job/verdictops/13/execution/node/28/wfapi/describe"
+          }
+        },
+        "id": "28",
+        "name": "Frontend",
+        "execNode": "",
+        "status": "SUCCESS",
+        "startTimeMillis": 1796574890761,
+        "durationMillis": 14823,
+        "pauseDurationMillis": 0
+      },
+      {
+        "_links": {
+          "self": {
+            "href": "/job/verdictops/13/execution/node/37/wfapi/describe"
+          }
+        },
+        "id": "37",
+        "name": "Build module images",
+        "execNode": "",
+        "status": "SUCCESS",
+        "startTimeMillis": 1796574905639,
+        "durationMillis": 91599,
+        "pauseDurationMillis": 0
+      },
+      {
+        "_links": {
+          "self": {
+            "href": "/job/verdictops/13/execution/node/42/wfapi/describe"
+          }
+        },
+        "id": "42",
+        "name": "Image vulnerability gate",
+        "execNode": "",
+        "status": "SUCCESS",
+        "startTimeMillis": 1796574997396,
+        "durationMillis": 20720,
+        "pauseDurationMillis": 0
+      },
+      {
+        "_links": {
+          "self": {
+            "href": "/job/verdictops/13/execution/node/47/wfapi/describe"
+          }
+        },
+        "id": "47",
+        "name": "Push immutable images",
+        "execNode": "",
+        "status": "SUCCESS",
+        "startTimeMillis": 1796575018151,
+        "durationMillis": 129691,
+        "pauseDurationMillis": 0
+      },
+      {
+        "_links": {
+          "self": {
+            "href": "/job/verdictops/13/execution/node/56/wfapi/describe"
+          }
+        },
+        "id": "56",
+        "name": "Deploy and smoke test",
+        "execNode": "",
+        "status": "SUCCESS",
+        "startTimeMillis": 1796575147902,
+        "durationMillis": 76141,
+        "pauseDurationMillis": 0
+      },
+      {
+        "_links": {
+          "self": {
+            "href": "/job/verdictops/13/execution/node/65/wfapi/describe"
+          }
+        },
+        "id": "65",
+        "name": "Nightly ingestion and live evaluation",
+        "execNode": "",
+        "status": "NOT_EXECUTED",
+        "startTimeMillis": 1796575224067,
+        "durationMillis": 80,
+        "pauseDurationMillis": 0
+      },
+      {
+        "_links": {
+          "self": {
+            "href": "/job/verdictops/13/execution/node/70/wfapi/describe"
+          }
+        },
+        "id": "70",
+        "name": "Declarative: Post Actions",
+        "execNode": "",
+        "status": "SUCCESS",
+        "startTimeMillis": 1796575224177,
+        "durationMillis": 526,
+        "pauseDurationMillis": 0
+      }
+    ]
+  },
+  "release": {
+    "tag": "9bcb22428e7c",
+    "registry": "localhost:5055",
+    "previous_images": {
+      "gateway": "localhost:5055/verdictops-gateway:0e94c86c484f",
+      "profile": "localhost:5055/verdictops-profile:0e94c86c484f",
+      "orchestrator": "localhost:5055/verdictops-orchestrator:0e94c86c484f",
+      "scouts": "localhost:5055/verdictops-scouts:0e94c86c484f",
+      "tools": "localhost:5055/verdictops-tools:0e94c86c484f",
+      "kb": "localhost:5055/verdictops-kb:0e94c86c484f",
+      "analyst": "localhost:5055/verdictops-analyst:0e94c86c484f",
+      "ideation": "localhost:5055/verdictops-ideation:0e94c86c484f",
+      "validators": "localhost:5055/verdictops-validators:0e94c86c484f",
+      "scorer": "localhost:5055/verdictops-scorer:0e94c86c484f",
+      "verdict": "localhost:5055/verdictops-verdict:0e94c86c484f",
+      "critic": "localhost:5055/verdictops-critic:0e94c86c484f",
+      "agentops": "localhost:5055/verdictops-agentops:0e94c86c484f",
+      "ingestion": "localhost:5055/verdictops-ingestion:0e94c86c484f",
+      "ui": "localhost:5055/verdictops-ui:0e94c86c484f"
+    },
+    "status": "deployed_and_smoke_passed"
+  },
+  "scope": "Successful baseline application release from main; no trained-model-on-Kubernetes or human-calibration acceptance claim",
+  "bootstrap": "Corrected credentials removal; trusted bootstrap applied in place, scoped agent preflight passed and normal scheduling restored"
+}
