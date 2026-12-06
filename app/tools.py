@@ -3,6 +3,7 @@
 import asyncio
 import json
 import os
+import re
 import time
 from urllib.parse import urlsplit
 
@@ -191,13 +192,24 @@ async def model_call(repo: Repository, payload: dict) -> dict:
     started = time.perf_counter()
     settled = False
     try:
-        response = await client_request(
-            "POST",
-            base.rstrip("/") + "/chat/completions",
-            headers={"Authorization": "Bearer " + key},
-            json=request_body,
-            timeout=110 if mode == "local" else 30,
-        )
+        for rate_attempt in range(2):
+            response = await client_request(
+                "POST", base.rstrip("/") + "/chat/completions",
+                headers={"Authorization": "Bearer " + key}, json=request_body,
+                timeout=110 if mode == "local" else 30,
+            )
+            if mode == "local" or response.status_code != 429 or rate_attempt == 1:
+                break
+            try:
+                delay = float(response.headers["retry-after"])
+            except (KeyError, ValueError):
+                match = re.search(r"try again in ([0-9.]+)s", response.text)
+                delay = float(match.group(1)) if match else 2.0
+            if not 0 <= delay <= 30:
+                response.raise_for_status()
+            repo.trace(run_id, payload.get("agent", "scorer"), "decision",
+                       decision="provider_rate_limit_wait", model=model, wait_seconds=delay + 0.5)
+            await asyncio.sleep(delay + 0.5)
         response.raise_for_status()
         output = response.json()
         usage = output.get("usage", {})
@@ -238,7 +250,9 @@ async def model_call(repo: Repository, payload: dict) -> dict:
                        message=str(provider_error.get("message", "")).replace(key, "[redacted]")[:500])
         # A timeout can occur after the provider processed a call. Keep its reservation charged.
         if not settled:
-            if mode == "local" and isinstance(exc, httpx.HTTPStatusError) and exc.response.status_code == 503:
+            if isinstance(exc, httpx.HTTPStatusError) and (
+                exc.response.status_code == 429 or (mode == "local" and exc.response.status_code == 503)
+            ):
                 # Our runtime's admission guard rejects before generation; no
                 # inference occurred, unlike an ambiguous timeout/provider error.
                 repo.settle(run_id, reservation, 0, reserved_tokens=input_upper + max_output, actual_tokens=0)

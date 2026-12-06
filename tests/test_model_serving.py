@@ -188,6 +188,42 @@ def test_provider_failure_trace_redacts_key_and_keeps_unknown_usage(repo, monkey
     assert repo.one(db.runs, id=payload["run_id"])["tokens"] > 0
 
 
+@pytest.mark.parametrize("persistent", [False, True])
+def test_hosted_quota_wait_is_bounded_and_rejections_are_not_spend(repo, monkeypatch, persistent):
+    payload = run_payload(repo)
+    monkeypatch.setenv("HOSTED_MODEL", "openai/gpt-oss-20b")
+    monkeypatch.setenv("HOSTED_BASE_URL", "https://api.groq.com/openai/v1")
+    monkeypatch.setenv("HOSTED_API_KEY", "fixture")
+    calls, waits = [], []
+
+    async def provider(method, url, **kwargs):
+        calls.append(1)
+        request = httpx.Request(method, url)
+        if persistent or len(calls) == 1:
+            return httpx.Response(429, request=request, headers={"retry-after": "3"},
+                                  json={"error": {"code": "rate_limit_exceeded"}})
+        return httpx.Response(200, request=request, json={"choices": [{"message": {"content": "{}"}}],
+                              "usage": {"prompt_tokens": 8, "completion_tokens": 2}})
+
+    async def sleep(delay):
+        waits.append(delay)
+
+    monkeypatch.setattr(tools, "client_request", provider)
+    monkeypatch.setattr(tools.asyncio, "sleep", sleep)
+    command = tools.model_call(repo, {"run_id": payload["run_id"], "mode": "hosted",
+                                    "messages": [{"role": "user", "content": "Fixture"}]})
+    if persistent:
+        with pytest.raises(httpx.HTTPStatusError):
+            asyncio.run(command)
+    else:
+        assert asyncio.run(command)["text"] == "{}"
+    assert len(calls) == 2 and waits == [3.5]
+    row = repo.one(db.runs, id=payload["run_id"])
+    assert row["tokens"] == (0 if persistent else 10)
+    if persistent:
+        assert row["cost"] == 0 and row["reserved"] == 0
+
+
 @pytest.mark.parametrize("role,path,minimum", [("scorer", "/score", 560),
                                                 ("validators", "/validate", 600)])
 def test_distributed_call_outlives_nested_retry_budget(monkeypatch, role, path, minimum):

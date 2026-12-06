@@ -26,11 +26,11 @@ async def call(repo: Repository, role: str, path: str, payload: dict):
     if os.getenv("SERVICE_MODE", "local") == "distributed":
         url = os.getenv(role.upper() + "_URL", f"http://{role}:8000")
         # A scorer group can run two dimensions, each with two local attempts
-        # (110s) and two hosted attempts (30s). Its caller must outlive that
+        # (110s) and two hosted attempts (including bounded quota backoff). Its caller must outlive that
         # bounded retry/fallback work; the validator waits for all four groups.
-        timeout = 600 if role == "scorer" and path == "/score" else 120
+        timeout = 900 if role == "scorer" and path == "/score" else 120
         if role == "validators" and path == "/validate":
-            timeout = 660
+            timeout = 960
         async with httpx.AsyncClient(timeout=timeout, trust_env=False) as client:
             response = await client.post(
                 url + path, json=payload, headers={"X-Internal-Token": os.environ["INTERNAL_TOKEN"]}
