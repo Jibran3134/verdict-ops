@@ -1,0 +1,16 @@
+{
+  "bundle_name": "scorer-validation-restore.zip",
+  "bundle_sha256": "43398b5ed21f82761cb0fac4c04ac74092289852d1a7b87198258df387658312",
+  "bundle_size_bytes": 18239486,
+  "adapter_sha256": "b2e7f985d64ae3a66d2243f6ddc62b76c1b3b3765a3dfa475651193bcb7cb4a5",
+  "notebook_name": "Continue-Scorer-Validation.ipynb",
+  "notebook_sha256": "9c83e8d9c5346e1639638b75cc768d8b27bb74905ab1a4fae3a009d5176185c2",
+  "bundle_inference_source_commit": "b80630e",
+  "repository_checkpoint_commit": "9c6d351",
+  "model_weights_in_private_bundle": true,
+  "credentials_included": false,
+  "training_or_final_test_examples_included": false,
+  "completed_old_gpu_validation_outputs_retrieved": false,
+  "private_bundle_path": "data/runtime/colab-account-handoff/scorer-validation-restore.zip",
+  "status": "Ready for user-chosen Google account; no account selected by the assistant"
+}
