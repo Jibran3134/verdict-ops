@@ -160,7 +160,10 @@ async def debate(repo, payload):
                 if resolution.proposal is None:
                     raise ValueError("Revision requires a proposal")
                 check_proposal(resolution.proposal)
-            elif resolution.proposal is not None:
+            elif resolution.proposal is not None and not (
+                resolution.action == "keep"
+                and resolution.proposal == proposals.candidates[resolution.candidate_index]
+            ):
                 raise ValueError("Only revise may replace a proposal")
 
     resolved = await stage(
