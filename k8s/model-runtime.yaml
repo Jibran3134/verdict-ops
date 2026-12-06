@@ -29,8 +29,9 @@ spec:
       - name: model-import
         image: localhost:5055/verdictops-scorer-weights:MODEL_TAG
         resources:
-          requests: {cpu: 250m, memory: 64Mi}
-          limits: {cpu: '1', memory: 128Mi}
+          # The initial 128-MiB import was OOM-killed while copying 3-GB weights.
+          requests: {cpu: 250m, memory: 256Mi}
+          limits: {cpu: '1', memory: 1Gi}
         securityContext: {allowPrivilegeEscalation: false, capabilities: {drop: [ALL]}}
         volumeMounts: [{name: model, mountPath: /models}]
       volumes: [{name: model, persistentVolumeClaim: {claimName: scorer-model}}]

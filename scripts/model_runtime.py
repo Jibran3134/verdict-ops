@@ -98,7 +98,9 @@ def main():
     text = (ROOT / "k8s/model-runtime.yaml").read_text().replace("MODEL_TAG", model_tag).replace("CODE_TAG", args.tag)
     objects = list(yaml.safe_load_all(text))
     importer = next(o for o in objects if o["kind"] == "Job")
-    importer["metadata"]["name"] += "-" + model_tag
+    # Import Jobs have immutable pod templates; include the resource revision.
+    import_revision = hashlib.sha256(yaml.safe_dump(importer["spec"]).encode()).hexdigest()[:8]
+    importer["metadata"]["name"] += "-" + model_tag + "-" + import_revision
     for obj in objects:
         if obj["kind"] in ("PersistentVolumeClaim", "Job"):
             kubectl("apply", "-f", "-", input=yaml.safe_dump(obj), text=True)
