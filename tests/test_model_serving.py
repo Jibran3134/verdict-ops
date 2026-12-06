@@ -188,8 +188,8 @@ def test_provider_failure_trace_redacts_key_and_keeps_unknown_usage(repo, monkey
     assert repo.one(db.runs, id=payload["run_id"])["tokens"] > 0
 
 
-@pytest.mark.parametrize("persistent", [False, True])
-def test_hosted_quota_wait_is_bounded_and_rejections_are_not_spend(repo, monkeypatch, persistent):
+@pytest.mark.parametrize("persistent,delay", [(False,3),(False,36),(True,3)])
+def test_hosted_quota_wait_is_bounded_and_rejections_are_not_spend(repo, monkeypatch, persistent, delay):
     payload = run_payload(repo)
     monkeypatch.setenv("HOSTED_MODEL", "openai/gpt-oss-20b")
     monkeypatch.setenv("HOSTED_BASE_URL", "https://api.groq.com/openai/v1")
@@ -200,7 +200,7 @@ def test_hosted_quota_wait_is_bounded_and_rejections_are_not_spend(repo, monkeyp
         calls.append(1)
         request = httpx.Request(method, url)
         if persistent or len(calls) == 1:
-            return httpx.Response(429, request=request, headers={"retry-after": "3"},
+            return httpx.Response(429, request=request, headers={"retry-after": str(delay)},
                                   json={"error": {"code": "rate_limit_exceeded"}})
         return httpx.Response(200, request=request, json={"choices": [{"message": {"content": "{}"}}],
                               "usage": {"prompt_tokens": 8, "completion_tokens": 2}})
@@ -217,7 +217,7 @@ def test_hosted_quota_wait_is_bounded_and_rejections_are_not_spend(repo, monkeyp
             asyncio.run(command)
     else:
         assert asyncio.run(command)["text"] == "{}"
-    assert len(calls) == 2 and waits == [3.5]
+    assert len(calls) == 2 and waits == [delay + 0.5]
     row = repo.one(db.runs, id=payload["run_id"])
     assert row["tokens"] == (0 if persistent else 10)
     if persistent:
