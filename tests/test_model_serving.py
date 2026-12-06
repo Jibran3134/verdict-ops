@@ -168,6 +168,26 @@ def test_busy_local_admission_refunds_unprocessed_tokens(repo, monkeypatch):
     assert row["tokens"] == 0 and row["cost"] == 0 and row["reserved"] == 0
 
 
+def test_provider_failure_trace_redacts_key_and_keeps_unknown_usage(repo, monkeypatch):
+    payload = run_payload(repo)
+    monkeypatch.setenv("HOSTED_MODEL", "openai/gpt-oss-20b")
+    monkeypatch.setenv("HOSTED_BASE_URL", "https://api.groq.com/openai/v1")
+    monkeypatch.setenv("HOSTED_API_KEY", "fixture-sensitive-key")
+
+    async def rejected(method, url, **kwargs):
+        return httpx.Response(400, request=httpx.Request(method, url), json={"error": {
+            "code": "json_validate_failed", "message": "fixture-sensitive-key rejected JSON"}})
+
+    monkeypatch.setattr(tools, "client_request", rejected)
+    with pytest.raises(httpx.HTTPStatusError):
+        asyncio.run(tools.model_call(repo, {"run_id": payload["run_id"], "mode": "hosted",
+                                           "messages": [{"role": "user", "content": "Fixture"}]}))
+    event = next(e["data"] for e in repo.many(db.events) if e["data"]["kind"] == "llm_error")
+    assert event["status_code"] == 400 and event["provider_code"] == "json_validate_failed"
+    assert "fixture-sensitive-key" not in event["message"]
+    assert repo.one(db.runs, id=payload["run_id"])["tokens"] > 0
+
+
 @pytest.mark.parametrize("role,path,minimum", [("scorer", "/score", 560),
                                                 ("validators", "/validate", 600)])
 def test_distributed_call_outlives_nested_retry_budget(monkeypatch, role, path, minimum):
