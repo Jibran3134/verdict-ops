@@ -145,6 +145,21 @@ def test_scoring_adapter_is_not_used_for_general_ideation(repo, monkeypatch):
     assert [c["mode"] for c in calls] == ["hosted", "hosted", "hosted"]
 
 
+@pytest.mark.parametrize("changed", [False, True])
+def test_keep_accepts_only_identical_redundant_proposal(repo, monkeypatch, changed):
+    payload, proposal = setup(repo, monkeypatch)
+    returned = {**proposal, "title": "Unapproved replacement"} if changed else proposal
+    resolution = {"resolutions": [{"candidate_index": 0, "action": "keep", "reason": "Keep unchanged.",
+                                  "proposal": returned}]}
+    responder(monkeypatch, [{"candidates": [proposal]}, {"objections": []}, resolution, resolution])
+    if changed:
+        with pytest.raises(ValueError, match="gap_analyst"):
+            asyncio.run(agents.ideate(repo, payload))
+    else:
+        result = asyncio.run(agents.ideate(repo, payload))
+        assert result["candidates"][0]["title"] == proposal["title"]
+
+
 @pytest.mark.parametrize("action", ["keep", "drop"])
 def test_discover_persists_model_debate_and_explains_empty_results(repo, monkeypatch, action):
     payload, proposal = setup(repo, monkeypatch)
