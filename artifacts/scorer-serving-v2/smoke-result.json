@@ -1,0 +1,66 @@
+{
+  "purpose": "Local serving smoke; not an accuracy evaluation",
+  "example_id": "request-2ce3667816260e9a:demand_pain",
+  "weight_fitting_performed": false,
+  "reference_answer_sent": false,
+  "health": {
+    "status_code": 200,
+    "body": {
+      "status": "ok"
+    }
+  },
+  "ready": {
+    "status_code": 200,
+    "body": {
+      "status": "ready"
+    }
+  },
+  "score_endpoint": {
+    "status_code": 200,
+    "body": {
+      "score": {
+        "dimension": "demand_pain",
+        "score": null,
+        "confidence": 0.0,
+        "evidence_ids": [],
+        "features": {},
+        "reason": "The supplied account gives a single weak mention of a problem. That does not establish recurring problem status or historical growth; unrelated Q&A is excluded.",
+        "rubric_version": "v1",
+        "model": "scorer"
+      },
+      "usage": {
+        "prompt_tokens": 902,
+        "completion_tokens": 70
+      }
+    },
+    "elapsed_seconds": 41.484078099994804
+  },
+  "application_path": {
+    "elapsed_seconds": 41.7044215999922,
+    "result": {
+      "scores": [
+        {
+          "dimension": "demand_pain",
+          "score": null,
+          "confidence": 0.0,
+          "evidence_ids": [],
+          "features": {
+            "independent_sources": 1.0,
+            "products": 0.0,
+            "pain_items": 1.0
+          },
+          "reason": "The supplied account gives a single weak mention of a problem. That does not establish recurring problem status or historical growth; unrelated Q&A is excluded.",
+          "rubric_version": "v1",
+          "model": "scorer-natural-v4"
+        }
+      ],
+      "mode": "local",
+      "risk_assessed": false,
+      "duplicate_assessed": false,
+      "risk_blocker": null,
+      "duplicate_product": null
+    }
+  },
+  "passed": true,
+  "cost_accounting_note": "The original smoke trace applied nominal hosted token prices to the local call; that value is not API spend. A subsequent accounting fix assigns zero hosted API charges to local calls while preserving token budgets, verified by a mocked transport test. Electricity/hardware costs remain unmeasured."
+}

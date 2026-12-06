@@ -1,0 +1,6 @@
+# Merged-weight inference only; training/quantization packages are not needed here.
+fastapi==0.165.0
+uvicorn==0.55.0
+pydantic==2.14.4
+transformers==5.24.1
+accelerate==1.16.0

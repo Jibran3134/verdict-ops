@@ -1,0 +1,39 @@
+{
+  "container_name": "verdictops-scorer-serving-cpu-v3",
+  "container_id": "56222f9f58f0f7bbff6ea381f148dc4a17e7906e0aa4aa63b35bd7379f304415",
+  "image_id": "sha256:2472308c7ee91048f9648a2f7d94c18d63d696011da5589039bed3d9b2af778c",
+  "state": {
+    "Status": "running",
+    "Running": true,
+    "Paused": false,
+    "Restarting": false,
+    "OOMKilled": false,
+    "Dead": false,
+    "Pid": 986,
+    "ExitCode": 0,
+    "Error": "",
+    "StartedAt": "2026-12-06T12:37:43.902818145Z",
+    "FinishedAt": "0001-01-01T00:00:00Z"
+  },
+  "user": "app",
+  "stats_sample": {
+    "BlockIO": "0B / 0B",
+    "CPUPerc": "0.37%",
+    "Container": "verdictops-scorer-serving-cpu-v3",
+    "ID": "56222f9f58f0",
+    "MemPerc": "77.99%",
+    "MemUsage": "6.239GiB / 8GiB",
+    "Name": "verdictops-scorer-serving-cpu-v3",
+    "NetIO": "10.9kB / 3.15kB",
+    "PIDs": "13"
+  },
+  "cpu_runtime_dtype": "float32",
+  "cpu_capability": "AVX2; no AVX512_FP16",
+  "access": "127.0.0.1:18089 only; weights mounted read-only",
+  "prior_attempt": "Float16 container reached readiness but scoring was stopped for slow execution. CPU-v3 first readiness probe preceded loading; subsequent readiness succeeded.",
+  "limits": {
+    "cpus": 4,
+    "memory_bytes": 8589934592
+  },
+  "memory_note": "Docker stats is a point sample, excludes some reclaimable cache, and is not peak RSS."
+}

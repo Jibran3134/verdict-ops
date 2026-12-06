@@ -1,0 +1,43 @@
+# Recovery v2: run this in a NEW cell; keep the failed v1 outputs. Run this once in the restored Colab notebook. Upload jobs/finetune/merge.py when prompted.
+# This merges existing weights for deployment; it does not train or use any dataset rows.
+from google.colab import files
+from pathlib import Path
+import hashlib, os, subprocess, sys
+
+root = Path('/content/verdictops-validation-handoff-v1')
+python = str(root / '.gpu-venv/bin/python')
+adapter = root / 'data/models/scorer-lora-run2'
+assert Path(python).exists() and adapter.exists(), 'Runtime was reset: restore using Continue-Scorer-Validation.ipynb setup cells first. Do not run its validation cell again.'
+output = root / 'data/models/scorer-natural-v4-merged-v2'
+archive = root / 'data/runtime/scorer-natural-v4-serving-v2.zip'
+assert not output.exists() and not archive.exists(), 'Preserve existing packaging outputs; send the status/log before repeating.'
+uploaded = files.upload()  # Select merge.py from jobs/finetune on your laptop.
+assert len(uploaded) == 1
+raw = next(iter(uploaded.values()))
+assert hashlib.sha256(raw).hexdigest() == '24bee2efc777df1dfe736fb2a016fbfa1432506558efe3d830ab4398e1742484'
+script = Path('/content/package-scorer-serving-v2.py')
+if script.exists():
+    assert script.read_bytes() == raw, 'Different packaging script already exists'
+else:
+    script.write_bytes(raw)
+run_env = os.environ.copy()
+run_env['HF_HOME'] = str(root / 'data/runtime/hf-cache')
+run_env.pop('HF_HUB_OFFLINE', None)
+run_env.pop('TRANSFORMERS_OFFLINE', None)
+log = root / 'data/runtime/scorer-serving-package-v2-console.log'
+assert not log.exists(), 'Preserve the previous log; do not repeat blindly.'
+with log.open('x', encoding='utf-8') as saved:
+    process = subprocess.Popen([python, '-u', str(script), str(adapter), str(output), '--archive', str(archive)],
+                               cwd=root, env=run_env, stdout=subprocess.PIPE,
+                               stderr=subprocess.STDOUT, text=True, bufsize=1)
+    for line in process.stdout:
+        print(line, end='', flush=True)
+        saved.write(line)
+        saved.flush()
+    returncode = process.wait()
+if returncode == 0:
+    print('Download is approximately 3 GB. Keep this runtime open until the ZIP is safely downloaded.')
+    files.download(str(archive))
+else:
+    files.download(str(log))
+assert returncode == 0, 'Send the downloaded console log; preserve partial output rather than restarting.'
