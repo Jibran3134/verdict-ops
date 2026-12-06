@@ -18,33 +18,87 @@
   "examples": [
     {
       "score": 0,
-      "illustration": "Exact same-user clone",
-      "note": "Rubric anchor illustration; not a human-labeled training example."
+      "input": {
+        "scenario": "A supplied feature table shows that the proposal and an existing tool serve the same student group with the same three core actions.",
+        "scope": "Hypothetical worked teaching case; all supplied conditions are assumptions, not collected observations."
+      },
+      "expected": {
+        "dimension": "differentiation",
+        "score": 0,
+        "rubric_version": "v1"
+      },
+      "reason": "An exact same-user/core-workflow copy matches0.",
+      "note": "AI-authored worked rubric example, not a real source record, human annotation, training row or evaluation result. Runtime evidence IDs must refer to real supplied evidence; no fake citations are created here."
     },
     {
       "score": 1,
-      "illustration": "Cosmetic changes",
-      "note": "Rubric anchor illustration; not a human-labeled training example."
+      "input": {
+        "scenario": "The proposal keeps the existing tool workflow and changes only colors, the name and button placement.",
+        "scope": "Hypothetical worked teaching case; all supplied conditions are assumptions, not collected observations."
+      },
+      "expected": {
+        "dimension": "differentiation",
+        "score": 1,
+        "rubric_version": "v1"
+      },
+      "reason": "Cosmetic differences do not establish unmet functionality, matching1.",
+      "note": "AI-authored worked rubric example, not a real source record, human annotation, training row or evaluation result. Runtime evidence IDs must refer to real supplied evidence; no fake citations are created here."
     },
     {
       "score": 2,
-      "illustration": "Minor workflow improvement",
-      "note": "Rubric anchor illustration; not a human-labeled training example."
+      "input": {
+        "scenario": "The proposal adds a one-click export shortcut to an otherwise equivalent workflow; the same output is already available through two steps.",
+        "scope": "Hypothetical worked teaching case; all supplied conditions are assumptions, not collected observations."
+      },
+      "expected": {
+        "dimension": "differentiation",
+        "score": 2,
+        "rubric_version": "v1"
+      },
+      "reason": "This is a minor convenience improvement, matching2.",
+      "note": "AI-authored worked rubric example, not a real source record, human annotation, training row or evaluation result. Runtime evidence IDs must refer to real supplied evidence; no fake citations are created here."
     },
     {
       "score": 3,
-      "illustration": "Clear unmet feature or narrower customer gap",
-      "note": "Rubric anchor illustration; not a human-labeled training example."
+      "input": {
+        "scenario": "Two independent supplied complaints request offline use in restricted classrooms, and the inspected alternatives explicitly require network access; the proposal provides an offline version.",
+        "scope": "Hypothetical worked teaching case; all supplied conditions are assumptions, not collected observations."
+      },
+      "expected": {
+        "dimension": "differentiation",
+        "score": 3,
+        "rubric_version": "v1"
+      },
+      "reason": "An evidenced narrower-user gap supports3 without claiming general uniqueness.",
+      "note": "AI-authored worked rubric example, not a real source record, human annotation, training row or evaluation result. Runtime evidence IDs must refer to real supplied evidence; no fake citations are created here."
     },
     {
       "score": 4,
-      "illustration": "Strong distinct workflow",
-      "note": "Rubric anchor illustration; not a human-labeled training example."
+      "input": {
+        "scenario": "Supplied workflow comparisons show existing tools require four disconnected handoffs; the proposal provides a distinct local capture-review-export workflow addressing documented handoff failures.",
+        "scope": "Hypothetical worked teaching case; all supplied conditions are assumptions, not collected observations."
+      },
+      "expected": {
+        "dimension": "differentiation",
+        "score": 4,
+        "rubric_version": "v1"
+      },
+      "reason": "A strongly different, problem-linked workflow supports4 rather than a cosmetic feature list.",
+      "note": "AI-authored worked rubric example, not a real source record, human annotation, training row or evaluation result. Runtime evidence IDs must refer to real supplied evidence; no fake citations are created here."
     },
     {
       "score": 5,
-      "illustration": "Multiple independently supported unmet needs served distinctly",
-      "note": "Rubric anchor illustration; not a human-labeled training example."
+      "input": {
+        "scenario": "Three independent supplied reports establish offline access, reproducible audit and instructor handoff as separate unmet needs; the scoped comparison shows the proposal serves all three through a distinct workflow.",
+        "scope": "Hypothetical worked teaching case; all supplied conditions are assumptions, not collected observations."
+      },
+      "expected": {
+        "dimension": "differentiation",
+        "score": 5,
+        "rubric_version": "v1"
+      },
+      "reason": "Multiple independently supported gaps and a clear distinct solution support5 within the inspected scope; future user adoption is not assumed.",
+      "note": "AI-authored worked rubric example, not a real source record, human annotation, training row or evaluation result. Runtime evidence IDs must refer to real supplied evidence; no fake citations are created here."
     }
   ]
 }
