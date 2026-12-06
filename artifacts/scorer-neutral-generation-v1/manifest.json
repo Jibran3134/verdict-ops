@@ -1,0 +1,15 @@
+{
+  "input_zip_sha256": "15eee5a8d6552a5b93f9006d263370a78e51f34e9c2f2debb819e60d1b3e4975",
+  "validation_only": true,
+  "weight_fitting_performed": false,
+  "model_activated": false,
+  "github_publishing_paused": true,
+  "files": {
+    "comparison.json": "715acf9feb6a0c5d1f9db67f1bbf3b98efcb84009abbbc1c322ccd74d694708f",
+    "plan.json": "6bf43814100ac1fc0448a41e9c4a072ae6d5e91838374c560cd24a205117fdb4",
+    "received/console.log": "12ef0cb6d832c6e02206659b888bb6f7d6cebed27dd1e9f64cd4c201b704939f",
+    "received/predictions.jsonl": "e436ac053564648c27bff5fd9ead9ff1650bc2e6df37149ac346db2963dcfad3",
+    "received/settings.json": "0b1f99a835449005f31c61acdb52ed3602344d3fd66293013c2ac12f87d8887e",
+    "received/status.json": "1a6597c490649a7d89ae7e5171070b4daee9f36f40350640900307068d577d5e"
+  }
+}

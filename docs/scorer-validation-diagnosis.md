@@ -54,3 +54,24 @@ Reproduce the combined validation metrics locally:
 ```powershell
 python -m jobs.finetune.validation_report data/training/scorer-natural-v4-reviewed/export/validation.jsonl --selection eval/scorer-validation-diagnosis-v1.json --adapter artifacts/scorer-validation-diagnosis-v1/adapter-account-handoff/predictions.jsonl --hosted artifacts/scorer-validation-diagnosis-v1/groq/predictions.jsonl --output data/runtime/reproduced-handoff-comparison.json
 ```
+
+## Neutral repetition-penalty validation
+
+This local follow-up completed all 36 cases with the original prompt, unchanged adapter, pinned base revision and explicit `repetition_penalty=1.0`. The run recorded an inherited penalty of 1.1. It took 364.56 seconds on the same T4/software stack and performed no fitting. The earlier 1.1 baseline is preserved.
+
+| Validation metric | Inherited 1.1 baseline | Explicit 1.0 |
+| --- | ---: | ---: |
+| Valid numeric coverage | 17/33 (51.5%) | 30/33 (90.9%) |
+| Within one point, all numeric references | 13/33 (39.4%) | 20/33 (60.6%) |
+| Unnecessary abstentions on numeric references | 16 | 3 |
+| Correct required abstentions | 3/3 | 1/3 |
+| Task-valid responses | 36/36 | 36/36 |
+| MAE on covered numeric cases | 1.1176 on 17 cases | 1.4333 on 30 cases |
+
+The same 17 cases with numeric outputs in both conditions have identical aggregate MAE of 1.1176. The increased overall MAE includes newly covered, harder cases, so the conditional MAEs alone do not describe the coverage improvement. Across all 36 tasks, seven become correct and two previously correct abstentions become incorrect numeric outputs; fourteen remain correct in both conditions and thirteen in neither.
+
+The default model config applies repetition penalties to tokens already present in the input. Local tokenizer analysis found score digit tokens 0-5 in every selected prompt and the standalone null token in none. The score-probability probe (36 completed cases, unchanged weights) and controlled full-response results support decoding bias as one contributor to excess abstention. They do not establish that the remaining numeric errors or insufficient-evidence handling are solved.
+
+The corrected condition still incorrectly scores a risk case with missing deployment details and a demand case whose reference abstains. Its numeric within-one agreement equals the training-only modal-score diagnostic (20/33). Consequently the model remains inactive. No further prompt experiments or fitting were started. The original final-test report remains unchanged; these are validation-only results, not fresh final-test accuracy.
+
+The explicit neutral penalty is applied locally in the standalone scorer predictor and offline serving code, with a regression test against inherited 1.1 defaults. The application has not been activated or deployed. [The complete comparison and raw evidence](../artifacts/scorer-neutral-generation-v1/comparison.json) remain local while GitHub publishing is paused at the user's request.
