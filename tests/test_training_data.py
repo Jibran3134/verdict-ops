@@ -66,6 +66,14 @@ def test_comparison_reports_abstention_and_failed_numeric_output():
     assert report["numeric_score_coverage"] == 0
 
 
+def test_parseable_json_does_not_count_as_schema_valid_score():
+    report = measure([{"example_id": "a", "output": '{"features": []}',
+                       "latency_ms": 1, "cost_usd": 0}], {"a": {"score": 3, "evidence": []}})
+    assert report["parseable_json_rate"] == 1
+    assert report["schema_valid_rate"] == report["valid_json_rate"] == 0
+    assert report["within_one_point"] == report["numeric_score_coverage"] == 0
+
+
 def test_training_preserves_chosen_citations_and_runtime_input_contract(repo, tmp_path):
     path = tmp_path / "labels.jsonl"
     rows = labeled_fixture(path)

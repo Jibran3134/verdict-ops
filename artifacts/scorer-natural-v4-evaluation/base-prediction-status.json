@@ -1,0 +1,15 @@
+{
+  "exit_code": 0,
+  "elapsed_seconds": 487.93894687600005,
+  "command": [
+    "/content/verdictops-35957ff/.gpu-venv/bin/python",
+    "-u",
+    "-m",
+    "jobs.finetune.predict",
+    "/content/verdictops-35957ff/data/training/scorer-natural-v4-reviewed/export/test.jsonl",
+    "--selection",
+    "/content/verdictops-35957ff/eval/scorer-comparison-v4.json",
+    "--output",
+    "/content/verdictops-35957ff/data/runtime/comparison/base.jsonl"
+  ]
+}

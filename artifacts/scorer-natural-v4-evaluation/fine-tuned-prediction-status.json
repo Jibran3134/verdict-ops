@@ -1,0 +1,17 @@
+{
+  "exit_code": 0,
+  "elapsed_seconds": 484.41565750299924,
+  "command": [
+    "/content/verdictops-35957ff/.gpu-venv/bin/python",
+    "-u",
+    "-m",
+    "jobs.finetune.predict",
+    "/content/verdictops-35957ff/data/training/scorer-natural-v4-reviewed/export/test.jsonl",
+    "--selection",
+    "/content/verdictops-35957ff/eval/scorer-comparison-v4.json",
+    "--output",
+    "/content/verdictops-35957ff/data/runtime/comparison/fine-tuned.jsonl",
+    "--adapter",
+    "/content/verdictops-35957ff/data/models/scorer-lora-run2"
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "base": "Qwen/Qwen2.5-1.5B-Instruct",
+  "rank": 16,
+  "learning_rate": 0.0002,
+  "epochs": 2,
+  "batch_size": 1,
+  "gradient_accumulation": 8,
+  "train_examples": 672,
+  "validation_examples": 156,
+  "final_test_examples_not_used_for_fitting": 144,
+  "split_mode": "three_way",
+  "qlora": true,
+  "max_length": 2560
+}

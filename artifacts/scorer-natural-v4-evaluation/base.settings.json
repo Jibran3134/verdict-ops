@@ -1,0 +1,15 @@
+{
+  "base": "Qwen/Qwen2.5-1.5B-Instruct",
+  "adapter": null,
+  "examples": 60,
+  "input_sha256": "a9019b7f3921b803ef0335cce6dc9773f2b411c907c02c54ff387e1a0e7a35c3",
+  "selection_sha256": "d6ad0fe78074f4598bf150d50467f79b040d871dd0ff707398a6155ff7bf25ba",
+  "greedy": true,
+  "max_new_tokens": 512,
+  "quantization": "NF4 double quantization / float16 compute",
+  "gpu": "Tesla T4",
+  "base_revision": null,
+  "latency_scope": "Tokenization, generation and decoding; excludes model load",
+  "cost_scope": "No hosted API calls; GPU/account charges are not measured by cost_usd",
+  "gold_assistant_messages_sent_to_model": false
+}

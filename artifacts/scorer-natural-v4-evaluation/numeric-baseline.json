@@ -1,0 +1,17 @@
+{
+  "method": "Training-only per-dimension modal label; ties choose the lowest numeric score before null. No final-test labels select modes. Numeric-only diagnostic; no generated reasons or citation/schema validity claimed.",
+  "train_examples": 672,
+  "test_examples": 60,
+  "mode_scores": {
+    "competition": 3.0,
+    "demand_pain": 2.0,
+    "differentiation": 3.0,
+    "feasibility": 0.0,
+    "learning": 3.0,
+    "risk": 4.0
+  },
+  "numeric_references": 50,
+  "mae_on_numeric_predictions": 1.44,
+  "within_one_all_numeric_references": 0.62,
+  "numeric_coverage": 1.0
+}

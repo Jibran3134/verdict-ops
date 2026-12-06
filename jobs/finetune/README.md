@@ -1,5 +1,19 @@
 # Fine-tuning workflow
 
+The reviewed natural-v4 GPU run has completed. See [the execution report](../../docs/scorer-training-run.md) and [recorded metadata](../../artifacts/scorer-natural-v4-evaluation/training/run-metadata.json). The selected adapter is local at `data/models/scorer-natural-v4-trained/adapter`; it is excluded from Git. Historical draft workflows below remain for provenance.
+
+The current reproducible comparison uses the frozen 60-task selection for every model. GPU prediction requires the Colab GPU environment; the hosted command uses the ignored local `.env` key. Do not upload the key to Colab.
+
+```powershell
+python -m jobs.finetune.predict data/training/scorer-natural-v4-reviewed/export/test.jsonl --selection eval/scorer-comparison-v4.json --output data/runtime/base-new.jsonl
+python -m jobs.finetune.predict data/training/scorer-natural-v4-reviewed/export/test.jsonl --selection eval/scorer-comparison-v4.json --adapter data/models/scorer-natural-v4-trained/adapter --output data/runtime/fine-tuned-new.jsonl
+python -m jobs.finetune.predict_hosted data/training/scorer-natural-v4-reviewed/export/test.jsonl --selection eval/scorer-comparison-v4.json --output data/runtime/groq-new.jsonl
+python -m jobs.finetune.compare data/training/scorer-natural-v4-reviewed/export/test-labels.jsonl data/runtime/base-new.jsonl data/runtime/fine-tuned-new.jsonl data/runtime/groq-new.jsonl --selection eval/scorer-comparison-v4.json --output data/runtime/comparison-new.json
+```
+
+Use fresh output paths to preserve previous results. Hosted `--resume` verifies the frozen settings and skips the exact saved prefix, including recorded failures. It never retries a completed case for a better answer. These commands perform inference only; training is not repeated.
+
+
 ## Current user-reviewed training snapshot
 
 Use `data/training/scorer-natural-v4-reviewed/annotations.jsonl`: 672 train / 156 validation / 144 test examples. The user confirms reviewing the dataset and that Jibran and Alishba checked all final-test cases. The review date was not supplied and is optional. AI label authorship is preserved separately from human confirmation; no individual annotation allocation is invented. Both edited workbooks and all older drafts remain untouched.
