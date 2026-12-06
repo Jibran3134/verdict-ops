@@ -1,0 +1,1218 @@
+{
+  "scope": "Isolated local API/engine checks using real local model and hosted responses; no browser or final model-on-Kubernetes acceptance claim",
+  "validate": {
+    "status": "completed",
+    "verdict": "INSUFFICIENT_EVIDENCE",
+    "elapsed_seconds": 367.97560620000877,
+    "cost_usd": 0.006843920000000001,
+    "tokens": 45608,
+    "scores": [
+      {
+        "dimension": "demand_pain",
+        "score": null,
+        "confidence": 0.0,
+        "evidence_ids": [],
+        "features": {},
+        "reason": "Model unavailable, unsupported, or invalid after retry/fallback.",
+        "rubric_version": "v1",
+        "model": "computed-features-v1"
+      },
+      {
+        "dimension": "competition",
+        "score": null,
+        "confidence": 0.0,
+        "evidence_ids": [],
+        "features": {
+          "independent_sources": 8.0,
+          "products": 0.0,
+          "pain_items": 8.0
+        },
+        "reason": "Insufficient evidence of direct competitors for the proposed Python learning assistant focused on generators and debugging.",
+        "rubric_version": "v1",
+        "model": "openai/gpt-oss-20b"
+      },
+      {
+        "dimension": "differentiation",
+        "score": null,
+        "confidence": 0.0,
+        "evidence_ids": [],
+        "features": {
+          "independent_sources": 8.0,
+          "products": 0.0,
+          "pain_items": 8.0
+        },
+        "reason": "Insufficient evidence to assess differentiation.",
+        "rubric_version": "v1",
+        "model": "openai/gpt-oss-20b"
+      },
+      {
+        "dimension": "feasibility",
+        "score": null,
+        "confidence": 0.0,
+        "evidence_ids": [],
+        "features": {},
+        "reason": "Model unavailable, unsupported, or invalid after retry/fallback.",
+        "rubric_version": "v1",
+        "model": "computed-features-v1"
+      },
+      {
+        "dimension": "risk",
+        "score": null,
+        "confidence": 0.0,
+        "evidence_ids": [],
+        "features": {},
+        "reason": "Model unavailable, unsupported, or invalid after retry/fallback.",
+        "rubric_version": "v1",
+        "model": "computed-features-v1"
+      },
+      {
+        "dimension": "learning",
+        "score": null,
+        "confidence": 0.0,
+        "evidence_ids": [],
+        "features": {
+          "independent_sources": 8.0,
+          "products": 0.0,
+          "pain_items": 8.0
+        },
+        "reason": "Insufficient evidence to assess learning outcome.",
+        "rubric_version": "v1",
+        "model": "openai/gpt-oss-20b"
+      }
+    ],
+    "read_timeouts": 0
+  },
+  "challenge": {
+    "status": 200,
+    "action": "defended"
+  },
+  "history_version_metrics_drift_endpoints_passed": true,
+  "whatif": {
+    "status": "completed",
+    "version": 2,
+    "result": {
+      "verdict": "INSUFFICIENT_EVIDENCE",
+      "stability": "STABLE",
+      "score": null,
+      "confidence": 0.0,
+      "gates": {
+        "evidence": {
+          "status": "fail",
+          "reason": "8 independent sources across 1 platforms"
+        },
+        "feasibility": {
+          "status": "not_checked",
+          "reason": "Earlier gate stopped evaluation"
+        },
+        "risk": {
+          "status": "not_checked",
+          "reason": "Earlier gate stopped evaluation"
+        },
+        "duplicate": {
+          "status": "not_checked",
+          "reason": "Earlier gate stopped evaluation"
+        }
+      },
+      "scores": [
+        {
+          "dimension": "demand_pain",
+          "score": 3.0,
+          "confidence": 0.8,
+          "evidence_ids": [
+            "card_2a60281959994fde#c0",
+            "card_abfb32df625a1cf1#c0"
+          ],
+          "features": {
+            "independent_sources": 8.0,
+            "products": 0.0,
+            "pain_items": 8.0
+          },
+          "reason": "Multiple independent user questions indicate recurring pain around Python generators and related syntax, meeting the rubric\u2019s definition of a recurring problem across several records.",
+          "rubric_version": "v1",
+          "model": "openai/gpt-oss-20b"
+        },
+        {
+          "dimension": "competition",
+          "score": null,
+          "confidence": 0.0,
+          "evidence_ids": [],
+          "features": {},
+          "reason": "Model unavailable, unsupported, or invalid after retry/fallback.",
+          "rubric_version": "v1",
+          "model": "computed-features-v1"
+        },
+        {
+          "dimension": "differentiation",
+          "score": null,
+          "confidence": 0.0,
+          "evidence_ids": [],
+          "features": {},
+          "reason": "Model unavailable, unsupported, or invalid after retry/fallback.",
+          "rubric_version": "v1",
+          "model": "computed-features-v1"
+        },
+        {
+          "dimension": "feasibility",
+          "score": null,
+          "confidence": 0.0,
+          "evidence_ids": [],
+          "features": {},
+          "reason": "Model unavailable, unsupported, or invalid after retry/fallback.",
+          "rubric_version": "v1",
+          "model": "computed-features-v1"
+        },
+        {
+          "dimension": "risk",
+          "score": null,
+          "confidence": 0.0,
+          "evidence_ids": [],
+          "features": {},
+          "reason": "Model unavailable, unsupported, or invalid after retry/fallback.",
+          "rubric_version": "v1",
+          "model": "computed-features-v1"
+        },
+        {
+          "dimension": "learning",
+          "score": null,
+          "confidence": 0.0,
+          "evidence_ids": [],
+          "features": {},
+          "reason": "Model unavailable, unsupported, or invalid after retry/fallback.",
+          "rubric_version": "v1",
+          "model": "computed-features-v1"
+        }
+      ],
+      "weights": {
+        "demand_pain": 10.0,
+        "competition": 10.0,
+        "differentiation": 15.0,
+        "feasibility": 35.0,
+        "risk": 10.0,
+        "learning": 20.0
+      },
+      "thresholds": {
+        "T_go": 70.0,
+        "T_no": 50.0,
+        "floor": 1.5
+      },
+      "reason": "Need at least 3 independent sources across at least 2 platforms.",
+      "versions": {
+        "engine": "engine-v1",
+        "rubrics": "v1",
+        "profile": 1,
+        "model": "v1",
+        "evidence_snapshot": "a9ef1c2abbf02e8f7faa23f0515eb08ebada453b73e8a87f8bb2d62f4db2df99",
+        "input_fingerprint": "8f25327d3f659760e8f0b20074eecb81ef918b46cba56cc78da3d31840cf55f4"
+      },
+      "sensitivity": {
+        "runs": 0,
+        "flipped": 0,
+        "changes": []
+      },
+      "what_would_make_go": [],
+      "blocking_requirements": [
+        "Need at least 3 independent sources across at least 2 platforms."
+      ],
+      "evidence": [
+        {
+          "evidence_id": "card_2a60281959994fde#c0",
+          "card_id": "card_2a60281959994fde",
+          "name": "Difference between Python's Generators and Iterators",
+          "quote": "Difference between Python's Generators and Iterators\n What is the difference between iterators and generators? Some examples for when you would use each case would be helpful.\nSource: Stack Overflow. License: CC BY-SA 3.0",
+          "source": "stackexchange",
+          "url": "https://stackoverflow.com/questions/2776829/difference-between-pythons-generators-and-iterators",
+          "independent_key": "stackoverflow:2776829",
+          "published_at": "2010-05-05T21:14:08+00:00",
+          "fetched_at": "2026-11-28T22:44:35.751151+00:00",
+          "niche_tags": [
+            "developer-tools"
+          ],
+          "relevance": 0.034258,
+          "kind": "question"
+        },
+        {
+          "evidence_id": "card_abfb32df625a1cf1#c0",
+          "card_id": "card_abfb32df625a1cf1",
+          "name": "In practice, what are the main uses for the \"yield from\" syntax in Python 3.3?",
+          "quote": "In practice, what are the main uses for the \"yield from\" syntax in Python 3.3?\n I'm having a hard time wrapping my brain around  PEP 380 . \n \n What are the situations where  yield from  is useful? \n What is the classic use case? \n Why is it compared to micro-threads? \n \n So far I have used generators, but never really used coroutines (introduced by  PEP-342 ). Despite some similarities, generators and coroutines are basically two different concepts. Understanding coroutines (not only generators) is the key to understanding the new syntax. \n IMHO  coroutines are the most obscure Python feature , most books make it look useless and uninteresting. \n \n Thanks for the great answers, but special thanks to  agf  and his comment linking to  David Beazley presentations .\nSource: Stack Overflow. License: CC BY-SA 4.0",
+          "source": "stackexchange",
+          "url": "https://stackoverflow.com/questions/9708902/in-practice-what-are-the-main-uses-for-the-yield-from-syntax-in-python-3-3",
+          "independent_key": "stackoverflow:9708902",
+          "published_at": "2012-03-14T19:33:41+00:00",
+          "fetched_at": "2026-11-28T22:44:36.481597+00:00",
+          "niche_tags": [
+            "developer-tools"
+          ],
+          "relevance": 0.030214,
+          "kind": "question"
+        },
+        {
+          "evidence_id": "card_0bd2ed200f42d112#c0",
+          "card_id": "card_0bd2ed200f42d112",
+          "name": "Get HTML source of WebElement in Selenium WebDriver using Python",
+          "quote": "Get HTML source of WebElement in Selenium WebDriver using Python\n I'm using the Python bindings to run Selenium WebDriver: \n  from selenium import webdriver\nwd = webdriver.Firefox()\n  \n I know I can grab a webelement like so: \n  elem = wd.find_element_by_css_selector('#my-id')\n  \n And I know I can get the full page source with... \n  wd.page_source\n  \n But is there a way to get the \"element source\"? \n  elem.source   # <-- returns the HTML as a string\n  \n The Selenium WebDriver documentation for Python are basically non-existent and I don't see anything in the code that seems to enable that functionality. \n What is the best way to access the HTML of an element (and its children)?\nSource: Stack Overflow. License: CC BY-SA 4.0",
+          "source": "stackexchange",
+          "url": "https://stackoverflow.com/questions/7263824/get-html-source-of-webelement-in-selenium-webdriver-using-python",
+          "independent_key": "stackoverflow:7263824",
+          "published_at": "2011-08-31T21:44:11+00:00",
+          "fetched_at": "2026-11-28T22:44:38.515433+00:00",
+          "niche_tags": [
+            "developer-tools"
+          ],
+          "relevance": 0.029898,
+          "kind": "question"
+        },
+        {
+          "evidence_id": "card_08fb52700043e3e7#c0",
+          "card_id": "card_08fb52700043e3e7",
+          "name": "Find full path of the Python interpreter (Python executable)?",
+          "quote": "Find full path of the Python interpreter (Python executable)?\n How do I find the full path of the currently running Python interpreter from within the currently executing Python script? \n \n   See  How do I check which version of Python is running my script?  if you are specifically interested in the  version  of Python for the currently running interpreter - for example, to bail out with an error message if your script doesn't support that Python version, or conditionally disable certain modules or code paths.\nSource: Stack Overflow. License: CC BY-SA 4.0",
+          "source": "stackexchange",
+          "url": "https://stackoverflow.com/questions/2589711/find-full-path-of-the-python-interpreter-python-executable",
+          "independent_key": "stackoverflow:2589711",
+          "published_at": "2010-04-07T02:50:25+00:00",
+          "fetched_at": "2026-11-28T22:44:38.574582+00:00",
+          "niche_tags": [
+            "developer-tools"
+          ],
+          "relevance": 0.028402,
+          "kind": "question"
+        },
+        {
+          "evidence_id": "card_114be29f2769e5b1#c0",
+          "card_id": "card_114be29f2769e5b1",
+          "name": "Selenium using Python - Geckodriver executable needs to be in PATH",
+          "quote": "Selenium using Python - Geckodriver executable needs to be in PATH\n I am going over Sweigart's  Automate the Boring Stuff with Python  text. I'm using  IDLE  and already installed the Selenium module and the Firefox browser. \n Whenever I tried to run the webdriver function, I get this: \n  from selenium import webdriver\nbrowser = webdriver.Firefox()\n  \n Exception: \n  Exception ignored in: <bound method Service.__del__ of <selenium.webdriver.firefox.service.Service object at 0x00000249C0DA1080>>\nTraceback (most recent call last):\n  File \"C:\\Python\\Python35\\lib\\site-packages\\selenium\\webdriver\\common\\service.py\", line 163, in __del__\n    self.stop()\n  File \"C:\\Python\\Python35\\lib\\site-packages\\selenium\\webdriver\\common\\service.py\", line 135, in stop\n    if self.process is None:\nAttributeError: 'Service' object has no attribute 'process'\nException ignored in: <bound method Service.__del__ of <selenium.webdriver.firefox.service.Service object at 0x00000249C0E08128>>\nTraceback (most recent call last):\n  File \"C:\\Python\\Python35\\lib\\site-packages\\selenium\\webdriver\\common\\service.py\", line ",
+          "source": "stackexchange",
+          "url": "https://stackoverflow.com/questions/40208051/selenium-using-python-geckodriver-executable-needs-to-be-in-path",
+          "independent_key": "stackoverflow:40208051",
+          "published_at": "2016-10-23T21:39:13+00:00",
+          "fetched_at": "2026-11-28T22:44:39.734336+00:00",
+          "niche_tags": [
+            "developer-tools"
+          ],
+          "relevance": 0.027993,
+          "kind": "question"
+        },
+        {
+          "evidence_id": "card_32db8c4a5bfec184#c0",
+          "card_id": "card_32db8c4a5bfec184",
+          "name": "Get name of current script in Python",
+          "quote": "Get name of current script in Python\n I'm trying to get the name of the Python script that is currently running. \n I have a script called  foo.py  and I'd like to do something like this in order to get the script name: \n  print(Scriptname)\nSource: Stack Overflow. License: CC BY-SA 4.0",
+          "source": "stackexchange",
+          "url": "https://stackoverflow.com/questions/4152963/get-name-of-current-script-in-python",
+          "independent_key": "stackoverflow:4152963",
+          "published_at": "2010-11-11T09:32:35+00:00",
+          "fetched_at": "2026-11-28T22:44:38.110792+00:00",
+          "niche_tags": [
+            "developer-tools"
+          ],
+          "relevance": 0.026677,
+          "kind": "question"
+        },
+        {
+          "evidence_id": "card_4013cfa01fe453ef#c0",
+          "card_id": "card_4013cfa01fe453ef",
+          "name": "Manually raising (throwing) an exception in Python",
+          "quote": "Manually raising (throwing) an exception in Python\n How do I raise an exception in Python so that it can later be caught via an  except  block?\nSource: Stack Overflow. License: CC BY-SA 4.0",
+          "source": "stackexchange",
+          "url": "https://stackoverflow.com/questions/2052390/manually-raising-throwing-an-exception-in-python",
+          "independent_key": "stackoverflow:2052390",
+          "published_at": "2010-01-12T21:07:40+00:00",
+          "fetched_at": "2026-11-28T22:44:29.138511+00:00",
+          "niche_tags": [
+            "developer-tools"
+          ],
+          "relevance": 0.026165,
+          "kind": "question"
+        },
+        {
+          "evidence_id": "card_07222b026bc9421a#c0",
+          "card_id": "card_07222b026bc9421a",
+          "name": "Use a different Python version with virtualenv",
+          "quote": "Use a different Python version with virtualenv\n How do I create a virtual environment for a specified version of Python?\nSource: Stack Overflow. License: CC BY-SA 4.0",
+          "source": "stackexchange",
+          "url": "https://stackoverflow.com/questions/1534210/use-a-different-python-version-with-virtualenv",
+          "independent_key": "stackoverflow:1534210",
+          "published_at": "2009-10-07T21:11:22+00:00",
+          "fetched_at": "2026-11-28T22:44:29.531714+00:00",
+          "niche_tags": [
+            "developer-tools"
+          ],
+          "relevance": 0.025493,
+          "kind": "question"
+        }
+      ],
+      "retrieval_mode": "lexical-vector-fusion",
+      "cache_hit": false,
+      "gate_inputs": {
+        "independent_sources": 8,
+        "platforms": 1,
+        "estimated_hours": 15.0,
+        "available_hours": 60.0,
+        "risk_blocker": null,
+        "duplicate_product": null,
+        "risk_assessed": false,
+        "duplicate_assessed": false
+      },
+      "goal": "course_project",
+      "scoring_mode": "local",
+      "idea_id": "idea_df209941df86bdeee1dd",
+      "version": 2
+    }
+  },
+  "discover": {
+    "status": "completed",
+    "execution": "CLI resumed the original failed API-created run after the identical-keep validator fix; cached prior stages and real provider resolution used",
+    "result": {
+      "ideas": [
+        {
+          "title": "Generator\u2011Based Lazy Data Pipeline",
+          "description": "Build a lightweight data ingestion pipeline that streams large CSV files using Python generators to process rows lazily, reducing memory footprint. The project will include a reusable generator factory, a command\u2011line interface, and unit tests. It demonstrates practical generator use and can be extended to other data sources.",
+          "required_skills": [
+            "python",
+            "generators",
+            "unit testing",
+            "CLI"
+          ],
+          "gap_evidence_ids": [
+            "card_2a60281959994fde#c0"
+          ],
+          "niche": "python generators",
+          "estimated_hours": null,
+          "needs_effort_estimate": true,
+          "skeptic_note": "The proposal \u201cGenerator\u2011Based Lazy Data Pipeline\u201d directly addresses the niche of Python generators and aligns with the student\u2019s skill set (python, generators, unit testing, CLI). Evidence card_2a60281959994fde#c0 discusses the difference between generators and iterators and provides examples of when to use generators, confirming that the student\u2019s project will demonstrate practical generator use. The evidence is relevant because it explicitly mentions generators and their use cases, which the proposal aims to showcase.",
+          "accepted_objections": [],
+          "verdict": "INSUFFICIENT_EVIDENCE",
+          "stability": "STABLE",
+          "score": null,
+          "confidence": 0.0,
+          "gates": {
+            "evidence": {
+              "status": "fail",
+              "reason": "12 independent sources across 1 platforms"
+            },
+            "feasibility": {
+              "status": "not_checked",
+              "reason": "Earlier gate stopped evaluation"
+            },
+            "risk": {
+              "status": "not_checked",
+              "reason": "Earlier gate stopped evaluation"
+            },
+            "duplicate": {
+              "status": "not_checked",
+              "reason": "Earlier gate stopped evaluation"
+            }
+          },
+          "scores": [],
+          "weights": {
+            "demand_pain": 10.0,
+            "competition": 10.0,
+            "differentiation": 15.0,
+            "feasibility": 35.0,
+            "risk": 10.0,
+            "learning": 20.0
+          },
+          "thresholds": {
+            "T_go": 70.0,
+            "T_no": 50.0,
+            "floor": 1.5
+          },
+          "reason": "Need at least 3 independent sources across at least 2 platforms.",
+          "versions": {
+            "engine": "engine-v1",
+            "rubrics": "v1"
+          },
+          "sensitivity": {
+            "runs": 0,
+            "flipped": 0,
+            "changes": []
+          },
+          "what_would_make_go": [],
+          "blocking_requirements": [
+            "Need at least 3 independent sources across at least 2 platforms."
+          ],
+          "evidence": [
+            {
+              "evidence_id": "card_2a60281959994fde#c0",
+              "card_id": "card_2a60281959994fde",
+              "name": "Difference between Python's Generators and Iterators",
+              "quote": "Difference between Python's Generators and Iterators\n What is the difference between iterators and generators? Some examples for when you would use each case would be helpful.\nSource: Stack Overflow. License: CC BY-SA 3.0",
+              "source": "stackexchange",
+              "url": "https://stackoverflow.com/questions/2776829/difference-between-pythons-generators-and-iterators",
+              "independent_key": "stackoverflow:2776829",
+              "published_at": "2010-05-05T21:14:08+00:00",
+              "fetched_at": "2026-11-28T22:44:35.751151+00:00",
+              "niche_tags": [
+                "developer-tools"
+              ],
+              "relevance": 0.034258,
+              "kind": "question"
+            },
+            {
+              "evidence_id": "card_abfb32df625a1cf1#c0",
+              "card_id": "card_abfb32df625a1cf1",
+              "name": "In practice, what are the main uses for the \"yield from\" syntax in Python 3.3?",
+              "quote": "In practice, what are the main uses for the \"yield from\" syntax in Python 3.3?\n I'm having a hard time wrapping my brain around  PEP 380 . \n \n What are the situations where  yield from  is useful? \n What is the classic use case? \n Why is it compared to micro-threads? \n \n So far I have used generators, but never really used coroutines (introduced by  PEP-342 ). Despite some similarities, generators and coroutines are basically two different concepts. Understanding coroutines (not only generators) is the key to understanding the new syntax. \n IMHO  coroutines are the most obscure Python feature , most books make it look useless and uninteresting. \n \n Thanks for the great answers, but special thanks to  agf  and his comment linking to  David Beazley presentations .\nSource: Stack Overflow. License: CC BY-SA 4.0",
+              "source": "stackexchange",
+              "url": "https://stackoverflow.com/questions/9708902/in-practice-what-are-the-main-uses-for-the-yield-from-syntax-in-python-3-3",
+              "independent_key": "stackoverflow:9708902",
+              "published_at": "2012-03-14T19:33:41+00:00",
+              "fetched_at": "2026-11-28T22:44:36.481597+00:00",
+              "niche_tags": [
+                "developer-tools"
+              ],
+              "relevance": 0.030214,
+              "kind": "question"
+            },
+            {
+              "evidence_id": "card_0bd2ed200f42d112#c0",
+              "card_id": "card_0bd2ed200f42d112",
+              "name": "Get HTML source of WebElement in Selenium WebDriver using Python",
+              "quote": "Get HTML source of WebElement in Selenium WebDriver using Python\n I'm using the Python bindings to run Selenium WebDriver: \n  from selenium import webdriver\nwd = webdriver.Firefox()\n  \n I know I can grab a webelement like so: \n  elem = wd.find_element_by_css_selector('#my-id')\n  \n And I know I can get the full page source with... \n  wd.page_source\n  \n But is there a way to get the \"element source\"? \n  elem.source   # <-- returns the HTML as a string\n  \n The Selenium WebDriver documentation for Python are basically non-existent and I don't see anything in the code that seems to enable that functionality. \n What is the best way to access the HTML of an element (and its children)?\nSource: Stack Overflow. License: CC BY-SA 4.0",
+              "source": "stackexchange",
+              "url": "https://stackoverflow.com/questions/7263824/get-html-source-of-webelement-in-selenium-webdriver-using-python",
+              "independent_key": "stackoverflow:7263824",
+              "published_at": "2011-08-31T21:44:11+00:00",
+              "fetched_at": "2026-11-28T22:44:38.515433+00:00",
+              "niche_tags": [
+                "developer-tools"
+              ],
+              "relevance": 0.029898,
+              "kind": "question"
+            },
+            {
+              "evidence_id": "card_08fb52700043e3e7#c0",
+              "card_id": "card_08fb52700043e3e7",
+              "name": "Find full path of the Python interpreter (Python executable)?",
+              "quote": "Find full path of the Python interpreter (Python executable)?\n How do I find the full path of the currently running Python interpreter from within the currently executing Python script? \n \n   See  How do I check which version of Python is running my script?  if you are specifically interested in the  version  of Python for the currently running interpreter - for example, to bail out with an error message if your script doesn't support that Python version, or conditionally disable certain modules or code paths.\nSource: Stack Overflow. License: CC BY-SA 4.0",
+              "source": "stackexchange",
+              "url": "https://stackoverflow.com/questions/2589711/find-full-path-of-the-python-interpreter-python-executable",
+              "independent_key": "stackoverflow:2589711",
+              "published_at": "2010-04-07T02:50:25+00:00",
+              "fetched_at": "2026-11-28T22:44:38.574582+00:00",
+              "niche_tags": [
+                "developer-tools"
+              ],
+              "relevance": 0.028402,
+              "kind": "question"
+            },
+            {
+              "evidence_id": "card_114be29f2769e5b1#c0",
+              "card_id": "card_114be29f2769e5b1",
+              "name": "Selenium using Python - Geckodriver executable needs to be in PATH",
+              "quote": "Selenium using Python - Geckodriver executable needs to be in PATH\n I am going over Sweigart's  Automate the Boring Stuff with Python  text. I'm using  IDLE  and already installed the Selenium module and the Firefox browser. \n Whenever I tried to run the webdriver function, I get this: \n  from selenium import webdriver\nbrowser = webdriver.Firefox()\n  \n Exception: \n  Exception ignored in: <bound method Service.__del__ of <selenium.webdriver.firefox.service.Service object at 0x00000249C0DA1080>>\nTraceback (most recent call last):\n  File \"C:\\Python\\Python35\\lib\\site-packages\\selenium\\webdriver\\common\\service.py\", line 163, in __del__\n    self.stop()\n  File \"C:\\Python\\Python35\\lib\\site-packages\\selenium\\webdriver\\common\\service.py\", line 135, in stop\n    if self.process is None:\nAttributeError: 'Service' object has no attribute 'process'\nException ignored in: <bound method Service.__del__ of <selenium.webdriver.firefox.service.Service object at 0x00000249C0E08128>>\nTraceback (most recent call last):\n  File \"C:\\Python\\Python35\\lib\\site-packages\\selenium\\webdriver\\common\\service.py\", line ",
+              "source": "stackexchange",
+              "url": "https://stackoverflow.com/questions/40208051/selenium-using-python-geckodriver-executable-needs-to-be-in-path",
+              "independent_key": "stackoverflow:40208051",
+              "published_at": "2016-10-23T21:39:13+00:00",
+              "fetched_at": "2026-11-28T22:44:39.734336+00:00",
+              "niche_tags": [
+                "developer-tools"
+              ],
+              "relevance": 0.027993,
+              "kind": "question"
+            },
+            {
+              "evidence_id": "card_32db8c4a5bfec184#c0",
+              "card_id": "card_32db8c4a5bfec184",
+              "name": "Get name of current script in Python",
+              "quote": "Get name of current script in Python\n I'm trying to get the name of the Python script that is currently running. \n I have a script called  foo.py  and I'd like to do something like this in order to get the script name: \n  print(Scriptname)\nSource: Stack Overflow. License: CC BY-SA 4.0",
+              "source": "stackexchange",
+              "url": "https://stackoverflow.com/questions/4152963/get-name-of-current-script-in-python",
+              "independent_key": "stackoverflow:4152963",
+              "published_at": "2010-11-11T09:32:35+00:00",
+              "fetched_at": "2026-11-28T22:44:38.110792+00:00",
+              "niche_tags": [
+                "developer-tools"
+              ],
+              "relevance": 0.026677,
+              "kind": "question"
+            },
+            {
+              "evidence_id": "card_4013cfa01fe453ef#c0",
+              "card_id": "card_4013cfa01fe453ef",
+              "name": "Manually raising (throwing) an exception in Python",
+              "quote": "Manually raising (throwing) an exception in Python\n How do I raise an exception in Python so that it can later be caught via an  except  block?\nSource: Stack Overflow. License: CC BY-SA 4.0",
+              "source": "stackexchange",
+              "url": "https://stackoverflow.com/questions/2052390/manually-raising-throwing-an-exception-in-python",
+              "independent_key": "stackoverflow:2052390",
+              "published_at": "2010-01-12T21:07:40+00:00",
+              "fetched_at": "2026-11-28T22:44:29.138511+00:00",
+              "niche_tags": [
+                "developer-tools"
+              ],
+              "relevance": 0.026165,
+              "kind": "question"
+            },
+            {
+              "evidence_id": "card_07222b026bc9421a#c0",
+              "card_id": "card_07222b026bc9421a",
+              "name": "Use a different Python version with virtualenv",
+              "quote": "Use a different Python version with virtualenv\n How do I create a virtual environment for a specified version of Python?\nSource: Stack Overflow. License: CC BY-SA 4.0",
+              "source": "stackexchange",
+              "url": "https://stackoverflow.com/questions/1534210/use-a-different-python-version-with-virtualenv",
+              "independent_key": "stackoverflow:1534210",
+              "published_at": "2009-10-07T21:11:22+00:00",
+              "fetched_at": "2026-11-28T22:44:29.531714+00:00",
+              "niche_tags": [
+                "developer-tools"
+              ],
+              "relevance": 0.025493,
+              "kind": "question"
+            },
+            {
+              "evidence_id": "card_0622e75ed812fef9#c0",
+              "card_id": "card_0622e75ed812fef9",
+              "name": "How can I access environment variables in Python?",
+              "quote": "How can I access environment variables in Python?\n How can I get the value of an environment variable in Python?\nSource: Stack Overflow. License: CC BY-SA 4.0",
+              "source": "stackexchange",
+              "url": "https://stackoverflow.com/questions/4906977/how-can-i-access-environment-variables-in-python",
+              "independent_key": "stackoverflow:4906977",
+              "published_at": "2011-02-05T13:03:35+00:00",
+              "fetched_at": "2026-11-28T22:44:29.101835+00:00",
+              "niche_tags": [
+                "developer-tools"
+              ],
+              "relevance": 0.024715,
+              "kind": "question"
+            },
+            {
+              "evidence_id": "card_110d1ef5f29ad07c#c0",
+              "card_id": "card_110d1ef5f29ad07c",
+              "name": "What does the \"at\" (@) symbol do in Python?",
+              "quote": "What does the \"at\" (@) symbol do in Python?\n What does the  @  symbol do in Python?\nSource: Stack Overflow. License: CC BY-SA 4.0",
+              "source": "stackexchange",
+              "url": "https://stackoverflow.com/questions/6392739/what-does-the-at-symbol-do-in-python",
+              "independent_key": "stackoverflow:6392739",
+              "published_at": "2011-06-17T23:19:30+00:00",
+              "fetched_at": "2026-11-28T22:44:33.105214+00:00",
+              "niche_tags": [
+                "developer-tools"
+              ],
+              "relevance": 0.02469,
+              "kind": "question"
+            },
+            {
+              "evidence_id": "card_563589c749cb6a89#c0",
+              "card_id": "card_563589c749cb6a89",
+              "name": "How can I make a Python script standalone executable to run without any dependency?",
+              "quote": "How can I make a Python script standalone executable to run without any dependency?\n I'm building a Python application and don't want to force my clients to install Python and modules. \n So, is there a way to compile a Python script to be a standalone executable?\nSource: Stack Overflow. License: CC BY-SA",
+              "source": "stackexchange",
+              "url": "https://stackoverflow.com/questions/5458048/how-can-i-make-a-python-script-standalone-executable-to-run-without-any-dependen",
+              "independent_key": "stackoverflow:5458048",
+              "published_at": "2011-03-28T11:04:09+00:00",
+              "fetched_at": "2026-11-28T22:44:32.280367+00:00",
+              "niche_tags": [
+                "developer-tools"
+              ],
+              "relevance": 0.024088,
+              "kind": "question"
+            },
+            {
+              "evidence_id": "card_14942f488c2eb380#c0",
+              "card_id": "card_14942f488c2eb380",
+              "name": "What IDE to use for Python?",
+              "quote": "What IDE to use for Python?\n What IDEs (\"GUIs/editors\") do others use for Python coding?\nSource: Stack Overflow. License: CC BY-SA",
+              "source": "stackexchange",
+              "url": "https://stackoverflow.com/questions/81584/what-ide-to-use-for-python",
+              "independent_key": "stackoverflow:81584",
+              "published_at": "2008-09-17T09:53:15+00:00",
+              "fetched_at": "2026-11-28T22:44:32.868156+00:00",
+              "niche_tags": [
+                "developer-tools"
+              ],
+              "relevance": 0.023739,
+              "kind": "question"
+            }
+          ],
+          "scoring_mode": "local",
+          "gate_inputs": {
+            "independent_sources": 12,
+            "platforms": 1,
+            "estimated_hours": null,
+            "available_hours": 60.0,
+            "risk_blocker": null,
+            "duplicate_product": null,
+            "risk_assessed": false,
+            "duplicate_assessed": false
+          },
+          "goal": "course_project",
+          "idea_id": "idea_18b584034544e656dfb1",
+          "version": 1
+        },
+        {
+          "title": "Yield\u2011From Wrapper for Async Tasks",
+          "description": "Create a small library that wraps synchronous generator functions with `yield from` to expose them as async coroutines, enabling easy integration with `asyncio`. The tool will provide decorators, documentation, and example usage with web scraping tasks.",
+          "required_skills": [
+            "python",
+            "asyncio",
+            "generators",
+            "decorators"
+          ],
+          "gap_evidence_ids": [
+            "card_abfb32df625a1cf1#c0"
+          ],
+          "niche": "python generators",
+          "estimated_hours": null,
+          "needs_effort_estimate": true,
+          "skeptic_note": "The proposal \u201cYield\u2011From Wrapper for Async Tasks\u201d targets the niche of Python generators and the use of `yield from`, which is the focus of evidence card_abfb32df625a1cf1#c0. That evidence explains the main uses of `yield from` and its relation to coroutines, directly supporting the proposal\u2019s goal of wrapping synchronous generators into async coroutines. The student\u2019s skills (python, asyncio, generators, decorators) match the requirements, and the evidence provides concrete justification for the project\u2019s relevance.",
+          "accepted_objections": [],
+          "verdict": "INSUFFICIENT_EVIDENCE",
+          "stability": "STABLE",
+          "score": null,
+          "confidence": 0.0,
+          "gates": {
+            "evidence": {
+              "status": "fail",
+              "reason": "12 independent sources across 1 platforms"
+            },
+            "feasibility": {
+              "status": "not_checked",
+              "reason": "Earlier gate stopped evaluation"
+            },
+            "risk": {
+              "status": "not_checked",
+              "reason": "Earlier gate stopped evaluation"
+            },
+            "duplicate": {
+              "status": "not_checked",
+              "reason": "Earlier gate stopped evaluation"
+            }
+          },
+          "scores": [],
+          "weights": {
+            "demand_pain": 10.0,
+            "competition": 10.0,
+            "differentiation": 15.0,
+            "feasibility": 35.0,
+            "risk": 10.0,
+            "learning": 20.0
+          },
+          "thresholds": {
+            "T_go": 70.0,
+            "T_no": 50.0,
+            "floor": 1.5
+          },
+          "reason": "Need at least 3 independent sources across at least 2 platforms.",
+          "versions": {
+            "engine": "engine-v1",
+            "rubrics": "v1"
+          },
+          "sensitivity": {
+            "runs": 0,
+            "flipped": 0,
+            "changes": []
+          },
+          "what_would_make_go": [],
+          "blocking_requirements": [
+            "Need at least 3 independent sources across at least 2 platforms."
+          ],
+          "evidence": [
+            {
+              "evidence_id": "card_2a60281959994fde#c0",
+              "card_id": "card_2a60281959994fde",
+              "name": "Difference between Python's Generators and Iterators",
+              "quote": "Difference between Python's Generators and Iterators\n What is the difference between iterators and generators? Some examples for when you would use each case would be helpful.\nSource: Stack Overflow. License: CC BY-SA 3.0",
+              "source": "stackexchange",
+              "url": "https://stackoverflow.com/questions/2776829/difference-between-pythons-generators-and-iterators",
+              "independent_key": "stackoverflow:2776829",
+              "published_at": "2010-05-05T21:14:08+00:00",
+              "fetched_at": "2026-11-28T22:44:35.751151+00:00",
+              "niche_tags": [
+                "developer-tools"
+              ],
+              "relevance": 0.034258,
+              "kind": "question"
+            },
+            {
+              "evidence_id": "card_abfb32df625a1cf1#c0",
+              "card_id": "card_abfb32df625a1cf1",
+              "name": "In practice, what are the main uses for the \"yield from\" syntax in Python 3.3?",
+              "quote": "In practice, what are the main uses for the \"yield from\" syntax in Python 3.3?\n I'm having a hard time wrapping my brain around  PEP 380 . \n \n What are the situations where  yield from  is useful? \n What is the classic use case? \n Why is it compared to micro-threads? \n \n So far I have used generators, but never really used coroutines (introduced by  PEP-342 ). Despite some similarities, generators and coroutines are basically two different concepts. Understanding coroutines (not only generators) is the key to understanding the new syntax. \n IMHO  coroutines are the most obscure Python feature , most books make it look useless and uninteresting. \n \n Thanks for the great answers, but special thanks to  agf  and his comment linking to  David Beazley presentations .\nSource: Stack Overflow. License: CC BY-SA 4.0",
+              "source": "stackexchange",
+              "url": "https://stackoverflow.com/questions/9708902/in-practice-what-are-the-main-uses-for-the-yield-from-syntax-in-python-3-3",
+              "independent_key": "stackoverflow:9708902",
+              "published_at": "2012-03-14T19:33:41+00:00",
+              "fetched_at": "2026-11-28T22:44:36.481597+00:00",
+              "niche_tags": [
+                "developer-tools"
+              ],
+              "relevance": 0.030214,
+              "kind": "question"
+            },
+            {
+              "evidence_id": "card_0bd2ed200f42d112#c0",
+              "card_id": "card_0bd2ed200f42d112",
+              "name": "Get HTML source of WebElement in Selenium WebDriver using Python",
+              "quote": "Get HTML source of WebElement in Selenium WebDriver using Python\n I'm using the Python bindings to run Selenium WebDriver: \n  from selenium import webdriver\nwd = webdriver.Firefox()\n  \n I know I can grab a webelement like so: \n  elem = wd.find_element_by_css_selector('#my-id')\n  \n And I know I can get the full page source with... \n  wd.page_source\n  \n But is there a way to get the \"element source\"? \n  elem.source   # <-- returns the HTML as a string\n  \n The Selenium WebDriver documentation for Python are basically non-existent and I don't see anything in the code that seems to enable that functionality. \n What is the best way to access the HTML of an element (and its children)?\nSource: Stack Overflow. License: CC BY-SA 4.0",
+              "source": "stackexchange",
+              "url": "https://stackoverflow.com/questions/7263824/get-html-source-of-webelement-in-selenium-webdriver-using-python",
+              "independent_key": "stackoverflow:7263824",
+              "published_at": "2011-08-31T21:44:11+00:00",
+              "fetched_at": "2026-11-28T22:44:38.515433+00:00",
+              "niche_tags": [
+                "developer-tools"
+              ],
+              "relevance": 0.029898,
+              "kind": "question"
+            },
+            {
+              "evidence_id": "card_08fb52700043e3e7#c0",
+              "card_id": "card_08fb52700043e3e7",
+              "name": "Find full path of the Python interpreter (Python executable)?",
+              "quote": "Find full path of the Python interpreter (Python executable)?\n How do I find the full path of the currently running Python interpreter from within the currently executing Python script? \n \n   See  How do I check which version of Python is running my script?  if you are specifically interested in the  version  of Python for the currently running interpreter - for example, to bail out with an error message if your script doesn't support that Python version, or conditionally disable certain modules or code paths.\nSource: Stack Overflow. License: CC BY-SA 4.0",
+              "source": "stackexchange",
+              "url": "https://stackoverflow.com/questions/2589711/find-full-path-of-the-python-interpreter-python-executable",
+              "independent_key": "stackoverflow:2589711",
+              "published_at": "2010-04-07T02:50:25+00:00",
+              "fetched_at": "2026-11-28T22:44:38.574582+00:00",
+              "niche_tags": [
+                "developer-tools"
+              ],
+              "relevance": 0.028402,
+              "kind": "question"
+            },
+            {
+              "evidence_id": "card_114be29f2769e5b1#c0",
+              "card_id": "card_114be29f2769e5b1",
+              "name": "Selenium using Python - Geckodriver executable needs to be in PATH",
+              "quote": "Selenium using Python - Geckodriver executable needs to be in PATH\n I am going over Sweigart's  Automate the Boring Stuff with Python  text. I'm using  IDLE  and already installed the Selenium module and the Firefox browser. \n Whenever I tried to run the webdriver function, I get this: \n  from selenium import webdriver\nbrowser = webdriver.Firefox()\n  \n Exception: \n  Exception ignored in: <bound method Service.__del__ of <selenium.webdriver.firefox.service.Service object at 0x00000249C0DA1080>>\nTraceback (most recent call last):\n  File \"C:\\Python\\Python35\\lib\\site-packages\\selenium\\webdriver\\common\\service.py\", line 163, in __del__\n    self.stop()\n  File \"C:\\Python\\Python35\\lib\\site-packages\\selenium\\webdriver\\common\\service.py\", line 135, in stop\n    if self.process is None:\nAttributeError: 'Service' object has no attribute 'process'\nException ignored in: <bound method Service.__del__ of <selenium.webdriver.firefox.service.Service object at 0x00000249C0E08128>>\nTraceback (most recent call last):\n  File \"C:\\Python\\Python35\\lib\\site-packages\\selenium\\webdriver\\common\\service.py\", line ",
+              "source": "stackexchange",
+              "url": "https://stackoverflow.com/questions/40208051/selenium-using-python-geckodriver-executable-needs-to-be-in-path",
+              "independent_key": "stackoverflow:40208051",
+              "published_at": "2016-10-23T21:39:13+00:00",
+              "fetched_at": "2026-11-28T22:44:39.734336+00:00",
+              "niche_tags": [
+                "developer-tools"
+              ],
+              "relevance": 0.027993,
+              "kind": "question"
+            },
+            {
+              "evidence_id": "card_32db8c4a5bfec184#c0",
+              "card_id": "card_32db8c4a5bfec184",
+              "name": "Get name of current script in Python",
+              "quote": "Get name of current script in Python\n I'm trying to get the name of the Python script that is currently running. \n I have a script called  foo.py  and I'd like to do something like this in order to get the script name: \n  print(Scriptname)\nSource: Stack Overflow. License: CC BY-SA 4.0",
+              "source": "stackexchange",
+              "url": "https://stackoverflow.com/questions/4152963/get-name-of-current-script-in-python",
+              "independent_key": "stackoverflow:4152963",
+              "published_at": "2010-11-11T09:32:35+00:00",
+              "fetched_at": "2026-11-28T22:44:38.110792+00:00",
+              "niche_tags": [
+                "developer-tools"
+              ],
+              "relevance": 0.026677,
+              "kind": "question"
+            },
+            {
+              "evidence_id": "card_4013cfa01fe453ef#c0",
+              "card_id": "card_4013cfa01fe453ef",
+              "name": "Manually raising (throwing) an exception in Python",
+              "quote": "Manually raising (throwing) an exception in Python\n How do I raise an exception in Python so that it can later be caught via an  except  block?\nSource: Stack Overflow. License: CC BY-SA 4.0",
+              "source": "stackexchange",
+              "url": "https://stackoverflow.com/questions/2052390/manually-raising-throwing-an-exception-in-python",
+              "independent_key": "stackoverflow:2052390",
+              "published_at": "2010-01-12T21:07:40+00:00",
+              "fetched_at": "2026-11-28T22:44:29.138511+00:00",
+              "niche_tags": [
+                "developer-tools"
+              ],
+              "relevance": 0.026165,
+              "kind": "question"
+            },
+            {
+              "evidence_id": "card_07222b026bc9421a#c0",
+              "card_id": "card_07222b026bc9421a",
+              "name": "Use a different Python version with virtualenv",
+              "quote": "Use a different Python version with virtualenv\n How do I create a virtual environment for a specified version of Python?\nSource: Stack Overflow. License: CC BY-SA 4.0",
+              "source": "stackexchange",
+              "url": "https://stackoverflow.com/questions/1534210/use-a-different-python-version-with-virtualenv",
+              "independent_key": "stackoverflow:1534210",
+              "published_at": "2009-10-07T21:11:22+00:00",
+              "fetched_at": "2026-11-28T22:44:29.531714+00:00",
+              "niche_tags": [
+                "developer-tools"
+              ],
+              "relevance": 0.025493,
+              "kind": "question"
+            },
+            {
+              "evidence_id": "card_0622e75ed812fef9#c0",
+              "card_id": "card_0622e75ed812fef9",
+              "name": "How can I access environment variables in Python?",
+              "quote": "How can I access environment variables in Python?\n How can I get the value of an environment variable in Python?\nSource: Stack Overflow. License: CC BY-SA 4.0",
+              "source": "stackexchange",
+              "url": "https://stackoverflow.com/questions/4906977/how-can-i-access-environment-variables-in-python",
+              "independent_key": "stackoverflow:4906977",
+              "published_at": "2011-02-05T13:03:35+00:00",
+              "fetched_at": "2026-11-28T22:44:29.101835+00:00",
+              "niche_tags": [
+                "developer-tools"
+              ],
+              "relevance": 0.024715,
+              "kind": "question"
+            },
+            {
+              "evidence_id": "card_110d1ef5f29ad07c#c0",
+              "card_id": "card_110d1ef5f29ad07c",
+              "name": "What does the \"at\" (@) symbol do in Python?",
+              "quote": "What does the \"at\" (@) symbol do in Python?\n What does the  @  symbol do in Python?\nSource: Stack Overflow. License: CC BY-SA 4.0",
+              "source": "stackexchange",
+              "url": "https://stackoverflow.com/questions/6392739/what-does-the-at-symbol-do-in-python",
+              "independent_key": "stackoverflow:6392739",
+              "published_at": "2011-06-17T23:19:30+00:00",
+              "fetched_at": "2026-11-28T22:44:33.105214+00:00",
+              "niche_tags": [
+                "developer-tools"
+              ],
+              "relevance": 0.02469,
+              "kind": "question"
+            },
+            {
+              "evidence_id": "card_563589c749cb6a89#c0",
+              "card_id": "card_563589c749cb6a89",
+              "name": "How can I make a Python script standalone executable to run without any dependency?",
+              "quote": "How can I make a Python script standalone executable to run without any dependency?\n I'm building a Python application and don't want to force my clients to install Python and modules. \n So, is there a way to compile a Python script to be a standalone executable?\nSource: Stack Overflow. License: CC BY-SA",
+              "source": "stackexchange",
+              "url": "https://stackoverflow.com/questions/5458048/how-can-i-make-a-python-script-standalone-executable-to-run-without-any-dependen",
+              "independent_key": "stackoverflow:5458048",
+              "published_at": "2011-03-28T11:04:09+00:00",
+              "fetched_at": "2026-11-28T22:44:32.280367+00:00",
+              "niche_tags": [
+                "developer-tools"
+              ],
+              "relevance": 0.024088,
+              "kind": "question"
+            },
+            {
+              "evidence_id": "card_14942f488c2eb380#c0",
+              "card_id": "card_14942f488c2eb380",
+              "name": "What IDE to use for Python?",
+              "quote": "What IDE to use for Python?\n What IDEs (\"GUIs/editors\") do others use for Python coding?\nSource: Stack Overflow. License: CC BY-SA",
+              "source": "stackexchange",
+              "url": "https://stackoverflow.com/questions/81584/what-ide-to-use-for-python",
+              "independent_key": "stackoverflow:81584",
+              "published_at": "2008-09-17T09:53:15+00:00",
+              "fetched_at": "2026-11-28T22:44:32.868156+00:00",
+              "niche_tags": [
+                "developer-tools"
+              ],
+              "relevance": 0.023739,
+              "kind": "question"
+            }
+          ],
+          "scoring_mode": "local",
+          "gate_inputs": {
+            "independent_sources": 12,
+            "platforms": 1,
+            "estimated_hours": null,
+            "available_hours": 60.0,
+            "risk_blocker": null,
+            "duplicate_product": null,
+            "risk_assessed": false,
+            "duplicate_assessed": false
+          },
+          "goal": "course_project",
+          "idea_id": "idea_2a1cd94a35930e325fec",
+          "version": 1
+        },
+        {
+          "title": "Generator\u2011Based Selenium Element Inspector",
+          "description": "Develop a Selenium helper that uses generators to lazily fetch and yield HTML snippets of web elements, allowing incremental inspection of page structure. It will include a simple API, optional filtering, and a demo script.",
+          "required_skills": [
+            "python",
+            "selenium",
+            "generators"
+          ],
+          "gap_evidence_ids": [
+            "card_0bd2ed200f42d112#c0"
+          ],
+          "niche": "python generators",
+          "estimated_hours": null,
+          "needs_effort_estimate": true,
+          "skeptic_note": "The proposal \u201cGenerator\u2011Based Selenium Element Inspector\u201d aligns with the niche of Python generators and Selenium, as evidenced by card_0bd2ed200f42d112#c0 which discusses retrieving HTML source of a WebElement in Selenium. The proposal\u2019s use of generators to lazily fetch and yield HTML snippets directly addresses the problem described in the evidence, making the project relevant and feasible for the student\u2019s skill set (python, selenium, generators).",
+          "accepted_objections": [],
+          "verdict": "INSUFFICIENT_EVIDENCE",
+          "stability": "STABLE",
+          "score": null,
+          "confidence": 0.0,
+          "gates": {
+            "evidence": {
+              "status": "fail",
+              "reason": "12 independent sources across 1 platforms"
+            },
+            "feasibility": {
+              "status": "not_checked",
+              "reason": "Earlier gate stopped evaluation"
+            },
+            "risk": {
+              "status": "not_checked",
+              "reason": "Earlier gate stopped evaluation"
+            },
+            "duplicate": {
+              "status": "not_checked",
+              "reason": "Earlier gate stopped evaluation"
+            }
+          },
+          "scores": [],
+          "weights": {
+            "demand_pain": 10.0,
+            "competition": 10.0,
+            "differentiation": 15.0,
+            "feasibility": 35.0,
+            "risk": 10.0,
+            "learning": 20.0
+          },
+          "thresholds": {
+            "T_go": 70.0,
+            "T_no": 50.0,
+            "floor": 1.5
+          },
+          "reason": "Need at least 3 independent sources across at least 2 platforms.",
+          "versions": {
+            "engine": "engine-v1",
+            "rubrics": "v1"
+          },
+          "sensitivity": {
+            "runs": 0,
+            "flipped": 0,
+            "changes": []
+          },
+          "what_would_make_go": [],
+          "blocking_requirements": [
+            "Need at least 3 independent sources across at least 2 platforms."
+          ],
+          "evidence": [
+            {
+              "evidence_id": "card_2a60281959994fde#c0",
+              "card_id": "card_2a60281959994fde",
+              "name": "Difference between Python's Generators and Iterators",
+              "quote": "Difference between Python's Generators and Iterators\n What is the difference between iterators and generators? Some examples for when you would use each case would be helpful.\nSource: Stack Overflow. License: CC BY-SA 3.0",
+              "source": "stackexchange",
+              "url": "https://stackoverflow.com/questions/2776829/difference-between-pythons-generators-and-iterators",
+              "independent_key": "stackoverflow:2776829",
+              "published_at": "2010-05-05T21:14:08+00:00",
+              "fetched_at": "2026-11-28T22:44:35.751151+00:00",
+              "niche_tags": [
+                "developer-tools"
+              ],
+              "relevance": 0.034258,
+              "kind": "question"
+            },
+            {
+              "evidence_id": "card_abfb32df625a1cf1#c0",
+              "card_id": "card_abfb32df625a1cf1",
+              "name": "In practice, what are the main uses for the \"yield from\" syntax in Python 3.3?",
+              "quote": "In practice, what are the main uses for the \"yield from\" syntax in Python 3.3?\n I'm having a hard time wrapping my brain around  PEP 380 . \n \n What are the situations where  yield from  is useful? \n What is the classic use case? \n Why is it compared to micro-threads? \n \n So far I have used generators, but never really used coroutines (introduced by  PEP-342 ). Despite some similarities, generators and coroutines are basically two different concepts. Understanding coroutines (not only generators) is the key to understanding the new syntax. \n IMHO  coroutines are the most obscure Python feature , most books make it look useless and uninteresting. \n \n Thanks for the great answers, but special thanks to  agf  and his comment linking to  David Beazley presentations .\nSource: Stack Overflow. License: CC BY-SA 4.0",
+              "source": "stackexchange",
+              "url": "https://stackoverflow.com/questions/9708902/in-practice-what-are-the-main-uses-for-the-yield-from-syntax-in-python-3-3",
+              "independent_key": "stackoverflow:9708902",
+              "published_at": "2012-03-14T19:33:41+00:00",
+              "fetched_at": "2026-11-28T22:44:36.481597+00:00",
+              "niche_tags": [
+                "developer-tools"
+              ],
+              "relevance": 0.030214,
+              "kind": "question"
+            },
+            {
+              "evidence_id": "card_0bd2ed200f42d112#c0",
+              "card_id": "card_0bd2ed200f42d112",
+              "name": "Get HTML source of WebElement in Selenium WebDriver using Python",
+              "quote": "Get HTML source of WebElement in Selenium WebDriver using Python\n I'm using the Python bindings to run Selenium WebDriver: \n  from selenium import webdriver\nwd = webdriver.Firefox()\n  \n I know I can grab a webelement like so: \n  elem = wd.find_element_by_css_selector('#my-id')\n  \n And I know I can get the full page source with... \n  wd.page_source\n  \n But is there a way to get the \"element source\"? \n  elem.source   # <-- returns the HTML as a string\n  \n The Selenium WebDriver documentation for Python are basically non-existent and I don't see anything in the code that seems to enable that functionality. \n What is the best way to access the HTML of an element (and its children)?\nSource: Stack Overflow. License: CC BY-SA 4.0",
+              "source": "stackexchange",
+              "url": "https://stackoverflow.com/questions/7263824/get-html-source-of-webelement-in-selenium-webdriver-using-python",
+              "independent_key": "stackoverflow:7263824",
+              "published_at": "2011-08-31T21:44:11+00:00",
+              "fetched_at": "2026-11-28T22:44:38.515433+00:00",
+              "niche_tags": [
+                "developer-tools"
+              ],
+              "relevance": 0.029898,
+              "kind": "question"
+            },
+            {
+              "evidence_id": "card_08fb52700043e3e7#c0",
+              "card_id": "card_08fb52700043e3e7",
+              "name": "Find full path of the Python interpreter (Python executable)?",
+              "quote": "Find full path of the Python interpreter (Python executable)?\n How do I find the full path of the currently running Python interpreter from within the currently executing Python script? \n \n   See  How do I check which version of Python is running my script?  if you are specifically interested in the  version  of Python for the currently running interpreter - for example, to bail out with an error message if your script doesn't support that Python version, or conditionally disable certain modules or code paths.\nSource: Stack Overflow. License: CC BY-SA 4.0",
+              "source": "stackexchange",
+              "url": "https://stackoverflow.com/questions/2589711/find-full-path-of-the-python-interpreter-python-executable",
+              "independent_key": "stackoverflow:2589711",
+              "published_at": "2010-04-07T02:50:25+00:00",
+              "fetched_at": "2026-11-28T22:44:38.574582+00:00",
+              "niche_tags": [
+                "developer-tools"
+              ],
+              "relevance": 0.028402,
+              "kind": "question"
+            },
+            {
+              "evidence_id": "card_114be29f2769e5b1#c0",
+              "card_id": "card_114be29f2769e5b1",
+              "name": "Selenium using Python - Geckodriver executable needs to be in PATH",
+              "quote": "Selenium using Python - Geckodriver executable needs to be in PATH\n I am going over Sweigart's  Automate the Boring Stuff with Python  text. I'm using  IDLE  and already installed the Selenium module and the Firefox browser. \n Whenever I tried to run the webdriver function, I get this: \n  from selenium import webdriver\nbrowser = webdriver.Firefox()\n  \n Exception: \n  Exception ignored in: <bound method Service.__del__ of <selenium.webdriver.firefox.service.Service object at 0x00000249C0DA1080>>\nTraceback (most recent call last):\n  File \"C:\\Python\\Python35\\lib\\site-packages\\selenium\\webdriver\\common\\service.py\", line 163, in __del__\n    self.stop()\n  File \"C:\\Python\\Python35\\lib\\site-packages\\selenium\\webdriver\\common\\service.py\", line 135, in stop\n    if self.process is None:\nAttributeError: 'Service' object has no attribute 'process'\nException ignored in: <bound method Service.__del__ of <selenium.webdriver.firefox.service.Service object at 0x00000249C0E08128>>\nTraceback (most recent call last):\n  File \"C:\\Python\\Python35\\lib\\site-packages\\selenium\\webdriver\\common\\service.py\", line ",
+              "source": "stackexchange",
+              "url": "https://stackoverflow.com/questions/40208051/selenium-using-python-geckodriver-executable-needs-to-be-in-path",
+              "independent_key": "stackoverflow:40208051",
+              "published_at": "2016-10-23T21:39:13+00:00",
+              "fetched_at": "2026-11-28T22:44:39.734336+00:00",
+              "niche_tags": [
+                "developer-tools"
+              ],
+              "relevance": 0.027993,
+              "kind": "question"
+            },
+            {
+              "evidence_id": "card_32db8c4a5bfec184#c0",
+              "card_id": "card_32db8c4a5bfec184",
+              "name": "Get name of current script in Python",
+              "quote": "Get name of current script in Python\n I'm trying to get the name of the Python script that is currently running. \n I have a script called  foo.py  and I'd like to do something like this in order to get the script name: \n  print(Scriptname)\nSource: Stack Overflow. License: CC BY-SA 4.0",
+              "source": "stackexchange",
+              "url": "https://stackoverflow.com/questions/4152963/get-name-of-current-script-in-python",
+              "independent_key": "stackoverflow:4152963",
+              "published_at": "2010-11-11T09:32:35+00:00",
+              "fetched_at": "2026-11-28T22:44:38.110792+00:00",
+              "niche_tags": [
+                "developer-tools"
+              ],
+              "relevance": 0.026677,
+              "kind": "question"
+            },
+            {
+              "evidence_id": "card_4013cfa01fe453ef#c0",
+              "card_id": "card_4013cfa01fe453ef",
+              "name": "Manually raising (throwing) an exception in Python",
+              "quote": "Manually raising (throwing) an exception in Python\n How do I raise an exception in Python so that it can later be caught via an  except  block?\nSource: Stack Overflow. License: CC BY-SA 4.0",
+              "source": "stackexchange",
+              "url": "https://stackoverflow.com/questions/2052390/manually-raising-throwing-an-exception-in-python",
+              "independent_key": "stackoverflow:2052390",
+              "published_at": "2010-01-12T21:07:40+00:00",
+              "fetched_at": "2026-11-28T22:44:29.138511+00:00",
+              "niche_tags": [
+                "developer-tools"
+              ],
+              "relevance": 0.026165,
+              "kind": "question"
+            },
+            {
+              "evidence_id": "card_07222b026bc9421a#c0",
+              "card_id": "card_07222b026bc9421a",
+              "name": "Use a different Python version with virtualenv",
+              "quote": "Use a different Python version with virtualenv\n How do I create a virtual environment for a specified version of Python?\nSource: Stack Overflow. License: CC BY-SA 4.0",
+              "source": "stackexchange",
+              "url": "https://stackoverflow.com/questions/1534210/use-a-different-python-version-with-virtualenv",
+              "independent_key": "stackoverflow:1534210",
+              "published_at": "2009-10-07T21:11:22+00:00",
+              "fetched_at": "2026-11-28T22:44:29.531714+00:00",
+              "niche_tags": [
+                "developer-tools"
+              ],
+              "relevance": 0.025493,
+              "kind": "question"
+            },
+            {
+              "evidence_id": "card_0622e75ed812fef9#c0",
+              "card_id": "card_0622e75ed812fef9",
+              "name": "How can I access environment variables in Python?",
+              "quote": "How can I access environment variables in Python?\n How can I get the value of an environment variable in Python?\nSource: Stack Overflow. License: CC BY-SA 4.0",
+              "source": "stackexchange",
+              "url": "https://stackoverflow.com/questions/4906977/how-can-i-access-environment-variables-in-python",
+              "independent_key": "stackoverflow:4906977",
+              "published_at": "2011-02-05T13:03:35+00:00",
+              "fetched_at": "2026-11-28T22:44:29.101835+00:00",
+              "niche_tags": [
+                "developer-tools"
+              ],
+              "relevance": 0.024715,
+              "kind": "question"
+            },
+            {
+              "evidence_id": "card_110d1ef5f29ad07c#c0",
+              "card_id": "card_110d1ef5f29ad07c",
+              "name": "What does the \"at\" (@) symbol do in Python?",
+              "quote": "What does the \"at\" (@) symbol do in Python?\n What does the  @  symbol do in Python?\nSource: Stack Overflow. License: CC BY-SA 4.0",
+              "source": "stackexchange",
+              "url": "https://stackoverflow.com/questions/6392739/what-does-the-at-symbol-do-in-python",
+              "independent_key": "stackoverflow:6392739",
+              "published_at": "2011-06-17T23:19:30+00:00",
+              "fetched_at": "2026-11-28T22:44:33.105214+00:00",
+              "niche_tags": [
+                "developer-tools"
+              ],
+              "relevance": 0.02469,
+              "kind": "question"
+            },
+            {
+              "evidence_id": "card_563589c749cb6a89#c0",
+              "card_id": "card_563589c749cb6a89",
+              "name": "How can I make a Python script standalone executable to run without any dependency?",
+              "quote": "How can I make a Python script standalone executable to run without any dependency?\n I'm building a Python application and don't want to force my clients to install Python and modules. \n So, is there a way to compile a Python script to be a standalone executable?\nSource: Stack Overflow. License: CC BY-SA",
+              "source": "stackexchange",
+              "url": "https://stackoverflow.com/questions/5458048/how-can-i-make-a-python-script-standalone-executable-to-run-without-any-dependen",
+              "independent_key": "stackoverflow:5458048",
+              "published_at": "2011-03-28T11:04:09+00:00",
+              "fetched_at": "2026-11-28T22:44:32.280367+00:00",
+              "niche_tags": [
+                "developer-tools"
+              ],
+              "relevance": 0.024088,
+              "kind": "question"
+            },
+            {
+              "evidence_id": "card_14942f488c2eb380#c0",
+              "card_id": "card_14942f488c2eb380",
+              "name": "What IDE to use for Python?",
+              "quote": "What IDE to use for Python?\n What IDEs (\"GUIs/editors\") do others use for Python coding?\nSource: Stack Overflow. License: CC BY-SA",
+              "source": "stackexchange",
+              "url": "https://stackoverflow.com/questions/81584/what-ide-to-use-for-python",
+              "independent_key": "stackoverflow:81584",
+              "published_at": "2008-09-17T09:53:15+00:00",
+              "fetched_at": "2026-11-28T22:44:32.868156+00:00",
+              "niche_tags": [
+                "developer-tools"
+              ],
+              "relevance": 0.023739,
+              "kind": "question"
+            }
+          ],
+          "scoring_mode": "local",
+          "gate_inputs": {
+            "independent_sources": 12,
+            "platforms": 1,
+            "estimated_hours": null,
+            "available_hours": 60.0,
+            "risk_blocker": null,
+            "duplicate_product": null,
+            "risk_assessed": false,
+            "duplicate_assessed": false
+          },
+          "goal": "course_project",
+          "idea_id": "idea_057cc157beb2364b53be",
+          "version": 1
+        }
+      ],
+      "note": "One model debate round with extractively checked objections. Effort estimates and deterministic validation are still required; excerpt validity does not prove truth.",
+      "debate_rounds": 1,
+      "debate": {
+        "dropped": [],
+        "rounds": 1,
+        "mode": "model",
+        "prompt_version": "discover-v2",
+        "note": "One model debate round with extractively checked objections. Effort estimates and deterministic validation are still required; excerpt validity does not prove truth."
+      },
+      "searched_niche": "python generators",
+      "collection": null,
+      "empty_reason": null
+    },
+    "cost_usd": 0.006677440000000001
+  },
+  "limits": [
+    "All six dimensions abstained in the Validate example; this is safe workflow acceptance, not successful numeric-scoring quality.",
+    "Discover had no effort estimate; cards remain insufficient evidence.",
+    "Earlier provider/quota/validator failures remain in local receipts; no new accuracy claim.",
+    "Separate human verdict labels, retrieval review, browser acceptance and final trained-model deployment remain pending."
+  ]
+}
