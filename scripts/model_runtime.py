@@ -6,6 +6,7 @@ import json
 import os
 import shutil
 import subprocess
+import sys
 import tempfile
 from pathlib import Path
 
@@ -88,7 +89,10 @@ def main():
     runtime = f"localhost:5055/verdictops-model-runtime:{args.tag}"
     run(["docker", "build", "-f", str(ROOT / "services/model-runtime/weights.Dockerfile"),
          "-t", weights, str(context)])
-    run(["docker", "build", "-f", "services/model-runtime/Dockerfile", "-t", runtime, "."])
+    run(["docker", "build", "-f", "services/model-runtime/Dockerfile", "-t", runtime,
+         "-t", f"verdictops-model-runtime:{args.tag}", "."])
+    # Apply the same vulnerability gate before initial model publication.
+    run([sys.executable, "-m", "scripts.security_scan", "--tag", args.tag, "--role", "model-runtime"])
     for image in (weights, runtime):
         run(["docker", "--config", str(auth), "push", "--quiet", image])
     text = (ROOT / "k8s/model-runtime.yaml").read_text().replace("MODEL_TAG", model_tag).replace("CODE_TAG", args.tag)
