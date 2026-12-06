@@ -196,7 +196,7 @@ async def model_call(repo: Repository, payload: dict) -> dict:
             base.rstrip("/") + "/chat/completions",
             headers={"Authorization": "Bearer " + key},
             json=request_body,
-            timeout=300 if mode == "local" else 30,
+            timeout=110 if mode == "local" else 30,
         )
         response.raise_for_status()
         output = response.json()

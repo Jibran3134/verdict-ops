@@ -146,3 +146,28 @@ def test_local_inference_counts_tokens_without_hosted_api_charges(monkeypatch):
     assert settled == [0]
     assert traces[0]["cost_usd"] == 0
     assert traces[0]["tokens_in"] == 902 and traces[0]["tokens_out"] == 70
+
+
+@pytest.mark.parametrize("role,path,minimum", [("scorer", "/score", 560),
+                                                ("validators", "/validate", 600)])
+def test_distributed_call_outlives_nested_retry_budget(monkeypatch, role, path, minimum):
+    timeouts = []
+
+    class Client:
+        def __init__(self, **kwargs):
+            timeouts.append(kwargs["timeout"])
+
+        async def __aenter__(self):
+            return self
+
+        async def __aexit__(self, *args):
+            pass
+
+        async def post(self, url, **kwargs):
+            return httpx.Response(200, request=httpx.Request("POST", url), json={"fixture": True})
+
+    monkeypatch.setenv("SERVICE_MODE", "distributed")
+    monkeypatch.setenv("INTERNAL_TOKEN", "fixture")
+    monkeypatch.setattr(agents.httpx, "AsyncClient", Client)
+    assert asyncio.run(agents.call(None, role, path, {})) == {"fixture": True}
+    assert timeouts[0] > minimum
