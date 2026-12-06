@@ -69,3 +69,24 @@ def test_paired_report_counts_new_false_scores_and_keeps_all_numeric_references(
         summarize(rows[:-1], labels)
     with pytest.raises(ValueError, match="once"):
         summarize(rows + [rows[0]], labels)
+
+
+def test_account_continuation_notebook_is_clean_and_runs_inference_only():
+    import hashlib
+    path = ROOT / "artifacts/Continue-Scorer-Validation.ipynb"
+    manifest = json.loads((ROOT / "artifacts/scorer-validation-diagnosis-v1/account-handoff.json").read_text())
+    assert hashlib.sha256(path.read_bytes()).hexdigest() == manifest["notebook_sha256"]
+    notebook = json.loads(path.read_text(encoding="utf-8"))
+    sources = []
+    for cell in notebook["cells"]:
+        if cell["cell_type"] == "code":
+            assert cell["outputs"] == [] and cell["execution_count"] is None
+            source = "".join(cell["source"])
+            compile(source, "<continuation-notebook>", "exec")
+            sources.append(source)
+    code = "\n".join(sources)
+    assert "jobs.finetune.validation_diagnosis" in code
+    assert "jobs.finetune.train" not in code and "HOSTED_API_KEY" not in code
+    assert "export/test.jsonl" not in code and "export/train.jsonl" not in code
+    assert manifest["model_weights_in_private_bundle"] is True
+    assert manifest["credentials_included"] is False
