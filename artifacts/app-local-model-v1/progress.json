@@ -1,0 +1,113 @@
+{
+  "status": "failed acceptance; stopped after confirmed queue timeout",
+  "run_id": "run_a626b1ed47aae6600ef0",
+  "scope": "UI served and real API workflow against CPU model; isolated DB; no hosted credentials",
+  "checks_passed": [
+    "frontend served",
+    "registration",
+    "profile retrieval",
+    "validation submission",
+    "worker reached scoring"
+  ],
+  "events": [
+    {
+      "agent": "orchestrator",
+      "kind": "decision",
+      "decision": "queued",
+      "error": null,
+      "latency_ms": 0,
+      "output": {
+        "kind": "validate"
+      }
+    },
+    {
+      "agent": "orchestrator",
+      "kind": "decision",
+      "decision": "started",
+      "error": null,
+      "latency_ms": 0
+    },
+    {
+      "agent": "demand_scorer",
+      "kind": "decision",
+      "decision": "started",
+      "error": null,
+      "latency_ms": 0
+    },
+    {
+      "agent": "competition_scorer",
+      "kind": "decision",
+      "decision": "started",
+      "error": null,
+      "latency_ms": 0
+    },
+    {
+      "agent": "feasibility_scorer",
+      "kind": "decision",
+      "decision": "started",
+      "error": null,
+      "latency_ms": 0
+    },
+    {
+      "agent": "risk_scorer",
+      "kind": "decision",
+      "decision": "started",
+      "error": null,
+      "latency_ms": 0
+    },
+    {
+      "agent": "scorer",
+      "kind": "llm_call",
+      "error": null,
+      "model": "scorer-natural-v4",
+      "latency_ms": 92411,
+      "output": "{\"dimension\":\"risk\",\"score\":null,\"confidence\":0,\"evidence_ids\":[\"card_2a60281959994fde#c0\",\"card_abfb32df625a1cf1#c0\",\"card_0bd2ed200f42d112#c0\",\"card_08fb52700043e3e7#c0\",\"card_114be29f2769e5b1#c0\",\"card_32db8c4a5bfec184#c0\"],\"features\":{},\"reason\":\"The supplied workflow is too limited to assess its safety/privacy dependencies. Request more context or a technical review.\",\"rubric_version\":\"v1\",\"model\":\"scorer\"}"
+    },
+    {
+      "agent": "risk_scorer",
+      "kind": "decision",
+      "decision": "retry_or_fallback",
+      "error": "ValueError",
+      "model": "local",
+      "latency_ms": 0
+    },
+    {
+      "agent": "scorer",
+      "kind": "llm_call",
+      "error": null,
+      "model": "scorer-natural-v4",
+      "latency_ms": 190388,
+      "output": "{\"dimension\":\"competition\",\"score\":null,\"confidence\":0,\"evidence_ids\":[\"card_2a60281959994fde#c0\",\"card_abfb32df625a1cf1#c0\",\"card_0bd2ed200f42d112#c0\",\"card_08fb52700043e3e7#c0\",\"card_114be29f2769e5b1#c0\",\"card_32db8c4a5bfec184#c0\"],\"features\":{},\"reason\":\"The supplied comparison is too limited to make a confident market category judgment. Please provide more context or directly compare a larger group of products if you claim absence of strong direct competitors.\",\"rubric_version\":\"v1\",\"model\":\"scorer\"}"
+    },
+    {
+      "agent": "competition_scorer",
+      "kind": "decision",
+      "decision": "retry_or_fallback",
+      "error": "ValueError",
+      "model": "local",
+      "latency_ms": 0
+    },
+    {
+      "agent": "scorer",
+      "kind": "llm_call",
+      "error": null,
+      "model": "scorer-natural-v4",
+      "latency_ms": 271783,
+      "output": "{\"dimension\":\"feasibility\",\"score\":null,\"confidence\":0,\"evidence_ids\":[],\"features\":{},\"reason\":\"The supplied estimate of 20 hours exceeds the available 60 hours. Even with substantial resources, the stated skills are not sufficient for the stated scope. Estimates and supplied resources should match the stated scope.\",\"rubric_version\":\"v1\",\"model\":\"scorer\"}"
+    },
+    {
+      "agent": "demand_scorer",
+      "kind": "decision",
+      "decision": "retry_or_fallback",
+      "error": "ReadTimeout",
+      "model": "local",
+      "latency_ms": 0
+    }
+  ],
+  "latest_main_commit": "974a528e8b544e026aa7904c83c8cce273e1423f",
+  "main_ci_run": 47662741888,
+  "main_ci_conclusion": "success",
+  "kubernetes": "Configured API endpoint refused connection; distributed deployment not verified",
+  "finding": "Parallel scorer requests queue behind serialized CPU generation. One request exceeded the 300-second HTTP timeout. Invalid abstentions were rejected and retried. Full app model integration is not accepted.",
+  "hosted_fallback_note": "No hosted credentials supplied in this isolated local test; no live Groq fallback claim."
+}
