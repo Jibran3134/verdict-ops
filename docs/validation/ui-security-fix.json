@@ -1,0 +1,13 @@
+{
+  "trigger": "Jenkins delivery 20 failed the enforced UI vulnerability scan; image publication and deployment were skipped",
+  "original_findings": [
+    {"package": "brotli-libs", "installed": "1.2.0-r1", "fixed": "1.2.1-r0", "id": "CVE-2026-111497"},
+    {"package": "nginx", "installed": "1.30.6-r1", "fixed": "1.30.7-r0", "ids": ["CVE-2026-113425", "CVE-2026-121810", "CVE-2026-123007", "CVE-2026-123633"]}
+  ],
+  "verified_alpine_packages": {"nginx": "1.30.8-r2", "brotli-libs": "1.2.1-r0"},
+  "upstream_base_digest": "sha256:f5116ed4606f3eb015dd4a8e28cb9b351476dc0ad4bc6e9f93b19cec130cdf03",
+  "optional_modules": "Removed unused geoip, image-filter, njs and xslt modules which pinned the vulnerable Nginx version; application configuration does not load them",
+  "validation": {"build": "passed", "nginx_configuration": "passed", "runtime_user": "101:101", "http_root": 200, "http_health": 200, "existing_critical_fixable_scan": "passed"},
+  "scope": "Local patched image validation; subsequent Jenkins delivery is a separate result",
+  "scan_policy": "Unchanged; no vulnerability suppression or bypass"
+}
