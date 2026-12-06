@@ -210,7 +210,7 @@ async def model_call(repo: Repository, payload: dict) -> dict:
             response = await client_request(
                 "POST", base.rstrip("/") + "/chat/completions",
                 headers={"Authorization": "Bearer " + key}, json=request_body,
-                timeout=110 if mode == "local" else 30,
+                timeout=200 if mode == "local" else 30,
             )
             if mode == "local" or response.status_code != 429 or rate_attempt == 1:
                 break

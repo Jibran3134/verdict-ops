@@ -1,0 +1,24 @@
+{
+  "scope": "Actual local completions from Jenkins23 smoke; no new inference or fitting",
+  "run_id": "run_328c9edaf255af072657",
+  "completions": [
+    {
+      "latency_ms": 91436,
+      "tokens_in": 2318,
+      "tokens_out": 22,
+      "model": "scorer-natural-v4",
+      "parseable_json": false,
+      "output_characters": 66,
+      "output_tail": "{\"dimension\":\"demand_pain\",\"score\":5.0,\"confidence\":0.59,\"evidence"
+    },
+    {
+      "latency_ms": 91377,
+      "tokens_in": 2318,
+      "tokens_out": 1,
+      "model": "scorer-natural-v4",
+      "parseable_json": false,
+      "output_characters": 2,
+      "output_tail": "{\""
+    }
+  ]
+}
