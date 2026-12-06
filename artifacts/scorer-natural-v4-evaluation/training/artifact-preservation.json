@@ -1,0 +1,10 @@
+{
+  "archive_name": "scorer-natural-v4-trained-adapter.zip",
+  "sha256": "10226b61fdc35372244ad40c2c4ad5e77708c234dcb183c132e700bfbbf6cdcb",
+  "size_bytes": 18326906,
+  "adapter_sha256": "b2e7f985d64ae3a66d2243f6ddc62b76c1b3b3765a3dfa475651193bcb7cb4a5",
+  "training_source_commit": "989fa4b",
+  "local_adapter_path": "data\\models\\scorer-natural-v4-trained\\adapter",
+  "model_weights_in_git": false,
+  "dataset_sha256": "b81c9da34c272a669135849ee1ddd1c4ce902f17b34d76ffad2adb4e8c1c948b"
+}

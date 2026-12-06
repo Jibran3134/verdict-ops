@@ -1,0 +1,21 @@
+{
+  "command": [
+    "/content/verdictops-35957ff/.gpu-venv/bin/python",
+    "-u",
+    "-m",
+    "jobs.finetune.train",
+    "/content/verdictops-35957ff/data/training/scorer-natural-v4-reviewed/annotations.jsonl",
+    "--qlora",
+    "--epochs",
+    "2",
+    "--max-length",
+    "2560",
+    "--output",
+    "/content/verdictops-35957ff/data/models/scorer-lora-run2"
+  ],
+  "dataset_sha256": "b81c9da34c272a669135849ee1ddd1c4ce902f17b34d76ffad2adb4e8c1c948b",
+  "code_commit": "989fa4b",
+  "started_utc": "2026-12-06T04:10:24.122836+00:00",
+  "pid": 9508,
+  "output": "/content/verdictops-35957ff/data/models/scorer-lora-run2"
+}

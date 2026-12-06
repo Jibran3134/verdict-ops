@@ -64,6 +64,7 @@ def measure(predictions: list[dict], labels: dict[str, dict]):
         "task_valid_rate": task_valid / attempted if attempted else None,
         "real_evidence_rate": citation_real / citation_total if citation_total else None,
         "mean_latency_ms": statistics.mean(latencies) if latencies else None,
+        "latency_measured_examples": len(latencies),
         "mean_cost_usd": statistics.mean(costs) if costs else None,
     }
 

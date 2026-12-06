@@ -1,0 +1,14 @@
+{
+  "model": "openai/gpt-oss-20b",
+  "endpoint": "https://api.groq.com/openai/v1",
+  "examples": 60,
+  "examples_sha256": "a9019b7f3921b803ef0335cce6dc9773f2b411c907c02c54ff387e1a0e7a35c3",
+  "selection_sha256": "d6ad0fe78074f4598bf150d50467f79b040d871dd0ff707398a6155ff7bf25ba",
+  "max_completion_tokens": 1500,
+  "reasoning_effort": "low",
+  "temperature": 0,
+  "cost_scope": "Published token-price equivalent; credits and actual billing are not measured",
+  "price_source": "https://console.groq.com/docs/models",
+  "budget_usd": 0.25,
+  "gold_assistant_messages_sent_to_model": false
+}
