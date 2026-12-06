@@ -179,6 +179,11 @@ services:
       COOKIE_SECURE: ${COOKIE_SECURE:-false}
       PUBLIC_ORIGIN: http://localhost:8080
       SERVICE_ROLE: tools
+      HOSTED_BASE_URL: ${HOSTED_BASE_URL:-https://api.groq.com/openai/v1}
+      TOKEN_PRICE_INPUT_PER_MILLION: ${TOKEN_PRICE_INPUT_PER_MILLION:-0.17}
+      TOKEN_PRICE_OUTPUT_PER_MILLION: ${TOKEN_PRICE_OUTPUT_PER_MILLION:-0.36}
+      LOCAL_MODEL_URL: http://model-runtime:8080/v1
+      LOCAL_MODEL_NAME: scorer-natural-v4
     depends_on:
       postgres:
         condition: service_healthy
@@ -532,5 +537,33 @@ services:
     depends_on:
       postgres:
         condition: service_healthy
+  model-runtime:
+    profiles: [model]
+    build:
+      context: .
+      dockerfile: services/model-runtime/Dockerfile
+    image: verdictops-model-runtime:${TAG:-dev}
+    volumes:
+    - type: bind
+      source: ./data/models/scorer-natural-v4-merged
+      target: /models/scorer
+      read_only: true
+      bind:
+        create_host_path: false
+    environment:
+      MODEL_PATH: /models/scorer
+      HF_HUB_OFFLINE: '1'
+      TRANSFORMERS_OFFLINE: '1'
+    healthcheck:
+      test: [CMD, python, -c, "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8080/ready')"]
+      interval: 30s
+      timeout: 5s
+      start_period: 180s
+      retries: 10
+    mem_limit: 8g
+    cpus: 4
+    security_opt: [no-new-privileges:true]
+    cap_drop: [ALL]
+    restart: unless-stopped
 volumes:
   postgres-data: {}
