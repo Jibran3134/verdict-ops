@@ -1,0 +1,7 @@
+jenkins-history.png: Actual Jenkins pipeline history; statuses are shown as observed. (http://localhost:8090/job/verdictops/)
+jenkins-build-11.png: Jenkins delivery 11: actual pre-refresh Kubernetes-access failure. (http://localhost:8090/job/verdictops/11/)
+jenkins-build-13.png: Jenkins delivery 13: successful baseline build, scan, registry push, rollout and smoke. (http://localhost:8090/job/verdictops/13/)
+jenkins-build-15.png: Jenkins nightly 15: completed ingestion and live-KB evaluation. (http://localhost:8090/job/verdictops/15/)
+jenkins-build-22.png: Jenkins delivery 22: 90-second smoke deadline expired during model scoring; exact-image rollback completed. (http://localhost:8090/job/verdictops/22/)
+jenkins-build-23.png: Jenkins delivery 23: all image gates, model-inclusive rollout and bounded validation smoke passed; not an accuracy measurement. (http://localhost:8090/job/verdictops/23/)
+application-entry.png: Current deployed application sign-in/registration entrance; no trained-model UI acceptance claim. (http://localhost:8088)
