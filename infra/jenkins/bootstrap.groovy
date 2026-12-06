@@ -36,7 +36,8 @@ j.setSlaveAgentPort(-1)
 jenkins.model.JenkinsLocationConfiguration.get().setUrl('http://localhost:8090/')
 def credentials = SystemCredentialsProvider.getInstance().getCredentials()
 def putCredential = { credential ->
-    credentials.removeAll { it.id == credential.id }
+    // CopyOnWriteArrayList iterators cannot remove entries during a restart.
+    credentials.findAll { it.id == credential.id }.each { credentials.remove(it) }
     credentials.add(credential)
 }
 putCredential(new BasicSSHUserPrivateKey(CredentialsScope.GLOBAL, 'verdictops-github', 'git',

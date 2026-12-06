@@ -125,6 +125,11 @@ def build(component):
 def start(component):
     name = "verdictops-registry" if component == "registry" else "verdictops-jenkins" + ("-agent" if component == "agent" else "")
     if exists(name):
+        if component == "controller":
+            # Jenkins preserves init scripts in its home volume; rebuilding the
+            # image alone does not replace a stale script in an existing home.
+            run("docker", "cp", str(ROOT / "infra/jenkins/bootstrap.groovy"),
+                name + ":/var/jenkins_home/init.groovy.d/verdictops.groovy")
         run("docker", "start", name)
         return
     args = ["docker", "run", "-d", "--name", name, "--restart", "unless-stopped", "--network", "k3d-verdictops"]
@@ -171,7 +176,7 @@ def status():
 def main():
     parser = argparse.ArgumentParser()
     parser.add_argument("command", choices=["prepare", "build", "start", "status", "trigger"])
-    parser.add_argument("--branch", default="feat/initial-implementation")
+    parser.add_argument("--branch", default="main")
     parser.add_argument("--component", choices=["controller", "agent", "registry"], default="controller")
     parser.add_argument("--deploy", action="store_true")
     parser.add_argument("--nightly", action="store_true")

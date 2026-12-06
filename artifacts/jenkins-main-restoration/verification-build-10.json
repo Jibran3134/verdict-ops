@@ -1,0 +1,218 @@
+{
+  "build": {
+    "_class": "org.jenkinsci.plugins.workflow.job.WorkflowRun",
+    "actions": [
+      {
+        "_class": "hudson.model.ParametersAction",
+        "parameters": [
+          {
+            "_class": "hudson.model.BooleanParameterValue",
+            "name": "DEPLOY",
+            "value": false
+          },
+          {
+            "_class": "hudson.model.BooleanParameterValue",
+            "name": "RUN_NIGHTLY",
+            "value": false
+          },
+          {
+            "_class": "hudson.model.StringParameterValue",
+            "name": "MINIMUM_RECALL",
+            "value": ""
+          }
+        ]
+      },
+      {
+        "_class": "hudson.model.CauseAction"
+      },
+      {},
+      {
+        "_class": "hudson.plugins.git.util.BuildData",
+        "lastBuiltRevision": {
+          "SHA1": "79d09d91a305757e34e869e0c2826002ac84db11"
+        }
+      },
+      {},
+      {
+        "_class": "org.jenkinsci.plugins.workflow.libs.LibrariesAction"
+      },
+      {},
+      {
+        "_class": "org.jenkinsci.plugins.workflow.cps.EnvActionImpl"
+      },
+      {
+        "_class": "hudson.tasks.junit.TestResultAction"
+      },
+      {},
+      {},
+      {},
+      {},
+      {
+        "_class": "org.jenkinsci.plugins.displayurlapi.actions.RunDisplayAction"
+      },
+      {
+        "_class": "org.jenkinsci.plugins.pipeline.modeldefinition.actions.RestartDeclarativePipelineAction"
+      },
+      {},
+      {
+        "_class": "org.jenkinsci.plugins.workflow.job.views.FlowGraphAction"
+      },
+      {},
+      {}
+    ],
+    "building": false,
+    "number": 10,
+    "result": "SUCCESS",
+    "url": "http://localhost:8090/job/verdictops/10/"
+  },
+  "stages": {
+    "_links": {
+      "self": {
+        "href": "/job/verdictops/10/wfapi/describe"
+      },
+      "artifacts": {
+        "href": "/job/verdictops/10/wfapi/artifacts"
+      }
+    },
+    "id": "10",
+    "name": "#10",
+    "status": "SUCCESS",
+    "startTimeMillis": 1796572986978,
+    "endTimeMillis": 1796573132594,
+    "durationMillis": 145616,
+    "queueDurationMillis": 14,
+    "pauseDurationMillis": 0,
+    "stages": [
+      {
+        "_links": {
+          "self": {
+            "href": "/job/verdictops/10/execution/node/12/wfapi/describe"
+          }
+        },
+        "id": "12",
+        "name": "Checkout",
+        "execNode": "",
+        "status": "SUCCESS",
+        "startTimeMillis": 1796572992744,
+        "durationMillis": 21202,
+        "pauseDurationMillis": 0
+      },
+      {
+        "_links": {
+          "self": {
+            "href": "/job/verdictops/10/execution/node/23/wfapi/describe"
+          }
+        },
+        "id": "23",
+        "name": "Backend and retrieval gate",
+        "execNode": "",
+        "status": "SUCCESS",
+        "startTimeMillis": 1796573014106,
+        "durationMillis": 75609,
+        "pauseDurationMillis": 0
+      },
+      {
+        "_links": {
+          "self": {
+            "href": "/job/verdictops/10/execution/node/28/wfapi/describe"
+          }
+        },
+        "id": "28",
+        "name": "Frontend",
+        "execNode": "",
+        "status": "SUCCESS",
+        "startTimeMillis": 1796573089763,
+        "durationMillis": 31322,
+        "pauseDurationMillis": 0
+      },
+      {
+        "_links": {
+          "self": {
+            "href": "/job/verdictops/10/execution/node/37/wfapi/describe"
+          }
+        },
+        "id": "37",
+        "name": "Build module images",
+        "execNode": "",
+        "status": "NOT_EXECUTED",
+        "startTimeMillis": 1796573121193,
+        "durationMillis": 1468,
+        "pauseDurationMillis": 0
+      },
+      {
+        "_links": {
+          "self": {
+            "href": "/job/verdictops/10/execution/node/42/wfapi/describe"
+          }
+        },
+        "id": "42",
+        "name": "Image vulnerability gate",
+        "execNode": "",
+        "status": "NOT_EXECUTED",
+        "startTimeMillis": 1796573122865,
+        "durationMillis": 582,
+        "pauseDurationMillis": 0
+      },
+      {
+        "_links": {
+          "self": {
+            "href": "/job/verdictops/10/execution/node/47/wfapi/describe"
+          }
+        },
+        "id": "47",
+        "name": "Push immutable images",
+        "execNode": "",
+        "status": "NOT_EXECUTED",
+        "startTimeMillis": 1796573123646,
+        "durationMillis": 445,
+        "pauseDurationMillis": 0
+      },
+      {
+        "_links": {
+          "self": {
+            "href": "/job/verdictops/10/execution/node/52/wfapi/describe"
+          }
+        },
+        "id": "52",
+        "name": "Deploy and smoke test",
+        "execNode": "",
+        "status": "NOT_EXECUTED",
+        "startTimeMillis": 1796573124236,
+        "durationMillis": 374,
+        "pauseDurationMillis": 0
+      },
+      {
+        "_links": {
+          "self": {
+            "href": "/job/verdictops/10/execution/node/57/wfapi/describe"
+          }
+        },
+        "id": "57",
+        "name": "Nightly ingestion and live evaluation",
+        "execNode": "",
+        "status": "NOT_EXECUTED",
+        "startTimeMillis": 1796573124778,
+        "durationMillis": 551,
+        "pauseDurationMillis": 0
+      },
+      {
+        "_links": {
+          "self": {
+            "href": "/job/verdictops/10/execution/node/62/wfapi/describe"
+          }
+        },
+        "id": "62",
+        "name": "Declarative: Post Actions",
+        "execNode": "",
+        "status": "SUCCESS",
+        "startTimeMillis": 1796573125458,
+        "durationMillis": 6026,
+        "pauseDurationMillis": 0
+      }
+    ]
+  },
+  "scope": "Main verification only; DEPLOY=false; no claim of model or cluster release",
+  "controller_branch_verified": "*/main",
+  "prior_build_9": "Aborted because stale feature-branch SCM configuration was detected; not a pipeline failure demonstration",
+  "bootstrap_restart": "Correction prepared; active automatic delivery build must finish before restart"
+}
