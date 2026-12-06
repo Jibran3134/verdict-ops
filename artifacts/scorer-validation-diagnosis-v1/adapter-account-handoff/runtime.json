@@ -1,0 +1,20 @@
+{
+  "attempt": "account-handoff-v1",
+  "counts": {
+    "original": 36,
+    "clarified": 36
+  },
+  "gpu": "Tesla T4",
+  "cuda": "13.0",
+  "versions": {
+    "torch": "2.14.1+cu130",
+    "transformers": "5.24.1",
+    "peft": "0.22.0",
+    "bitsandbytes": "0.50.2"
+  },
+  "adapter_sha256": "b2e7f985d64ae3a66d2243f6ddc62b76c1b3b3765a3dfa475651193bcb7cb4a5",
+  "weight_fitting_performed": false,
+  "cached_base_revisions": [
+    "989aa7980e4cf806f80c7fef2b1adb7bc71aa306"
+  ]
+}
