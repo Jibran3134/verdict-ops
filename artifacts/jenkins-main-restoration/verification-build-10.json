@@ -214,5 +214,6 @@
   "scope": "Main verification only; DEPLOY=false; no claim of model or cluster release",
   "controller_branch_verified": "*/main",
   "prior_build_9": "Aborted because stale feature-branch SCM configuration was detected; not a pipeline failure demonstration",
-  "bootstrap_restart": "Correction prepared; active automatic delivery build must finish before restart"
+  "bootstrap_restart": "Startup CopyOnWriteArrayList removal fixed; corrected init script installed and trusted bootstrap applied in place without interrupting build 12. Main and scoped credentials refreshed; normal scheduling restored. Agent-side scoped Kubernetes preflight passed.",
+  "subsequent_delivery": "Builds 11 and 12 failed Kubernetes preflight before credential refresh. Fresh delivery build 13 is in progress; no successful deployment claim yet."
 }
