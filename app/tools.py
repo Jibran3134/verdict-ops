@@ -178,6 +178,14 @@ async def model_call(repo: Repository, payload: dict) -> dict:
         "response_format": {"type": "json_object"},
     }
     if groq_reasoning:
+        from app.structured_output import groq_json_schema
+
+        dimension = payload.get("dimension")
+        if not dimension:
+            prompt = json.dumps(messages)
+            match = re.search(r"Apply the locked ([a-z_]+)@v1 rubric", prompt)
+            dimension = match.group(1) if match else None
+        request_body["response_format"] = groq_json_schema(dimension, include_assessment=True)
         request_body.update(max_completion_tokens=max_output, reasoning_effort="low")
     else:
         request_body["max_tokens"] = max_output

@@ -51,7 +51,8 @@ async def score_dimensions(repo: Repository, payload: dict) -> dict:
                         repo,
                         "tools",
                         "/model",
-                        {"run_id": run_id, "mode": current_mode, "messages": provider_messages, "max_tokens": 650},
+                        {"run_id": run_id, "mode": current_mode, "messages": provider_messages,
+                         "max_tokens": 650, "dimension": dimension.value},
                     )
                     parsed = json.loads(response["text"])
                     if not isinstance(parsed, dict):

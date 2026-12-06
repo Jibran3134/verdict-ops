@@ -118,10 +118,13 @@ def test_groq_fallback_request_uses_recorded_reasoning_settings(repo, monkeypatc
 
     monkeypatch.setattr(tools, "client_request", recorded)
     result = asyncio.run(tools.model_call(repo, {"run_id": payload["run_id"], "mode": "hosted",
-                                               "messages": [{"role": "user", "content": "Fixture"}]}))
+                                               "messages": [{"role": "user", "content": "Fixture"}],
+                                               "dimension": "demand_pain"}))
     assert result["model"] == "openai/gpt-oss-20b"
     assert requests[0]["json"]["max_completion_tokens"] == 1500
     assert requests[0]["json"]["reasoning_effort"] == "low"
+    assert requests[0]["json"]["response_format"]["json_schema"]["strict"] is True
+    assert requests[0]["json"]["response_format"]["json_schema"]["schema"]["properties"]["dimension"]["enum"]
     assert "max_tokens" not in requests[0]["json"]
 
 
