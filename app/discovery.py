@@ -60,6 +60,9 @@ async def debate(repo, payload):
         return {"candidates": [], "dropped": [], "rounds": 0, "mode": "model",
                 "note": "No question or complaint evidence; no model-generated ideas."}
     mode = os.getenv("MODEL_MODE", "features")
+    # M10's adapter is trained to score dimensions, not to brainstorm or debate.
+    # Use the configured general hosted model for M8 unless explicitly overridden.
+    mode = os.getenv("IDEATION_MODEL_MODE", "hosted" if mode == "local" else mode)
     identity = {
         "payload": payload, "prompt": PROMPT_VERSION, "mode": mode,
         "version": os.getenv("MODEL_VERSION", "v1"),
