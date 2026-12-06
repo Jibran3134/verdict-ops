@@ -10,7 +10,7 @@ This is a trusted local development service. The agent has Docker daemon access;
 
 ## Branch and triggers
 
-Bootstrap targets `feat/initial-implementation`, because protected `main` still contains the bootstrap README and requires real teammate review. The pipeline delivers to the local development cluster. It does not merge the PR or bypass main protection.
+Bootstrap now defaults to protected `main`. The live job was verified to use `*/main`, and verification build #10 passed backend/retrieval and frontend checks with deployment disabled. The pipeline delivers to the local development cluster when DEPLOY is enabled. It does not merge PRs or bypass main protection. The earlier bootstrap branch and deployment receipts are historical.
 
 SCM is polled every five minutes. The nightly trigger runs around 02:00 Asia/Karachi and skips image building/deployment. It instead collects a bounded sample of ten records per public source, indexes the KB, and evaluates the actual running retrieval service. Reports retain the pending human-label status; no model training or human verdict results are invented.
 
