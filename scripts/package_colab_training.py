@@ -23,8 +23,8 @@ def notebook(bundle_sha):
             cell("code", "subprocess.run([python,'-u','-m','jobs.finetune.train',str(root/'data/training/scorer-natural-v4-reviewed/annotations.jsonl'),'--qlora','--epochs','2','--max-length','2560','--output',str(root/'data/models/scorer-lora')],cwd=root,env=training_env,check=True)\n"),
             cell("markdown", "## Preserve the adapter before evaluation\nThe adapter and its metadata contain real run results. Download and keep them outside Git. A base model is still needed to use the adapter.\n"),
             cell("code", "import shutil\nartifact=shutil.make_archive('/content/scorer-lora-artifact','zip',root/'data/models/scorer-lora')\nfiles.download(artifact)\nprint((root/'data/models/scorer-lora/run-metadata.json').read_text())\n"),
-            cell("markdown", "## Final-test inference\nRun after fitting is finished. Both models receive the same prompts with the gold assistant answer removed. The raw outputs are retained, including schema failures. The project also requires a hosted-model comparison; no hosted results are invented here.\n"),
-            cell("code", "for name,extra in [('base',[]),('fine-tuned',['--adapter',str(root/'data/models/scorer-lora')])]:\n    subprocess.run([python,'-u','-m','jobs.finetune.predict',str(root/'data/training/scorer-natural-v4-reviewed/export/test.jsonl'),'--output',str(root/('data/runtime/'+name+'.jsonl')),*extra],cwd=root,env=training_env,check=True)\n"),
+            cell("markdown", "## Final-test inference\nRun after fitting is finished. The fixed stratified 60-example subset is shared with the hosted comparison. Both GPU models receive the same prompts with the gold assistant answer removed. The raw outputs are retained, including schema failures. The project also requires a hosted-model comparison; no hosted results are invented here.\n"),
+            cell("code", "for name,extra in [('base',[]),('fine-tuned',['--adapter',str(root/'data/models/scorer-lora')])]:\n    subprocess.run([python,'-u','-m','jobs.finetune.predict',str(root/'data/training/scorer-natural-v4-reviewed/export/test.jsonl'),'--output',str(root/('data/runtime/'+name+'.jsonl')),'--selection',str(root/'eval/scorer-comparison-v4.json'),*extra],cwd=root,env=training_env,check=True)\n"),
         ]}
 
 
@@ -33,7 +33,7 @@ def build(bundle, notebook_path):
         raise ValueError("Preserve existing handoffs; choose fresh output paths")
     files = [*sorted((ROOT / "app").glob("*.py")), *sorted((ROOT / "rubrics").glob("*.json")),
              *sorted((ROOT / "config").glob("*.json")), ROOT / "jobs/__init__.py",
-             ROOT / "requirements.txt", ROOT / "requirements-colab.txt", ROOT / "eval/verdict_labels.json"]
+             ROOT / "requirements.txt", ROOT / "requirements-colab.txt", ROOT / "eval/verdict_labels.json", ROOT / "eval/scorer-comparison-v4.json"]
     files += [p for p in (ROOT / "jobs/finetune").glob("*.py") if p.name in ("__init__.py", "dataset.py", "train.py", "predict.py", "compare.py", "merge.py")]
     reviewed = ROOT / "data/training/scorer-natural-v4-reviewed"
     approved = json.loads((reviewed / "manifest.json").read_text(encoding="utf-8"))["files"]
