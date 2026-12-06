@@ -69,3 +69,31 @@ To reproduce these metrics without repeating inference:
 ```powershell
 python -m jobs.finetune.compare data/training/scorer-natural-v4-reviewed/export/test-labels.jsonl artifacts/scorer-natural-v4-evaluation/base.jsonl artifacts/scorer-natural-v4-evaluation/fine-tuned.jsonl artifacts/scorer-natural-v4-evaluation/groq.jsonl --selection eval/scorer-comparison-v4.json --output data/runtime/reproduced-scorer-comparison.json
 ```
+
+
+## Serving handoff prepared locally
+
+The next required step is packaging the saved adapter, not fitting it again. Upload `jobs/finetune/merge.py` through `artifacts/Scorer-Package-Serving-Cell.txt` in the restored Colab notebook. The script verifies the saved adapter hash, uses the pinned base revision from restored validation (the original training revision was not captured), safely merges on CPU in float16, saves the complete tokenizer and neutral generation configuration, and writes a version/hash manifest. The serving ZIP is approximately 3 GB. No dataset is loaded and no fitting occurs. Existing output directories and archives are preserved rather than overwritten.
+
+After receipt, verify the manifest and unpack into `data/models/scorer-natural-v4-merged`. Compose's `model` profile mounts this directory read-only; it refuses to create a missing source directory. Start and measure the real runtime before enabling local scoring. The runtime offers `/health`, `/ready`, `/score` (messages, model, dimension, allowed evidence_ids), and the OpenAI-compatible `/v1/chat/completions` used by M5. The application owns one retry then hosted fallback. Invalid JSON, unknown citations, wrong dimensions/rubrics and malformed abstentions are rejected. Schema guards do not establish that a numeric prediction is correct.
+
+Thirty focused tests passed for serving guards, abstention fallback, Groq transport settings, prompt handling and existing failure behavior. Docker engine 29.8.0 was reachable. Actual weight merging, container startup, resource measurements and live end-to-end behavior remain unexecuted. All changes remain local while GitHub publishing is paused.
+
+
+### Packaging attempt 1 failed; recovery v2 prepared
+
+The user-provided Colab trace shows successful base loading and adapter merging followed by a Transformers generation-configuration save failure: greedy decoding retained inherited temperature 0.7, top_p 0.8 and top_k 20. No successful serving archive is established. The torchao compatibility warning is separate from the fatal exception. Recovery clears those sampling-only settings and strictly validates the generation configuration before loading/merging weights. Use `artifacts/Scorer-Package-Serving-Recovery-v2-Cell.txt` with the updated `jobs/finetune/merge.py`; it uses separate v2 paths to preserve the failed attempt. No fitting or data changes are involved. Actual recovery completion remains pending.
+
+
+### Packaging recovery v2 received and verified
+
+The user returned `scorer-natural-v4-serving-v2.zip` (3,098,923,957 bytes, SHA256 `561a9560c2fff7ffc362ef64cf9b822a84332474752ce9b3153eaa3a043f7c19`). The completed manifest records 65.385 seconds for CPU float16 merging, with the unchanged saved adapter and no fitting. All eight listed file lengths and SHA256 values matched during extraction to the ignored `data/models/scorer-natural-v4-merged` directory. The complete tokenizer/template and two safetensors shards are present. The receipt is stored at `artifacts/scorer-serving-v2/receipt.json`. Runtime image dependencies are separated from training dependencies and use CPU-only PyTorch 2.14.1 with Transformers 5.24.1. Actual readiness and scoring outcomes are recorded separately after execution.
+
+
+### Local CPU serving smoke completed
+
+The CPU-only image built successfully. The first float16 runtime reached readiness but its slow inference was intentionally stopped; no result is claimed for that attempt. The laptop reports AVX2 and no AVX512_FP16 support. The runtime now casts the saved weights to float32 on CPU while preserving automatic dtype on CUDA. The float32 container loaded successfully under an 8 GiB / four-CPU limit. An early probe before startup completion disconnected; subsequent readiness and health checks both returned 200.
+
+On one previously selected validation prompt, direct `/score` returned 200 with a clean abstention in 41.48 seconds (902 input / 70 output tokens). The application M10 -> M5 -> compatible runtime path also returned a valid local-model result in 41.70 seconds. No reference answer was sent, no fitting occurred, and hosted requests were excluded. This is a one-case integration smoke, not a new accuracy evaluation or complete UI/distributed-stack acceptance. Raw results and non-secret container identity/resource samples are in `artifacts/scorer-serving-v2/`. Docker memory statistics are point samples and exclude some cache; they are not peak RSS.
+
+A follow-up accounting fix prevents local inference from accruing hosted-token dollar charges, while retaining token-budget accounting. The original smoke trace used nominal token prices; this is explicitly not actual API spend. The fix passed a mocked-transport regression test. Eight focused guard/accounting tests and Ruff passed after the final edits. GitHub publishing remains paused.

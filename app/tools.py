@@ -168,10 +168,24 @@ async def model_call(repo: Repository, payload: dict) -> dict:
             raise ValueError("Hosted model endpoint must use HTTPS")
     messages = payload["messages"]
     max_output = min(1500, payload.get("max_tokens", 900))
+    groq_reasoning = mode != "local" and urlsplit(base).hostname == "api.groq.com" and model.startswith("openai/gpt-oss-")
+    if groq_reasoning:
+        # GPT-OSS completion limits include reasoning tokens as in the recorded comparison.
+        max_output = 1500
+    request_body = {
+        "model": model, "messages": messages, "temperature": 0,
+        "response_format": {"type": "json_object"},
+    }
+    if groq_reasoning:
+        request_body.update(max_completion_tokens=max_output, reasoning_effort="low")
+    else:
+        request_body["max_tokens"] = max_output
     # UTF-8 bytes are a conservative upper bound for byte-level tokenizer input.
     input_upper = len(json.dumps(messages).encode("utf-8")) + 256
-    input_price = float(os.getenv("TOKEN_PRICE_INPUT_PER_MILLION", "1"))
-    output_price = float(os.getenv("TOKEN_PRICE_OUTPUT_PER_MILLION", "4"))
+    # Local token usage still consumes the token budget, but incurs no hosted API bill.
+    # Electricity/hardware costs are unmeasured, not estimated from hosted token prices.
+    input_price = 0.0 if mode == "local" else float(os.getenv("TOKEN_PRICE_INPUT_PER_MILLION", "1"))
+    output_price = 0.0 if mode == "local" else float(os.getenv("TOKEN_PRICE_OUTPUT_PER_MILLION", "4"))
     reservation = (input_upper * input_price + max_output * output_price) / 1e6
     repo.reserve(run_id, dollars=reservation, tokens=input_upper + max_output)
     started = time.perf_counter()
@@ -181,13 +195,8 @@ async def model_call(repo: Repository, payload: dict) -> dict:
             "POST",
             base.rstrip("/") + "/chat/completions",
             headers={"Authorization": "Bearer " + key},
-            json={
-                "model": model,
-                "messages": messages,
-                "temperature": 0,
-                "max_tokens": max_output,
-                "response_format": {"type": "json_object"},
-            },
+            json=request_body,
+            timeout=300 if mode == "local" else 30,
         )
         response.raise_for_status()
         output = response.json()

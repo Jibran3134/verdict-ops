@@ -1,0 +1,123 @@
+import asyncio
+import json
+
+import pytest
+import httpx
+from fastapi import HTTPException
+
+from app import agents, tools
+from jobs.finetune import merge, serve
+from tests.test_agents import run_payload
+
+
+def answer(evidence_id="source#c0", **changes):
+    return {"dimension": "demand_pain", "score": 3, "confidence": 0.7,
+            "evidence_ids": [evidence_id], "features": {}, "reason": "Fixture evidence assessment",
+            "rubric_version": "v1", "model": "fixture", **changes}
+
+
+@pytest.mark.parametrize("changes", [
+    {"score": 6}, {"dimension": "risk"}, {"evidence_ids": ["invented#c0"]},
+    {"score": None, "confidence": 0.7, "evidence_ids": []},
+    {"score": None, "confidence": 0, "evidence_ids": ["source#c0"]},
+    {"verdict": "GO"},
+])
+def test_score_endpoint_rejects_invalid_model_outputs(monkeypatch, changes):
+    monkeypatch.setattr(serve, "completion", lambda payload: {
+        "choices": [{"message": {"content": json.dumps(answer(**changes))}}], "usage": {}})
+    with pytest.raises(HTTPException) as error:
+        serve.score(serve.ScoreRequest(model="fixture", messages=[], dimension="demand_pain",
+                                      evidence_ids=["source#c0"]))
+    assert error.value.status_code == 502
+
+
+def test_score_endpoint_accepts_supported_score_and_clean_abstention(monkeypatch):
+    for result in [answer(), answer(score=None, confidence=0, evidence_ids=[])]:
+        monkeypatch.setattr(serve, "completion", lambda payload: {
+            "choices": [{"message": {"content": json.dumps(result)}}], "usage": {"prompt_tokens": 3}})
+        assert serve.score(serve.ScoreRequest(model="fixture", messages=[], dimension="demand_pain",
+                           evidence_ids=["source#c0"]))["score"]["score"] == result["score"]
+
+
+def test_invalid_local_abstention_retries_then_uses_hosted(repo, monkeypatch):
+    payload = run_payload(repo)
+    monkeypatch.setenv("MODEL_MODE", "local")
+    modes = []
+
+    async def recorded(repo, role, path, body):
+        modes.append(body["mode"])
+        result = answer(payload["evidence"][0]["evidence_id"])
+        if body["mode"] == "local":
+            result.update(score=None, confidence=0.7, evidence_ids=[])
+        return {"text": json.dumps(result), "model": body["mode"]}
+
+    monkeypatch.setattr(agents, "call", recorded)
+    result = asyncio.run(agents.score_group(repo, payload))
+    assert modes == ["local", "local", "hosted"]
+    assert result["scores"][0]["score"] == 3
+    assert result["scores"][0]["model"] == "hosted"
+
+
+def test_merge_rejects_wrong_weights_and_preserves_existing_output(tmp_path):
+    adapter = tmp_path / "adapter"
+    adapter.mkdir()
+    (adapter / "adapter_config.json").write_text(json.dumps({"base_model_name_or_path": merge.BASE}))
+    weights = adapter / "adapter_model.safetensors"
+    weights.write_bytes(b"fixture")
+    output = tmp_path / "merged"
+    with pytest.raises(ValueError, match="SHA256"):
+        merge.check_inputs(adapter, output, merge.ADAPTER_SHA256)
+    assert merge.check_inputs(adapter, output, merge.sha256(weights)) == merge.sha256(weights)
+    output.mkdir()
+    with pytest.raises(ValueError, match="preserve"):
+        merge.check_inputs(adapter, output, merge.sha256(weights))
+
+
+def test_groq_fallback_request_uses_recorded_reasoning_settings(repo, monkeypatch):
+    payload = run_payload(repo)
+    monkeypatch.setenv("HOSTED_BASE_URL", "https://api.groq.com/openai/v1")
+    monkeypatch.setenv("HOSTED_MODEL", "openai/gpt-oss-20b")
+    monkeypatch.setenv("HOSTED_API_KEY", "fixture-not-a-secret")
+    requests = []
+
+    async def recorded(method, url, **kwargs):
+        requests.append(kwargs)
+        return httpx.Response(200, request=httpx.Request(method, url), json={
+            "choices": [{"message": {"content": "{}"}}],
+            "usage": {"prompt_tokens": 2, "completion_tokens": 3}})
+
+    monkeypatch.setattr(tools, "client_request", recorded)
+    result = asyncio.run(tools.model_call(repo, {"run_id": payload["run_id"], "mode": "hosted",
+                                               "messages": [{"role": "user", "content": "Fixture"}]}))
+    assert result["model"] == "openai/gpt-oss-20b"
+    assert requests[0]["json"]["max_completion_tokens"] == 1500
+    assert requests[0]["json"]["reasoning_effort"] == "low"
+    assert "max_tokens" not in requests[0]["json"]
+
+
+def test_local_inference_counts_tokens_without_hosted_api_charges(monkeypatch):
+    reserved, settled, traces = [], [], []
+
+    class Ledger:
+        def reserve(self, run_id, **kwargs):
+            reserved.append(kwargs)
+
+        def settle(self, run_id, reservation, actual):
+            settled.append(actual)
+
+        def trace(self, *args, **kwargs):
+            traces.append(kwargs)
+
+    async def recorded(method, url, **kwargs):
+        return httpx.Response(200, request=httpx.Request(method, url), json={
+            "choices": [{"message": {"content": "{}"}}],
+            "usage": {"prompt_tokens": 902, "completion_tokens": 70}})
+
+    monkeypatch.setattr(tools, "client_request", recorded)
+    asyncio.run(tools.model_call(Ledger(), {"run_id": "local-fixture", "mode": "local",
+                                         "messages": [{"role": "user", "content": "Fixture"}]}))
+    assert reserved[0]["dollars"] == 0
+    assert reserved[0]["tokens"] > 0
+    assert settled == [0]
+    assert traces[0]["cost_usd"] == 0
+    assert traces[0]["tokens_in"] == 902 and traces[0]["tokens_out"] == 70

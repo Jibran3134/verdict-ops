@@ -62,6 +62,8 @@ async def score_dimensions(repo: Repository, payload: dict) -> dict:
                         e["evidence_id"] for e in evidence
                     }:
                         raise ValueError("Wrong dimension or unknown evidence IDs")
+                    if score.score is None and (score.confidence != 0 or score.evidence_ids):
+                        raise ValueError("Abstention must have zero confidence and no citations")
                     score.model = response["model"]
                     score.features = computed[dimension.value]
                     if assessment.get("risk_blocker") or assessment.get("duplicate_product"):

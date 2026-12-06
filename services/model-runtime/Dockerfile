@@ -1,8 +1,11 @@
 FROM python:3.12-slim@sha256:5b5fe805d367f8f5a359ded6ab2652b7f9a206453ee6ee789c0045ba6ec15016
 WORKDIR /app
-COPY requirements.txt requirements-ml.txt ./
-RUN pip install --no-cache-dir -r requirements.txt -r requirements-ml.txt && useradd --uid 10001 --create-home app
+COPY requirements-serving.txt ./
+RUN pip install --no-cache-dir torch==2.14.1 --index-url https://download.pytorch.org/whl/cpu \
+    && pip install --no-cache-dir -r requirements-serving.txt \
+    && useradd --uid 10001 --create-home app
 COPY jobs/finetune/serve.py ./serve.py
+COPY app/__init__.py app/schemas.py ./app/
 USER app
 ENV HF_HUB_OFFLINE=1 TRANSFORMERS_OFFLINE=1 MODEL_PATH=/models/scorer
 EXPOSE 8080

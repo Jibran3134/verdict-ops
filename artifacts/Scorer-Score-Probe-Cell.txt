@@ -1,0 +1,29 @@
+from google.colab import files
+from pathlib import Path
+import hashlib,subprocess,zipfile
+assert root.exists(), 'The previous runtime is unavailable; restore the saved adapter first'
+uploaded=files.upload()  # Upload the updated score_probe.py
+assert len(uploaded)==1
+raw=next(iter(uploaded.values()))
+assert hashlib.sha256(raw).hexdigest()=='107ca4e25940a8b5a130662e6e1f66e5fce20f35eec203962e27c503ea215ec8'
+probe=Path('/content/scorer-score-probe-v2.py')
+if probe.exists():
+    assert probe.read_bytes()==raw, 'Preserve a different existing script'
+else:
+    probe.write_bytes(raw)
+log=root/'data/runtime/score-probe-v2-console.log'
+assert not log.exists(), 'Preserve the existing v2 run; inspect its saved output first'
+with log.open('x',encoding='utf-8') as saved:
+    process=subprocess.Popen([python,'-u',str(probe),'--root',str(root)],cwd=root,env=run_env,stdout=subprocess.PIPE,stderr=subprocess.STDOUT,text=True,bufsize=1)
+    for line in process.stdout:
+        print(line,end='',flush=True)
+        saved.write(line);saved.flush()
+    returncode=process.wait()
+archive=root/'data/runtime/score-decision-probe-v2/scorer-score-decision-probe-v2-results.zip'
+if archive.exists():
+    with zipfile.ZipFile(archive,'a',zipfile.ZIP_DEFLATED) as z:
+        z.write(log,'console.log')
+    files.download(str(archive))
+else:
+    files.download(str(log))
+assert returncode==0, 'The actual error is now printed and saved; send the downloaded ZIP or console log'

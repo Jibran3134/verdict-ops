@@ -66,7 +66,7 @@ def main():
     settings = {"base": args.base, "adapter": str(args.adapter) if args.adapter else None,
         "examples": len(examples), "input_sha256": hashlib.sha256(args.examples.read_bytes()).hexdigest(),
         "selection_sha256": hashlib.sha256(args.selection.read_bytes()).hexdigest() if args.selection else None,
-        "greedy": True, "max_new_tokens": args.max_new_tokens, "quantization": "NF4 double quantization / float16 compute",
+        "greedy": True, "repetition_penalty": 1.0, "max_new_tokens": args.max_new_tokens, "quantization": "NF4 double quantization / float16 compute",
         "gpu": torch.cuda.get_device_name(0), "base_revision": getattr(model.config, "_commit_hash", None),
         "latency_scope": "Tokenization, generation and decoding; excludes model load",
         "cost_scope": "No hosted API calls; GPU/account charges are not measured by cost_usd",
@@ -80,7 +80,7 @@ def main():
                 add_generation_prompt=True, return_dict=False, return_tensors="pt").to(model.device)
             with torch.inference_mode():
                 outputs = model.generate(input_ids=inputs, attention_mask=torch.ones_like(inputs),
-                    max_new_tokens=args.max_new_tokens, do_sample=False, use_cache=True,
+                    max_new_tokens=args.max_new_tokens, do_sample=False, use_cache=True, repetition_penalty=1.0,
                     pad_token_id=tokenizer.eos_token_id)
             text = tokenizer.decode(outputs[0, inputs.shape[1]:], skip_special_tokens=True)
             torch.cuda.synchronize()
