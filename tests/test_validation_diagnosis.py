@@ -4,6 +4,7 @@ from pathlib import Path
 import pytest
 
 from jobs.finetune.validation_diagnosis import choose, messages, validation_rows
+from jobs.finetune.validation_report import summarize
 
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -45,3 +46,26 @@ def test_contract_changes_only_system_instructions_and_never_sends_gold():
     assert json.dumps(row) == original
     assert "never an array" in treatment[0]["content"]
     assert "Missing deployment conditions still require abstention" in treatment[0]["content"]
+
+
+def test_paired_report_counts_new_false_scores_and_keeps_all_numeric_references():
+    from app.schemas import DimensionScore
+    labels = {"a": {"dimension": "risk", "score": 2, "evidence": [{"evidence_id": "fixture"}]},
+              "b": {"dimension": "risk", "score": None, "evidence": [{"evidence_id": "fixture"}]}}
+    def prediction(identifier, variant, score):
+        value = DimensionScore(dimension="risk", score=score, confidence=0 if score is None else 0.5,
+                               evidence_ids=[] if score is None else ["fixture"], reason="Unit-test fixture")
+        return {"example_id": identifier, "variant": variant, "output": value.model_dump_json(),
+                "latency_ms": 1, "cost_usd": 0}
+    rows = [prediction("a", "original", None), prediction("a", "clarified", 2),
+            prediction("b", "original", None), prediction("b", "clarified", 5)]
+    result = summarize(rows, labels)
+    assert result["variants"]["original"]["unexpected_abstentions"] == 1
+    assert result["variants"]["clarified"]["within_one_point"] == 1
+    assert result["variants"]["clarified"]["numeric_predictions_on_abstention_references"] == 1
+    assert result["variants"]["clarified"]["abstention_agreement"] == 0
+    assert result["paired_within_one_or_correct_abstention"] == {"original_only": 1, "clarified_only": 1}
+    with pytest.raises(ValueError, match="once"):
+        summarize(rows[:-1], labels)
+    with pytest.raises(ValueError, match="once"):
+        summarize(rows + [rows[0]], labels)
