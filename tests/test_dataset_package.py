@@ -66,8 +66,9 @@ def test_dataset_package_has_exact_sums_and_valid_integrity_hashes():
 class RecordedTokenizer:
     pad_token_id = 0
 
-    def apply_chat_template(self, messages, tokenize, add_generation_prompt):
+    def apply_chat_template(self, messages, tokenize, add_generation_prompt, return_dict=None):
         assert tokenize
+        assert return_dict is False  # Transformers 5 returns BatchEncoding by default.
         return [10, 11, 12] if add_generation_prompt else [10, 11, 12, 20, 21]
 
 
@@ -81,6 +82,16 @@ def test_loss_mask_preserves_every_answer_token_and_ignores_prompt_and_padding()
 def test_sequence_overflow_fails_instead_of_silently_truncating_supervision():
     with pytest.raises(ValueError, match="needs 5 tokens"):
         encode_training_example({"idea_id": "fixture", "messages": [{}, {}, {}]}, RecordedTokenizer(), 4)
+
+
+def test_dynamic_padding_preserves_supervision_without_fixed_length_waste():
+    row = {"idea_id": "fixture", "messages": [{}, {}, {}]}
+    result = encode_training_example(row, RecordedTokenizer(), 8, pad_to_max_length=False)
+    assert result["input_ids"] == [10, 11, 12, 20, 21]
+    assert result["attention_mask"] == [1, 1, 1, 1, 1]
+    assert result["labels"] == [-100, -100, -100, 20, 21]
+    with pytest.raises(ValueError, match="needs 5 tokens"):
+        encode_training_example(row, RecordedTokenizer(), 4, pad_to_max_length=False)
 
 
 def test_unmodified_review_csv_roundtrip_never_creates_human_labels():

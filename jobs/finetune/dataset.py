@@ -5,18 +5,18 @@ from pathlib import Path
 from app.schemas import DIMENSIONS, DimensionScore, Evidence, IdeaInput, Profile
 
 
-def encode_training_example(row, tokenizer, max_length):
+def encode_training_example(row, tokenizer, max_length, pad_to_max_length=True):
     """Reject oversized sequences before training; never cut away the target JSON."""
     messages = row["messages"]
-    prompt_ids = tokenizer.apply_chat_template(messages[:-1], tokenize=True, add_generation_prompt=True)
-    full_ids = tokenizer.apply_chat_template(messages, tokenize=True, add_generation_prompt=False)
+    prompt_ids = tokenizer.apply_chat_template(messages[:-1], tokenize=True, add_generation_prompt=True, return_dict=False)
+    full_ids = tokenizer.apply_chat_template(messages, tokenize=True, add_generation_prompt=False, return_dict=False)
     identifier = row.get("example_id", row.get("idea_id", "unknown"))
     if len(full_ids) > max_length:
         raise ValueError(f"Example {identifier} needs {len(full_ids)} tokens; --max-length is {max_length}. "
                          "Curate shorter context or increase the sequence budget; no target was truncated.")
     if full_ids[:len(prompt_ids)] != prompt_ids or len(prompt_ids) >= len(full_ids):
         raise ValueError(f"Example {identifier} has an invalid assistant boundary or no supervised target")
-    pad_count = max_length - len(full_ids)
+    pad_count = max_length - len(full_ids) if pad_to_max_length else 0
     return {
         "input_ids": full_ids + [tokenizer.pad_token_id] * pad_count,
         "attention_mask": [1] * len(full_ids) + [0] * pad_count,

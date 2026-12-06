@@ -2,6 +2,9 @@
 
 import argparse
 import json
+import hashlib
+import importlib.metadata
+import time
 from pathlib import Path
 
 from jobs.finetune.dataset import encode_training_example, validate_and_split, validate_project_three_way
@@ -36,9 +39,9 @@ def main():
         AutoModelForCausalLM,
         AutoTokenizer,
         BitsAndBytesConfig,
+        DataCollatorForSeq2Seq,
         Trainer,
         TrainingArguments,
-        default_data_collator,
     )
 
     if not torch.cuda.is_available():
@@ -48,12 +51,12 @@ def main():
     tokenizer.padding_side = "right"
     # Fail token preflight before allocating model weights or starting a GPU run.
     training = Dataset.from_list(train).map(
-        lambda row: encode_training_example(row, tokenizer, args.max_length), remove_columns=list(train[0]),
+        lambda row: encode_training_example(row, tokenizer, args.max_length, pad_to_max_length=False), remove_columns=list(train[0]),
     )
     evaluation = Dataset.from_list(validation).map(
-        lambda row: encode_training_example(row, tokenizer, args.max_length), remove_columns=list(validation[0]),
+        lambda row: encode_training_example(row, tokenizer, args.max_length, pad_to_max_length=False), remove_columns=list(validation[0]),
     )
-    kwargs = {"device_map": "auto", "torch_dtype": torch.float16}
+    kwargs = {"device_map": "auto", "dtype": torch.float16, "attn_implementation": "sdpa"}
     if args.qlora:
         kwargs["quantization_config"] = BitsAndBytesConfig(
             load_in_4bit=True,
@@ -86,6 +89,10 @@ def main():
         logging_steps=10,
         eval_strategy="epoch",
         save_strategy="epoch",
+        load_best_model_at_end=True,
+        metric_for_best_model="eval_loss",
+        greater_is_better=False,
+        save_total_limit=2,
         report_to="none",
         seed=42,
         gradient_checkpointing=True,
@@ -95,11 +102,32 @@ def main():
         args=settings,
         train_dataset=training,
         eval_dataset=evaluation,
-        data_collator=default_data_collator,
+        data_collator=DataCollatorForSeq2Seq(tokenizer=tokenizer, padding=True, label_pad_token_id=-100, pad_to_multiple_of=8),
     )
-    trainer.train()
+    args.output.mkdir(parents=True, exist_ok=True)
+    run = {
+        "status": "starting", "dataset_sha256": hashlib.sha256(args.dataset.read_bytes()).hexdigest(),
+        "gpu": torch.cuda.get_device_name(0), "cuda": torch.version.cuda,
+        "versions": {name: importlib.metadata.version(name) for name in
+                     ("torch", "transformers", "peft", "datasets", "accelerate", "bitsandbytes")},
+        "base_model": args.base, "epochs": args.epochs, "rank": 16, "learning_rate": 2e-4,
+        "batch_size": 1, "gradient_accumulation": 8, "max_length": args.max_length,
+        "dynamic_padding": True, "qlora": args.qlora, "seed": 42, "checkpoint_selection": "lowest validation loss",
+        "train_examples": len(train), "validation_examples": len(validation),
+        "final_test_examples_not_used_for_fitting": len(final_test),
+    }
+    (args.output / "run-metadata.json").write_text(json.dumps(run, indent=2), encoding="utf-8")
+    started = time.perf_counter()
+    result = trainer.train()
     trainer.save_model(str(args.output))
+    trainer.save_state()
     tokenizer.save_pretrained(str(args.output))
+    run.update(status="completed", elapsed_seconds=time.perf_counter() - started,
+               metrics=result.metrics, best_checkpoint=trainer.state.best_model_checkpoint,
+               best_validation_loss=trainer.state.best_metric,
+               peak_gpu_allocated_bytes=torch.cuda.max_memory_allocated())
+    (args.output / "run-metadata.json").write_text(json.dumps(run, indent=2), encoding="utf-8")
+    (args.output / "log-history.json").write_text(json.dumps(trainer.state.log_history, indent=2), encoding="utf-8")
     (args.output / "training-settings.json").write_text(
         json.dumps(
             {
