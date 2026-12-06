@@ -1,0 +1,233 @@
+{
+  "backend": "live-kb-direct",
+  "semantic_model_configured": true,
+  "retrieval": {
+    "queries": 20,
+    "k": 5,
+    "hit_at_k": 0.85,
+    "recall_at_k": 0.85,
+    "mrr": 0.7916666666666667,
+    "details": [
+      {
+        "query": "what does yield do inside a python function",
+        "retrieved": [
+          "card_af11bfff45a4254e",
+          "card_f8aabf7d29cb1aec",
+          "card_ddb507ae4e8f169d",
+          "card_41e753a25158e844",
+          "card_abfb32df625a1cf1"
+        ],
+        "hit": true
+      },
+      {
+        "query": "why do people write if __name__ == \"__main__\" in scripts",
+        "retrieved": [
+          "card_dcf5423c954d84b2",
+          "card_df3f4230a025eac4",
+          "card_5e8fdb12ab995f41",
+          "card_7a31ec07564f7269",
+          "card_111b4d007f863062"
+        ],
+        "hit": true
+      },
+      {
+        "query": "is there a one line if else in python",
+        "retrieved": [
+          "card_e5ad30902812346c",
+          "card_0683c551397a2fc5",
+          "card_26accd19812ba40a",
+          "card_7785c5ceb1532f8a",
+          "card_217222b5f618ec22"
+        ],
+        "hit": false
+      },
+      {
+        "query": "what are metaclasses and when would i use one",
+        "retrieved": [
+          "card_598ab27715612d3c",
+          "card_0fff4648e3aeda38",
+          "card_a1f36c050b2e358e",
+          "card_d8c3127d4dc154b1",
+          "card_1061e9eff343daf4"
+        ],
+        "hit": true
+      },
+      {
+        "query": "how do i check if a file is there before opening it",
+        "retrieved": [
+          "card_367b653a913ce6e8",
+          "card_9611b1ef20742d5f",
+          "card_68cdf2cfee274e06",
+          "card_20e0465743684106",
+          "card_c82b38f96f9afc50"
+        ],
+        "hit": true
+      },
+      {
+        "query": "how to combine two dictionaries into one",
+        "retrieved": [
+          "card_747fb8bbbf620808",
+          "card_498f1ef56dfab588",
+          "card_b59b94cbfd324fb7",
+          "card_2563832c6daf2d3b",
+          "card_be822afec5610edc"
+        ],
+        "hit": true
+      },
+      {
+        "query": "how can i run a terminal command from python",
+        "retrieved": [
+          "card_696cfad59415f90a",
+          "card_563589c749cb6a89",
+          "card_6c425ad414ce91a9",
+          "card_6a9d12ed5618510f",
+          "card_249761e6647ad625"
+        ],
+        "hit": false
+      },
+      {
+        "query": "make a folder and any missing folders above it",
+        "retrieved": [
+          "card_7e863c7f6ef1f538",
+          "card_42e508082c2c8248",
+          "card_ca073a3b5fc29580",
+          "card_9ecffb9d5b60d85c",
+          "card_04fb07b474322a99"
+        ],
+        "hit": true
+      },
+      {
+        "query": "get the index number while looping over a list",
+        "retrieved": [
+          "card_0f5414963801f229",
+          "card_94c98b14cf3bb298",
+          "card_535c034b6719fbf9",
+          "card_7ad50b806dbb80fb",
+          "card_7a4cb0b19c80f063"
+        ],
+        "hit": false
+      },
+      {
+        "query": "turn a list of lists into one single list",
+        "retrieved": [
+          "card_e65e76a24edeb930",
+          "card_7b479396441f238a",
+          "card_7e3deaceedb39904",
+          "card_498f1ef56dfab588",
+          "card_ebcecdcb924434d4"
+        ],
+        "hit": true
+      },
+      {
+        "query": "difference between static method and class method",
+        "retrieved": [
+          "card_2729c6e14edf2931",
+          "card_31d368b862268714",
+          "card_fd2124a791ce4548",
+          "card_ab03cd5dd52068ac",
+          "card_e59b26c97a9d9d7c"
+        ],
+        "hit": true
+      },
+      {
+        "query": "how does a[1:3] work when i cut a list",
+        "retrieved": [
+          "card_be089866db6184c2",
+          "card_0eca07d4a3bf65dc",
+          "card_1876bd477edef4f5",
+          "card_7e3deaceedb39904",
+          "card_535c034b6719fbf9"
+        ],
+        "hit": true
+      },
+      {
+        "query": "loop through each row of a pandas dataframe",
+        "retrieved": [
+          "card_c8bf3198059471c4",
+          "card_84828f17815a79fc",
+          "card_1ecb7bc6372471b8",
+          "card_3948f91ea66ab59f",
+          "card_4cb9f9d6a8e21d9f"
+        ],
+        "hit": true
+      },
+      {
+        "query": "how do i get the current time in python",
+        "retrieved": [
+          "card_feb95fb93aa5ab6d",
+          "card_e31aa514774774fc",
+          "card_35d7d09ee9479349",
+          "card_845150f043e2d175",
+          "card_3a552997fcef3f61"
+        ],
+        "hit": true
+      },
+      {
+        "query": "copy a file from one folder to another",
+        "retrieved": [
+          "card_e09235c972f530f6",
+          "card_8c796088fc934e98",
+          "card_9ecffb9d5b60d85c",
+          "card_b59b94cbfd324fb7",
+          "card_bc8f80ea6df862fb"
+        ],
+        "hit": true
+      },
+      {
+        "query": "handle two different errors in one except line",
+        "retrieved": [
+          "card_faff1cb4754e6391",
+          "card_e5ad30902812346c",
+          "card_f4a3ec81f57ef751",
+          "card_02ce25f3e873256f",
+          "card_b101699deb835521"
+        ],
+        "hit": true
+      },
+      {
+        "query": "change bytes into a normal string",
+        "retrieved": [
+          "card_07db1599219f65c1",
+          "card_ad33d7822af3c864",
+          "card_cb54db6ef08bb183",
+          "card_6a568eabda7bae14",
+          "card_833db77da527f16d"
+        ],
+        "hit": true
+      },
+      {
+        "query": "what is the difference between str and repr",
+        "retrieved": [
+          "card_6856d606a9d13ab1",
+          "card_a7325c71164cd33b",
+          "card_790fc0e15e5fe512",
+          "card_f23e9caf6faa8e06",
+          "card_289c7b55dbee30ca"
+        ],
+        "hit": true
+      },
+      {
+        "query": "how to read an environment variable",
+        "retrieved": [
+          "card_0622e75ed812fef9",
+          "card_5fbeba89c4d06890",
+          "card_0e08d0c4c72e3ee4",
+          "card_6a568eabda7bae14",
+          "card_696cfad59415f90a"
+        ],
+        "hit": true
+      },
+      {
+        "query": "sort a dict by its values",
+        "retrieved": [
+          "card_9c84169afb945a71",
+          "card_7d07233604496626",
+          "card_51829b8129136fcb",
+          "card_36c632e0e7c7b5c2",
+          "card_095096069b5a96a6"
+        ],
+        "hit": true
+      }
+    ]
+  }
+}
