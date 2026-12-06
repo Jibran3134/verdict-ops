@@ -18,33 +18,87 @@
   "examples": [
     {
       "score": 0,
-      "illustration": "Dominant direct clones",
-      "note": "Rubric anchor illustration; not a human-labeled training example."
+      "input": {
+        "scenario": "In the explicitly defined five-product classroom inventory, the established default product serves the same students and implements every proposed core feature.",
+        "scope": "Hypothetical worked teaching case; all supplied conditions are assumptions, not collected observations."
+      },
+      "expected": {
+        "dimension": "competition",
+        "score": 0,
+        "rubric_version": "v1"
+      },
+      "reason": "A dominant direct equivalent in the stated inventory matches0.",
+      "note": "AI-authored worked rubric example, not a real source record, human annotation, training row or evaluation result. Runtime evidence IDs must refer to real supplied evidence; no fake citations are created here."
     },
     {
       "score": 1,
-      "illustration": "Many strong direct competitors",
-      "note": "Rubric anchor illustration; not a human-labeled training example."
+      "input": {
+        "scenario": "The complete supplied six-product inventory contains five actively maintained direct alternatives for the same user and workflow.",
+        "scope": "Hypothetical worked teaching case; all supplied conditions are assumptions, not collected observations."
+      },
+      "expected": {
+        "dimension": "competition",
+        "score": 1,
+        "rubric_version": "v1"
+      },
+      "reason": "Many strong direct alternatives make the competitive situation unfavorable, matching1.",
+      "note": "AI-authored worked rubric example, not a real source record, human annotation, training row or evaluation result. Runtime evidence IDs must refer to real supplied evidence; no fake citations are created here."
     },
     {
       "score": 2,
-      "illustration": "Crowded market",
-      "note": "Rubric anchor illustration; not a human-labeled training example."
+      "input": {
+        "scenario": "A supplied inventory shows four usable direct alternatives and several partial substitutes, with no narrower segment advantage established.",
+        "scope": "Hypothetical worked teaching case; all supplied conditions are assumptions, not collected observations."
+      },
+      "expected": {
+        "dimension": "competition",
+        "score": 2,
+        "rubric_version": "v1"
+      },
+      "reason": "The bounded category is crowded, matching2; this is not a global market census.",
+      "note": "AI-authored worked rubric example, not a real source record, human annotation, training row or evaluation result. Runtime evidence IDs must refer to real supplied evidence; no fake citations are created here."
     },
     {
       "score": 3,
-      "illustration": "Several competitors but a reachable segment",
-      "note": "Rubric anchor illustration; not a human-labeled training example."
+      "input": {
+        "scenario": "Three supplied products address the general task, but the proposed offline classroom segment is explicitly reachable and has different deployment constraints.",
+        "scope": "Hypothetical worked teaching case; all supplied conditions are assumptions, not collected observations."
+      },
+      "expected": {
+        "dimension": "competition",
+        "score": 3,
+        "rubric_version": "v1"
+      },
+      "reason": "Competition remains, but an evidenced reachable segment supports3 rather than absence of rivals.",
+      "note": "AI-authored worked rubric example, not a real source record, human annotation, training row or evaluation result. Runtime evidence IDs must refer to real supplied evidence; no fake citations are created here."
     },
     {
       "score": 4,
-      "illustration": "Few direct competitors",
-      "note": "Rubric anchor illustration; not a human-labeled training example."
+      "input": {
+        "scenario": "An explicitly complete inventory for a closed course procurement exercise contains one direct alternative and four products serving different workflows.",
+        "scope": "Hypothetical worked teaching case; all supplied conditions are assumptions, not collected observations."
+      },
+      "expected": {
+        "dimension": "competition",
+        "score": 4,
+        "rubric_version": "v1"
+      },
+      "reason": "Few direct alternatives within the defined universe support4; related products are not automatically direct competitors.",
+      "note": "AI-authored worked rubric example, not a real source record, human annotation, training row or evaluation result. Runtime evidence IDs must refer to real supplied evidence; no fake citations are created here."
     },
     {
       "score": 5,
-      "illustration": "No strong direct competitor in adequately covered evidence",
-      "note": "Rubric anchor illustration; not a human-labeled training example."
+      "input": {
+        "scenario": "All eight eligible products in an explicitly closed, fully inspected procurement inventory are assessed against the same-user/core-feature criteria; none is a strong direct alternative.",
+        "scope": "Hypothetical worked teaching case; all supplied conditions are assumptions, not collected observations."
+      },
+      "expected": {
+        "dimension": "competition",
+        "score": 5,
+        "rubric_version": "v1"
+      },
+      "reason": "Adequate complete coverage of this bounded universe supports5 only for the stated exercise, never a claim that no competitor exists publicly.",
+      "note": "AI-authored worked rubric example, not a real source record, human annotation, training row or evaluation result. Runtime evidence IDs must refer to real supplied evidence; no fake citations are created here."
     }
   ]
 }

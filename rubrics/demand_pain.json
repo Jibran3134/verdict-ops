@@ -18,33 +18,87 @@
   "examples": [
     {
       "score": 0,
-      "illustration": "No supported problem",
-      "note": "Rubric anchor illustration; not a human-labeled training example."
+      "input": {
+        "scenario": "A bounded review of five supplied reports finds only release announcements; none describes the proposed problem.",
+        "scope": "Hypothetical worked teaching case; all supplied conditions are assumptions, not collected observations."
+      },
+      "expected": {
+        "dimension": "demand_pain",
+        "score": 0,
+        "rubric_version": "v1"
+      },
+      "reason": "The assessed reports provide no supported problem, so the bounded evidence supports 0; this is not a claim about all users.",
+      "note": "AI-authored worked rubric example, not a real source record, human annotation, training row or evaluation result. Runtime evidence IDs must refer to real supplied evidence; no fake citations are created here."
     },
     {
       "score": 1,
-      "illustration": "One weak mention",
-      "note": "Rubric anchor illustration; not a human-labeled training example."
+      "input": {
+        "scenario": "One supplied student report mentions the problem once, with no recurrence or trend information.",
+        "scope": "Hypothetical worked teaching case; all supplied conditions are assumptions, not collected observations."
+      },
+      "expected": {
+        "dimension": "demand_pain",
+        "score": 1,
+        "rubric_version": "v1"
+      },
+      "reason": "A single weak mention matches level1; no widespread demand or growth is inferred.",
+      "note": "AI-authored worked rubric example, not a real source record, human annotation, training row or evaluation result. Runtime evidence IDs must refer to real supplied evidence; no fake citations are created here."
     },
     {
       "score": 2,
-      "illustration": "Occasional problem",
-      "note": "Rubric anchor illustration; not a human-labeled training example."
+      "input": {
+        "scenario": "Two unrelated reports describe occasional instances, with long gaps and no recurring workflow disruption.",
+        "scope": "Hypothetical worked teaching case; all supplied conditions are assumptions, not collected observations."
+      },
+      "expected": {
+        "dimension": "demand_pain",
+        "score": 2,
+        "rubric_version": "v1"
+      },
+      "reason": "The problem appears occasionally, matching level2 rather than sustained recurrence.",
+      "note": "AI-authored worked rubric example, not a real source record, human annotation, training row or evaluation result. Runtime evidence IDs must refer to real supplied evidence; no fake citations are created here."
     },
     {
       "score": 3,
-      "illustration": "Recurring problem in several independent records",
-      "note": "Rubric anchor illustration; not a human-labeled training example."
+      "input": {
+        "scenario": "Four independent reports describe the same weekly manual task; all come from one platform.",
+        "scope": "Hypothetical worked teaching case; all supplied conditions are assumptions, not collected observations."
+      },
+      "expected": {
+        "dimension": "demand_pain",
+        "score": 3,
+        "rubric_version": "v1"
+      },
+      "reason": "Repeated independent records support recurring pain, but cross-platform strength is not established.",
+      "note": "AI-authored worked rubric example, not a real source record, human annotation, training row or evaluation result. Runtime evidence IDs must refer to real supplied evidence; no fake citations are created here."
     },
     {
       "score": 4,
-      "illustration": "Strong recurring pain across platforms",
-      "note": "Rubric anchor illustration; not a human-labeled training example."
+      "input": {
+        "scenario": "Six independent reports across two platforms describe repeated blocked work and the same costly workaround; no time-series growth is supplied.",
+        "scope": "Hypothetical worked teaching case; all supplied conditions are assumptions, not collected observations."
+      },
+      "expected": {
+        "dimension": "demand_pain",
+        "score": 4,
+        "rubric_version": "v1"
+      },
+      "reason": "Strong repeated cross-platform pain supports4; absent growth evidence prevents5.",
+      "note": "AI-authored worked rubric example, not a real source record, human annotation, training row or evaluation result. Runtime evidence IDs must refer to real supplied evidence; no fake citations are created here."
     },
     {
       "score": 5,
-      "illustration": "Widespread recurring pain with historical growth evidence",
-      "note": "Rubric anchor illustration; not a human-labeled training example."
+      "input": {
+        "scenario": "A dated bounded corpus contains the recurring problem in twelve independent organizations on three platforms, increasing from two to five to nine distinct reports across comparable consecutive windows.",
+        "scope": "Hypothetical worked teaching case; all supplied conditions are assumptions, not collected observations."
+      },
+      "expected": {
+        "dimension": "demand_pain",
+        "score": 5,
+        "rubric_version": "v1"
+      },
+      "reason": "Recurring cross-platform reports and an explicit historical increase support5 within this corpus; report counts do not establish willingness to pay.",
+      "note": "AI-authored worked rubric example, not a real source record, human annotation, training row or evaluation result. Runtime evidence IDs must refer to real supplied evidence; no fake citations are created here."
     }
   ]
 }

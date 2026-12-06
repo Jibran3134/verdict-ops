@@ -18,33 +18,87 @@
   "examples": [
     {
       "score": 0,
-      "illustration": "Cannot fit hours or compute",
-      "note": "Rubric anchor illustration; not a human-labeled training example."
+      "input": {
+        "scenario": "Hypothetical team capacity is40hours on a laptop; the explicitly scoped prototype requires120hours and an unavailable dedicated GPU.",
+        "scope": "Hypothetical worked teaching case; all supplied conditions are assumptions, not collected observations."
+      },
+      "expected": {
+        "dimension": "feasibility",
+        "score": 0,
+        "rubric_version": "v1"
+      },
+      "reason": "Both time and compute fail the supplied plan, matching0.",
+      "note": "AI-authored worked rubric example, not a real source record, human annotation, training row or evaluation result. Runtime evidence IDs must refer to real supplied evidence; no fake citations are created here."
     },
     {
       "score": 1,
-      "illustration": "Major skill/time shortfall",
-      "note": "Rubric anchor illustration; not a human-labeled training example."
+      "input": {
+        "scenario": "A hypothetical team has60hours and basic Python; the scoped build needs95hours plus an unfamiliar mandatory mobile stack.",
+        "scope": "Hypothetical worked teaching case; all supplied conditions are assumptions, not collected observations."
+      },
+      "expected": {
+        "dimension": "feasibility",
+        "score": 1,
+        "rubric_version": "v1"
+      },
+      "reason": "A major skill/time shortfall supports1.",
+      "note": "AI-authored worked rubric example, not a real source record, human annotation, training row or evaluation result. Runtime evidence IDs must refer to real supplied evidence; no fake citations are created here."
     },
     {
       "score": 2,
-      "illustration": "Several substantial constraints",
-      "note": "Rubric anchor illustration; not a human-labeled training example."
+      "input": {
+        "scenario": "A hypothetical team has80hours; the70hour estimate excludes unfamiliar deployment work and depends on an unconfirmed paid API.",
+        "scope": "Hypothetical worked teaching case; all supplied conditions are assumptions, not collected observations."
+      },
+      "expected": {
+        "dimension": "feasibility",
+        "score": 2,
+        "rubric_version": "v1"
+      },
+      "reason": "Several substantial unresolved constraints support2, despite the nominal estimate fitting.",
+      "note": "AI-authored worked rubric example, not a real source record, human annotation, training row or evaluation result. Runtime evidence IDs must refer to real supplied evidence; no fake citations are created here."
     },
     {
       "score": 3,
-      "illustration": "Fits with limited margin",
-      "note": "Rubric anchor illustration; not a human-labeled training example."
+      "input": {
+        "scenario": "A hypothetical team has80hours, the required skills and confirmed laptop tooling; scoped implementation plus testing is estimated at75hours.",
+        "scope": "Hypothetical worked teaching case; all supplied conditions are assumptions, not collected observations."
+      },
+      "expected": {
+        "dimension": "feasibility",
+        "score": 3,
+        "rubric_version": "v1"
+      },
+      "reason": "The plan fits but has only5hours margin, matching3; the estimate is an assumption, not measured productivity.",
+      "note": "AI-authored worked rubric example, not a real source record, human annotation, training row or evaluation result. Runtime evidence IDs must refer to real supplied evidence; no fake citations are created here."
     },
     {
       "score": 4,
-      "illustration": "Fits with reasonable margin",
-      "note": "Rubric anchor illustration; not a human-labeled training example."
+      "input": {
+        "scenario": "A hypothetical team has80hours, matching skills and confirmed local tooling; implementation, testing and deployment total60estimated hours.",
+        "scope": "Hypothetical worked teaching case; all supplied conditions are assumptions, not collected observations."
+      },
+      "expected": {
+        "dimension": "feasibility",
+        "score": 4,
+        "rubric_version": "v1"
+      },
+      "reason": "A20hour buffer and available resources support4.",
+      "note": "AI-authored worked rubric example, not a real source record, human annotation, training row or evaluation result. Runtime evidence IDs must refer to real supplied evidence; no fake citations are created here."
     },
     {
       "score": 5,
-      "illustration": "Fits hours, skills and compute with substantial margin",
-      "note": "Rubric anchor illustration; not a human-labeled training example."
+      "input": {
+        "scenario": "A hypothetical team has100hours and prior experience in every required component; the bounded prototype plus tests is estimated at40hours and runs on its existing laptop.",
+        "scope": "Hypothetical worked teaching case; all supplied conditions are assumptions, not collected observations."
+      },
+      "expected": {
+        "dimension": "feasibility",
+        "score": 5,
+        "rubric_version": "v1"
+      },
+      "reason": "Hours, skills and compute fit with substantial60hour margin, supporting5 within the explicitly supplied plan.",
+      "note": "AI-authored worked rubric example, not a real source record, human annotation, training row or evaluation result. Runtime evidence IDs must refer to real supplied evidence; no fake citations are created here."
     }
   ]
 }

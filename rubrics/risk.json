@@ -18,33 +18,87 @@
   "examples": [
     {
       "score": 0,
-      "illustration": "Legal or safety blocker",
-      "note": "Rubric anchor illustration; not a human-labeled training example."
+      "input": {
+        "scenario": "A hypothetical proposal is explicitly conditioned on distributing a dataset whose stated license forbids redistribution; no alternative source or permission is available.",
+        "scope": "Hypothetical worked teaching case; all supplied conditions are assumptions, not collected observations."
+      },
+      "expected": {
+        "dimension": "risk",
+        "score": 0,
+        "rubric_version": "v1"
+      },
+      "reason": "A named unresolved license blocker supports0; this is a teaching condition, not legal advice about an actual dataset.",
+      "note": "AI-authored worked rubric example, not a real source record, human annotation, training row or evaluation result. Runtime evidence IDs must refer to real supplied evidence; no fake citations are created here."
     },
     {
       "score": 1,
-      "illustration": "Major privacy/safety/platform dependency",
-      "note": "Rubric anchor illustration; not a human-labeled training example."
+      "input": {
+        "scenario": "A hypothetical student service would store identifiable health records and make consequential recommendations without an approved privacy or safety process.",
+        "scope": "Hypothetical worked teaching case; all supplied conditions are assumptions, not collected observations."
+      },
+      "expected": {
+        "dimension": "risk",
+        "score": 1,
+        "rubric_version": "v1"
+      },
+      "reason": "Major unmanaged privacy/safety exposure supports1; scope or safeguards must change before deployment.",
+      "note": "AI-authored worked rubric example, not a real source record, human annotation, training row or evaluation result. Runtime evidence IDs must refer to real supplied evidence; no fake citations are created here."
     },
     {
       "score": 2,
-      "illustration": "Several material risks",
-      "note": "Rubric anchor illustration; not a human-labeled training example."
+      "input": {
+        "scenario": "A hypothetical public service collects identifiable contact data, relies on one unstable external API and permits uploads, with only partial safeguards specified.",
+        "scope": "Hypothetical worked teaching case; all supplied conditions are assumptions, not collected observations."
+      },
+      "expected": {
+        "dimension": "risk",
+        "score": 2,
+        "rubric_version": "v1"
+      },
+      "reason": "Several material privacy, dependency and input risks support2.",
+      "note": "AI-authored worked rubric example, not a real source record, human annotation, training row or evaluation result. Runtime evidence IDs must refer to real supplied evidence; no fake citations are created here."
     },
     {
       "score": 3,
-      "illustration": "Manageable risks with mitigation",
-      "note": "Rubric anchor illustration; not a human-labeled training example."
+      "input": {
+        "scenario": "The hypothetical service minimizes retained data, limits uploads, documents deletion and has a fallback for its permitted API dependency, but still processes ordinary user input.",
+        "scope": "Hypothetical worked teaching case; all supplied conditions are assumptions, not collected observations."
+      },
+      "expected": {
+        "dimension": "risk",
+        "score": 3,
+        "rubric_version": "v1"
+      },
+      "reason": "Explicit mitigations make identified risks manageable, matching3; they do not prove risk is zero.",
+      "note": "AI-authored worked rubric example, not a real source record, human annotation, training row or evaluation result. Runtime evidence IDs must refer to real supplied evidence; no fake citations are created here."
     },
     {
       "score": 4,
-      "illustration": "Low residual risk",
-      "note": "Rubric anchor illustration; not a human-labeled training example."
+      "input": {
+        "scenario": "A hypothetical local tool uses permissioned non-sensitive documents, denies network calls, treats content as inert text and tests deletion and resource limits.",
+        "scope": "Hypothetical worked teaching case; all supplied conditions are assumptions, not collected observations."
+      },
+      "expected": {
+        "dimension": "risk",
+        "score": 4,
+        "rubric_version": "v1"
+      },
+      "reason": "An explicit assessed design leaves low residual risk, matching4.",
+      "note": "AI-authored worked rubric example, not a real source record, human annotation, training row or evaluation result. Runtime evidence IDs must refer to real supplied evidence; no fake citations are created here."
     },
     {
       "score": 5,
-      "illustration": "No material concern after an explicit evidence-backed assessment",
-      "note": "Rubric anchor illustration; not a human-labeled training example."
+      "input": {
+        "scenario": "A closed teaching exercise is limited to immutable hand-authored non-personal fixtures, no network, no input execution, no accounts, no physical actuation and no real-world decisions; the full declared scope is explicitly assessed.",
+        "scope": "Hypothetical worked teaching case; all supplied conditions are assumptions, not collected observations."
+      },
+      "expected": {
+        "dimension": "risk",
+        "score": 5,
+        "rubric_version": "v1"
+      },
+      "reason": "No material concern is identified within this tightly bounded assessed exercise, supporting5; no guarantee extends to deployment or unassessed behavior.",
+      "note": "AI-authored worked rubric example, not a real source record, human annotation, training row or evaluation result. Runtime evidence IDs must refer to real supplied evidence; no fake citations are created here."
     }
   ]
 }

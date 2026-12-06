@@ -18,33 +18,87 @@
   "examples": [
     {
       "score": 0,
-      "illustration": "No alignment or demonstrable outcome",
-      "note": "Rubric anchor illustration; not a human-labeled training example."
+      "input": {
+        "scenario": "The hypothetical goal is demonstrating database transactions, but the proposed copied static page adds no persistence and has no planned demonstration.",
+        "scope": "Hypothetical worked teaching case; all supplied conditions are assumptions, not collected observations."
+      },
+      "expected": {
+        "dimension": "learning",
+        "score": 0,
+        "rubric_version": "v1"
+      },
+      "reason": "No goal alignment or demonstrable learning outcome supports0.",
+      "note": "AI-authored worked rubric example, not a real source record, human annotation, training row or evaluation result. Runtime evidence IDs must refer to real supplied evidence; no fake citations are created here."
     },
     {
       "score": 1,
-      "illustration": "Minimal new learning",
-      "note": "Rubric anchor illustration; not a human-labeled training example."
+      "input": {
+        "scenario": "A hypothetical student already knows static HTML; the plan only changes text in an existing template and repeats familiar steps.",
+        "scope": "Hypothetical worked teaching case; all supplied conditions are assumptions, not collected observations."
+      },
+      "expected": {
+        "dimension": "learning",
+        "score": 1,
+        "rubric_version": "v1"
+      },
+      "reason": "Minimal new learning supports1.",
+      "note": "AI-authored worked rubric example, not a real source record, human annotation, training row or evaluation result. Runtime evidence IDs must refer to real supplied evidence; no fake citations are created here."
     },
     {
       "score": 2,
-      "illustration": "Some relevant skills",
-      "note": "Rubric anchor illustration; not a human-labeled training example."
+      "input": {
+        "scenario": "The hypothetical goal is backend development; the scoped task adds one validated endpoint but has no integration or demonstration plan.",
+        "scope": "Hypothetical worked teaching case; all supplied conditions are assumptions, not collected observations."
+      },
+      "expected": {
+        "dimension": "learning",
+        "score": 2,
+        "rubric_version": "v1"
+      },
+      "reason": "Some relevant skill practice supports2.",
+      "note": "AI-authored worked rubric example, not a real source record, human annotation, training row or evaluation result. Runtime evidence IDs must refer to real supplied evidence; no fake citations are created here."
     },
     {
       "score": 3,
-      "illustration": "Relevant skills and a demonstrable artifact",
-      "note": "Rubric anchor illustration; not a human-labeled training example."
+      "input": {
+        "scenario": "The hypothetical goal is full-stack development; the plan includes a validated API, persistent records and a runnable UI demonstration.",
+        "scope": "Hypothetical worked teaching case; all supplied conditions are assumptions, not collected observations."
+      },
+      "expected": {
+        "dimension": "learning",
+        "score": 3,
+        "rubric_version": "v1"
+      },
+      "reason": "Relevant skills and a demonstrable artifact support3.",
+      "note": "AI-authored worked rubric example, not a real source record, human annotation, training row or evaluation result. Runtime evidence IDs must refer to real supplied evidence; no fake citations are created here."
     },
     {
       "score": 4,
-      "illustration": "Strong skill development and portfolio story",
-      "note": "Rubric anchor illustration; not a human-labeled training example."
+      "input": {
+        "scenario": "The hypothetical portfolio goal is reliable backend systems; the plan adds transactions, retries, failure tests and a documented deployment story the student has not previously implemented.",
+        "scope": "Hypothetical worked teaching case; all supplied conditions are assumptions, not collected observations."
+      },
+      "expected": {
+        "dimension": "learning",
+        "score": 4,
+        "rubric_version": "v1"
+      },
+      "reason": "Strong new skill development with a coherent portfolio demonstration supports4.",
+      "note": "AI-authored worked rubric example, not a real source record, human annotation, training row or evaluation result. Runtime evidence IDs must refer to real supplied evidence; no fake citations are created here."
     },
     {
       "score": 5,
-      "illustration": "Excellent goal alignment and distinctive demonstrable work",
-      "note": "Rubric anchor illustration; not a human-labeled training example."
+      "input": {
+        "scenario": "The hypothetical course goal explicitly covers distributed reliability; a bounded project demonstrates idempotent processing, trace-based failure diagnosis, tested rollback and a reproducible original failure case tied to the student learning plan.",
+        "scope": "Hypothetical worked teaching case; all supplied conditions are assumptions, not collected observations."
+      },
+      "expected": {
+        "dimension": "learning",
+        "score": 5,
+        "rubric_version": "v1"
+      },
+      "reason": "Excellent goal alignment plus distinctive demonstrable work supports5; the example assumes the declared plan, not that a student already completed it.",
+      "note": "AI-authored worked rubric example, not a real source record, human annotation, training row or evaluation result. Runtime evidence IDs must refer to real supplied evidence; no fake citations are created here."
     }
   ]
 }
