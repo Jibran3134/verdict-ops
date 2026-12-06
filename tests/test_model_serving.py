@@ -16,6 +16,26 @@ def answer(evidence_id="source#c0", **changes):
             "rubric_version": "v1", "model": "fixture", **changes}
 
 
+def test_busy_runtime_fails_fast_and_releases_after_generation_error(monkeypatch):
+    payload = serve.Completion(model="fixture", messages=[])
+    serve.generation_lock.acquire()
+    try:
+        with pytest.raises(HTTPException) as error:
+            serve.completion(payload)
+        assert error.value.status_code == 503
+    finally:
+        serve.generation_lock.release()
+
+    def broken(payload):
+        raise RuntimeError("fixture generation error")
+
+    monkeypatch.setattr(serve, "generate_completion", broken)
+    with pytest.raises(RuntimeError):
+        serve.completion(payload)
+    assert serve.generation_lock.acquire(blocking=False)
+    serve.generation_lock.release()
+
+
 @pytest.mark.parametrize("changes", [
     {"score": 6}, {"dimension": "risk"}, {"evidence_ids": ["invented#c0"]},
     {"score": None, "confidence": 0.7, "evidence_ids": []},
@@ -39,7 +59,8 @@ def test_score_endpoint_accepts_supported_score_and_clean_abstention(monkeypatch
                            evidence_ids=["source#c0"]))["score"]["score"] == result["score"]
 
 
-def test_invalid_local_abstention_retries_then_uses_hosted(repo, monkeypatch):
+@pytest.mark.parametrize("local_failure", ["malformed_abstention", "busy"])
+def test_invalid_local_abstention_retries_then_uses_hosted(repo, monkeypatch, local_failure):
     payload = run_payload(repo)
     monkeypatch.setenv("MODEL_MODE", "local")
     modes = []
@@ -48,6 +69,10 @@ def test_invalid_local_abstention_retries_then_uses_hosted(repo, monkeypatch):
         modes.append(body["mode"])
         result = answer(payload["evidence"][0]["evidence_id"])
         if body["mode"] == "local":
+            if local_failure == "busy":
+                request = httpx.Request("POST", "http://model-runtime:8080/v1/chat/completions")
+                raise httpx.HTTPStatusError("busy", request=request,
+                                            response=httpx.Response(503, request=request))
             result.update(score=None, confidence=0.7, evidence_ids=[])
         return {"text": json.dumps(result), "model": body["mode"]}
 

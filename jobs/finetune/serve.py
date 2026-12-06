@@ -62,6 +62,17 @@ def ready():
 
 @app.post("/v1/chat/completions")
 def completion(payload: Completion):
+    # Four validators run in parallel. Do not leave requests queued behind a
+    # single CPU generator until their upstream HTTP deadlines expire.
+    if not generation_lock.acquire(blocking=False):
+        raise HTTPException(503, "Local model busy; retry or use hosted fallback")
+    try:
+        return generate_completion(payload)
+    finally:
+        generation_lock.release()
+
+
+def generate_completion(payload: Completion):
     import torch
 
     if model is None or tokenizer is None:
@@ -69,11 +80,11 @@ def completion(payload: Completion):
     encoded = tokenizer.apply_chat_template(
         payload.messages, add_generation_prompt=True, return_tensors="pt", return_dict=True
     ).to(model.device)
-    # The application runs four validator groups concurrently; serialize GPU/CPU generation.
-    with generation_lock, torch.inference_mode():
+    with torch.inference_mode():
         generated = model.generate(
             **encoded, max_new_tokens=payload.max_tokens, do_sample=False,
-            repetition_penalty=1.0, pad_token_id=tokenizer.eos_token_id
+            repetition_penalty=1.0, pad_token_id=tokenizer.eos_token_id,
+            max_time=90,
         )
     start = encoded["input_ids"].shape[1]
     text = tokenizer.decode(generated[0][start:], skip_special_tokens=True)
