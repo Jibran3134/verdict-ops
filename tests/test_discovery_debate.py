@@ -63,6 +63,10 @@ def test_model_debate_revises_and_records_rejected_objection(repo, monkeypatch):
     assert result["candidates"][0]["title"] == revised["title"]
     assert result["candidates"][0]["accepted_objections"] == []
     assert json.loads(calls[-1]["messages"][1]["content"])["accepted_objections"] == []
+    sent = json.loads(calls[0]["messages"][1]["content"])
+    assert set(sent["allowed_evidence_ids"]) == {e["evidence_id"] for e in payload["evidence"]}
+    assert all("card_id" not in e for e in sent["evidence"])
+    assert "including their chunk suffix" in calls[0]["messages"][0]["content"]
 
 
 def test_supported_objection_can_defeat_candidate(repo, monkeypatch):

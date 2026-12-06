@@ -225,6 +225,17 @@ async def model_call(repo: Repository, payload: dict) -> dict:
         )
         return {"text": output["choices"][0]["message"]["content"], "model": model}
     except Exception as exc:
+        if isinstance(exc, httpx.HTTPStatusError):
+            try:
+                provider_error = exc.response.json().get("error", {})
+                if not isinstance(provider_error, dict):
+                    provider_error = {}
+            except (ValueError, AttributeError):
+                provider_error = {}
+            repo.trace(run_id, payload.get("agent", "scorer"), "llm_error", model=model,
+                       error=type(exc).__name__, status_code=exc.response.status_code,
+                       provider_code=str(provider_error.get("code", ""))[:100],
+                       message=str(provider_error.get("message", "")).replace(key, "[redacted]")[:500])
         # A timeout can occur after the provider processed a call. Keep its reservation charged.
         if not settled:
             if mode == "local" and isinstance(exc, httpx.HTTPStatusError) and exc.response.status_code == 503:
