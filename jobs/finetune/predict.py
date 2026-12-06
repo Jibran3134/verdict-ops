@@ -14,6 +14,16 @@ def prediction_messages(row):
     return messages[:-1]
 
 
+def select_examples(examples, selection):
+    identifiers = selection["example_ids"]
+    if len(set(identifiers)) != len(identifiers):
+        raise ValueError("Duplicate comparison identifier")
+    known = {row["example_id"] for row in examples}
+    if not set(identifiers) <= known:
+        raise ValueError("Comparison identifier is outside the fixed test set")
+    return [row for row in examples if row["example_id"] in set(identifiers)]
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("examples", type=Path)
@@ -21,6 +31,7 @@ def main():
     parser.add_argument("--base", default="Qwen/Qwen2.5-1.5B-Instruct")
     parser.add_argument("--adapter", type=Path)
     parser.add_argument("--max-new-tokens", type=int, default=512)
+    parser.add_argument("--selection", type=Path)
     args = parser.parse_args()
     if args.output.exists():
         parser.error("Output exists; preserve existing predictions")
@@ -31,6 +42,11 @@ def main():
         parser.error("Duplicate evaluation example")
     for row in examples:
         prediction_messages(row)
+    if args.selection:
+        selection = json.loads(args.selection.read_text(encoding="utf-8"))
+        if selection["examples_sha256"] != hashlib.sha256(args.examples.read_bytes()).hexdigest():
+            parser.error("Comparison selection belongs to different test data")
+        examples = select_examples(examples, selection)
     import torch
     from peft import PeftModel
     from transformers import AutoModelForCausalLM, AutoTokenizer, BitsAndBytesConfig
@@ -49,6 +65,7 @@ def main():
     args.output.parent.mkdir(parents=True, exist_ok=True)
     settings = {"base": args.base, "adapter": str(args.adapter) if args.adapter else None,
         "examples": len(examples), "input_sha256": hashlib.sha256(args.examples.read_bytes()).hexdigest(),
+        "selection_sha256": hashlib.sha256(args.selection.read_bytes()).hexdigest() if args.selection else None,
         "greedy": True, "max_new_tokens": args.max_new_tokens, "quantization": "NF4 double quantization / float16 compute",
         "gpu": torch.cuda.get_device_name(0), "base_revision": getattr(model.config, "_commit_hash", None),
         "latency_scope": "Tokenization, generation and decoding; excludes model load",
