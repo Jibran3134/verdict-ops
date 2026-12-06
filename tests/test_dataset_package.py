@@ -66,8 +66,9 @@ def test_dataset_package_has_exact_sums_and_valid_integrity_hashes():
 class RecordedTokenizer:
     pad_token_id = 0
 
-    def apply_chat_template(self, messages, tokenize, add_generation_prompt):
+    def apply_chat_template(self, messages, tokenize, add_generation_prompt, return_dict=None):
         assert tokenize
+        assert return_dict is False  # Transformers 5 returns BatchEncoding by default.
         return [10, 11, 12] if add_generation_prompt else [10, 11, 12, 20, 21]
 
 
