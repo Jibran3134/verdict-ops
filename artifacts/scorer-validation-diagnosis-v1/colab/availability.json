@@ -1,0 +1,10 @@
+{
+  "state": "incomplete_or_unretrieved",
+  "observed_service_message": "Cannot connect to GPU backend. You cannot currently connect to a GPU due to usage limits in Colab.",
+  "last_retrieved_pairs": 10,
+  "planned_pairs": 36,
+  "complete_adapter_prediction_file_available": false,
+  "adapter_validation_metrics_claimed": false,
+  "original_trained_adapter_preserved_locally": true,
+  "new_weight_fitting_performed": false
+}

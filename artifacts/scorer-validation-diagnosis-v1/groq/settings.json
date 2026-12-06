@@ -1,0 +1,18 @@
+{
+  "purpose": "validation-only paired prompt diagnosis; no training or final-test access",
+  "model": "openai/gpt-oss-20b",
+  "examples_sha256": "59513c929846009af7603d4cbebf9afb755602aceb40cb02ca88f045787f6f4d",
+  "selection_sha256": "37ace6b484b628300bab78f57c16e66c40893b8d86e7e399116cc39e7b0d70a6",
+  "policy_sha256": "b21819eeec5d0f887e1833e82692c44d9ff29dfefa13ca15197a76f9f9a4197b",
+  "variants": [
+    "original",
+    "clarified"
+  ],
+  "cases_per_variant": 36,
+  "gold_assistant_messages_sent_to_model": false,
+  "budget_usd_per_variant": 0.125,
+  "cost_scope": "Published token-price equivalent, not measured billing",
+  "temperature": 0,
+  "max_completion_tokens": 1500,
+  "reasoning_effort": "low"
+}

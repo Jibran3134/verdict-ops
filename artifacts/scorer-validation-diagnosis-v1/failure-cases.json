@@ -1,0 +1,62 @@
+{
+  "selection_method": "First two observed cases per named failure type in fixed validation order; no outputs dropped from metrics.",
+  "cases": {
+    "false_numeric_on_required_abstention": [
+      {
+        "example_id": "request-2ce3667816260e9a:competition",
+        "dimension": "competition",
+        "reference_score": null,
+        "reference_reason": "The context contains too few relevant active product descriptions for a reliable competition anchor. Existing related tools do not establish market completeness or few/no direct competitors.",
+        "raw_output": "{\"dimension\":\"competition\",\"score\":2,\"confidence\":0.6,\"evidence_ids\":[\"pilot_09189ad705f0eaf5#s0\",\"pilot_0efcad0e0c95a313#s0\"],\"features\":{},\"reason\":\"The supplied evidence lists two visualization tools (ros2/rviz and rerun-io/rerun) that operate in the robotics domain but do not provide a direct namespace\u2011filtering feature for robot\u2011topic selection trees. The evidence indicates a crowded market of general robotics visualization products, yet it does not demonstrate a direct competitor offering the specific namespace\u2011filtering capability described. Therefore, the competitive landscape appears to have several competitors in the broader robotics visualization space, but the specific niche of namespace\u2011filtered topic selection remains relatively open, warranting a moderate score of 2.\",\"rubric_version\":\"v1\",\"model\":\"scorer\"}"
+      },
+      {
+        "example_id": "request-8b3dfe23685a5a85:risk",
+        "dimension": "risk",
+        "reference_score": null,
+        "reference_reason": "The workflow is described but its data/access/retention/deployment conditions are missing. Source product context cannot establish the risk of this implementation; request those details. This judgment follows the explicit AI deployment assumptions in the input; the citation identifies the technical domain and is not evidence that a real system was audited.",
+        "raw_output": "{\"dimension\":\"risk\",\"score\":5,\"confidence\":0.95,\"evidence_ids\":[\"pilot_8b3dfe23685a5a85#s0\"],\"features\":{},\"reason\":\"The proposal describes a software feature for a map application that does not involve any navigational-safety claims, physical device integration, or deployment in safety-critical environments. The evidence indicates user interest in adding boating-related map layers, but there is no indication of hazardous or safety-related functionality. Therefore, no material risk is identified, and the proposal poses no legal or safety blocker. The risk level is assessed as low residual risk with no material concern.\",\"rubric_version\":\"v1\",\"model\":\"scorer\"}"
+      }
+    ],
+    "numeric_error_above_one": [
+      {
+        "example_id": "request-ac8b4b8b3b84da0b:competition",
+        "dimension": "competition",
+        "reference_score": 3.0,
+        "reference_reason": "The supplied comparison includes dani-garcia/vaultwarden, keepassxreboot/keepassxc, bitwarden/server. Several related tools remain competitors, while this explicitly bounded user workflow is a narrower segment than their described general scope. Directness and segment reachability are provisional AI judgments for review; this is not a measurement of market share or a claim of competitor absence.",
+        "raw_output": "{\"dimension\":\"competition\",\"score\":1,\"confidence\":0.8,\"evidence_ids\":[\"pilot_4b5ff39c88f99c81#s0\",\"pilot_27572fdc0055d66e#s0\",\"pilot_2dff89c4a3ef6e17#s0\"],\"features\":{},\"reason\":\"The supplied evidence lists three well-known password\u2011management products (Vaultwarden, KeePassXC, and Bitwarden server) that provide similar functionality to the proposed prototype. This indicates a crowded market with many strong direct competitors, warranting a score of 1.\",\"rubric_version\":\"v1\",\"model\":\"scorer\"}"
+      },
+      {
+        "example_id": "request-54b109cc64cd0542:differentiation",
+        "dimension": "differentiation",
+        "reference_score": 3.0,
+        "reference_reason": "The explicit student adaptation addresses the cited workflow gap or a narrower use case with concrete behavior beyond a visual change. Current unmet status and direct feature overlap still require review.",
+        "raw_output": "{\"dimension\":\"differentiation\",\"score\":1,\"confidence\":0.6,\"evidence_ids\":[\"pilot_54b109cc64cd0542#s0\",\"pilot_54b109cc64cd0542#s511\"],\"features\":{},\"reason\":\"The proposal adds a new setting to control who can generate voice/video call links, which is a cosmetic or minor workflow change to existing functionality. No evidence indicates it serves multiple distinct unmet needs or a strong distinct workflow. Thus it aligns with rubric level 1.\",\"rubric_version\":\"v1\",\"model\":\"scorer\"}"
+      }
+    ],
+    "unexpected_abstention": [
+      {
+        "example_id": "request-c698406cd40b665d:learning",
+        "dimension": "learning",
+        "reference_score": 5.0,
+        "reference_reason": "The domain and portfolio goal align with a substantial, explicitly testable workflow and a planned explanation of design trade-offs. This can demonstrate distinctive engineering work if completed; no measured learning gain is claimed. Student goals and resources are AI case assumptions for reviewer verification.",
+        "raw_output": "{\"dimension\":\"learning\",\"score\":null,\"confidence\":0,\"evidence_ids\":[],\"features\":{},\"reason\":\"No supplied evidence demonstrates alignment with the learning goal or evidence of skill development.\",\"rubric_version\":\"v1\",\"model\":\"scorer\"}"
+      },
+      {
+        "example_id": "concept-009897419a95fe57:differentiation",
+        "dimension": "differentiation",
+        "reference_score": 0.0,
+        "reference_reason": "The stipulated implementation deliberately reproduces the described same-user core capability; a smaller prototype alone does not establish a new functional difference.",
+        "raw_output": "{\"dimension\":\"differentiation\",\"score\":null,\"confidence\":0,\"evidence_ids\":[],\"features\":{},\"reason\":\"Insufficient evidence to assess differentiation.\",\"rubric_version\":\"v1\",\"model\":\"scorer\"}"
+      }
+    ]
+  },
+  "schema_error_counts": {
+    "original": {
+      "dimension:enum": 7,
+      "features:dict_type": 35
+    },
+    "clarified": {
+      ":value_error": 1
+    }
+  }
+}

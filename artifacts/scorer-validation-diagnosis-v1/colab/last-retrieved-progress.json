@@ -1,0 +1,12 @@
+{
+  "counts": {
+    "original": 10,
+    "clarified": 10
+  },
+  "status": null,
+  "install_status": {
+    "exit_code": 0,
+    "elapsed_seconds": 26.62590847299998
+  },
+  "gpu": "8 %, 1483 MiB\n"
+}
