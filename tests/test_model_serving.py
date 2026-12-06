@@ -64,9 +64,11 @@ def test_invalid_local_abstention_retries_then_uses_hosted(repo, monkeypatch, lo
     payload = run_payload(repo)
     monkeypatch.setenv("MODEL_MODE", "local")
     modes = []
+    prompts = []
 
     async def recorded(repo, role, path, body):
         modes.append(body["mode"])
+        prompts.append(body["messages"])
         result = answer(payload["evidence"][0]["evidence_id"])
         if body["mode"] == "local":
             if local_failure == "busy":
@@ -81,6 +83,9 @@ def test_invalid_local_abstention_retries_then_uses_hosted(repo, monkeypatch, lo
     assert modes == ["local", "local", "hosted"]
     assert result["scores"][0]["score"] == 3
     assert result["scores"][0]["model"] == "hosted"
+    assert "OUTPUT CONTRACT" not in prompts[0][0]["content"]
+    assert "dimension must be exactly 'demand_pain'" in prompts[-1][0]["content"]
+    assert prompts[0][1] == prompts[-1][1]
 
 
 def test_merge_rejects_wrong_weights_and_preserves_existing_output(tmp_path):
@@ -127,7 +132,7 @@ def test_local_inference_counts_tokens_without_hosted_api_charges(monkeypatch):
         def reserve(self, run_id, **kwargs):
             reserved.append(kwargs)
 
-        def settle(self, run_id, reservation, actual):
+        def settle(self, run_id, reservation, actual, **kwargs):
             settled.append(actual)
 
         def trace(self, *args, **kwargs):

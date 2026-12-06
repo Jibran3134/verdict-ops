@@ -84,3 +84,20 @@ def test_atomic_budget_reservations(repo):
     assert row["steps"] == 1 and row["tokens"] == 300
     repo.settle("r", 0.008, 0.004)
     assert repo.one(runs, id="r")["cost"] == 0.004
+
+
+def test_token_settlement_preserves_other_inflight_reservations(repo):
+    repo.add(runs, id="token-run", user_id="u", steps=0, tokens=0, pages=0, cost=0, reserved=0,
+             data={"limits": {"steps": 10, "tokens": 1000, "pages": 0, "cost": 1}})
+    repo.reserve("token-run", tokens=300)
+    repo.reserve("token-run", tokens=400)
+    repo.settle("token-run", 0, 0, reserved_tokens=300, actual_tokens=30)
+    assert repo.one(runs, id="token-run")["tokens"] == 430
+    with pytest.raises(BudgetExceeded):
+        repo.reserve("token-run", tokens=600)
+    # Unknown usage retains the complete reservation.
+    repo.settle("token-run", 0, 0)
+    assert repo.one(runs, id="token-run")["tokens"] == 430
+    repo.settle("token-run", 0, 0, reserved_tokens=400, actual_tokens=40)
+    assert repo.one(runs, id="token-run")["tokens"] == 70
+    repo.reserve("token-run", tokens=600)

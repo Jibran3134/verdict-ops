@@ -206,7 +206,10 @@ async def model_call(repo: Repository, payload: dict) -> dict:
             usage.get("prompt_tokens", input_upper) * input_price
             + usage.get("completion_tokens", max_output) * output_price
         ) / 1e6
-        repo.settle(run_id, reservation, min(reservation, actual))
+        reserved_tokens = input_upper + max_output
+        actual_tokens = usage.get("prompt_tokens", input_upper) + usage.get("completion_tokens", max_output)
+        repo.settle(run_id, reservation, min(reservation, actual), reserved_tokens=reserved_tokens,
+                    actual_tokens=min(reserved_tokens, actual_tokens))
         settled = True
         repo.trace(
             run_id,

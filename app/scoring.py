@@ -32,13 +32,26 @@ async def score_dimensions(repo: Repository, payload: dict) -> dict:
         messages = scoring_messages(dimension, idea, profile, evidence, computed[dimension.value])
         answer = None
         for current_mode in [mode] + (["hosted"] if mode == "local" else []):
+            provider_messages = messages
+            if current_mode == "hosted":
+                # Keep adapter prompts unchanged. Hosted fallback needs explicit
+                # field types and the exact requested dimension, not an alias.
+                provider_messages = [dict(message) for message in messages]
+                provider_messages[0]["content"] += (
+                    f" OUTPUT CONTRACT: dimension must be exactly '{dimension.value}'. "
+                    "Return only a JSON object. features must be an object (use {}), never an array. "
+                    "For abstention use score:null, confidence:0, evidence_ids:[]. "
+                    "Use only supplied evidence IDs and rubric_version:'v1'. "
+                    "Questions demonstrate problems, not direct competing products. "
+                    "Do not invent market coverage or competitor absence."
+                )
             for attempt in range(2):
                 try:
                     response = await call(
                         repo,
                         "tools",
                         "/model",
-                        {"run_id": run_id, "mode": current_mode, "messages": messages, "max_tokens": 650},
+                        {"run_id": run_id, "mode": current_mode, "messages": provider_messages, "max_tokens": 650},
                     )
                     parsed = json.loads(response["text"])
                     if not isinstance(parsed, dict):
