@@ -84,7 +84,9 @@ def generate_completion(payload: Completion):
         generated = model.generate(
             **encoded, max_new_tokens=payload.max_tokens, do_sample=False,
             repetition_penalty=1.0, pad_token_id=tokenizer.eos_token_id,
-            max_time=90,
+            # A measured 2318-token CPU prefill exhausted 90s before JSON finished.
+            # Keep a finite deadline while allowing the reviewed context to decode.
+            max_time=180,
         )
     start = encoded["input_ids"].shape[1]
     text = tokenizer.decode(generated[0][start:], skip_special_tokens=True)
