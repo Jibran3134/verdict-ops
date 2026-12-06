@@ -9,6 +9,7 @@ import time
 from pathlib import Path
 
 from app.tools import client_request
+from app.structured_output import groq_json_schema
 from jobs.finetune.predict import prediction_messages, select_examples
 
 
@@ -31,11 +32,13 @@ async def predict(examples, key, output, *, budget=0.25, resume=False):
                     raise RuntimeError("Hosted comparison budget exhausted; preserve partial outputs")
                 charged += reservation  # Keep charged on ambiguous network failure.
                 started = time.perf_counter()
+                dimension = row["example_id"].rsplit(":", 1)[1]
+                response_format = groq_json_schema(dimension)
                 response = await client_request("POST", "https://api.groq.com/openai/v1/chat/completions",
                     headers={"Authorization": "Bearer " + key}, json={
                         "model": "openai/gpt-oss-20b", "messages": messages, "temperature": 0,
                         "max_completion_tokens": max_output, "reasoning_effort": "low",
-                        "include_reasoning": False, "response_format": {"type": "json_object"}})
+                        "include_reasoning": False, "response_format": response_format})
                 latency = (time.perf_counter() - started) * 1000
                 if response.status_code == 429:
                     charged -= reservation
@@ -118,6 +121,7 @@ def main():
         "examples": len(rows), "examples_sha256": digest,
         "selection_sha256": hashlib.sha256(args.selection.read_bytes()).hexdigest(),
         "max_completion_tokens": 1500, "reasoning_effort": "low", "temperature": 0,
+        "structured_output": {"type": "json_schema", "strict": True},
         "cost_scope": "Published token-price equivalent; credits and actual billing are not measured",
         "price_source": "https://console.groq.com/docs/models", "budget_usd": 0.25,
         "gold_assistant_messages_sent_to_model": False}, indent=2), encoding="utf-8")
