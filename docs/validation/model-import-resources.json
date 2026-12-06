@@ -1,0 +1,13 @@
+{
+  "scope": "Actual Kubernetes model PVC import on 6 December 2026; application activation remains separate",
+  "weight_image": "localhost:5055/verdictops-scorer-weights:57d730be5875",
+  "failed_job": "scorer-model-import-57d730be5875",
+  "failure": {"memory_limit": "128Mi", "reason": "OOMKilled", "exit_code": 137},
+  "successful_job": "scorer-model-import-57d730be5875-memory-v2",
+  "successful_memory_limit": "1Gi",
+  "successful_log": ["Partial import exists: True", "Verified model PVC ready"],
+  "partial_import": "Preserved as /models/scorer-importing-oom-v1 before retry; not used as the verified model",
+  "verification": "Importer streamed SHA-256 and byte-size verification before and after copying; only verified staging is renamed to scorer",
+  "resource_limit_interpretation": "128Mi failed and 1Gi succeeded; this does not measure peak memory or establish the smallest viable limit",
+  "validation": {"ruff": "passed", "kubernetes_objects": 105, "importer_tests": 3}
+}
