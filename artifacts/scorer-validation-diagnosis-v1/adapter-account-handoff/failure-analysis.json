@@ -1,0 +1,37 @@
+{
+  "counts": {
+    "original": {
+      "raw_abstentions": 19,
+      "raw_abstentions_on_numeric_references": 16
+    },
+    "clarified": {
+      "raw_abstentions": 35,
+      "raw_abstentions_on_numeric_references": 32,
+      "malformed_abstentions": 8
+    }
+  },
+  "examples": [
+    {
+      "example_id": "request-aa5cc2e53376064c:differentiation",
+      "variant": "clarified",
+      "reference_score": 4.0,
+      "reference_reason": "The AI adaptation proposes a distinct multi-step workflow with a specific audience and inspectable outputs, rather than merely reproducing the request title. This is a conditional design judgment, not verified market uniqueness. The originating report is closed; it is historical motivation and not proof the feature is absent from the current product.",
+      "output": "{\"dimension\":\"differentiation\",\"score\":null,\"confidence\":0.0,\"evidence_ids\":[\"pilot_aa5cc2e53376064c#s0\",\"pilot_09189ad705f0eaf5#s0\"],\"features\":{},\"reason\":\"The annotated citation identifies the original implementation and its declared scope. This precedes the proposed change and explicitly declares its recreated bounded area; a new originating document is required for a genuine design departure from the cited work. This is not a commissioned market survey or a proof of a claimed absence in the existing state.\",\"rubric_version\":\"v1\",\"model\":\"scorer\"}"
+    },
+    {
+      "example_id": "request-aa5cc2e53376064c:feasibility",
+      "variant": "clarified",
+      "reference_score": 0.0,
+      "reference_reason": "AI planning estimate: 72 team-hours versus 48 available; missing skills: testing, visualization. The estimated scope exceeds the available team hours. Estimates and supplied test resources require reviewer verification, not a claim of measured build time.",
+      "output": "{\"dimension\":\"feasibility\",\"score\":null,\"confidence\":0.0,\"evidence_ids\":[\"pilot_aa5cc2e53376064c#s0\",\"pilot_09189ad705f0eaf5#s0\"],\"features\":{},\"reason\":\"The stated workflow and resources explicitly lack the capacity to process the full scope within the given budget. Itanium processor power and 1G RAM alone do not validate a reasonable hour-margin; they cannot fit the declared scope without abstinence. Estimates and supplied test resources require reviewer verification, not a claim of abnormally abundant prerequisites.\",\"rubric_version\":\"v1\",\"model\":\"scorer\"}"
+    },
+    {
+      "example_id": "request-1e5eaeb66083dd16:feasibility",
+      "variant": "clarified",
+      "reference_score": 5.0,
+      "reference_reason": "AI planning estimate: 32 team-hours versus 128 available; missing skills: none. The stipulated prototype fits skills and ordinary test resources with substantial time margin. Estimates and supplied test resources require reviewer verification, not a claim of measured build time.",
+      "output": "{\"dimension\":\"feasibility\",\"score\":null,\"confidence\":0.0,\"evidence_ids\":[\"pilot_1e5eaeb66083dd16#s0\",\"pilot_717c5e9af570dea7#s0\"],\"features\":{},\"reason\":\"The stated workflow and resources are too narrowly scoped for this test. They do not justify a real prototype being tested against a comprehensive set of end-user cases,\u5de5\u671f,\u8d44\u6e90\u548c\u8ba1\u7b97\u7684\u80fd\u529b\u3002 Austin's claim of absent prerequisites requires independent verification.\",\"rubric_version\":\"v1\",\"model\":\"scorer\"}"
+    }
+  ],
+  "selection_method": "First three malformed abstentions in saved prediction order; all outputs retained."
+}

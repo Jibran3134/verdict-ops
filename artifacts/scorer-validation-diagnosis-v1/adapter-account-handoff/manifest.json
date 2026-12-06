@@ -1,0 +1,21 @@
+{
+  "input_archive_sha256": "1a46d6529df8c955e1deb5c11744e5d0a00e2fafbfd90b0643c604e71f4bc52f",
+  "attempt": "account-handoff-v1",
+  "examples_per_variant": 36,
+  "completed_prediction_rows": 72,
+  "reference_numeric_cases": 33,
+  "reference_abstentions": 3,
+  "adapter_sha256": "b2e7f985d64ae3a66d2243f6ddc62b76c1b3b3765a3dfa475651193bcb7cb4a5",
+  "inference_source_commit": "b80630e",
+  "weight_fitting_performed": false,
+  "final_test_used": false,
+  "decision": "Reject clarified prompt for this adapter; retain original prompt and keep model inactive",
+  "files": {
+    "failure-analysis.json": "0ca0a0e19a05901568b7eb113701bcf92d8ba5d7e5308380db0248d38f324c5c",
+    "predictions.jsonl": "3c1899242a85028383bc9760d552a944497eb11c886d1648931afccc4c228df4",
+    "predictions.settings.json": "4e9a07eca131daffdc08fe586d74f58e90e35b678aad455789a87898d8b4bd09",
+    "process-status.json": "546e9c74ad711fa29757820e36c16bc491ce5b6619c893fd7d462ad28a5dee22",
+    "runtime.json": "7a94ea789bf13c3abc8f16c472b77f8dbfc7be28b9954fe633ebfb224f414a4c"
+  },
+  "comparison_sha256": "40e7e154dad7a150449ab53968784f1491bab464ca377cb931fe35592289f59a"
+}

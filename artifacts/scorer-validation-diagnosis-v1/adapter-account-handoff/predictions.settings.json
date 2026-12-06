@@ -1,0 +1,20 @@
+{
+  "purpose": "validation-only paired diagnosis; no weight fitting or final-test predictions",
+  "examples_sha256": "59513c929846009af7603d4cbebf9afb755602aceb40cb02ca88f045787f6f4d",
+  "selection_sha256": "37ace6b484b628300bab78f57c16e66c40893b8d86e7e399116cc39e7b0d70a6",
+  "policy_sha256": "b21819eeec5d0f887e1833e82692c44d9ff29dfefa13ca15197a76f9f9a4197b",
+  "implementation_sha256": "02f784571a99f653ce01ca887a17ec8b26ecde1b9844f3646036c7c3f3f1dcb2",
+  "adapter_sha256": "b2e7f985d64ae3a66d2243f6ddc62b76c1b3b3765a3dfa475651193bcb7cb4a5",
+  "adapter": "/content/verdictops-validation-handoff-v1/data/models/scorer-lora-run2",
+  "base": "Qwen/Qwen2.5-1.5B-Instruct",
+  "variants": [
+    "original",
+    "clarified"
+  ],
+  "cases_per_variant": 36,
+  "max_new_tokens": 512,
+  "do_sample": false,
+  "gpu": "Tesla T4",
+  "gold_assistant_messages_sent_to_model": false,
+  "cost_scope": "No hosted API calls; GPU charges unmeasured"
+}
