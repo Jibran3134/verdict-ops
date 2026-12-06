@@ -67,6 +67,15 @@ docker compose --profile jobs run --rm collector
 
 ## Kubernetes
 
+The reviewed scorer has a separate offline deployment. After the existing local registry/cluster are ready,
+run `python -m scripts.model_runtime install --tag <12-to-40-character-source-commit-SHA>` with verified merged
+weights in the ignored `data/models/scorer-natural-v4-merged` directory. The command publishes an authenticated
+registry weight image outside Git, verifies/imports it into a PVC, and starts the offline model service.
+Run `python -m scripts.model_runtime activate` only after checking scoring through M5; this selects the local
+scorer and configured hosted fallback. It passes selected local fallback credentials to Kubernetes Secrets
+without printing them. Jenkins builds/pushes the serving image and includes the model in release/rollback
+once its deployment exists. Initial model provisioning is optional; baseline installs remain in feature mode.
+
 Requires Docker, kubectl and k3d. The commands create an isolated cluster and leave the existing default kubeconfig untouched.
 
 ```powershell

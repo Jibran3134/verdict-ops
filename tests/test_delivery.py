@@ -6,14 +6,19 @@ import pytest
 from scripts import release
 
 
-def test_failed_smoke_restores_exact_previous_images(tmp_path, monkeypatch):
+@pytest.mark.parametrize("has_model", [False, True])
+def test_failed_smoke_restores_exact_previous_images(tmp_path, monkeypatch, has_model):
     monkeypatch.chdir(tmp_path)
     monkeypatch.setattr(release, "ROLES", ["gateway", "kb"])
     commands = []
     previous = {"gateway": "old-registry/gateway:abc", "kb": "old-registry/kb:def"}
+    if has_model:
+        previous["model-runtime"] = "old-registry/model-runtime:123"
 
     def kube(*args, **kwargs):
         commands.append(args)
+        if args[:2] == ("get", "deployment/model-runtime") and "--ignore-not-found" in args:
+            return subprocess.CompletedProcess(args, 0, "deployment.apps/model-runtime" if has_model else "")
         if args[0] == "get":
             role = args[1].split("/")[1]
             return subprocess.CompletedProcess(args, 0, json.dumps({

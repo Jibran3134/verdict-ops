@@ -26,6 +26,7 @@ ROLES = [
     "ingestion",
     "ui",
 ]
+IMAGE_ROLES = [*ROLES, "model-runtime"]
 
 
 def run(args, **kwargs):
@@ -64,7 +65,7 @@ def kubectl(*args, **kwargs):
 
 def build(tag="dev", semantic=True):
     run(["docker", "build", "--target", "runtime", "-t", f"verdictops-base:{tag}", "."])
-    for role in ROLES:
+    for role in IMAGE_ROLES:
         if role == "kb" and not semantic:
             # Keep the normal image name but explicitly use the feature-only baseline recipe.
             run(
