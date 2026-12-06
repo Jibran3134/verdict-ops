@@ -124,10 +124,21 @@ def test_empty_gap_evidence_never_calls_model(repo, monkeypatch):
 def test_local_failure_falls_back_to_hosted(repo, monkeypatch):
     payload, proposal = setup(repo, monkeypatch)
     monkeypatch.setenv("MODEL_MODE", "local")
+    monkeypatch.setenv("IDEATION_MODEL_MODE", "local")
     calls = responder(monkeypatch, [[], [], {"candidates": [proposal]}, {"objections": []},
                                   {"resolutions": [{"candidate_index": 0, "action": "keep", "reason": "Fits."}]}])
     assert len(asyncio.run(agents.ideate(repo, payload))["candidates"]) == 1
     assert [c["mode"] for c in calls] == ["local", "local", "hosted", "local", "local"]
+
+
+def test_scoring_adapter_is_not_used_for_general_ideation(repo, monkeypatch):
+    payload, proposal = setup(repo, monkeypatch)
+    monkeypatch.setenv("MODEL_MODE", "local")
+    monkeypatch.delenv("IDEATION_MODEL_MODE", raising=False)
+    calls = responder(monkeypatch, [{"candidates": [proposal]}, {"objections": []},
+                                  {"resolutions": [{"candidate_index": 0, "action": "keep", "reason": "Fits."}]}])
+    assert len(asyncio.run(agents.ideate(repo, payload))["candidates"]) == 1
+    assert [c["mode"] for c in calls] == ["hosted", "hosted", "hosted"]
 
 
 @pytest.mark.parametrize("action", ["keep", "drop"])
