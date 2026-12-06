@@ -11,6 +11,7 @@ from app.schemas import DimensionScore
 def measure(predictions: list[dict], labels: dict[str, dict]):
     errors, latencies, costs = [], [], []
     valid, attempted = 0, len(predictions)
+    parseable = 0
     citation_total, citation_real = 0, 0
     numeric_references = sum(labels[row["example_id"]]["score"] is not None for row in predictions)
     abstention_references = attempted - numeric_references
@@ -19,6 +20,13 @@ def measure(predictions: list[dict], labels: dict[str, dict]):
     for row in predictions:
         gold = labels[row["example_id"]]
         try:
+            json.loads(row["output"])
+            parseable += 1
+        except (ValueError, TypeError):
+            pass
+        try:
+            if row.get("api_error"):
+                raise ValueError("Provider did not complete this prediction successfully")
             score = DimensionScore.model_validate_json(row["output"])
             valid += 1
             if gold.get("dimension") and score.dimension.value != gold["dimension"]:
@@ -38,7 +46,8 @@ def measure(predictions: list[dict], labels: dict[str, dict]):
                 errors.append(abs(score.score - gold["score"]))
         except (ValueError, KeyError):
             pass
-        latencies.append(row["latency_ms"])
+        if row["latency_ms"] is not None:
+            latencies.append(row["latency_ms"])
         costs.append(row["cost_usd"])
     return {
         "examples": attempted,
@@ -48,6 +57,9 @@ def measure(predictions: list[dict], labels: dict[str, dict]):
         "numeric_score_coverage": len(errors) / numeric_references if numeric_references else None,
         "abstention_agreement": abstention_matches / abstention_references if abstention_references else None,
         "valid_json_rate": valid / attempted if attempted else None,
+        "schema_valid_rate": valid / attempted if attempted else None,
+        "parseable_json_rate": parseable / attempted if attempted else None,
+        "api_error_rate": sum(bool(r.get("api_error")) for r in predictions) / attempted if attempted else None,
         "dimension_match_rate": dimension_matches / attempted if attempted else None,
         "task_valid_rate": task_valid / attempted if attempted else None,
         "real_evidence_rate": citation_real / citation_total if citation_total else None,

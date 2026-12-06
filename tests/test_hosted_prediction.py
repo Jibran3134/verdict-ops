@@ -35,3 +35,24 @@ def test_hosted_budget_stops_before_request(tmp_path, monkeypatch):
         {"role": "assistant", "content": "gold"}]}
     with pytest.raises(RuntimeError, match="budget exhausted"):
         asyncio.run(predict_hosted.predict([row], "fake-key", tmp_path / "out.jsonl", budget=0))
+
+
+def test_provider_failure_is_saved_and_resume_does_not_retry_it(tmp_path, monkeypatch):
+    calls = []
+    async def request(method, url, **kwargs):
+        calls.append(kwargs)
+        class Response:
+            status_code = 400
+            def json(self):
+                return {"error": {"code": "json_validate_failed", "failed_generation": "broken"}}
+        return Response()
+    monkeypatch.setattr(predict_hosted, "client_request", request)
+    row = {"example_id": "example", "messages": [
+        {"role": "system", "content": "rubric"}, {"role": "user", "content": "proposal"},
+        {"role": "assistant", "content": "gold"}]}
+    output = tmp_path / "failed.jsonl"
+    asyncio.run(predict_hosted.predict([row], "fake-key", output))
+    asyncio.run(predict_hosted.predict([row], "fake-key", output, resume=True))
+    saved = json.loads(output.read_text())
+    assert len(calls) == 1 and saved["api_error"]["http_status"] == 400
+    assert saved["output"] == "broken" and saved["cost_estimated"]
