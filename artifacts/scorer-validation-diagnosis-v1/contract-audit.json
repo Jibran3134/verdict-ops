@@ -1,0 +1,115 @@
+{
+  "scope": "Training and validation exports only; no test predictions or labels used",
+  "validation_plan_sha256": "37ace6b484b628300bab78f57c16e66c40893b8d86e7e399116cc39e7b0d70a6",
+  "tokenizer_sha256": "3fd169731d2cbde95e10bf356d66d5997fd885dd8dbb6fb4684da3f23b2585d8",
+  "token_measurement": "Serialized assistant target text only; chat delimiters excluded. Count token offsets overlapping the JSON score value. This measures loss allocation, not causal responsibility for errors.",
+  "splits": {
+    "train": {
+      "rows": 672,
+      "source_sha256": "9dfadf70df9a50a7ec6252fe7bc4eb0d06ba84bbcfbc2132264ec987bdaff48a",
+      "score_distribution": {
+        "demand_pain": {
+          "3.0": 1,
+          "2.0": 80,
+          "4.0": 2,
+          "1.0": 26,
+          "None": 3
+        },
+        "competition": {
+          "3.0": 43,
+          "2.0": 35,
+          "None": 23,
+          "0.0": 11
+        },
+        "differentiation": {
+          "4.0": 4,
+          "2.0": 41,
+          "3.0": 47,
+          "5.0": 1,
+          "0.0": 19
+        },
+        "feasibility": {
+          "0.0": 38,
+          "2.0": 7,
+          "5.0": 38,
+          "4.0": 14,
+          "1.0": 7,
+          "3.0": 4,
+          "3.5": 4
+        },
+        "risk": {
+          "5.0": 30,
+          "3.0": 20,
+          "4.0": 30,
+          "0.0": 2,
+          "2.0": 4,
+          "None": 21,
+          "1.0": 5
+        },
+        "learning": {
+          "0.0": 12,
+          "3.0": 30,
+          "4.0": 30,
+          "1.0": 6,
+          "2.0": 25,
+          "5.0": 9
+        }
+      },
+      "all_evidence_relevance_zero_rows": 672,
+      "conflicting_identical_prompt_rows": [],
+      "assistant_text_tokens": 92248,
+      "score_value_tokens": 1922,
+      "score_value_token_share": 0.020835140057237012
+    },
+    "validation": {
+      "rows": 156,
+      "source_sha256": "59513c929846009af7603d4cbebf9afb755602aceb40cb02ca88f045787f6f4d",
+      "score_distribution": {
+        "demand_pain": {
+          "2.0": 14,
+          "1.0": 10,
+          "None": 2
+        },
+        "competition": {
+          "None": 4,
+          "3.0": 6,
+          "2.0": 6,
+          "0.0": 10
+        },
+        "differentiation": {
+          "2.0": 8,
+          "4.0": 1,
+          "3.0": 6,
+          "0.0": 11
+        },
+        "feasibility": {
+          "0.0": 13,
+          "5.0": 8,
+          "3.0": 4,
+          "2.0": 1
+        },
+        "risk": {
+          "4.0": 5,
+          "5.0": 5,
+          "None": 7,
+          "3.0": 4,
+          "2.0": 1,
+          "1.0": 4
+        },
+        "learning": {
+          "0.0": 4,
+          "2.0": 7,
+          "3.0": 4,
+          "5.0": 3,
+          "4.0": 4,
+          "1.0": 4
+        }
+      },
+      "all_evidence_relevance_zero_rows": 156,
+      "conflicting_identical_prompt_rows": [],
+      "assistant_text_tokens": 19293,
+      "score_value_tokens": 442,
+      "score_value_token_share": 0.022909863681127872
+    }
+  }
+}
