@@ -1,0 +1,143 @@
+[
+  {
+    "query": "python generators yield values",
+    "relevant_card_ids": [
+      "card_af11bfff45a4254e"
+    ],
+    "label_status": "AI-authored relevance labels; pending human review"
+  },
+  {
+    "query": "python script main entry point",
+    "relevant_card_ids": [
+      "card_dcf5423c954d84b2"
+    ],
+    "label_status": "AI-authored relevance labels; pending human review"
+  },
+  {
+    "query": "python conditional expression ternary",
+    "relevant_card_ids": [
+      "card_638394bbb656c4be"
+    ],
+    "label_status": "AI-authored relevance labels; pending human review"
+  },
+  {
+    "query": "python class metaclass behavior",
+    "relevant_card_ids": [
+      "card_598ab27715612d3c"
+    ],
+    "label_status": "AI-authored relevance labels; pending human review"
+  },
+  {
+    "query": "check file exists python",
+    "relevant_card_ids": [
+      "card_367b653a913ce6e8"
+    ],
+    "label_status": "AI-authored relevance labels; pending human review"
+  },
+  {
+    "query": "merge dictionaries python",
+    "relevant_card_ids": [
+      "card_747fb8bbbf620808"
+    ],
+    "label_status": "AI-authored relevance labels; pending human review"
+  },
+  {
+    "query": "python execute system command subprocess",
+    "relevant_card_ids": [
+      "card_574f87952336d119"
+    ],
+    "label_status": "AI-authored relevance labels; pending human review"
+  },
+  {
+    "query": "create parent directories python",
+    "relevant_card_ids": [
+      "card_7e863c7f6ef1f538"
+    ],
+    "label_status": "AI-authored relevance labels; pending human review"
+  },
+  {
+    "query": "enumerate loop index python",
+    "relevant_card_ids": [
+      "card_f26db023f19ba762"
+    ],
+    "label_status": "AI-authored relevance labels; pending human review"
+  },
+  {
+    "query": "flatten nested list python",
+    "relevant_card_ids": [
+      "card_7e3deaceedb39904"
+    ],
+    "label_status": "AI-authored relevance labels; pending human review"
+  },
+  {
+    "query": "staticmethod classmethod difference",
+    "relevant_card_ids": [
+      "card_31d368b862268714"
+    ],
+    "label_status": "AI-authored relevance labels; pending human review"
+  },
+  {
+    "query": "python list slicing",
+    "relevant_card_ids": [
+      "card_be089866db6184c2"
+    ],
+    "label_status": "AI-authored relevance labels; pending human review"
+  },
+  {
+    "query": "pandas iterate dataframe rows",
+    "relevant_card_ids": [
+      "card_c8bf3198059471c4"
+    ],
+    "label_status": "AI-authored relevance labels; pending human review"
+  },
+  {
+    "query": "python current time",
+    "relevant_card_ids": [
+      "card_feb95fb93aa5ab6d",
+      "card_e31aa514774774fc"
+    ],
+    "label_status": "AI-authored relevance labels; pending human review"
+  },
+  {
+    "query": "copy file python",
+    "relevant_card_ids": [
+      "card_e09235c972f530f6"
+    ],
+    "label_status": "AI-authored relevance labels; pending human review"
+  },
+  {
+    "query": "python catch multiple exceptions",
+    "relevant_card_ids": [
+      "card_faff1cb4754e6391"
+    ],
+    "label_status": "AI-authored relevance labels; pending human review"
+  },
+  {
+    "query": "python bytes string conversion",
+    "relevant_card_ids": [
+      "card_07db1599219f65c1"
+    ],
+    "label_status": "AI-authored relevance labels; pending human review"
+  },
+  {
+    "query": "python str repr difference",
+    "relevant_card_ids": [
+      "card_6856d606a9d13ab1"
+    ],
+    "label_status": "AI-authored relevance labels; pending human review"
+  },
+  {
+    "query": "python environment variables",
+    "relevant_card_ids": [
+      "card_0622e75ed812fef9"
+    ],
+    "label_status": "AI-authored relevance labels; pending human review"
+  },
+  {
+    "query": "python sort dictionary by value",
+    "relevant_card_ids": [
+      "card_9c84169afb945a71"
+    ],
+    "label_status": "AI-authored relevance labels; pending human review"
+  }
+]
