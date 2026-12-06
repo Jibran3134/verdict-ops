@@ -102,6 +102,7 @@ def main():
         num_train_epochs=args.epochs,
         per_device_train_batch_size=1,
         per_device_eval_batch_size=1,
+        prediction_loss_only=True,
         gradient_accumulation_steps=8,
         learning_rate=2e-4,
         fp16=True,
