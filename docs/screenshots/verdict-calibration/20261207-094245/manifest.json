@@ -1,0 +1,16 @@
+{
+  "observed_at_Asia_Karachi": "20261207-094245",
+  "method": "Actual result JSON rendered in local Chrome, not a Colab UI screenshot",
+  "screenshots": [
+    {
+      "image": "run-summary.png",
+      "source": "artifacts\\verdict-calibration-v1\\run-summary.json",
+      "caption": "Screenshot of recorded actual measurement JSON rendered for readability"
+    },
+    {
+      "image": "comparison.png",
+      "source": "artifacts\\verdict-calibration-v1\\comparison.json",
+      "caption": "Screenshot of recorded actual measurement JSON rendered for readability"
+    }
+  ]
+}

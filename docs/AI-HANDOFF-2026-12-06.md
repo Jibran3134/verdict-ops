@@ -1,5 +1,36 @@
 # VerdictOps: complete continuation handoff
 
+## Refreshed report and delivery checkpoint: 7 December 2026
+
+- Jenkins28 SUCCESS delivered c4f1370. Jenkins29 failed the GitHub SSH fetch before
+  stages (early EOF). Automatic successor30 SUCCESS delivered c516862, including
+  all module image scans and smoke. No protection was bypassed. Raw receipts:
+  `artifacts/jenkins-report-refresh-20261207/`. Its 4.20s smoke is not a new
+  inference benchmark. Actual Jenkins28/29/30 UI screenshots are under
+  `docs/screenshots/delivery/` with observed API results/manifests.
+- `docs/report-source.json` and regenerated `docs/report.pdf` now contain ten
+  sections on exactly ten pages, including an architecture figure, frozen scorer
+  comparison, all tuning/held-out before/after matrices, false-GO counts,
+  unchanged selected rules, browser failures/recovery and honest remaining gaps.
+- `docs/screenshot-appendix.pdf` contains36 selected evidence pages. Raw captures
+  are indexed in `docs/screenshots/README.md`; excluded practice annotation
+  screenshots remain historical but are not selected for this appendix.
+- Report builder now dates footers from source metadata and accepts an explicit
+  screenshot whitelist. Required matrices/text, page count/bounds, actual result
+  hashes and preservation of the old deadline PDF/ZIP were checked. Ruff passed.
+- Publication branch: `docs/final-evidence-refresh`. Verify its PR/main checks.
+  New hand-in destination is root `artifacts/Submission-2026-12-07/` with separate
+  `artifacts/VerdictOps-Submission-2026-12-07.zip`. Check existence and final
+  manifest after packaging; do not infer successful packaging from this plan.
+- Preserve `artifacts/Submission-2026-12-06/` and `artifacts/i243134_i243176_C.zip`.
+  Never overwrite, sign or invent student contribution entries. New package uses
+  the previous contribution sheet unchanged, with a reminder to verify genuine
+  entries/signatures and private instructor access.
+- Remaining functional evidence: current model-mode Discover browser acceptance,
+  beyond earlier API and baseline screenshots. Remaining academic items: genuine
+  teammate reviews/conflict evidence, student signatures and instructor access.
+  No extra scorer fitting or retuning on evaluated verdict labels is required.
+
 Snapshot prepared **6 December 2026, approximately 23:50 Asia/Karachi**.
 This is a continuation brief for another AI with access to the same laptop/repository.
 Live CI, Jenkins and cluster states can change after this snapshot: recheck them.

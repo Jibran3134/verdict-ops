@@ -1,0 +1,50 @@
+<html><meta charset="utf-8"><style>body{font:18px Arial;margin:35px}pre{font:15px Consolas;white-space:pre-wrap;background:#edf1f5;padding:22px}</style><h1>Verdict calibration: run-summary</h1><p>Actual measured result file rendered for evidence. 20261207-094245 Asia/Karachi.</p><p>No new training. No measured improvement. This is fixed-evidence verdict agreement, not scorer test accuracy.</p><pre>{
+  &quot;scope&quot;: &quot;Fixed-evidence saved-adapter plus M11 verdict evaluation, not scorer test accuracy or live UI acceptance&quot;,
+  &quot;gpu&quot;: &quot;Tesla T4&quot;,
+  &quot;elapsed_seconds&quot;: 1301.7675487700003,
+  &quot;completed_requests&quot;: 144,
+  &quot;strict_valid_outputs&quot;: 87,
+  &quot;numeric_outputs&quot;: 62,
+  &quot;valid_abstentions&quot;: 25,
+  &quot;invalid_after_retry&quot;: 57,
+  &quot;last_attempt_failure_types&quot;: {
+    &quot;Invalid abstention&quot;: 53,
+    &quot;Expecting &#x27;,&#x27; delimiter: line 1 column 427 (char 426)&quot;: 1,
+    &quot;Unknown citation&quot;: 1,
+    &quot;Unterminated string starting at: line 1 column 237 (char 236)&quot;: 1,
+    &quot;Expecting &#x27;,&#x27; delimiter: line 1 column 509 (char 508)&quot;: 1
+  },
+  &quot;invalid_outputs_by_dimension&quot;: {
+    &quot;risk&quot;: 23,
+    &quot;competition&quot;: 14,
+    &quot;demand_pain&quot;: 3,
+    &quot;differentiation&quot;: 6,
+    &quot;feasibility&quot;: 5,
+    &quot;learning&quot;: 6
+  },
+  &quot;tuning_agreement_before_after&quot;: [
+    0.5,
+    0.5
+  ],
+  &quot;held_out_agreement_before_after&quot;: [
+    0.4166666666666667,
+    0.4166666666666667
+  ],
+  &quot;held_out_no_go_to_go_errors&quot;: 0,
+  &quot;held_out_no_go_reference_cases&quot;: 4,
+  &quot;held_out_go_predictions&quot;: 0,
+  &quot;held_out_prediction_counts&quot;: {
+    &quot;INSUFFICIENT_EVIDENCE&quot;: 10,
+    &quot;NO-GO&quot;: 2,
+    &quot;GO&quot;: 0,
+    &quot;PIVOT&quot;: 0
+  },
+  &quot;candidate_configs&quot;: 27,
+  &quot;config_changed&quot;: false,
+  &quot;reason_config_unchanged&quot;: &quot;All candidates tied on tuning agreement; minimum-change selection retains baseline&quot;,
+  &quot;weight_fitting_performed&quot;: false,
+  &quot;input_and_adapter_hashes_verified&quot;: true,
+  &quot;all_raw_final_outputs_revalidated&quot;: true,
+  &quot;cost_note&quot;: &quot;No hosted API calls; reported API cost zero does not measure GPU cost&quot;,
+  &quot;canonical_eval_note&quot;: &quot;eval/verdict_labels.json contains the 12 held-out cases only; all 24 cases and tuning trials remain in this artifact&quot;
+}</pre></html>

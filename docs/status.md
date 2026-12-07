@@ -1,5 +1,7 @@
 # Implementation status
 
+Latest delivery/report checkpoint (7 December): Jenkins30 SUCCESS delivered c516862 after29 failed a GitHub fetch before stages. The refreshed report is ten pages; the separate appendix selects36 actual/labelled evidence screenshots. Calibration, frozen scorer results and browser scope limits are included. Current model-mode Discover browser evidence and genuine academic contribution/review/signature/access items remain outstanding.
+
 Latest browser update (7 December): actual Validate, exact-source challenge, version-two, history and trace checks passed after resuming persisted runs. Both verdicts are INSUFFICIENT_EVIDENCE; version two uses hosted fallback and all six scores are null. An earlier HTTP502 during Jenkins28 rollout remains recorded. This is functional acceptance of those screens, not scorer-quality acceptance or fresh Discover browser coverage. See `docs/validation/model-browser-summary-20261207.json`.
 
 ## Measured verdict calibration update: 7 December 2026

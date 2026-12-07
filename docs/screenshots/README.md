@@ -26,3 +26,28 @@ Captured from the running local Kubernetes application using `python -m scripts.
 | [20-annotation-labels.png](20-annotation-labels.png) | Six saved practice labels, chosen citations and an explicit rubric. No qualifying training rows. |
 | [21-annotation-review.png](21-annotation-review.png) | Separate-account practice review locks the case; practice data remains excluded from training. |
 | [22-annotation-mobile.png](22-annotation-mobile.png) | Annotation workspace at 390 pixels without horizontal overflow. |
+
+## Refreshed evidence: 7 December 2026
+
+Historical entries above retain their original baseline/practice scope. The following images are actual deployed-model browser captures or clearly labelled recorded measurement outputs.
+
+| Image | Caption |
+| --- | --- |
+| [01-overview.png](model-acceptance/20261207-095422/01-overview.png) | 7 Dec: actual deployed local-mode workspace overview after reopening the saved session. |
+| [03-verdict.png](model-acceptance/20261207-095422/03-verdict.png) | 7 Dec: existing Validate result, INSUFFICIENT_EVIDENCE with five null scores; functional evidence, not quality acceptance. |
+| [04-challenge.png](model-acceptance/20261207-095422/04-challenge.png) | 7 Dec: the critic defends an exact source excerpt. |
+| [05-version-two.png](model-acceptance/20261207-095422/05-version-two.png) | 7 Dec: same persisted version-two run reopened after rollout; all scores null, hosted fallback recorded. |
+| [06-history.png](model-acceptance/20261207-095422/06-history.png) | 7 Dec: actual persisted idea/version history. |
+| [07-trace-and-metrics.png](model-acceptance/20261207-095422/07-trace-and-metrics.png) | 7 Dec: visible workflow trace and measured costs; reopen wait is not fresh inference latency. |
+| [failure.png](model-acceptance/20261207-094336/failure.png) | 7 Dec: preserved failed browser attempt during an HTTP502 polling interruption coinciding with Jenkins28 deployment; later same-run continuation passed. |
+| [run-summary.png](verdict-calibration/20261207-094245/run-summary.png) | 7 Dec: screenshot of actual measured JSON rendered locally; held-out verdict agreement41.7%, no improvement; not a Colab UI screenshot. |
+| [comparison.png](verdict-calibration/20261207-094245/comparison.png) | 7 Dec: actual saved before/after confusion-matrix JSON rendered locally; raw data in artifacts/verdict-calibration-v1/comparison.json. |
+| [jenkins-28.png](delivery/20261207-101048/jenkins-28.png) | 7 Dec: actual successful Jenkins28 delivery for calibration-results commit c4f1370. |
+| [jenkins-29.png](delivery/20261207-101048/jenkins-29.png) | 7 Dec: actual Jenkins29 GitHub-fetch failure before pipeline stages; retained alongside automatic recovery. |
+| [jenkins-30.png](delivery/20261207-101207/jenkins-30.png) | 7 Dec: actual successful Jenkins30 delivery for c516862 after transient checkout failure; 4.20s smoke is not a fresh-inference benchmark. |
+| [deployments.png](platform/20261207-001001/deployments.png) | 7 Dec: recorded actual deployments command output rendered locally; provenance and original output in the same folder. This is command evidence, not a Kubernetes dashboard screenshot. |
+| [model-rollout.png](platform/20261207-001001/model-rollout.png) | 7 Dec: recorded actual model-rollout command output rendered locally; provenance and original output in the same folder. This is command evidence, not a Kubernetes dashboard screenshot. |
+| [network-policies.png](platform/20261207-001001/network-policies.png) | 7 Dec: recorded actual network-policies command output rendered locally; provenance and original output in the same folder. This is command evidence, not a Kubernetes dashboard screenshot. |
+| [pods.png](platform/20261207-001001/pods.png) | 7 Dec: recorded actual pods command output rendered locally; provenance and original output in the same folder. This is command evidence, not a Kubernetes dashboard screenshot. |
+| [tools-public-egress.png](platform/20261207-001001/tools-public-egress.png) | 7 Dec: recorded actual tools-public-egress command output rendered locally; provenance and original output in the same folder. This is command evidence, not a Kubernetes dashboard screenshot. |
+| [verdict-public-egress.png](platform/20261207-001001/verdict-public-egress.png) | 7 Dec: recorded actual verdict-public-egress command output rendered locally; provenance and original output in the same folder. This is command evidence, not a Kubernetes dashboard screenshot. |
