@@ -1,5 +1,7 @@
 # VerdictOps
 
+The refreshed [project report](docs/report.pdf) is ten pages; the [captioned screenshot appendix](docs/screenshot-appendix.pdf) is separate. [Editable report source](docs/report-source.json) and [evidence index](docs/screenshots/README.md) preserve measured results and scope limits. Jenkins30 successfully delivered checkpoint c516862 after a transient GitHub fetch failure. See the continuation brief for remaining Discover-browser and genuine collaboration/submission items.
+
 ## Latest verdict evaluation: 7 December 2026
 
 The reviewed verdict calibration experiment is complete. On 12 held-out cases,
