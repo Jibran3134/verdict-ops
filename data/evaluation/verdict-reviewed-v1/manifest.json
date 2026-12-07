@@ -1,0 +1,23 @@
+{
+  "workbook_sha256": "1516f0c767df262dce317ec329ba03043f579ac8ffb4d445bd1b5a813761a7b5",
+  "accepted_cases": 24,
+  "excluded_cases": 2,
+  "families": 12,
+  "splits": {
+    "tuning": 12,
+    "evaluation": 12
+  },
+  "human_verdicts": {
+    "INSUFFICIENT_EVIDENCE": 6,
+    "NO-GO": 9,
+    "GO": 5,
+    "PIVOT": 4
+  },
+  "sources": 69,
+  "source_verification": "pending; workbook web IDs are not runtime KB card IDs",
+  "scorer_dataset_sha256": "b81c9da34c272a669135849ee1ddd1c4ce902f17b34d76ffad2adb4e8c1c948b",
+  "separation": "IDs/titles and tuning/evaluation families checked; semantic overlap reviewed in workbook",
+  "gate_order_note": "Preserve evidence-first course gates; human disagreements are measured, not silently relabeled",
+  "status": "human_verdicts_imported; source_capture_and_system_predictions_pending",
+  "weight_fitting_performed": false
+}
