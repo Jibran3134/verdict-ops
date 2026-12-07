@@ -1,0 +1,23 @@
+{
+  "tag": "0a7ff428d702",
+  "registry": "localhost:5055",
+  "previous_images": {
+    "gateway": "localhost:5055/verdictops-gateway:46a0c7d2f6e4",
+    "profile": "localhost:5055/verdictops-profile:46a0c7d2f6e4",
+    "orchestrator": "localhost:5055/verdictops-orchestrator:46a0c7d2f6e4",
+    "scouts": "localhost:5055/verdictops-scouts:46a0c7d2f6e4",
+    "tools": "localhost:5055/verdictops-tools:46a0c7d2f6e4",
+    "kb": "localhost:5055/verdictops-kb:46a0c7d2f6e4",
+    "analyst": "localhost:5055/verdictops-analyst:46a0c7d2f6e4",
+    "ideation": "localhost:5055/verdictops-ideation:46a0c7d2f6e4",
+    "validators": "localhost:5055/verdictops-validators:46a0c7d2f6e4",
+    "scorer": "localhost:5055/verdictops-scorer:46a0c7d2f6e4",
+    "verdict": "localhost:5055/verdictops-verdict:46a0c7d2f6e4",
+    "critic": "localhost:5055/verdictops-critic:46a0c7d2f6e4",
+    "agentops": "localhost:5055/verdictops-agentops:46a0c7d2f6e4",
+    "ingestion": "localhost:5055/verdictops-ingestion:46a0c7d2f6e4",
+    "ui": "localhost:5055/verdictops-ui:46a0c7d2f6e4",
+    "model-runtime": "localhost:5055/verdictops-model-runtime:46a0c7d2f6e4"
+  },
+  "status": "deployed_and_smoke_passed"
+}

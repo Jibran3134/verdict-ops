@@ -33,7 +33,7 @@ def main():
             ['Roll number', *[s['roll'] for s in students]],
             ['GitHub account', *[s['github'] for s in students]],
             ['Assigned modules', *[s['assigned_modules'] for s in students]],
-            ['PRs authored (through #60)', *[
+            [f'PRs authored (through #{source.get("snapshot_through_pr", 60)})', *[
                 str(len(s['authored_prs'])) + ': ' + ', '.join('#' + str(x['number']) for x in s['authored_prs'])
                 for s in students]],
             ['Reviews recorded', *[review_summary(s) for s in students]],

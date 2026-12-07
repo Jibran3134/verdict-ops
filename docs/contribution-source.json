@@ -2,7 +2,7 @@
   "title": "VerdictOps - Contribution Declaration",
   "course": "CS4032 Software Construction and Development",
   "identity_provenance": "Names and roll numbers explicitly confirmed by the user; hours not supplied and signatures intentionally blank.",
-  "git_snapshot_scope": "Actual PR authorship through PR60, all states, with authorized native reviews updated from their receipts. Account attribution includes disclosed AI assistance and is not a measure of human effort.",
+  "git_snapshot_scope": "Actual PR authorship through PR65, all states, with authorized native reviews updated from their receipts. Account attribution includes disclosed AI assistance and is not a measure of human effort.",
   "students": [
     {
       "name": "Muhammad Jibran",
@@ -128,6 +128,11 @@
         {
           "number": 60,
           "url": "https://github.com/Jibran3134/verdict-ops/pull/60",
+          "state": "MERGED"
+        },
+        {
+          "number": 61,
+          "url": "https://github.com/Jibran3134/verdict-ops/pull/61",
           "state": "MERGED"
         }
       ],
@@ -282,6 +287,16 @@
           "number": 51,
           "url": "https://github.com/Jibran3134/verdict-ops/pull/51",
           "state": "MERGED"
+        },
+        {
+          "number": 62,
+          "url": "https://github.com/Jibran3134/verdict-ops/pull/62",
+          "state": "MERGED"
+        },
+        {
+          "number": 65,
+          "url": "https://github.com/Jibran3134/verdict-ops/pull/65",
+          "state": "MERGED"
         }
       ],
       "recorded_reviews": [
@@ -300,5 +315,6 @@
         "provenance": "Jibran relayed the finding and explicitly confirmed Alishba authorizes its native post; published with the relay disclosed."
       }
     }
-  ]
+  ],
+  "snapshot_through_pr": 65
 }

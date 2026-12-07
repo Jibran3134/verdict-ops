@@ -83,3 +83,13 @@ Both branches were Jibran-authored with AI assistance. These images render actua
 | --- | --- |
 | [failure.png](discover-model/20261207-111430/failure.png) | Actual Discover failure before model usage due to the subsequently repaired M8-to-M5 internal route. |
 | [failure.png](discover-model/20261207-131225/failure.png) | Actual new Discover attempt stopped on Groq daily quota; no successful current Discover result is claimed. |
+
+## Completed current Discover acceptance
+
+| Screenshot | Caption |
+| --- | --- |
+| [02-model-discover-results.png](discover-model/20261207-182349/02-model-discover-results.png) | Actual model-mode Discover results with six dimension assessments; functional completion does not establish scoring accuracy. |
+| [03-develop-generated-idea.png](discover-model/20261207-182349/03-develop-generated-idea.png) | Develop this idea prefills Validate from the generated proposal, without submitting another model run. |
+| [04-generated-idea-history.png](discover-model/20261207-182349/04-generated-idea-history.png) | Generated ideas persist in the signed-in test account history. |
+| [05-discovery-trace.png](discover-model/20261207-182349/05-discovery-trace.png) | Actual visible trace for the completed model-debate Discover workflow. |
+| [jenkins-40.png](delivery/20261207-180039/jenkins-40.png) | Actual Jenkins40 UI after successful full delivery of the checked main commit containing both runtime fixes. |

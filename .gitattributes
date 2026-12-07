@@ -18,3 +18,4 @@ artifacts/scorer-validation-diagnosis-v1/** -text
 data/evaluation/verdict-reviewed-v1/** -text
 artifacts/verdict-calibration-v1/** -text
 artifacts/discover-browser-followup-v1/** -text
+artifacts/discover-browser-followup-v2/** -text
