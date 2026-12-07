@@ -1,3 +1,7 @@
+# Report/reference clarification and screenshot audit
+
+User requested report update and appendix completeness check. Report now separates reviewed-reference agreement, coverage, valid abstention, technical output failures and score-reason consistency. Frozen labels, predictions and prior packages unchanged. Stale quota-blocked summary removed. Report10pages/appendix56pages; all22 screenshot categories mapped in docs/screenshot-coverage.md and verified in docs/validation/screenshot-appendix-audit.json. Fresh inventory18 Running/Ready pods and18 ready workloads; historical Jobs retained. Some screenshots are labelled API/command/saved-result records, not service web UI. Publish under Jibran M14, verify protected main CI/full Jenkins, create new v4 package without replacing v3. Manual hours/signatures/graderaccess still outstanding.
+
 # Current completed Discover follow-up
 
 Run run_1c9e9e35a195284d5448 passed all4 real browser scenarios and returned 3 ideas on main0a7ff42 (CI47823809809/Jenkins40 SUCCESS). See artifacts/discover-browser-followup-v2/acceptance-summary.json and full receipt. PR62/65 are Alishba-assigned AI-assisted M5/M8 repairs. This report/evidence publication is Jibran M1/M14. Publish via protected PR and verify resulting main CI/full delivery before assembling a NEW v3 ZIP. Older pending/quota-blocked instructions below are historical. Preserve all older packages. Only student hours/signatures and private grader access remain manual; no scorer improvement claimed.

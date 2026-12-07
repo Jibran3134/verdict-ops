@@ -1,6 +1,6 @@
 # VerdictOps
 
-The refreshed [project report](docs/report.pdf) is ten pages; the [captioned screenshot appendix](docs/screenshot-appendix.pdf) is separate. [Editable report source](docs/report-source.json) and [evidence index](docs/screenshots/README.md) preserve measured results and scope limits. Main0a7ff42 passed required CI and Jenkins40 full delivery. Current Discover/Validate browser checks passed; student hours/signatures and grader access remain manual.
+The refreshed [project report](docs/report.pdf) is ten pages; the [captioned screenshot appendix](docs/screenshot-appendix.pdf) is separate. [Editable report source](docs/report-source.json) and [evidence index](docs/screenshots/README.md) preserve measured results and scope limits. Main47c7a1f passed required CI and Jenkins41 full delivery. Current Discover/Validate browser checks passed; student hours/signatures and grader access remain manual.
 
 ## Latest verdict evaluation: 7 December 2026
 
@@ -178,3 +178,5 @@ An explicit evidence refresh uses a cache scoped to its run. It retrieves curren
 Stack Exchange is the third accessible public source in this implementation rather than Reddit/Product Hunt, which require access arrangements. This is an architecture/source choice to disclose in the report. Q&A questions are candidate problem evidence, not automatically proof of market demand. The corpus is biased toward Python and developer tools. Independent-source identity is conservative but not a complete syndicated-content/entity resolution system.
 
 The critic currently verifies exact excerpts and citation validity. It does not establish the truth of arbitrary paraphrases. Discover baseline proposals are evidence-derived templates; configured model mode uses a bounded debate whose actual quality still needs evaluation. Plain replay reproduces the deterministic verdict from recorded scorer/tool outputs, rather than rerunning every workflow transition. See the status checklist before submission.
+
+Report interpretation: score percentages measure agreement with frozen reviewed references, not independently established correctness. The [screenshot coverage index](docs/screenshot-coverage.md) maps all22 requested categories to the56-page appendix, including evidence provenance and historical scopes.
