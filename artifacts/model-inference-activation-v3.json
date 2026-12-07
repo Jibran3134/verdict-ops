@@ -1,0 +1,10 @@
+{
+  "reason": "Invalidate cached responses after the CPU-generation and hosted-contract corrections; weights and reviewed data unchanged",
+  "previous_model_version": "scorer-natural-v4-reviewed",
+  "model_version": "scorer-natural-v4-reviewed-serving-v3",
+  "model_mode": "local",
+  "restarted_roles": [
+    "orchestrator",
+    "ideation"
+  ]
+}

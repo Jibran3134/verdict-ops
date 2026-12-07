@@ -1,0 +1,27 @@
+<html><meta charset="utf-8"><style>body{font:18px Arial;margin:36px;color:#172033}pre{font:15px Consolas,monospace;white-space:pre-wrap;background:#eef2f6;padding:22px;line-height:1.5}p{color:#475569}</style><h1>VerdictOps: pods</h1><p>Recorded actual command output | Asia/Karachi 20261207-001001</p><p>kubectl -n idea-validator get pods -o wide</p><pre>NAME                                               READY   STATUS      RESTARTS      AGE     IP            NODE                      NOMINATED NODE   READINESS GATES
+agentops-f764d46d7-2b2kd                           1/1     Running     0             47s     10.42.0.121   k3d-verdictops-server-0   &lt;none&gt;           &lt;none&gt;
+analyst-56587c79f5-gv576                           1/1     Running     0             48s     10.42.0.114   k3d-verdictops-server-0   &lt;none&gt;           &lt;none&gt;
+critic-767c994f78-lfz4b                            1/1     Running     0             47s     10.42.0.119   k3d-verdictops-server-0   &lt;none&gt;           &lt;none&gt;
+gateway-5f98547776-7k27q                           1/1     Running     0             49s     10.42.0.108   k3d-verdictops-server-0   &lt;none&gt;           &lt;none&gt;
+ideation-cbd97f5-rfvcd                             1/1     Running     0             48s     10.42.0.116   k3d-verdictops-server-0   &lt;none&gt;           &lt;none&gt;
+ingestion-64fd4df9cc-ddkrp                         1/1     Running     0             46s     10.42.0.120   k3d-verdictops-server-0   &lt;none&gt;           &lt;none&gt;
+kb-795cb66f5-br2bm                                 1/1     Running     0             48s     10.42.0.113   k3d-verdictops-server-0   &lt;none&gt;           &lt;none&gt;
+model-runtime-5dd8586bc-s7sbw                      1/1     Running     0             9m26s   10.42.0.107   k3d-verdictops-server-0   &lt;none&gt;           &lt;none&gt;
+model-runtime-5f69b559d-fchfm                      0/1     Running     0             46s     10.42.0.123   k3d-verdictops-server-0   &lt;none&gt;           &lt;none&gt;
+nightly-evaluation-15-5dwjq                        0/1     Completed   0             141m    10.42.0.5     k3d-verdictops-server-0   &lt;none&gt;           &lt;none&gt;
+nightly-ingest-15-7szzz                            0/1     Completed   0             142m    10.42.0.4     k3d-verdictops-server-0   &lt;none&gt;           &lt;none&gt;
+orchestrator-6b5f5567d4-n4pxc                      1/1     Running     0             49s     10.42.0.110   k3d-verdictops-server-0   &lt;none&gt;           &lt;none&gt;
+postgres-0                                         1/1     Running     8 (80m ago)   3h13m   10.42.0.225   k3d-verdictops-server-0   &lt;none&gt;           &lt;none&gt;
+profile-78f5697fdb-96msw                           1/1     Running     0             49s     10.42.0.109   k3d-verdictops-server-0   &lt;none&gt;           &lt;none&gt;
+redis-0                                            1/1     Running     0             3h13m   10.42.0.226   k3d-verdictops-server-0   &lt;none&gt;           &lt;none&gt;
+scorer-544457d666-6mbkd                            1/1     Running     0             47s     10.42.0.117   k3d-verdictops-server-0   &lt;none&gt;           &lt;none&gt;
+scorer-model-import-57d730be5875-dlkln             0/1     OOMKilled   0             43m     10.42.0.57    k3d-verdictops-server-0   &lt;none&gt;           &lt;none&gt;
+scorer-model-import-57d730be5875-memory-v2-qm56h   0/1     Completed   0             39m     10.42.0.58    k3d-verdictops-server-0   &lt;none&gt;           &lt;none&gt;
+scouts-7fd4b649f8-n2dxg                            1/1     Running     0             49s     10.42.0.111   k3d-verdictops-server-0   &lt;none&gt;           &lt;none&gt;
+source-ingestion-29942640-29k2p                    0/1     Completed   1             3h13m   10.42.0.224   k3d-verdictops-server-0   &lt;none&gt;           &lt;none&gt;
+source-ingestion-29943000-p5lbq                    0/1     Completed   0             70m     10.42.0.55    k3d-verdictops-server-0   &lt;none&gt;           &lt;none&gt;
+tools-97d4c7bfd-9fvlx                              1/1     Running     0             49s     10.42.0.112   k3d-verdictops-server-0   &lt;none&gt;           &lt;none&gt;
+ui-76c894b546-gw6lc                                1/1     Running     0             46s     10.42.0.122   k3d-verdictops-server-0   &lt;none&gt;           &lt;none&gt;
+validators-6477976999-br5sk                        1/1     Running     0             48s     10.42.0.115   k3d-verdictops-server-0   &lt;none&gt;           &lt;none&gt;
+verdict-5d884c4b7f-t67ls                           1/1     Running     0             47s     10.42.0.118   k3d-verdictops-server-0   &lt;none&gt;           &lt;none&gt;
+</pre><p>Historical failed import Jobs are retained; deployment health and past Job outcomes are separate.</p></html>

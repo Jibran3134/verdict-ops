@@ -34,7 +34,7 @@ def activate():
     finally:
         patch_path.unlink()
     config = {"MODEL_MODE": "local", "LOCAL_MODEL_URL": "http://model-runtime:8080/v1",
-              "LOCAL_MODEL_NAME": "scorer-natural-v4", "MODEL_VERSION": "scorer-natural-v4-reviewed",
+              "LOCAL_MODEL_NAME": "scorer-natural-v4", "MODEL_VERSION": "scorer-natural-v4-reviewed-serving-v3",
               "IDEATION_MODEL_MODE": "hosted", "HOSTED_BASE_URL": values.get("HOSTED_BASE_URL", "https://api.groq.com/openai/v1"),
               "TOKEN_PRICE_INPUT_PER_MILLION": values.get("TOKEN_PRICE_INPUT_PER_MILLION", "0.17"),
               "TOKEN_PRICE_OUTPUT_PER_MILLION": values.get("TOKEN_PRICE_OUTPUT_PER_MILLION", "0.36")}

@@ -1,0 +1,65 @@
+{
+  "scope": "Actual automated browser test, not human review or scoring accuracy",
+  "status": "interrupted",
+  "screenshots": "docs\\screenshots\\model-acceptance\\20261207-003843",
+  "runs": [
+    {
+      "name": "validate",
+      "run_id": "run_082fe11d794d2f74efdb",
+      "approvals": [
+        {
+          "limits": {
+            "cost": 0.1,
+            "tokens": 32000,
+            "steps": 80,
+            "pages": 40
+          },
+          "actor": "automated bounded acceptance test"
+        }
+      ],
+      "last_state": {
+        "run_id": "run_082fe11d794d2f74efdb",
+        "status": "running",
+        "kind": "validate",
+        "stage": "scoring",
+        "result": null,
+        "error": null,
+        "cost_usd": 0.0,
+        "reserved_usd": -2.168404344971009e-19,
+        "tokens": 10796,
+        "steps": 15,
+        "pages": 0,
+        "limits": {
+          "cost": 0.1,
+          "tokens": 32000,
+          "steps": 80,
+          "pages": 40
+        },
+        "question": null,
+        "approval_request": null
+      }
+    }
+  ],
+  "scenarios": [
+    "register_and_confirm_live_local_mode",
+    "save_profile",
+    "register_and_confirm_live_local_mode"
+  ],
+  "page_errors": [],
+  "api_failures": [],
+  "resumed_from": "docs\\validation\\model-browser-20261207-003414.json",
+  "system": {
+    "name": "VerdictOps",
+    "model_mode": "local",
+    "model_configured": true,
+    "semantic_embeddings": true,
+    "source_counts": {
+      "hackernews": 276,
+      "github": 878,
+      "stackexchange": 712
+    },
+    "total_cards": 1866,
+    "deployment": "distributed"
+  },
+  "interruption": "Harness interrupted to correct resume bookkeeping; backend run was preserved"
+}
