@@ -163,7 +163,7 @@ def main():
             report['scenarios'].append('generated_idea_prefills_validate_without_another_submission')
             page.get_by_role('button', name='Idea library', exact=True).click()
             for idea in result['ideas']:
-                expect(page.get_by_role('heading', name=idea['title'], exact=True).first).to_be_visible()
+                expect(page.get_by_role('button', name=re.compile('^' + re.escape(idea['title']))).first).to_be_visible()
             capture('04-generated-idea-history')
             report['scenarios'].append('generated_ideas_persist_in_history')
             page.get_by_role('button', name='Agent activity', exact=True).click()
