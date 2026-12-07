@@ -220,11 +220,49 @@ def test_hosted_quota_wait_is_bounded_and_rejections_are_not_spend(repo, monkeyp
             asyncio.run(command)
     else:
         assert asyncio.run(command)["text"] == "{}"
-    assert len(calls) == 2 and waits == [delay + 0.5]
+    assert len(calls) == (3 if persistent else 2)
+    assert waits == [delay + 0.5] * (2 if persistent else 1)
     row = repo.one(db.runs, id=payload["run_id"])
     assert row["tokens"] == (0 if persistent else 10)
     if persistent:
         assert row["cost"] == 0 and row["reserved"] == 0
+
+
+@pytest.mark.parametrize("delays,success", [([41, 8.6775], True), ([36, 36], False), ([540], False)])
+def test_hosted_backoff_handles_revised_wait_without_unbounded_or_daily_sleep(repo, monkeypatch, delays, success):
+    payload = run_payload(repo)
+    monkeypatch.setenv("HOSTED_MODEL", "openai/gpt-oss-20b")
+    monkeypatch.setenv("HOSTED_BASE_URL", "https://api.groq.com/openai/v1")
+    monkeypatch.setenv("HOSTED_API_KEY", "fixture")
+    calls, waits = [], []
+
+    async def provider(method, url, **kwargs):
+        calls.append(1)
+        request = httpx.Request(method, url)
+        if len(calls) <= len(delays):
+            return httpx.Response(429, request=request, headers={"retry-after": str(delays[len(calls) - 1])},
+                                  json={"error": {"code": "rate_limit_exceeded"}})
+        return httpx.Response(200, request=request, json={"choices": [{"message": {"content": "{}"}}],
+                              "usage": {"prompt_tokens": 8, "completion_tokens": 2}})
+
+    async def sleep(delay):
+        waits.append(delay)
+
+    monkeypatch.setattr(tools, "client_request", provider)
+    monkeypatch.setattr(tools.asyncio, "sleep", sleep)
+    command = tools.model_call(repo, {"run_id": payload["run_id"], "mode": "hosted",
+                                    "messages": [{"role": "user", "content": "Fixture"}]})
+    if success:
+        assert asyncio.run(command)["text"] == "{}"
+        assert waits == [41.5, 9.1775] and len(calls) == 3
+    else:
+        with pytest.raises(httpx.HTTPStatusError):
+            asyncio.run(command)
+        assert waits == ([36.5] if delays[0] == 36 else [])
+    assert sum(waits) <= 60
+    row = repo.one(db.runs, id=payload["run_id"])
+    assert row["tokens"] == (10 if success else 0)
+    assert row["reserved"] == 0
 
 
 @pytest.mark.parametrize("role,path,minimum", [("scorer", "/score", 560),
