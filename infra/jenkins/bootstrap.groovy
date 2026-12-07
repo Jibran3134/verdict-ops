@@ -64,8 +64,13 @@ def job = j.getItem('verdictops')
 if (!job) {
     job = j.createProject(WorkflowJob.class, 'verdictops')
 }
-def scm = new GitSCM([new UserRemoteConfig(settings.repository, null, null, 'verdictops-github')],
-    [new BranchSpec('*/' + settings.branch)], false, [], null, null, [])
+// Delivery needs the selected branch tip, not binary evidence from every branch/history.
+def refspec = "+refs/heads/${settings.branch}:refs/remotes/origin/${settings.branch}"
+def cloneOptions = new hudson.plugins.git.extensions.impl.CloneOption(true, true, null, 10)
+cloneOptions.setDepth(1)
+cloneOptions.setHonorRefspec(true)
+def scm = new GitSCM([new UserRemoteConfig(settings.repository, null, refspec, 'verdictops-github')],
+    [new BranchSpec('*/' + settings.branch)], false, [], null, null, [cloneOptions])
 def definition = new CpsScmFlowDefinition(scm, 'Jenkinsfile')
 definition.setLightweight(false)
 job.setDefinition(definition)

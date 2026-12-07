@@ -1,5 +1,25 @@
 # VerdictOps: complete continuation handoff
 
+## Verified Jenkins checkout recovery and package assembly
+
+Jenkins31 failed a full-history GitHub SSH fetch before tests/deployment. The
+matching bootstrap/live SCM configuration now fetches only the main tip at
+depth1, no tags, with a10-minute timeout and honored main-only refspec. No test,
+scan, protection or credential was relaxed. Recovery build32 SUCCESS delivered
+9b26f87, and its console confirmed --depth=1. Receipt:
+`artifacts/jenkins-report-refresh-20261207/checkout-recovery.json`.
+
+The new local package now EXISTS: root `artifacts/Submission-2026-12-07/` and
+`artifacts/VerdictOps-Submission-2026-12-07.zip`, initially91 files, report10pages,
+appendix45pages. CRC/byte hashes and old deadline hashes passed. Its initial
+PUBLICATION.json still marks evidence follow-up pending; refresh it and its file
+manifest/archive after this branch is merged and main checks are verified.
+Follow-up branch `docs/required-screenshot-evidence` now includes both required
+captures and the small M14 checkout reliability fix, separately committed.
+CLI API calls worked with GODEBUG=http2client=0. Large Git evidence upload finally
+succeeded with per-command HTTP1, postBuffer50MiB, pack.window0, compression0.
+Private header-only trace stays in root .secrets and MUST NOT enter Git/package.
+
 ## Required screenshot evidence update: 7 December 2026
 
 PR55 merged as9b26f87c02763eb791b2cb98a261051401961876; resulting main
