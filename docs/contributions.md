@@ -27,20 +27,20 @@ This table supersedes the initial allocation checklist; assignment requirements 
 | 1 | Twenty retrieval queries | Alishba | User completed workbook | Complete: human-written queries imported; lexical Recall@5 .85 / MRR .550833, live semantic Recall@5 .85 / MRR .791667. |
 | 2 | GPU training and model comparison | Alishba | Jibran integrated serving/platform | Complete: saved QLoRA adapter, training settings and frozen base/fine-tuned/hosted measurements. Low quality and abstention remain documented. |
 | 3 | Reviewed verdict bank and calibration | Jibran | User completed review | Complete: 12 tuning / 12 held-out cases; 27 candidates tied, rules unchanged, held-out agreement 5/12 (41.7%). |
-| 3 | Final Discover/Validate integration | Jibran | Alishba owns model/debate modules | Validate/challenge/version2/history/trace passed. M8-to-M5 network repaired in PR57. Current Discover browser completion remains unverified because Groq daily quota stopped runs; retain failure evidence. |
-| 4 | Jenkins delivery tracking main | Jibran | Model settings remain separately attributed | Complete through verified main3369f65 / Jenkins36 SUCCESS; later publications require fresh checks. |
+| 3 | Final Discover/Validate integration | Jibran | Alishba owns model/debate modules | Validate/challenge/version2/history/trace passed. M8-to-M5 network repaired in PR57. Current Discover browser acceptance passed on main0a7ff42 / Jenkins40 after PR62/65; all failure and passing receipts retained. |
+| 4 | Jenkins delivery tracking main | Jibran | Model settings remain separately attributed | Complete through verified main0a7ff42 / Jenkins40 SUCCESS; final publication checkpoints are recorded separately. |
 | 4 | Demonstrate a deliberate merge conflict | Jibran (M14) | Alishba may inspect the resolution; no participation is assumed | Actual two-branch conflict resolved in [PR59](https://github.com/Jibran3134/verdict-ops/pull/59); both useful changes retained; raw before/after evidence in docs/screenshots/conflict/20261207-113845/ |
 | 5 | Finish report and submission | Both | Each reviews the other's sections | Report at most 10 pages excluding screenshots; real results/captions, grader access, AI log, at least three decision records and signed contribution table complete |
 
 Each lead opens one issue per task and links its small feature PRs. The other member records a real review using their own account. Auto-merge proceeds after the required checks pass without an approval gate, as requested by the user; peer review is still an academic deliverable. Neither signatures nor contribution counts may be generated on behalf of a student. Distinguish functional execution evidence from scoring quality, and label any rendered API-output screenshots clearly. For delivery evidence, record the tested commit alongside backend, frontend, containers and Jenkins outcomes.
 
-## Actual contribution record — complete from evidence
+## Actual contribution record â€” complete from evidence
 
 | Area | Muhammad Jibran / i24-3134 | Alishba Nasir / i24-3176 |
 | --- | --- | --- |
 | Assigned modules | M1, M2, M3, M11, M13, M14 | M4, M5, M6, M6i, M7, M8, M9, M10, M10t, M12 |
 | Modules actually implemented/reviewed | See per-file Git history and contribution-source.json; assigned ownership is not proof of unaided human work | See per-file Git history and contribution-source.json; disclosed AI assistance applies |
-| PRs authored | 24 through PR60, all states; links in contribution-source.json | 27 through PR60, all states; links in contribution-source.json |
+| PRs authored | 25 through PR65, all states; links in contribution-source.json | 29 through PR65, all states; links in contribution-source.json |
 | PRs reviewed | [PR51](https://github.com/Jibran3134/verdict-ops/pull/51#pullrequestreview-6216619263): Jibran confirmed reading it and finding no issues; actual authorized post-merge review recorded | [PR57](https://github.com/Jibran3134/verdict-ops/pull/57#pullrequestreview-6217910646): her finding was relayed by Jibran and posted after explicit authorization, honestly labelled post-merge |
 | Dataset review | User confirms both students reviewed final-test cases; see reviewed dataset attestation | Same user-confirmed review; no independent timing or case allocation invented |
 | Approximate hours | Enter actual hours | Enter actual hours |

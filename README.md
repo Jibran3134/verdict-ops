@@ -1,6 +1,6 @@
 # VerdictOps
 
-The refreshed [project report](docs/report.pdf) is ten pages; the [captioned screenshot appendix](docs/screenshot-appendix.pdf) is separate. [Editable report source](docs/report-source.json) and [evidence index](docs/screenshots/README.md) preserve measured results and scope limits. Jenkins30 successfully delivered checkpoint c516862 after a transient GitHub fetch failure. See the continuation brief for remaining Discover-browser and genuine collaboration/submission items.
+The refreshed [project report](docs/report.pdf) is ten pages; the [captioned screenshot appendix](docs/screenshot-appendix.pdf) is separate. [Editable report source](docs/report-source.json) and [evidence index](docs/screenshots/README.md) preserve measured results and scope limits. Main0a7ff42 passed required CI and Jenkins40 full delivery. Current Discover/Validate browser checks passed; student hours/signatures and grader access remain manual.
 
 ## Latest verdict evaluation: 7 December 2026
 
@@ -38,7 +38,7 @@ The default scorer is an explicitly labeled, **uncalibrated computed baseline**.
 
 The first deployed version passed 61 backend tests, 2 component tests and 12 real browser workflows, including a three-source refresh with repeated budget approvals. Saved [verification receipts](docs/validation/README.md) and [interface screenshots](docs/screenshots/README.md) document the result. The application is running locally at http://localhost:8088.
 
-Completed measurements include reviewed retrieval/scorer data, actual QLoRA, the frozen three-model comparison and verdict calibration. The real conflict exercise and Jibran's authorized review are recorded. Current model-mode Discover browser acceptance is blocked by Groq daily quota after an internal routing repair; student hours/signatures and grader access remain; both authorized post-merge reviews are recorded. See [docs/status.md](docs/status.md).
+Completed measurements include reviewed retrieval/scorer data, actual QLoRA, the frozen three-model comparison and verdict calibration. Both authorized post-merge reviews, the real conflict and current Discover/Validate browser acceptance are recorded. Functional completion does not establish score accuracy. Student hours/signatures and grader access remain; see [docs/status.md](docs/status.md).
 
 The [eight-page report draft](docs/report.pdf) and [captioned screenshot appendix](docs/screenshot-appendix.pdf) are assembled from existing evidence, with missing experiments explicitly marked. Edit `docs/report-source.json` and regenerate with `python -m scripts.build_report` after installing `requirements-report.txt`.
 
@@ -112,7 +112,7 @@ Set `MODEL_MODE=hosted`, `HOSTED_API_KEY`, and `HOSTED_MODEL` in `.env` for loca
 
 Kubernetes defaults remain baseline mode until its ConfigMap and Secret are updated and affected Deployments restarted. A local `.env` change alone does not change a running cluster. No provider calls are needed in automated tests.
 
-Configured hosted/local modes also enable M8's single-round Discover debate: proposals, citation-checked skeptical objections, and a final keep/revise/drop decision. A drop requires a critic-supported objection; survivors go through the ordinary verdict engine. Model stages retry once, local failures can fall back to hosted mode, and completed stages are reused after budget approval. This code is deployed and has recorded-response tests. Real ideator/skeptic calls completed during the latest browser follow-up, but daily provider quota blocked full current Discover acceptance; see artifacts/discover-browser-followup-v1/summary.json.
+Configured hosted/local modes also enable M8's single-round Discover debate: proposals, citation-checked objections and a final keep/revise/drop decision. A drop requires a critic-supported objection; survivors enter ordinary validation. Model stages retry once with fixed server-owned validation feedback; completed stages are reused within the same run after approval. M5 permits at most three provider attempts and60s cumulative short-quota waiting. Real browser acceptance passed on the deployed model, including history, generated-idea prefill and trace; see artifacts/discover-browser-followup-v2/acceptance-summary.json. This establishes functional execution, not scorer accuracy.
 
 For local model serving, see [jobs/finetune/README.md](jobs/finetune/README.md). Local mode requires a separately deployed model runtime and the corresponding internal network permission. Model weights belong in a release/registry or model volume, never ordinary Git.
 
@@ -167,7 +167,7 @@ M1 UI/gateway; M2 profile/database/cache; M3 orchestrator; M4 scouts; M5 tools; 
 
 GitHub Actions checks the backend, interface, retrieval baseline, image build/scan and manifest structure. The private local Jenkins service at http://localhost:8090 uses a separate agent, read-only repository access, an authenticated registry, and namespace-scoped deployment credentials. It builds commit-SHA images, scans, pushes, rolls out, smoke-tests, and restores previous images on failure. The nightly path ingests a bounded public-source sample and evaluates the actual cluster KB. See [setup, access and operating instructions](docs/ci-cd.md).
 
-`main` is protected with required backend, frontend and container checks. At the user's request, GitHub review approval is no longer a merge condition; feature PRs can merge automatically after green checks. Each student must still author real commits and reviews for the academic requirements. Jenkins currently targets the implementation branch; switch it to `main` after the initial merge when Docker/Jenkins are available. Schema-changing releases need an explicit migration/rollback strategy. The [5 December audit](docs/status.md) lists verified work and remaining submission requirements.
+`main` is protected with required backend, frontend and container checks. At the user's request, review approval is not a merge condition; feature PRs auto-merge after green checks. Genuine teammate reviews remain separately recorded academic evidence. Jenkins tracks main with normal release and nightly gates; full delivery40 passed on main0a7ff42. Schema-changing releases need an explicit migration/rollback strategy. See [status](docs/status.md) for scoped evidence and manual submission items.
 
 ## Sources and limitations
 
