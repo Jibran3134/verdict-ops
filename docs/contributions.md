@@ -32,7 +32,7 @@ Module count is not an estimate of effort. GPU training/model evaluation dominat
 | 4 | Demonstrate a deliberate merge conflict | Both | Each authors one small branch changing the same agreed documentation lines | Resolve the conflict in a PR, preserve both intentions, retain real branch/commit/PR evidence and capture the screenshot |
 | 5 | Finish report and submission | Both | Each reviews the other's sections | Report at most 10 pages excluding screenshots; real results/captions, grader access, AI log, at least three decision records and signed contribution table complete |
 
-Each lead opens one issue per task and links its small feature PRs. The other member records a real review using their own account. Auto-merge proceeds after the required checks pass without an approval gate, as requested by the user; peer review is still an academic deliverable. Neither signatures nor contribution counts may be generated on behalf of a student. Distinguish functional execution evidence from scoring quality, and label any rendered API-output screenshots clearly.
+Each lead opens one issue per task and links its small feature PRs. The other member records a real review using their own account. Auto-merge proceeds after the required checks pass without an approval gate, as requested by the user; peer review is still an academic deliverable. Neither signatures nor contribution counts may be generated on behalf of a student. Distinguish functional execution evidence from scoring quality, and label any rendered API-output screenshots clearly. For delivery evidence, record the tested commit alongside backend, frontend, containers and Jenkins outcomes.
 
 ## Actual contribution record — complete from evidence
 
