@@ -1,0 +1,30 @@
+<html><meta charset="utf-8"><style>body{font:18px Arial;margin:32px}pre{font:16px Consolas;white-space:pre-wrap;background:#edf1f5;padding:20px}</style><h1>Actual two-branch conflict exercise: before</h1><p>Real Git output and authenticated PR API observations, rendered locally. Both branches are Jibran-authored with AI assistance; no teammate activity is claimed. This is not a GitHub web-UI screenshot.</p><pre>{
+  &quot;observed_at_Asia_Karachi&quot;: &quot;2026-12-07T11:37:37.147454+05:00&quot;,
+  &quot;scope&quot;: &quot;Real deliberate Git/PR conflict, both branches Jibran-authored with AI assistance&quot;,
+  &quot;common_base&quot;: &quot;7dfebace02954ddadad9d4c07ea9559800f4e402&quot;,
+  &quot;pull_request&quot;: {
+    &quot;number&quot;: 59,
+    &quot;html_url&quot;: &quot;https://github.com/Jibran3134/verdict-ops/pull/59&quot;,
+    &quot;state&quot;: &quot;open&quot;,
+    &quot;mergeable&quot;: false,
+    &quot;mergeable_state&quot;: &quot;dirty&quot;,
+    &quot;draft&quot;: true,
+    &quot;head&quot;: {
+      &quot;ref&quot;: &quot;docs/conflict-release-checks&quot;,
+      &quot;sha&quot;: &quot;0f5349ceeca62df84bf192ee52e406da4b2796cf&quot;
+    },
+    &quot;base&quot;: {
+      &quot;ref&quot;: &quot;docs/conflict-evidence-checks&quot;,
+      &quot;sha&quot;: &quot;8ffbab674267a4a4819c137058b7e6f8a8a8889b&quot;
+    }
+  },
+  &quot;merge_command&quot;: &quot;git merge --no-commit docs/conflict-evidence-checks&quot;,
+  &quot;merge_exit_code&quot;: 1,
+  &quot;merge_stdout&quot;: &quot;Auto-merging docs/contributions.md\nCONFLICT (content): Merge conflict in docs/contributions.md\nAutomatic merge failed; fix conflicts and then commit the result.\n&quot;,
+  &quot;merge_stderr&quot;: &quot;&quot;,
+  &quot;git_status&quot;: &quot;UU docs/contributions.md\n&quot;,
+  &quot;conflict_diff&quot;: &quot;diff --cc docs/contributions.md\nindex dceaae4,d1565fb..0000000\n--- a/docs/contributions.md\n+++ b/docs/contributions.md\n@@@ -32,7 -32,7 +32,11 @@@ Module count is not an estimate of effo\n  | 4 | Demonstrate a deliberate merge conflict | Both | Each authors one small branch changing the same agreed documentation lines | Resolve the conflict in a PR, preserve both intentions, retain real branch/commit/PR evidence and capture the screenshot |\n  | 5 | Finish report and submission | Both | Each reviews the other&#x27;s sections | Report at most 10 pages excluding screenshots; real results/captions, grader access, AI log, at least three decision records and signed contribution table complete |\n  \n++&lt;&lt;&lt;&lt;&lt;&lt;&lt; HEAD\n +Each lead opens one issue per task and links its small feature PRs. The other member records a real review using their own account. Auto-merge proceeds after the required checks pass without an approval gate, as requested by the user; peer review is still an academic deliverable. Neither signatures nor contribution counts may be generated on behalf of a student. For delivery evidence, record the tested commit alongside backend, frontend, containers and Jenkins outcomes.\n++=======\n+ Each lead opens one issue per task and links its small feature PRs. The other member records a real review using their own account. Auto-merge proceeds after the required checks pass without an approval gate, as requested by the user; peer review is still an academic deliverable. Neither signatures nor contribution counts may be generated on behalf of a student. Distinguish functional execution evidence from scoring quality, and label any rendered API-output screenshots clearly.\n++&gt;&gt;&gt;&gt;&gt;&gt;&gt; docs/conflict-evidence-checks\n  \n  ## Actual contribution record \u2014 complete from evidence\n  \n&quot;,
+  &quot;unmerged_paths&quot;: [
+    &quot;docs/contributions.md&quot;
+  ]
+}</pre></html>
