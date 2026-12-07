@@ -1,0 +1,21 @@
+{
+  "scope": "Actual internal-path repair with direct internet access still blocked",
+  "previous_failed_run": "run_c17f4b3d46fabe217fde",
+  "applied_policies": [
+    "ideation-egress",
+    "ideation-to-tools"
+  ],
+  "ideation_connectivity": [
+    {
+      "url": "http://tools:8000/ready",
+      "reached": true,
+      "status": 200
+    },
+    {
+      "url": "https://api.github.com/",
+      "reached": false,
+      "error": "ConnectError"
+    }
+  ],
+  "no_model_calls_in_failed_run": true
+}
