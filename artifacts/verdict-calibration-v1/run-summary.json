@@ -1,0 +1,50 @@
+{
+  "scope": "Fixed-evidence saved-adapter plus M11 verdict evaluation, not scorer test accuracy or live UI acceptance",
+  "gpu": "Tesla T4",
+  "elapsed_seconds": 1301.7675487700003,
+  "completed_requests": 144,
+  "strict_valid_outputs": 87,
+  "numeric_outputs": 62,
+  "valid_abstentions": 25,
+  "invalid_after_retry": 57,
+  "last_attempt_failure_types": {
+    "Invalid abstention": 53,
+    "Expecting ',' delimiter: line 1 column 427 (char 426)": 1,
+    "Unknown citation": 1,
+    "Unterminated string starting at: line 1 column 237 (char 236)": 1,
+    "Expecting ',' delimiter: line 1 column 509 (char 508)": 1
+  },
+  "invalid_outputs_by_dimension": {
+    "risk": 23,
+    "competition": 14,
+    "demand_pain": 3,
+    "differentiation": 6,
+    "feasibility": 5,
+    "learning": 6
+  },
+  "tuning_agreement_before_after": [
+    0.5,
+    0.5
+  ],
+  "held_out_agreement_before_after": [
+    0.4166666666666667,
+    0.4166666666666667
+  ],
+  "held_out_no_go_to_go_errors": 0,
+  "held_out_no_go_reference_cases": 4,
+  "held_out_go_predictions": 0,
+  "held_out_prediction_counts": {
+    "INSUFFICIENT_EVIDENCE": 10,
+    "NO-GO": 2,
+    "GO": 0,
+    "PIVOT": 0
+  },
+  "candidate_configs": 27,
+  "config_changed": false,
+  "reason_config_unchanged": "All candidates tied on tuning agreement; minimum-change selection retains baseline",
+  "weight_fitting_performed": false,
+  "input_and_adapter_hashes_verified": true,
+  "all_raw_final_outputs_revalidated": true,
+  "cost_note": "No hosted API calls; reported API cost zero does not measure GPU cost",
+  "canonical_eval_note": "eval/verdict_labels.json contains the 12 held-out cases only; all 24 cases and tuning trials remain in this artifact"
+}
