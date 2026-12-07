@@ -14,7 +14,7 @@ from pydantic import Field
 from app.db import BudgetExceeded
 from app.schemas import IdeaInput, StrictModel
 
-PROMPT_VERSION = "discover-v2"
+PROMPT_VERSION = "discover-v3"
 
 
 class Proposal(StrictModel):
@@ -114,6 +114,16 @@ async def debate(repo, payload):
                 except (ValueError, KeyError, TypeError, httpx.HTTPError) as exc:
                     repo.trace(run_id, name, "decision", decision="retry_or_fallback", retries=attempt,
                                model=current_mode, error=type(exc).__name__)
+                    if isinstance(exc, (ValueError, KeyError, TypeError)):
+                        # Only fixed server-owned guidance enters the trusted
+                        # prompt. Exception details may contain untrusted text.
+                        feedback = "The response did not satisfy the required JSON schema or evidence constraints."
+                        if str(exc) == "Cannot drop a candidate without a critic-supported objection":
+                            feedback = ("Dropping requires an accepted critic-supported objection. "
+                                        "If accepted_objections is empty, choose keep or revise.")
+                        messages = [*messages, {"role": "system", "content":
+                            "Your previous response was rejected by server validation. " + feedback
+                            + " Correct the response while preserving all original evidence and schema rules."}]
         raise ValueError(f"{name} unavailable or invalid after retry/fallback")
 
     proposals = await stage(
