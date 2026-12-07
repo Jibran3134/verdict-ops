@@ -165,10 +165,20 @@ def main():
             capture('04-challenge')
             report['scenarios'].append('challenge_real_source_excerpt')
 
-            page.get_by_role('button', name='Explore a better version', exact=True).click()
-            page.get_by_label('Estimated team hours', exact=True).fill('15')
-            page.get_by_role('button', name='Evaluate new version', exact=True).click()
-            wait_run('whatif')
+            previous_whatif = next((r for r in (previous or {}).get('runs', [])
+                                    if r['name'] == 'whatif'), None)
+            if previous_whatif:
+                # A rollout can interrupt polling after the persisted run completes.
+                # Reopen that exact version rather than submitting a duplicate.
+                page.get_by_role('button', name='Agent activity', exact=True).click()
+                page.locator('button.run-row').filter(has_text=previous_whatif['run_id']).click()
+                page.get_by_role('button', name='Validate an idea', exact=True).click()
+                wait_run('whatif', resumed_id=previous_whatif['run_id'])
+            else:
+                page.get_by_role('button', name='Explore a better version', exact=True).click()
+                page.get_by_label('Estimated team hours', exact=True).fill('15')
+                page.get_by_role('button', name='Evaluate new version', exact=True).click()
+                wait_run('whatif')
             expect(page.locator('.verdict-card .eyebrow')).to_contain_text('VERSION 2', timeout=30000)
             capture('05-version-two')
             report['scenarios'].append('whatif_preserves_version_one_and_creates_version_two')
