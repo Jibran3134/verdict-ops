@@ -1,5 +1,24 @@
 # Implementation status
 
+## Measured verdict calibration update: 7 December 2026
+
+The user-completed review produced 24 accepted cases, split by idea family into
+12 tuning and 12 evaluation cases. The saved adapter completed 144 T4 inference
+requests without retraining. All 27 calibration candidates tied at 6/12 tuning
+agreement; minimum-change selection retained the existing rules. Held-out
+agreement stayed at 5/12 (41.7%), with 10 INSUFFICIENT_EVIDENCE and 2 NO-GO outputs.
+No GO or PIVOT was predicted. The zero unsafe-GO count is therefore not evidence
+of good discrimination. Strict output validity was 87/144; 57 failed after retry.
+
+Actual raw predictions, settings, input/archive hashes, tuning selection, before/
+after confusion matrices and case outcomes are in `artifacts/verdict-calibration-v1/`.
+`eval/verdict_labels.json` contains the 12 held-out model-derived inputs only.
+No human labels, scorer training data, weights, gate order or thresholds changed.
+This completes the calibration experiment requirement with documented poor
+results; fresh browser acceptance, real teammate evidence/signatures and the
+updated final report remain separate tasks. Older checklist entries below may
+describe the pre-experiment state; see the continuation brief for the full handoff.
+
 Latest delivery result: Jenkins build 13 passed tests, retrieval gate, frontend checks, module builds, vulnerability scanning, registry push, Kubernetes rollout and real application smoke. The job tracks main, its agent is online, corrected bootstrap refreshed scoped credentials in place, and normal polling/scheduling is enabled. See artifacts/jenkins-main-restoration/delivery-build-13.json. This releases the baseline application; final trained-model Kubernetes serving, human verdict calibration, retrieval human review and final submission evidence are still pending. Earlier failed delivery and unavailable-cluster notes below describe prior states.
 
 Latest runtime follow-up: the isolated real-model Validate workflow now completed without HTTP read timeouts (367.98 seconds, $0.00684392 reported hosted cost, 45,608 accounted tokens), returning INSUFFICIENT_EVIDENCE with six abstentions. Changed-effort what-if version 2, history/versions, metrics/drift and an evidence-backed challenge passed. The original failed Discover API run was resumed via the engine after its validator fix and completed with three provisional ideas; no effort was supplied and no fresh browser or numeric-score-quality acceptance is claimed. See artifacts/app-integration-followup-v1/acceptance.json. Jenkins/registry/agent and the existing cluster were restored; live SCM is main and verification build 10 passed. Automatic delivery builds exposed stale credential/bootstrap problems; corrected bootstrap applied in place and delivery is being rechecked. Earlier failure notes below are historical. Human calibration and final deployed-model verification remain incomplete.

@@ -4,6 +4,44 @@ Snapshot prepared **6 December 2026, approximately 23:50 Asia/Karachi**.
 This is a continuation brief for another AI with access to the same laptop/repository.
 Live CI, Jenkins and cluster states can change after this snapshot: recheck them.
 
+## Completed verdict calibration: 7 December 2026
+
+This supersedes all pending-Colab/calibration instructions below. The user returned
+`verdict-calibration-inference-v2-results.zip`, archive SHA256
+`4beb65cf5c1f3da19016d83d96c0b7e21ffcf6094fe1df28ba780780e9d4937b`.
+Its process exited zero, took 1301.77 seconds on Tesla T4 and completed all 144
+expected IDs. Frozen input/adapter/base settings matched; raw final responses
+were revalidated. No weights, training data or human labels were changed.
+
+- Results: `artifacts/verdict-calibration-v1/` contains raw outputs/settings,
+  import receipt, all 24 actual model-derived M11 inputs, selection trials,
+  selected config, before/after confusion matrices, summary and per-case results.
+- All 27 candidates tied at 6/12 tuning agreement. The original config won the
+  declared minimum-change tie-break; do not change production thresholds.
+- Held-out agreement stayed 5/12 (41.7%). Predictions: 10 INSUFFICIENT_EVIDENCE,
+  2 NO-GO, no GO/PIVOT. Zero unsafe NO-GO-to-GO errors among four reference NO-GO
+  cases does not demonstrate good discrimination because no GO was predicted.
+- Strict valid outputs: 87/144 (62 numeric, 25 valid abstentions). Failures: 57,
+  including 53 malformed abstentions with citations, three JSON errors and one
+  unknown citation. Risk failed 23/24. Invalid outputs remain raw and become
+  explicit unavailable assessments, never repaired gold scores.
+- `eval/verdict_labels.json` now includes ONLY the 12 held-out model-derived
+  inputs. CI can reproduce this matrix; tuning rows stay out of that file.
+- Calibration is a completed experiment with poor quality, not a claimed
+  improvement or full live acceptance. These are verdict agreement metrics,
+  not the frozen scorer's within-one test accuracy. Do not retune on these
+  evaluation labels, silently strip citations to improve the frozen result,
+  retrain, or repeat the Colab run without a justified new task.
+- Preparation PR53 merged as `cab1ccffd830a2d1e68388ffff5c08229c5a43ac`;
+  required main CI47738598339 passed. This results publication is on branch
+  `eval/measured-verdict-calibration`; check its PR/CI for current status.
+- NEXT: finish the real browser acceptance on draft PR52, preserving actual
+  outcomes and addressing only demonstrated functional problems. Then update
+  the final report and evidence package without overwriting the deadline ZIP.
+  Real teammate reviews, deliberate conflict evidence, signatures and grader
+  access remain human/academic items; never fabricate them. Refer to the older
+  full handoff for exact environment and acceptance-resume commands.
+
 ## Latest verdict review continuation: 7 December 2026
 
 This section supersedes any later statement that verdict review is still pending.

@@ -1,5 +1,15 @@
 # VerdictOps
 
+## Latest verdict evaluation: 7 December 2026
+
+The reviewed verdict calibration experiment is complete. On 12 held-out cases,
+agreement stayed at 5/12 (41.7%) before and after tuning; the existing rules were
+retained. Model output failures and frequent abstentions limit quality. See
+[the reviewed-case results](data/evaluation/verdict-reviewed-v1/README.md) and
+`artifacts/verdict-calibration-v1/` for actual outputs and confusion matrices.
+Older progress descriptions below are historical; use the continuation brief
+for outstanding integration and submission work.
+
 Evidence-backed project discovery and validation for CS4032 Software Construction and Development.
 
 ## What works
