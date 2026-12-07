@@ -1,6 +1,6 @@
 # Two-person work allocation and contribution record
 
-Assigned on 5 December 2026. Member 1 is Jibran (`Jibran3134`); Member 2 is Alishba (`AlishbaNasir-eng`). Full submission names and roll numbers remain to be entered by the students. These are responsibilities for development, verification and explanation, not claims of past authorship. The existing implementation and AI assistance remain recorded in the AI-usage log.
+Assigned on 5 December 2026. Member 1 is Jibran (`Jibran3134`); Member 2 is Alishba (`AlishbaNasir-eng`). The user confirmed the registered names/rolls: Muhammad Jibran (i24-3134) and Alishba Nasir (i24-3176). Actual hours and signatures remain for the students to enter. These are responsibilities for development, verification and explanation, not claims of past authorship. The existing implementation and AI assistance remain recorded in the AI-usage log.
 
 Both students share this laptop and assistant. Select the relevant GitHub login and commit author for each person's work, as detailed in `AGENTS.md`. Both credentials were verified on 5 December. Alishba initially lacked repository access; a write-access invitation (ID `348907525`) was then sent with the user's approval. Her first push requires acceptance and a fresh permission check. Existing commits are not reassigned.
 
@@ -41,7 +41,7 @@ Each lead opens one issue per task and links its small feature PRs. The other me
 | Assigned modules | M1, M2, M3, M11, M13, M14 | M4, M5, M6, M6i, M7, M8, M9, M10, M10t, M12 |
 | Modules actually implemented/reviewed | Pending evidence | Pending evidence |
 | PRs authored | Pending evidence | Pending evidence |
-| PRs reviewed | [PR51](https://github.com/Jibran3134/verdict-ops/pull/51#pullrequestreview-6216619263): Jibran confirmed reading it and finding no issues; actual authorized post-merge review recorded | Pending genuine Alishba review |
+| PRs reviewed | [PR51](https://github.com/Jibran3134/verdict-ops/pull/51#pullrequestreview-6216619263): Jibran confirmed reading it and finding no issues; actual authorized post-merge review recorded | [PR57](https://github.com/Jibran3134/verdict-ops/pull/57#pullrequestreview-6217910646): her finding was relayed by Jibran and posted after explicit authorization, honestly labelled post-merge |
 | Annotation/review case IDs | Pending genuine checks | Pending genuine checks |
 | Approximate hours | Enter actual hours | Enter actual hours |
 | Signature | Student to sign | Student to sign |

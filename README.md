@@ -38,7 +38,7 @@ The default scorer is an explicitly labeled, **uncalibrated computed baseline**.
 
 The first deployed version passed 61 backend tests, 2 component tests and 12 real browser workflows, including a three-source refresh with repeated budget approvals. Saved [verification receipts](docs/validation/README.md) and [interface screenshots](docs/screenshots/README.md) document the result. The application is running locally at http://localhost:8088.
 
-Remaining academic work: human-check the retrieval labels; create and review scoring labels; run GPU training; compare base/fine-tuned/hosted models; independently label verdict cases and tune thresholds; complete both students' PR/review history and submission evidence. See [docs/status.md](docs/status.md).
+Completed measurements include reviewed retrieval/scorer data, actual QLoRA, the frozen three-model comparison and verdict calibration. The real conflict exercise and Jibran's authorized review are recorded. Current model-mode Discover browser acceptance is blocked by Groq daily quota after an internal routing repair; student hours/signatures and grader access remain; both authorized post-merge reviews are recorded. See [docs/status.md](docs/status.md).
 
 The [eight-page report draft](docs/report.pdf) and [captioned screenshot appendix](docs/screenshot-appendix.pdf) are assembled from existing evidence, with missing experiments explicitly marked. Edit `docs/report-source.json` and regenerate with `python -m scripts.build_report` after installing `requirements-report.txt`.
 
@@ -112,7 +112,7 @@ Set `MODEL_MODE=hosted`, `HOSTED_API_KEY`, and `HOSTED_MODEL` in `.env` for loca
 
 Kubernetes defaults remain baseline mode until its ConfigMap and Secret are updated and affected Deployments restarted. A local `.env` change alone does not change a running cluster. No provider calls are needed in automated tests.
 
-Configured hosted/local modes also enable M8's single-round Discover debate: proposals, citation-checked skeptical objections, and a final keep/revise/drop decision. A drop requires a critic-supported objection; survivors go through the ordinary verdict engine. Model stages retry once, local failures can fall back to hosted mode, and completed stages are reused after budget approval. This follow-up has recorded-response tests; it is not yet deployed or evaluated with a live model.
+Configured hosted/local modes also enable M8's single-round Discover debate: proposals, citation-checked skeptical objections, and a final keep/revise/drop decision. A drop requires a critic-supported objection; survivors go through the ordinary verdict engine. Model stages retry once, local failures can fall back to hosted mode, and completed stages are reused after budget approval. This code is deployed and has recorded-response tests. Real ideator/skeptic calls completed during the latest browser follow-up, but daily provider quota blocked full current Discover acceptance; see artifacts/discover-browser-followup-v1/summary.json.
 
 For local model serving, see [jobs/finetune/README.md](jobs/finetune/README.md). Local mode requires a separately deployed model runtime and the corresponding internal network permission. Model weights belong in a release/registry or model volume, never ordinary Git.
 
