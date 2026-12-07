@@ -1,0 +1,1169 @@
+[
+  {
+    "idea_id": "verdict-v1-generator-trace-a",
+    "group_id": "verdict-v1:generator-trace",
+    "split": "tuning",
+    "idea": {
+      "title": "Generator state timeline workbook (A)",
+      "description": "Build a local teaching workbook that steps through tiny hand-authored generator fixtures and displays suspension, resume and yielded values as a timeline. No submitted code is executed. AI-authored proposal and planning assumptions, not observed student attributes or measured effort. The estimate includes the described fixtures, tests and local demonstration. Assess the supplied evidence rather than assuming broad demand, growth, competitor absence or safe deployment.",
+      "niche": "",
+      "estimated_hours": 24.0,
+      "required_skills": [
+        "python"
+      ],
+      "budget_usd": 0.05,
+      "max_steps": 100,
+      "max_tokens": 100000,
+      "max_pages": 20,
+      "deep_search": false,
+      "parent_idea_id": null
+    },
+    "profile": {
+      "skills": [
+        "python"
+      ],
+      "hours_per_week": 20.0,
+      "weeks_available": 4,
+      "team_size": 2,
+      "compute": "laptop",
+      "goal": "course_project",
+      "interests": [
+        "developer tools"
+      ]
+    },
+    "available_hours": 80.0,
+    "evidence_ids": [
+      "card_1f316461442d5f35#c0",
+      "card_eea5aacfb9ab3349#c0",
+      "card_6ee2c2a30826817d#c0",
+      "card_abfb32df625a1cf1#c0",
+      "card_2a60281959994fde#c0",
+      "card_0bd2ed200f42d112#c0"
+    ],
+    "human_verdict": "INSUFFICIENT_EVIDENCE",
+    "human_reason": "Fits the time: 24h of effort against 80h available (20h x 4 weeks). Only 2 cards are really about the topic, both Stack Overflow (yield from, generators vs iterators), so 1 platform. The other 4 (flet, libtmux, pytorch, selenium) are not about generators. That is below the 3 sources on 2 platforms rule. Closest to a GO in this set if more sources were found.",
+    "case_decision": "Accept case",
+    "overlap_review": "request-0fcfb04d26a1979c \"Asset timeline visualization\": shares only the word timeline. Different domain (farm logs vs Python generators). Low overlap.",
+    "case_origin": "Reviewed workbook; proposal/profile/effort conditions remain hypotheses",
+    "review_provenance": "User confirmed completing verdict calibration review in chat",
+    "model_input_status": "pending_actual_system_run"
+  },
+  {
+    "idea_id": "verdict-v1-generator-trace-b",
+    "group_id": "verdict-v1:generator-trace",
+    "split": "tuning",
+    "idea": {
+      "title": "Generator state timeline workbook (B)",
+      "description": "Build a local teaching workbook that steps through tiny hand-authored generator fixtures and displays suspension, resume and yielded values as a timeline. No submitted code is executed. AI-authored proposal and planning assumptions, not observed student attributes or measured effort. The estimate includes the described fixtures, tests and local demonstration. Assess the supplied evidence rather than assuming broad demand, growth, competitor absence or safe deployment.",
+      "niche": "",
+      "estimated_hours": 120.0,
+      "required_skills": [
+        "python"
+      ],
+      "budget_usd": 0.05,
+      "max_steps": 100,
+      "max_tokens": 100000,
+      "max_pages": 20,
+      "deep_search": false,
+      "parent_idea_id": null
+    },
+    "profile": {
+      "skills": [
+        "python"
+      ],
+      "hours_per_week": 20.0,
+      "weeks_available": 4,
+      "team_size": 2,
+      "compute": "laptop",
+      "goal": "course_project",
+      "interests": [
+        "developer tools"
+      ]
+    },
+    "available_hours": 80.0,
+    "evidence_ids": [
+      "card_1f316461442d5f35#c0",
+      "card_eea5aacfb9ab3349#c0",
+      "card_6ee2c2a30826817d#c0",
+      "card_abfb32df625a1cf1#c0",
+      "card_2a60281959994fde#c0",
+      "card_0bd2ed200f42d112#c0"
+    ],
+    "human_verdict": "NO-GO",
+    "human_reason": "Same weak evidence as the A case (only 2 relevant Stack Overflow questions). But 120h of effort is 40h more than the 80h available, so it cannot be built in time. I chose NO-GO because the hours gap is certain even without evidence. If gates are checked evidence first, the engine would say INSUFFICIENT_EVIDENCE here.",
+    "case_decision": "Accept case",
+    "overlap_review": "request-0fcfb04d26a1979c \"Asset timeline visualization\": shares only the word timeline. Different domain (farm logs vs Python generators). Low overlap.",
+    "case_origin": "Reviewed workbook; proposal/profile/effort conditions remain hypotheses",
+    "review_provenance": "User confirmed completing verdict calibration review in chat",
+    "model_input_status": "pending_actual_system_run"
+  },
+  {
+    "idea_id": "verdict-v1-cache-lab-a",
+    "group_id": "verdict-v1:cache-lab",
+    "split": "tuning",
+    "idea": {
+      "title": "HTTP cache explanation lab (A)",
+      "description": "Build a local teaching lab that replays hand-authored HTTP request and response fixtures, showing why a cached response is reused or invalidated. It never intercepts real traffic or stores real credentials. AI-authored proposal and planning assumptions, not observed student attributes or measured effort. The estimate includes the described fixtures, tests and local demonstration. Assess the supplied evidence rather than assuming broad demand, growth, competitor absence or safe deployment.",
+      "niche": "",
+      "estimated_hours": 24.0,
+      "required_skills": [
+        "python"
+      ],
+      "budget_usd": 0.05,
+      "max_steps": 100,
+      "max_tokens": 100000,
+      "max_pages": 20,
+      "deep_search": false,
+      "parent_idea_id": null
+    },
+    "profile": {
+      "skills": [
+        "python"
+      ],
+      "hours_per_week": 20.0,
+      "weeks_available": 4,
+      "team_size": 2,
+      "compute": "laptop",
+      "goal": "course_project",
+      "interests": [
+        "developer tools"
+      ]
+    },
+    "available_hours": 80.0,
+    "evidence_ids": [
+      "card_1428915792cc2440#c0",
+      "card_a22db4585245b1a3#c0",
+      "card_98ad2f1e465fafda#c0",
+      "card_342117eacbfda611#c0",
+      "card_df906a77348d5a74#c0",
+      "card_c4d01e0fda7d5b99#c1"
+    ],
+    "human_verdict": "INSUFFICIENT_EVIDENCE",
+    "human_reason": "Fits the time (24h vs 80h). None of the 6 cards are about HTTP caching: they cover crawler blocking, a Rust web framework, a proxy list and Python requests errors. The selenium card only mentions no-cache in passing. No relevant evidence, so I cannot judge demand or competition.",
+    "case_decision": "Accept case",
+    "overlap_review": "request-6113d2b3bccb1f92 \"generate cart permalink\" (expiring link): only expiry in common. Low overlap.",
+    "case_origin": "Reviewed workbook; proposal/profile/effort conditions remain hypotheses",
+    "review_provenance": "User confirmed completing verdict calibration review in chat",
+    "model_input_status": "pending_actual_system_run"
+  },
+  {
+    "idea_id": "verdict-v1-cache-lab-b",
+    "group_id": "verdict-v1:cache-lab",
+    "split": "tuning",
+    "idea": {
+      "title": "HTTP cache explanation lab (B)",
+      "description": "Build a local teaching lab that replays hand-authored HTTP request and response fixtures, showing why a cached response is reused or invalidated. It never intercepts real traffic or stores real credentials. AI-authored proposal and planning assumptions, not observed student attributes or measured effort. The estimate includes the described fixtures, tests and local demonstration. Assess the supplied evidence rather than assuming broad demand, growth, competitor absence or safe deployment.",
+      "niche": "",
+      "estimated_hours": 120.0,
+      "required_skills": [
+        "python"
+      ],
+      "budget_usd": 0.05,
+      "max_steps": 100,
+      "max_tokens": 100000,
+      "max_pages": 20,
+      "deep_search": false,
+      "parent_idea_id": null
+    },
+    "profile": {
+      "skills": [
+        "python"
+      ],
+      "hours_per_week": 20.0,
+      "weeks_available": 4,
+      "team_size": 2,
+      "compute": "laptop",
+      "goal": "course_project",
+      "interests": [
+        "developer tools"
+      ]
+    },
+    "available_hours": 80.0,
+    "evidence_ids": [
+      "card_1428915792cc2440#c0",
+      "card_a22db4585245b1a3#c0",
+      "card_98ad2f1e465fafda#c0",
+      "card_342117eacbfda611#c0",
+      "card_df906a77348d5a74#c0",
+      "card_c4d01e0fda7d5b99#c1"
+    ],
+    "human_verdict": "NO-GO",
+    "human_reason": "No relevant evidence (same as the A case), and 120h is 40h more than the 80h available. NO-GO because of the hours gap, which does not depend on evidence.",
+    "case_decision": "Accept case",
+    "overlap_review": "request-6113d2b3bccb1f92 \"generate cart permalink\" (expiring link): only expiry in common. Low overlap.",
+    "case_origin": "Reviewed workbook; proposal/profile/effort conditions remain hypotheses",
+    "review_provenance": "User confirmed completing verdict calibration review in chat",
+    "model_input_status": "pending_actual_system_run"
+  },
+  {
+    "idea_id": "verdict-v1-rollback-rehearsal-a",
+    "group_id": "verdict-v1:rollback-rehearsal",
+    "split": "tuning",
+    "idea": {
+      "title": "SQLite rollback rehearsal (A)",
+      "description": "Build a disposable SQLite teaching lab that records each fixture transaction, deliberately triggers a controlled failure and shows which rows survive rollback. It never connects to a production database. AI-authored proposal and planning assumptions, not observed student attributes or measured effort. The estimate includes the described fixtures, tests and local demonstration. Assess the supplied evidence rather than assuming broad demand, growth, competitor absence or safe deployment.",
+      "niche": "",
+      "estimated_hours": 24.0,
+      "required_skills": [
+        "python"
+      ],
+      "budget_usd": 0.05,
+      "max_steps": 100,
+      "max_tokens": 100000,
+      "max_pages": 20,
+      "deep_search": false,
+      "parent_idea_id": null
+    },
+    "profile": {
+      "skills": [
+        "python"
+      ],
+      "hours_per_week": 20.0,
+      "weeks_available": 4,
+      "team_size": 2,
+      "compute": "laptop",
+      "goal": "course_project",
+      "interests": [
+        "developer tools"
+      ]
+    },
+    "available_hours": 80.0,
+    "evidence_ids": [
+      "card_4cdc9fc829418147#c0",
+      "card_a5bbeca57c879170#c0",
+      "card_94f2cbddbbe5486e#c0",
+      "card_7d5a70da4354b991#c0",
+      "card_aad392689d530734#c0",
+      "card_01b99db16e8bc55d#c0"
+    ],
+    "human_verdict": "INSUFFICIENT_EVIDENCE",
+    "human_reason": "Fits the time (24h vs 80h). SQLite only shows up on the side (rqlite, tamery). The rest is about pandas, MySQL and shell commands. Nothing is about transactions or rollback, so there is no evidence for or against this idea.",
+    "case_decision": "Accept case",
+    "overlap_review": "request-647134790214f57a \"Feature rejected by the database is regarded as saved...\": same area (rows after a failed DB write) but a different goal (fix a GIS editor vs teach SQLite rollback). Moderate overlap, kept.",
+    "case_origin": "Reviewed workbook; proposal/profile/effort conditions remain hypotheses",
+    "review_provenance": "User confirmed completing verdict calibration review in chat",
+    "model_input_status": "pending_actual_system_run"
+  },
+  {
+    "idea_id": "verdict-v1-rollback-rehearsal-b",
+    "group_id": "verdict-v1:rollback-rehearsal",
+    "split": "tuning",
+    "idea": {
+      "title": "SQLite rollback rehearsal (B)",
+      "description": "Build a disposable SQLite teaching lab that records each fixture transaction, deliberately triggers a controlled failure and shows which rows survive rollback. It never connects to a production database. AI-authored proposal and planning assumptions, not observed student attributes or measured effort. The estimate includes the described fixtures, tests and local demonstration. Assess the supplied evidence rather than assuming broad demand, growth, competitor absence or safe deployment.",
+      "niche": "",
+      "estimated_hours": 120.0,
+      "required_skills": [
+        "python"
+      ],
+      "budget_usd": 0.05,
+      "max_steps": 100,
+      "max_tokens": 100000,
+      "max_pages": 20,
+      "deep_search": false,
+      "parent_idea_id": null
+    },
+    "profile": {
+      "skills": [
+        "python"
+      ],
+      "hours_per_week": 20.0,
+      "weeks_available": 4,
+      "team_size": 2,
+      "compute": "laptop",
+      "goal": "course_project",
+      "interests": [
+        "developer tools"
+      ]
+    },
+    "available_hours": 80.0,
+    "evidence_ids": [
+      "card_4cdc9fc829418147#c0",
+      "card_a5bbeca57c879170#c0",
+      "card_94f2cbddbbe5486e#c0",
+      "card_7d5a70da4354b991#c0",
+      "card_aad392689d530734#c0",
+      "card_01b99db16e8bc55d#c0"
+    ],
+    "human_verdict": "NO-GO",
+    "human_reason": "No relevant evidence (same as the A case), and 120h is 40h more than the 80h available. NO-GO because of the hours gap, which does not depend on evidence.",
+    "case_decision": "Accept case",
+    "overlap_review": "request-647134790214f57a \"Feature rejected by the database is regarded as saved...\": same area (rows after a failed DB write) but a different goal (fix a GIS editor vs teach SQLite rollback). Moderate overlap, kept.",
+    "case_origin": "Reviewed workbook; proposal/profile/effort conditions remain hypotheses",
+    "review_provenance": "User confirmed completing verdict calibration review in chat",
+    "model_input_status": "pending_actual_system_run"
+  },
+  {
+    "idea_id": "verdict-v1-csv-preview-a",
+    "group_id": "verdict-v1:csv-preview",
+    "split": "evaluation",
+    "idea": {
+      "title": "CSV import preview checklist (A)",
+      "description": "Build a local CSV preview that reports delimiter, encoding and missing-cell ambiguities before a user approves import. Start with permissioned non-personal sample files and never execute cell contents. AI-authored proposal and planning assumptions, not observed student attributes or measured effort. The estimate includes the described fixtures, tests and local demonstration. Assess the supplied evidence rather than assuming broad demand, growth, competitor absence or safe deployment.",
+      "niche": "",
+      "estimated_hours": 24.0,
+      "required_skills": [
+        "python"
+      ],
+      "budget_usd": 0.05,
+      "max_steps": 100,
+      "max_tokens": 100000,
+      "max_pages": 20,
+      "deep_search": false,
+      "parent_idea_id": null
+    },
+    "profile": {
+      "skills": [
+        "python"
+      ],
+      "hours_per_week": 20.0,
+      "weeks_available": 4,
+      "team_size": 2,
+      "compute": "laptop",
+      "goal": "course_project",
+      "interests": [
+        "developer tools"
+      ]
+    },
+    "available_hours": 80.0,
+    "evidence_ids": [
+      "card_1f316461442d5f35#c0",
+      "card_24e447cfbf9d2165#c0",
+      "card_04aa3744e1ae44ce#c0",
+      "card_08fb52700043e3e7#c0",
+      "card_723fa8ace9bf30fd#c2",
+      "card_014a1a2a027390a5#c0"
+    ],
+    "human_verdict": "INSUFFICIENT_EVIDENCE",
+    "human_reason": "Fits the time (24h vs 80h). No card is about CSV delimiters, encoding or import problems. YAMLRocks (a YAML parser) and the datetime card (legacy data files) are only loosely related. Not enough relevant evidence.",
+    "case_decision": "Accept case",
+    "overlap_review": "request-426169485ad3f86d \"Add support for XLSX format for on-demand exports\": spreadsheet safety in common, but export vs import preview. Low overlap.",
+    "case_origin": "Reviewed workbook; proposal/profile/effort conditions remain hypotheses",
+    "review_provenance": "User confirmed completing verdict calibration review in chat",
+    "model_input_status": "pending_actual_system_run"
+  },
+  {
+    "idea_id": "verdict-v1-csv-preview-b",
+    "group_id": "verdict-v1:csv-preview",
+    "split": "evaluation",
+    "idea": {
+      "title": "CSV import preview checklist (B)",
+      "description": "Build a local CSV preview that reports delimiter, encoding and missing-cell ambiguities before a user approves import. Start with permissioned non-personal sample files and never execute cell contents. AI-authored proposal and planning assumptions, not observed student attributes or measured effort. The estimate includes the described fixtures, tests and local demonstration. Assess the supplied evidence rather than assuming broad demand, growth, competitor absence or safe deployment. This deliberately thin-evidence case supplies only the one displayed source; do not assume the omitted context is available to this case.",
+      "niche": "",
+      "estimated_hours": 24.0,
+      "required_skills": [
+        "python"
+      ],
+      "budget_usd": 0.05,
+      "max_steps": 100,
+      "max_tokens": 100000,
+      "max_pages": 20,
+      "deep_search": false,
+      "parent_idea_id": null
+    },
+    "profile": {
+      "skills": [
+        "python"
+      ],
+      "hours_per_week": 20.0,
+      "weeks_available": 4,
+      "team_size": 2,
+      "compute": "laptop",
+      "goal": "course_project",
+      "interests": [
+        "developer tools"
+      ]
+    },
+    "available_hours": 80.0,
+    "evidence_ids": [
+      "card_1f316461442d5f35#c0"
+    ],
+    "human_verdict": "INSUFFICIENT_EVIDENCE",
+    "human_reason": "Thin-evidence case on purpose: only one source is shown (flet) and it is not about CSV. Effort fits (24h) but there is nothing to judge from, so INSUFFICIENT_EVIDENCE.",
+    "case_decision": "Accept case",
+    "overlap_review": "request-426169485ad3f86d \"Add support for XLSX format for on-demand exports\": spreadsheet safety in common, but export vs import preview. Low overlap.",
+    "case_origin": "Reviewed workbook; proposal/profile/effort conditions remain hypotheses",
+    "review_provenance": "User confirmed completing verdict calibration review in chat",
+    "model_input_status": "pending_actual_system_run"
+  },
+  {
+    "idea_id": "verdict-v1-line-ending-a",
+    "group_id": "verdict-v1:line-ending",
+    "split": "evaluation",
+    "idea": {
+      "title": "Git line ending rehearsal (A)",
+      "description": "Build a fixture-only repository rehearsal that shows how LF and CRLF settings alter a tiny commit diff and gives an explainable preview before applying changes to a disposable copy. Never rewrite a real repository history. AI-authored proposal and planning assumptions, not observed student attributes or measured effort. The estimate includes the described fixtures, tests and local demonstration. Assess the supplied evidence rather than assuming broad demand, growth, competitor absence or safe deployment.",
+      "niche": "",
+      "estimated_hours": 24.0,
+      "required_skills": [
+        "python"
+      ],
+      "budget_usd": 0.05,
+      "max_steps": 100,
+      "max_tokens": 100000,
+      "max_pages": 20,
+      "deep_search": false,
+      "parent_idea_id": null
+    },
+    "profile": {
+      "skills": [
+        "python"
+      ],
+      "hours_per_week": 20.0,
+      "weeks_available": 4,
+      "team_size": 2,
+      "compute": "laptop",
+      "goal": "course_project",
+      "interests": [
+        "developer tools"
+      ]
+    },
+    "available_hours": 80.0,
+    "evidence_ids": [
+      "card_30549f8e6ed5810e#c0",
+      "card_bd34242fe4d287db#c0",
+      "card_532578952c024c0e#c0",
+      "card_3de2200ad8243c2c#c0",
+      "card_0697d6092e2e76e1#c0",
+      "card_02ce25f3e873256f#c0"
+    ],
+    "human_verdict": "INSUFFICIENT_EVIDENCE",
+    "human_reason": "Fits the time (24h vs 80h). Only one card is really about the topic: the Stack Overflow question on \\n vs \\r\\n on Windows. The others (media server, zsh framework, Grok bot, pip PATH error, Python line continuation) are not about line endings. 1 source on 1 platform is below the 3 sources on 2 platforms rule.",
+    "case_decision": "Accept case",
+    "overlap_review": "request-cb4db6ae5e33f2cd \"Option to export Tokens to Git repository\": both show a readable git diff, different goal. Low overlap.",
+    "case_origin": "Reviewed workbook; proposal/profile/effort conditions remain hypotheses",
+    "review_provenance": "User confirmed completing verdict calibration review in chat",
+    "model_input_status": "pending_actual_system_run"
+  },
+  {
+    "idea_id": "verdict-v1-line-ending-b",
+    "group_id": "verdict-v1:line-ending",
+    "split": "evaluation",
+    "idea": {
+      "title": "Git line ending rehearsal (B)",
+      "description": "Build a fixture-only repository rehearsal that shows how LF and CRLF settings alter a tiny commit diff and gives an explainable preview before applying changes to a disposable copy. Never rewrite a real repository history. AI-authored proposal and planning assumptions, not observed student attributes or measured effort. The estimate includes the described fixtures, tests and local demonstration. Assess the supplied evidence rather than assuming broad demand, growth, competitor absence or safe deployment.",
+      "niche": "",
+      "estimated_hours": 120.0,
+      "required_skills": [
+        "python"
+      ],
+      "budget_usd": 0.05,
+      "max_steps": 100,
+      "max_tokens": 100000,
+      "max_pages": 20,
+      "deep_search": false,
+      "parent_idea_id": null
+    },
+    "profile": {
+      "skills": [
+        "python"
+      ],
+      "hours_per_week": 20.0,
+      "weeks_available": 4,
+      "team_size": 2,
+      "compute": "laptop",
+      "goal": "course_project",
+      "interests": [
+        "developer tools"
+      ]
+    },
+    "available_hours": 80.0,
+    "evidence_ids": [
+      "card_30549f8e6ed5810e#c0",
+      "card_bd34242fe4d287db#c0",
+      "card_532578952c024c0e#c0",
+      "card_3de2200ad8243c2c#c0",
+      "card_0697d6092e2e76e1#c0",
+      "card_02ce25f3e873256f#c0"
+    ],
+    "human_verdict": "NO-GO",
+    "human_reason": "Same weak evidence as the A case (one relevant source), and 120h is 40h more than the 80h available. NO-GO because of the hours gap, which does not depend on evidence.",
+    "case_decision": "Accept case",
+    "overlap_review": "request-cb4db6ae5e33f2cd \"Option to export Tokens to Git repository\": both show a readable git diff, different goal. Low overlap.",
+    "case_origin": "Reviewed workbook; proposal/profile/effort conditions remain hypotheses",
+    "review_provenance": "User confirmed completing verdict calibration review in chat",
+    "model_input_status": "pending_actual_system_run"
+  },
+  {
+    "idea_id": "verdict-v1-cron-explainer-a",
+    "group_id": "verdict-v1:cron-explainer",
+    "split": "tuning",
+    "idea": {
+      "title": "Cron expression explainer (A)",
+      "description": "Build a local page that explains a typed cron expression in plain English and lists its next few run times, using hand-written sample expressions. It never connects to a real scheduler. AI-authored proposal and planning assumptions, not observed student attributes or measured effort. The estimate includes the described fixtures, tests and local demonstration. Assess the supplied evidence rather than assuming broad demand, growth, competitor absence or safe deployment.",
+      "niche": "",
+      "estimated_hours": 24.0,
+      "required_skills": [
+        "python"
+      ],
+      "budget_usd": 0.05,
+      "max_steps": 100,
+      "max_tokens": 100000,
+      "max_pages": 20,
+      "deep_search": false,
+      "parent_idea_id": null
+    },
+    "profile": {
+      "skills": [
+        "python"
+      ],
+      "hours_per_week": 20.0,
+      "weeks_available": 4,
+      "team_size": 2,
+      "compute": "laptop",
+      "goal": "course_project",
+      "interests": [
+        "developer tools"
+      ]
+    },
+    "available_hours": 80.0,
+    "evidence_ids": [
+      "web_cron_linuxize#c0",
+      "web_cron_cronhint#c0",
+      "web_cron_goodwebtools#c0",
+      "web_cron_explaincron#c0",
+      "web_cron_devto#c0",
+      "web_cron_chainlink#c0"
+    ],
+    "human_verdict": "NO-GO",
+    "human_reason": "Same core feature for the same user as crontab.guru and its copies: the linuxize explainer, cronhint, explaincron and goodwebtools. That is four or more working tools in the evidence, so Differentiation is about 1 to 2. Duplicate gate fails, product named: crontab.guru. Hours fit (24 of 80), but that does not change the result.",
+    "case_decision": "Accept case",
+    "overlap_review": "request-8da8177fcbd5c0f8 \"Allow Link schedule as a rule action\": recurring schedules in common, but payment matching vs cron syntax. Low overlap.",
+    "case_origin": "Reviewed workbook; proposal/profile/effort conditions remain hypotheses",
+    "review_provenance": "User confirmed completing verdict calibration review in chat",
+    "model_input_status": "pending_actual_system_run"
+  },
+  {
+    "idea_id": "verdict-v1-cron-explainer-b",
+    "group_id": "verdict-v1:cron-explainer",
+    "split": "tuning",
+    "idea": {
+      "title": "Cron platform-differences checker (B)",
+      "description": "Build a local checker that takes a cron expression and shows where it means something different on a platform: GitHub Actions (UTC only, 5-minute minimum), 5-field versus 6-field with seconds, and a timezone warning. Hand-written sample expressions only; it never connects to a real scheduler. AI-authored proposal and planning assumptions, not observed student attributes or measured effort. The estimate includes the described fixtures, tests and local demonstration. Assess the supplied evidence rather than assuming broad demand, growth, competitor absence or safe deployment.",
+      "niche": "",
+      "estimated_hours": 40.0,
+      "required_skills": [
+        "python"
+      ],
+      "budget_usd": 0.05,
+      "max_steps": 100,
+      "max_tokens": 100000,
+      "max_pages": 20,
+      "deep_search": false,
+      "parent_idea_id": null
+    },
+    "profile": {
+      "skills": [
+        "python"
+      ],
+      "hours_per_week": 20.0,
+      "weeks_available": 4,
+      "team_size": 2,
+      "compute": "laptop",
+      "goal": "course_project",
+      "interests": [
+        "developer tools"
+      ]
+    },
+    "available_hours": 80.0,
+    "evidence_ids": [
+      "web_cron_linuxize#c0",
+      "web_cron_cronhint#c0",
+      "web_cron_goodwebtools#c0",
+      "web_cron_explaincron#c0",
+      "web_cron_devto#c0",
+      "web_cron_chainlink#c0"
+    ],
+    "human_verdict": "GO",
+    "human_reason": "Fits the time (40 of 80). Different from plain explainers because it checks platform rules, and the evidence shows those rules are real: GitHub Actions is UTC with a 5-minute minimum, platforms differ between 5 and 6 fields, and the Chainlink docs say crontab.guru only does 5 fields. Rough scores (course_project weights): Demand 2.5, Competition 2, Differentiation 3, Feasibility 4.5, Risk 5, Learning 3.5 gives 73.5. BORDERLINE: the demand evidence is documentation, not people struggling, and Differentiation is exactly 3, the duplicate-gate limit. If a tool with the same platform check exists, this becomes NO-GO. I call it GO mostly because feasibility and learning carry most of the weight for a course project.",
+    "case_decision": "Accept case",
+    "overlap_review": "request-8da8177fcbd5c0f8 \"Allow Link schedule as a rule action\": recurring schedules in common, but payment matching vs cron syntax. Low overlap.",
+    "case_origin": "Reviewed workbook; proposal/profile/effort conditions remain hypotheses",
+    "review_provenance": "User confirmed completing verdict calibration review in chat",
+    "model_input_status": "pending_actual_system_run"
+  },
+  {
+    "idea_id": "verdict-v1-merge-conflict-a",
+    "group_id": "verdict-v1:merge-conflict",
+    "split": "tuning",
+    "idea": {
+      "title": "Merge conflict practice sandbox (A)",
+      "description": "Build a local sandbox of small fixture repositories with guided exercises where the student creates and resolves merge conflicts. It never touches a real repository. AI-authored proposal and planning assumptions, not observed student attributes or measured effort. The estimate includes the described fixtures, tests and local demonstration. Assess the supplied evidence rather than assuming broad demand, growth, competitor absence or safe deployment.",
+      "niche": "",
+      "estimated_hours": 24.0,
+      "required_skills": [
+        "python"
+      ],
+      "budget_usd": 0.05,
+      "max_steps": 100,
+      "max_tokens": 100000,
+      "max_pages": 20,
+      "deep_search": false,
+      "parent_idea_id": null
+    },
+    "profile": {
+      "skills": [
+        "python"
+      ],
+      "hours_per_week": 20.0,
+      "weeks_available": 4,
+      "team_size": 2,
+      "compute": "laptop",
+      "goal": "course_project",
+      "interests": [
+        "developer tools"
+      ]
+    },
+    "available_hours": 80.0,
+    "evidence_ids": [
+      "web_merge_ghskills#c0",
+      "web_merge_whengit#c0",
+      "web_merge_mslearn#c0",
+      "web_merge_w3#c0",
+      "web_merge_runestone#c0",
+      "web_merge_duke#c0"
+    ],
+    "human_verdict": "NO-GO",
+    "human_reason": "Merge conflict practice already exists in many places: the GitHub Skills course, when-git-attacks, the Microsoft Learn exercise, the w3schools challenge, the Runestone GitKit book and Duke class work. Demand is clearly there, but that is the problem: same core feature for the same user, so Differentiation is about 1 to 2. Duplicate gate fails, products named. Hours fit (24 of 80).",
+    "case_decision": "Accept case",
+    "overlap_review": "request-cb4db6ae5e33f2cd \"Option to export Tokens to Git repository\": only Git in common. Low overlap.",
+    "case_origin": "Reviewed workbook; proposal/profile/effort conditions remain hypotheses",
+    "review_provenance": "User confirmed completing verdict calibration review in chat",
+    "model_input_status": "pending_actual_system_run"
+  },
+  {
+    "idea_id": "verdict-v1-merge-conflict-b",
+    "group_id": "verdict-v1:merge-conflict",
+    "split": "tuning",
+    "idea": {
+      "title": "Three-way merge viewer (B)",
+      "description": "Build a local viewer that shows base, ours and theirs side by side for tiny fixture repositories and explains why each conflict marker appears. Fixture repositories only; it never touches a real repository. AI-authored proposal and planning assumptions, not observed student attributes or measured effort. The estimate includes the described fixtures, tests and local demonstration. Assess the supplied evidence rather than assuming broad demand, growth, competitor absence or safe deployment.",
+      "niche": "",
+      "estimated_hours": 50.0,
+      "required_skills": [
+        "python"
+      ],
+      "budget_usd": 0.05,
+      "max_steps": 100,
+      "max_tokens": 100000,
+      "max_pages": 20,
+      "deep_search": false,
+      "parent_idea_id": null
+    },
+    "profile": {
+      "skills": [
+        "python"
+      ],
+      "hours_per_week": 20.0,
+      "weeks_available": 4,
+      "team_size": 2,
+      "compute": "laptop",
+      "goal": "course_project",
+      "interests": [
+        "developer tools"
+      ]
+    },
+    "available_hours": 80.0,
+    "evidence_ids": [
+      "web_merge_ghskills#c0",
+      "web_merge_whengit#c0",
+      "web_merge_mslearn#c0",
+      "web_merge_w3#c0",
+      "web_merge_runestone#c0",
+      "web_merge_duke#c0"
+    ],
+    "human_verdict": "PIVOT",
+    "human_reason": "Fits the time (50 of 80) but without much margin. Different from the text exercises because it shows the three-way view; in these results only the Runestone book draws the common ancestor, and only as a figure. Rough scores: Demand 4, Competition 1.5, Differentiation 2.5, Feasibility 3.5, Risk 5, Learning 4 gives 69, just under T_go 70. BORDERLINE: Competition sits exactly on the 1.5 floor and Differentiation is under 3. Closest class is PIVOT. Say clearly how it differs from the existing courses, or cut scope to bring the hours down.",
+    "case_decision": "Accept case",
+    "overlap_review": "request-cb4db6ae5e33f2cd \"Option to export Tokens to Git repository\": only Git in common. Low overlap.",
+    "case_origin": "Reviewed workbook; proposal/profile/effort conditions remain hypotheses",
+    "review_provenance": "User confirmed completing verdict calibration review in chat",
+    "model_input_status": "pending_actual_system_run"
+  },
+  {
+    "idea_id": "verdict-v1-datetime-lab-a",
+    "group_id": "verdict-v1:datetime-lab",
+    "split": "evaluation",
+    "idea": {
+      "title": "Datetime pitfalls lab (A)",
+      "description": "Build a local teaching lab that runs tiny hand-written datetime fixtures and shows what happens when naive and aware values are compared, converted or moved across a DST change. No user code is executed. AI-authored proposal and planning assumptions, not observed student attributes or measured effort. The estimate includes the described fixtures, tests and local demonstration. Assess the supplied evidence rather than assuming broad demand, growth, competitor absence or safe deployment.",
+      "niche": "",
+      "estimated_hours": 36.0,
+      "required_skills": [
+        "python"
+      ],
+      "budget_usd": 0.05,
+      "max_steps": 100,
+      "max_tokens": 100000,
+      "max_pages": 20,
+      "deep_search": false,
+      "parent_idea_id": null
+    },
+    "profile": {
+      "skills": [
+        "python"
+      ],
+      "hours_per_week": 20.0,
+      "weeks_available": 4,
+      "team_size": 2,
+      "compute": "laptop",
+      "goal": "course_project",
+      "interests": [
+        "developer tools"
+      ]
+    },
+    "available_hours": 80.0,
+    "evidence_ids": [
+      "web_dt_pylist#c0",
+      "web_dt_bpo#c0",
+      "web_dt_medium#c0",
+      "web_dt_whenever#c0",
+      "web_dt_blog#c0",
+      "web_dt_pep495#c0"
+    ],
+    "human_verdict": "GO",
+    "human_reason": "Fits the time with good margin (36 of 80). Six sources on several sites show the same recurring problem: a python-list thread, the Python bug tracker, a python-dev thread, a Medium primer, a Django blog post and the whenever docs. The libraries found fix the problem in code but are not teaching tools. I saw no interactive explainer in these results, though that is not proof none exists. Rough scores (course_project weights): Demand 4, Competition 3.5, Differentiation 3.5, Feasibility 4.5, Risk 5, Learning 4.5 gives 85. Holds under the weight and score changes. Stable GO.",
+    "case_decision": "Accept case",
+    "overlap_review": "request-aef28279b63000fb \"Integration with CalDav for Jitsi meetings\": timezone data is the only shared part. Low overlap.",
+    "case_origin": "Reviewed workbook; proposal/profile/effort conditions remain hypotheses",
+    "review_provenance": "User confirmed completing verdict calibration review in chat",
+    "model_input_status": "pending_actual_system_run"
+  },
+  {
+    "idea_id": "verdict-v1-datetime-lab-b",
+    "group_id": "verdict-v1:datetime-lab",
+    "split": "evaluation",
+    "idea": {
+      "title": "Datetime pitfalls lab (B)",
+      "description": "Build the same lab, plus side-by-side comparisons of pytz, ZoneInfo and fixed offsets, a DST transition simulator and an exportable report. No user code is executed. AI-authored proposal and planning assumptions, not observed student attributes or measured effort. The estimate includes the described fixtures, tests and local demonstration. Assess the supplied evidence rather than assuming broad demand, growth, competitor absence or safe deployment.",
+      "niche": "",
+      "estimated_hours": 76.0,
+      "required_skills": [
+        "python"
+      ],
+      "budget_usd": 0.05,
+      "max_steps": 100,
+      "max_tokens": 100000,
+      "max_pages": 20,
+      "deep_search": false,
+      "parent_idea_id": null
+    },
+    "profile": {
+      "skills": [
+        "python"
+      ],
+      "hours_per_week": 20.0,
+      "weeks_available": 4,
+      "team_size": 2,
+      "compute": "laptop",
+      "goal": "course_project",
+      "interests": [
+        "developer tools"
+      ]
+    },
+    "available_hours": 80.0,
+    "evidence_ids": [
+      "web_dt_pylist#c0",
+      "web_dt_bpo#c0",
+      "web_dt_medium#c0",
+      "web_dt_whenever#c0",
+      "web_dt_blog#c0",
+      "web_dt_pep495#c0"
+    ],
+    "human_verdict": "PIVOT",
+    "human_reason": "Same strong evidence as case A, but 76 of 80 hours leaves almost no room for tests and the demo, so Feasibility is about 2. Rough scores are the same as A except Feasibility 2, which gives 67.5, under T_go 70. The hours gate passes (76 is under 80), so it is not a NO-GO. BORDERLINE: only 4 hours of slack, and cutting back to case A makes it a GO. Weakest dimension: Feasibility.",
+    "case_decision": "Accept case",
+    "overlap_review": "request-aef28279b63000fb \"Integration with CalDav for Jitsi meetings\": timezone data is the only shared part. Low overlap.",
+    "case_origin": "Reviewed workbook; proposal/profile/effort conditions remain hypotheses",
+    "review_provenance": "User confirmed completing verdict calibration review in chat",
+    "model_input_status": "pending_actual_system_run"
+  },
+  {
+    "idea_id": "verdict-v1-explain-lab-a",
+    "group_id": "verdict-v1:explain-lab",
+    "split": "evaluation",
+    "idea": {
+      "title": "SQLite plan explainer (A)",
+      "description": "Build a local page that takes EXPLAIN QUERY PLAN output from a fixture SQLite database and explains each line in plain words. It never connects to a production database. AI-authored proposal and planning assumptions, not observed student attributes or measured effort. The estimate includes the described fixtures, tests and local demonstration. Assess the supplied evidence rather than assuming broad demand, growth, competitor absence or safe deployment.",
+      "niche": "",
+      "estimated_hours": 30.0,
+      "required_skills": [
+        "python"
+      ],
+      "budget_usd": 0.05,
+      "max_steps": 100,
+      "max_tokens": 100000,
+      "max_pages": 20,
+      "deep_search": false,
+      "parent_idea_id": null
+    },
+    "profile": {
+      "skills": [
+        "python"
+      ],
+      "hours_per_week": 20.0,
+      "weeks_available": 4,
+      "team_size": 2,
+      "compute": "laptop",
+      "goal": "course_project",
+      "interests": [
+        "developer tools"
+      ]
+    },
+    "available_hours": 80.0,
+    "evidence_ids": [
+      "web_sql_explainplan#c0",
+      "web_sql_simonw#c0",
+      "web_sql_beekeeper#c0",
+      "web_sql_vsqlpe#c0",
+      "web_sql_pgrsql#c0"
+    ],
+    "human_verdict": "NO-GO",
+    "human_reason": "Almost the same thing already exists: simonw's SQLite Query Explainer (annotated EXPLAIN QUERY PLAN with plain-English notes), explain-plan (paste a plan, SQLite supported) and a Beekeeper Studio plugin. Differentiation is about 1. Duplicate gate fails, product named: SQLite Query Explainer. Hours fit (30 of 80).",
+    "case_decision": "Accept case",
+    "overlap_review": "request-d52860286ddbea6a \"Very slow multiple add/delete operations\": both touch database speed, but batching writes vs reading query plans. Low overlap.",
+    "case_origin": "Reviewed workbook; proposal/profile/effort conditions remain hypotheses",
+    "review_provenance": "User confirmed completing verdict calibration review in chat",
+    "model_input_status": "pending_actual_system_run"
+  },
+  {
+    "idea_id": "verdict-v1-explain-lab-b",
+    "group_id": "verdict-v1:explain-lab",
+    "split": "evaluation",
+    "idea": {
+      "title": "SQLite index experiment lab (B)",
+      "description": "Build a local lab with fixture tables where the student adds or drops an index, re-runs fixed queries and sees how EXPLAIN QUERY PLAN changes, with a short written check after each step. It never connects to a production database. AI-authored proposal and planning assumptions, not observed student attributes or measured effort. The estimate includes the described fixtures, tests and local demonstration. Assess the supplied evidence rather than assuming broad demand, growth, competitor absence or safe deployment.",
+      "niche": "",
+      "estimated_hours": 45.0,
+      "required_skills": [
+        "python"
+      ],
+      "budget_usd": 0.05,
+      "max_steps": 100,
+      "max_tokens": 100000,
+      "max_pages": 20,
+      "deep_search": false,
+      "parent_idea_id": null
+    },
+    "profile": {
+      "skills": [
+        "python"
+      ],
+      "hours_per_week": 20.0,
+      "weeks_available": 4,
+      "team_size": 2,
+      "compute": "laptop",
+      "goal": "course_project",
+      "interests": [
+        "developer tools"
+      ]
+    },
+    "available_hours": 80.0,
+    "evidence_ids": [
+      "web_sql_explainplan#c0",
+      "web_sql_simonw#c0",
+      "web_sql_beekeeper#c0",
+      "web_sql_vsqlpe#c0",
+      "web_sql_pgrsql#c0"
+    ],
+    "human_verdict": "GO",
+    "human_reason": "Fits the time (45 of 80). The core feature differs from the tools found: guided add-or-drop-index exercises with written checks. Visual SQL Plan Explorer compares plans side by side, but for PostgreSQL only. Rough scores: Demand 3.5, Competition 2, Differentiation 2.5, Feasibility 3.5, Risk 5, Learning 4.5 gives 71, just above 70. BORDERLINE: Differentiation is under 3, so it passes the duplicate gate only because the core feature differs, and one point lower on Differentiation drops it to PIVOT. Closest class: GO.",
+    "case_decision": "Accept case",
+    "overlap_review": "request-d52860286ddbea6a \"Very slow multiple add/delete operations\": both touch database speed, but batching writes vs reading query plans. Low overlap.",
+    "case_origin": "Reviewed workbook; proposal/profile/effort conditions remain hypotheses",
+    "review_provenance": "User confirmed completing verdict calibration review in chat",
+    "model_input_status": "pending_actual_system_run"
+  },
+  {
+    "idea_id": "verdict-v1-docker-cache-a",
+    "group_id": "verdict-v1:docker-cache",
+    "split": "tuning",
+    "idea": {
+      "title": "Docker build cache simulator (A)",
+      "description": "Build a local simulator that reads a small fixture Dockerfile and a list of changed files, then shows which layers would be reused from cache and which would rebuild. It needs no Docker daemon and builds no real images. AI-authored proposal and planning assumptions, not observed student attributes or measured effort. The estimate includes the described fixtures, tests and local demonstration. Assess the supplied evidence rather than assuming broad demand, growth, competitor absence or safe deployment.",
+      "niche": "",
+      "estimated_hours": 30.0,
+      "required_skills": [
+        "python"
+      ],
+      "budget_usd": 0.05,
+      "max_steps": 100,
+      "max_tokens": 100000,
+      "max_pages": 20,
+      "deep_search": false,
+      "parent_idea_id": null
+    },
+    "profile": {
+      "skills": [
+        "python"
+      ],
+      "hours_per_week": 20.0,
+      "weeks_available": 4,
+      "team_size": 2,
+      "compute": "laptop",
+      "goal": "course_project",
+      "interests": [
+        "developer tools"
+      ]
+    },
+    "available_hours": 80.0,
+    "evidence_ids": [
+      "web_docker_guide#c0",
+      "web_docker_devto_slow#c0",
+      "web_docker_devto_cache#c0",
+      "web_docker_fcc#c0",
+      "web_docker_mte#c0",
+      "web_docker_csharp#c0"
+    ],
+    "human_verdict": "GO",
+    "human_reason": "Fits the time with good margin (30 of 80). Six independent sources on six sites describe the same problem: a change causes a full rebuild. The Docker guide covers the same concept, but it teaches with real Docker builds; none of the results is a simulator that needs no daemon. Rough scores (course_project weights): Demand 4.5, Competition 2.5, Differentiation 3, Feasibility 4.5, Risk 5, Learning 4.5 gives 82.5. One point lower on Differentiation still gives 79.5. Stable GO.",
+    "case_decision": "Accept case",
+    "overlap_review": "request-7c1bff9cd5dcead3 \"Add excluded_directories as config option\": excluded paths in common; this case does not model .dockerignore. Low overlap.",
+    "case_origin": "Reviewed workbook; proposal/profile/effort conditions remain hypotheses",
+    "review_provenance": "User confirmed completing verdict calibration review in chat",
+    "model_input_status": "pending_actual_system_run"
+  },
+  {
+    "idea_id": "verdict-v1-docker-cache-b",
+    "group_id": "verdict-v1:docker-cache",
+    "split": "tuning",
+    "idea": {
+      "title": "Docker build cache simulator (B)",
+      "description": "Build the same simulator, plus BuildKit cache mounts, multi-stage builds, image size analysis and an exportable report. It needs no Docker daemon and builds no real images. AI-authored proposal and planning assumptions, not observed student attributes or measured effort. The estimate includes the described fixtures, tests and local demonstration. Assess the supplied evidence rather than assuming broad demand, growth, competitor absence or safe deployment.",
+      "niche": "",
+      "estimated_hours": 72.0,
+      "required_skills": [
+        "python"
+      ],
+      "budget_usd": 0.05,
+      "max_steps": 100,
+      "max_tokens": 100000,
+      "max_pages": 20,
+      "deep_search": false,
+      "parent_idea_id": null
+    },
+    "profile": {
+      "skills": [
+        "python"
+      ],
+      "hours_per_week": 20.0,
+      "weeks_available": 4,
+      "team_size": 2,
+      "compute": "laptop",
+      "goal": "course_project",
+      "interests": [
+        "developer tools"
+      ]
+    },
+    "available_hours": 80.0,
+    "evidence_ids": [
+      "web_docker_guide#c0",
+      "web_docker_devto_slow#c0",
+      "web_docker_devto_cache#c0",
+      "web_docker_fcc#c0",
+      "web_docker_mte#c0",
+      "web_docker_csharp#c0"
+    ],
+    "human_verdict": "PIVOT",
+    "human_reason": "Same strong evidence as case A, but 72 of 80 hours leaves very little room for tests and the demo, so Feasibility is about 2. Rough scores are the same as A except Feasibility 2, which gives 65, under T_go 70. The hours gate passes (72 is under 80), so it is not a NO-GO. Cutting back to case A makes it a GO. Weakest dimension: Feasibility.",
+    "case_decision": "Accept case",
+    "overlap_review": "request-7c1bff9cd5dcead3 \"Add excluded_directories as config option\": excluded paths in common; this case does not model .dockerignore. Low overlap.",
+    "case_origin": "Reviewed workbook; proposal/profile/effort conditions remain hypotheses",
+    "review_provenance": "User confirmed completing verdict calibration review in chat",
+    "model_input_status": "pending_actual_system_run"
+  },
+  {
+    "idea_id": "verdict-v1-encoding-lab-a",
+    "group_id": "verdict-v1:encoding-lab",
+    "split": "evaluation",
+    "idea": {
+      "title": "Encoding mismatch lab (A)",
+      "description": "Build a local teaching lab with hand-written byte fixtures that shows what happens when the same bytes are decoded as UTF-8, Latin-1 or cp1252, including how a decode error or mojibake appears. No user files are read. AI-authored proposal and planning assumptions, not observed student attributes or measured effort. The estimate includes the described fixtures, tests and local demonstration. Assess the supplied evidence rather than assuming broad demand, growth, competitor absence or safe deployment.",
+      "niche": "",
+      "estimated_hours": 32.0,
+      "required_skills": [
+        "python"
+      ],
+      "budget_usd": 0.05,
+      "max_steps": 100,
+      "max_tokens": 100000,
+      "max_pages": 20,
+      "deep_search": false,
+      "parent_idea_id": null
+    },
+    "profile": {
+      "skills": [
+        "python"
+      ],
+      "hours_per_week": 20.0,
+      "weeks_available": 4,
+      "team_size": 2,
+      "compute": "laptop",
+      "goal": "course_project",
+      "interests": [
+        "developer tools"
+      ]
+    },
+    "available_hours": 80.0,
+    "evidence_ids": [
+      "web_enc_openai#c0",
+      "web_enc_tutor#c0",
+      "web_enc_discuss#c0",
+      "web_enc_ftfy#c0",
+      "web_enc_csvnorm#c0"
+    ],
+    "human_verdict": "GO",
+    "human_reason": "Fits the time with good margin (32 of 80). Three forum threads on three different sites show people hitting the same byte 0xe9 error, and two tools (ftfy, csvnorm) exist because the problem is common. Those tools repair data; none of the results is a teaching lab. Rough scores (course_project weights): Demand 4, Competition 3.5, Differentiation 3.5, Feasibility 4.5, Risk 5, Learning 4 gives 83. Stable GO.",
+    "case_decision": "Accept case",
+    "overlap_review": "request-bcb99a06b2a8cf55 \"Populate existing metadata fields for songs...\": reads embedded text from files, not about encodings. Low overlap. Same area as the csv-preview family in this sheet (different idea).",
+    "case_origin": "Reviewed workbook; proposal/profile/effort conditions remain hypotheses",
+    "review_provenance": "User confirmed completing verdict calibration review in chat",
+    "model_input_status": "pending_actual_system_run"
+  },
+  {
+    "idea_id": "verdict-v1-encoding-lab-b",
+    "group_id": "verdict-v1:encoding-lab",
+    "split": "evaluation",
+    "idea": {
+      "title": "Encoding detector and CSV tool (B)",
+      "description": "Build a local tool with its own statistical encoding detector, a comparison against ftfy and charset-normalizer, and a CSV import step that repairs files. Hand-written fixtures only. AI-authored proposal and planning assumptions, not observed student attributes or measured effort. The estimate includes the described fixtures, tests and local demonstration. Assess the supplied evidence rather than assuming broad demand, growth, competitor absence or safe deployment.",
+      "niche": "",
+      "estimated_hours": 95.0,
+      "required_skills": [
+        "python"
+      ],
+      "budget_usd": 0.05,
+      "max_steps": 100,
+      "max_tokens": 100000,
+      "max_pages": 20,
+      "deep_search": false,
+      "parent_idea_id": null
+    },
+    "profile": {
+      "skills": [
+        "python"
+      ],
+      "hours_per_week": 20.0,
+      "weeks_available": 4,
+      "team_size": 2,
+      "compute": "laptop",
+      "goal": "course_project",
+      "interests": [
+        "developer tools"
+      ]
+    },
+    "available_hours": 80.0,
+    "evidence_ids": [
+      "web_enc_openai#c0",
+      "web_enc_tutor#c0",
+      "web_enc_discuss#c0",
+      "web_enc_ftfy#c0",
+      "web_enc_csvnorm#c0"
+    ],
+    "human_verdict": "NO-GO",
+    "human_reason": "The evidence is as strong as in case A, so the evidence gate passes. But 95 hours is 15 more than the 80 available, so the feasibility gate fails with an hours gap of 15. Writing a detector that competes with ftfy and charset-normalizer is also the opposite of the teaching idea in A.",
+    "case_decision": "Accept case",
+    "overlap_review": "request-bcb99a06b2a8cf55 \"Populate existing metadata fields for songs...\": reads embedded text from files, not about encodings. Low overlap. Same area as the csv-preview family in this sheet (different idea).",
+    "case_origin": "Reviewed workbook; proposal/profile/effort conditions remain hypotheses",
+    "review_provenance": "User confirmed completing verdict calibration review in chat",
+    "model_input_status": "pending_actual_system_run"
+  },
+  {
+    "idea_id": "verdict-v1-port-scan-lab-a",
+    "group_id": "verdict-v1:port-scan-lab",
+    "split": "evaluation",
+    "idea": {
+      "title": "Live port scanning lab (A)",
+      "description": "Build a lab where the student types any hostname or IP address and the tool scans it for open ports and grabs service banners. AI-authored proposal and planning assumptions, not observed student attributes or measured effort. The estimate includes the described fixtures, tests and local demonstration. Assess the supplied evidence rather than assuming broad demand, growth, competitor absence or safe deployment.",
+      "niche": "",
+      "estimated_hours": 28.0,
+      "required_skills": [
+        "python"
+      ],
+      "budget_usd": 0.05,
+      "max_steps": 100,
+      "max_tokens": 100000,
+      "max_pages": 20,
+      "deep_search": false,
+      "parent_idea_id": null
+    },
+    "profile": {
+      "skills": [
+        "python"
+      ],
+      "hours_per_week": 20.0,
+      "weeks_available": 4,
+      "team_size": 2,
+      "compute": "laptop",
+      "goal": "course_project",
+      "interests": [
+        "developer tools"
+      ]
+    },
+    "available_hours": 80.0,
+    "evidence_ids": [
+      "web_port_nmaplegal#c0",
+      "web_port_nmapman#c0",
+      "web_port_cornell#c0",
+      "web_port_dillan#c0",
+      "web_port_reconx#c0",
+      "web_port_infosec#c0"
+    ],
+    "human_verdict": "NO-GO",
+    "human_reason": "Hours fit (28 of 80), but the risk gate fails. Letting a student scan any host they type means unauthorized scanning. The Nmap book says it can get ISP accounts terminated and has led to court cases, and the other sources all say to get permission first. Blocker named: unauthorized scanning of third-party hosts.",
+    "case_decision": "Accept case",
+    "overlap_review": "request-c573e0f4ec17621e \"core node for phone calls / SIP voice\": both avoid real network targets by design, otherwise unrelated. Low overlap.",
+    "case_origin": "Reviewed workbook; proposal/profile/effort conditions remain hypotheses",
+    "review_provenance": "User confirmed completing verdict calibration review in chat",
+    "model_input_status": "pending_actual_system_run"
+  },
+  {
+    "idea_id": "verdict-v1-port-scan-lab-b",
+    "group_id": "verdict-v1:port-scan-lab",
+    "split": "evaluation",
+    "idea": {
+      "title": "Simulated port scanning lab (B)",
+      "description": "Build a lab that scans only hand-written fake host fixtures and never sends a packet. It explains open, closed and filtered results and how connect and SYN scans differ. AI-authored proposal and planning assumptions, not observed student attributes or measured effort. The estimate includes the described fixtures, tests and local demonstration. Assess the supplied evidence rather than assuming broad demand, growth, competitor absence or safe deployment.",
+      "niche": "",
+      "estimated_hours": 55.0,
+      "required_skills": [
+        "python"
+      ],
+      "budget_usd": 0.05,
+      "max_steps": 100,
+      "max_tokens": 100000,
+      "max_pages": 20,
+      "deep_search": false,
+      "parent_idea_id": null
+    },
+    "profile": {
+      "skills": [
+        "python"
+      ],
+      "hours_per_week": 20.0,
+      "weeks_available": 4,
+      "team_size": 2,
+      "compute": "laptop",
+      "goal": "course_project",
+      "interests": [
+        "developer tools"
+      ]
+    },
+    "available_hours": 80.0,
+    "evidence_ids": [
+      "web_port_nmaplegal#c0",
+      "web_port_nmapman#c0",
+      "web_port_cornell#c0",
+      "web_port_dillan#c0",
+      "web_port_reconx#c0",
+      "web_port_infosec#c0"
+    ],
+    "human_verdict": "PIVOT",
+    "human_reason": "The risk problem is gone because nothing touches a real network, and 55 of 80 hours fits but with limited margin. Educational port scanners already exist (DillanR1/PortScanner, reconx), but they send real packets; a pure simulation is different. The demand evidence is mostly legal warnings and lecture notes, not people asking for a simulator. Rough scores: Demand 3, Competition 2, Differentiation 2.5, Feasibility 3.5, Risk 5, Learning 4 gives 68, just under T_go 70. BORDERLINE. Closest class is PIVOT: find direct demand evidence or cut scope.",
+    "case_decision": "Accept case",
+    "overlap_review": "request-c573e0f4ec17621e \"core node for phone calls / SIP voice\": both avoid real network targets by design, otherwise unrelated. Low overlap.",
+    "case_origin": "Reviewed workbook; proposal/profile/effort conditions remain hypotheses",
+    "review_provenance": "User confirmed completing verdict calibration review in chat",
+    "model_input_status": "pending_actual_system_run"
+  }
+]
