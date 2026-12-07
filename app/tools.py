@@ -206,24 +206,28 @@ async def model_call(repo: Repository, payload: dict) -> dict:
     started = time.perf_counter()
     settled = False
     try:
-        for rate_attempt in range(2):
+        rate_waited = 0.0
+        for rate_attempt in range(3):
             response = await client_request(
                 "POST", base.rstrip("/") + "/chat/completions",
                 headers={"Authorization": "Bearer " + key}, json=request_body,
                 timeout=200 if mode == "local" else 30,
             )
-            if mode == "local" or response.status_code != 429 or rate_attempt == 1:
+            if mode == "local" or response.status_code != 429 or rate_attempt == 2:
                 break
             try:
                 delay = float(response.headers["retry-after"])
             except (KeyError, ValueError):
                 match = re.search(r"try again in ([0-9.]+)s", response.text)
                 delay = float(match.group(1)) if match else 2.0
-            if not 0 <= delay <= 59.5:
+            # A short second rejection can occur after the provider's first
+            # estimate. Honor it within a single bounded minute of total waiting.
+            if not 0 <= delay <= 59.5 or rate_waited + delay + 0.5 > 60:
                 response.raise_for_status()
             repo.trace(run_id, payload.get("agent", "scorer"), "decision",
                        decision="provider_rate_limit_wait", model=model, wait_seconds=delay + 0.5)
             await asyncio.sleep(delay + 0.5)
+            rate_waited += delay + 0.5
         response.raise_for_status()
         output = response.json()
         usage = output.get("usage", {})
