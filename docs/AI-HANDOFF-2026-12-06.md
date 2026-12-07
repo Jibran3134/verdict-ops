@@ -4,6 +4,37 @@ Snapshot prepared **6 December 2026, approximately 23:50 Asia/Karachi**.
 This is a continuation brief for another AI with access to the same laptop/repository.
 Live CI, Jenkins and cluster states can change after this snapshot: recheck them.
 
+## Browser Validate continuation completed: 7 December 2026
+
+This supersedes the unfinished Validate browser step below. Draft PR52 contains
+this work; verify its latest readiness, merge and CI state from GitHub.
+
+- Actual successful receipt: `docs/validation/model-browser-20261207-095422.json`;
+  concise result: `docs/validation/model-browser-summary-20261207.json`.
+- Existing Validate `run_082fe11d794d2f74efdb` and what-if version two
+  `run_26d94eb075a85a21dd93` both completed with INSUFFICIENT_EVIDENCE.
+  The first has five null scores and differentiation0; version two has all six
+  null scores. Local failures and hosted fallback remain visible in traces.
+  Version two reports 51748 tokens and $0.00610621 model cost.
+- Verified actual browser source-excerpt challenge, version-two preservation,
+  history, six dimension objects and trace/metrics. These are functional checks,
+  not satisfactory scorer quality or a new Discover browser acceptance.
+- Initial polling encountered HTTP502 during Jenkins28's automatic rollout.
+  Preserve failed receipt `model-browser-20261207-094336.json` and screenshots.
+  Both persisted runs completed. The continuation reused those exact IDs and
+  submitted no new model work. Reopen wait0s is not fresh inference latency.
+- The harness now resumes an already-started what-if instead of creating another
+  version when resuming a partial receipt. Actual continuation and Ruff passed.
+- Screenshots: `docs/screenshots/model-acceptance/20261207-094336/` and
+  `docs/screenshots/model-acceptance/20261207-095422/`.
+- Calibration PR54 merged c4f1370437f316f4280325c3a0a94709cf390af6;
+  main CI47751411947 passed. Jenkins27 passed for cab1ccf; Jenkins28 is delivering
+  c4f1370 and was still in Deploy/smoke at this entry. Recheck its final result.
+- Remaining: updated final report/evidence package (preserve deadline ZIP),
+  fresh Discover browser evidence if needed beyond existing API/baseline captures,
+  actual teammate reviews/conflict demonstration, signatures and grader access.
+  Do not repeat scorer training or tune on the evaluated verdict cases.
+
 ## Completed verdict calibration: 7 December 2026
 
 This supersedes all pending-Colab/calibration instructions below. The user returned
