@@ -1,0 +1,9 @@
+{
+  "deployment": "verdict",
+  "original_image": "verdictops-verdict:3ab67fac9ace",
+  "trial_image": "127.0.0.1:9/rollback-check:263f92c1a3",
+  "failed_rollout_detected": true,
+  "available_during_failed_rollout": 1,
+  "restored_image": "verdictops-verdict:3ab67fac9ace",
+  "rollback_verified": true
+}

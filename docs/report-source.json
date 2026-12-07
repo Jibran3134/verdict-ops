@@ -456,7 +456,7 @@
       "title": "9. AgenticOps, CI/CD and deployment evidence",
       "paragraphs": [
         "Traces record run IDs, role/tool/model events, tokens, cost, latency, retry, caching, errors and decisions. Budgets reserve capacity before work and persist waiting-approval state. Known rejected local/provider calls refund reservations; uncertain charges remain conservative. Dashboard/drift outputs describe coverage, freshness and verdict-distribution changes rather than model accuracy.",
-        "Behavioral evidence covers malformed JSON, unknown citations, malicious/empty source content, tool timeouts, replay, approvals and version persistence. Historical browser captures show profile, Discover, insufficient evidence, challenge, history, what-if version2, budget pause and mobile layouts. Annotation screenshots show excluded practice data, not the final training review.",
+        "Behavioral tests cover malformed JSON, unknown citations, malicious/empty source content, tool timeouts, replay, approvals and version persistence. Historical and current browser captures have distinct scopes. GitHub protection/PR/Actions screenshots render authenticated API records; drift/retrieval/fine-tuning/rollback screenshots render saved actual results. They are labelled as recorded outputs, not service UI or new experiments. Historical annotation practice remains excluded from the selected appendix.",
         "Protected main requires backend, frontend and containers checks, strict branch freshness and conversation resolution; direct/force pushes remain blocked. Calibration PR54 and browser evidence PR52 merged under Jibran's assigned ownership. Main c516862 passed all required checks (Actions47752850594). AI-assisted commits are attributed per module; no teammate reviews or contribution counts are fabricated.",
         "At the user's request GitHub review approval is not a merge gate. This differs from the guide's teammate-review gate; actual teammate reviews and a deliberate conflict demonstration remain academic evidence requirements. Saved credentials and assigned ownership never authorize fabricated reviews or signatures.",
         "Jenkins tracks main using SCM polling and a separate agent. Build28 passed delivery for c4f1370. Build29 failed fetching from GitHub before stages (SSH disconnect/early EOF); automatic successor30 passed checkout, tests, all image scans, pushes, rollout and model-mode smoke for c516862. Its observed smoke took4.20s and is not a fresh-inference benchmark. Nightly15 previously passed live ingestion/evaluation; delivery22 failed the model smoke deadline and rolled back, then23 passed after the bounded deadline correction.",
@@ -516,6 +516,15 @@
     "platform/20261207-001001/network-policies.png",
     "platform/20261207-001001/pods.png",
     "platform/20261207-001001/tools-public-egress.png",
-    "platform/20261207-001001/verdict-public-egress.png"
+    "platform/20261207-001001/verdict-public-egress.png",
+    "required-evidence/20261207-102151/protected-main.png",
+    "required-evidence/20261207-102151/checked-pull-request.png",
+    "required-evidence/20261207-102151/actions-green.png",
+    "required-evidence/20261207-102151/actions-failed.png",
+    "required-evidence/20261207-102151/agentops-metrics.png",
+    "required-evidence/20261207-102151/agentops-drift.png",
+    "required-evidence/20261207-102151/rollout-rollback.png",
+    "required-evidence/20261207-102151/retrieval-results.png",
+    "required-evidence/20261207-102151/fine-tuning-comparison.png"
   ]
 }

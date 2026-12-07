@@ -1,0 +1,27 @@
+<html><meta charset="utf-8"><style>body{font:18px Arial;margin:32px}pre{font:16px Consolas;white-space:pre-wrap;background:#edf1f5;padding:20px}</style><h1>actions-failed</h1><p>Actual Actions run/job API response rendered locally; preserved historical outcome, not a GitHub UI screenshot.</p><p>Source: GitHub REST API: actual Actions run and jobs</p><pre>{
+  &quot;id&quot;: 47522716715,
+  &quot;html_url&quot;: &quot;https://github.com/Jibran3134/verdict-ops/actions/runs/47522716715&quot;,
+  &quot;head_sha&quot;: &quot;d51aef33b891bab17d4cdccf9f005fe67433ee63&quot;,
+  &quot;status&quot;: &quot;completed&quot;,
+  &quot;conclusion&quot;: &quot;failure&quot;,
+  &quot;created_at&quot;: &quot;2026-12-05T13:01:19Z&quot;,
+  &quot;jobs&quot;: [
+    {
+      &quot;name&quot;: &quot;containers&quot;,
+      &quot;conclusion&quot;: &quot;success&quot;,
+      &quot;failed_steps&quot;: []
+    },
+    {
+      &quot;name&quot;: &quot;frontend&quot;,
+      &quot;conclusion&quot;: &quot;success&quot;,
+      &quot;failed_steps&quot;: []
+    },
+    {
+      &quot;name&quot;: &quot;backend&quot;,
+      &quot;conclusion&quot;: &quot;failure&quot;,
+      &quot;failed_steps&quot;: [
+        &quot;Run pytest -q --junitxml=data/runtime/backend-tests.xml&quot;
+      ]
+    }
+  ]
+}</pre></html>

@@ -1,0 +1,53 @@
+{
+  "retrieval": {
+    "queries": 20,
+    "k": 5,
+    "hit_at_k": 0.85,
+    "recall_at_k": 0.85,
+    "mrr": 0.5508333333333334,
+    "details": [
+      {
+        "query": "what does yield do inside a python function",
+        "retrieved": [
+          "card_110d1ef5f29ad07c",
+          "card_f8aabf7d29cb1aec",
+          "card_dcf5423c954d84b2",
+          "card_ddb507ae4e8f169d",
+          "card_af11bfff45a4254e"
+        ],
+        "hit": true
+      }
+    ]
+  },
+  "verdicts": {
+    "cases": 12,
+    "confusion_matrix": {
+      "GO": {
+        "GO": 0,
+        "PIVOT": 0,
+        "NO-GO": 0,
+        "INSUFFICIENT_EVIDENCE": 3
+      },
+      "PIVOT": {
+        "GO": 0,
+        "PIVOT": 0,
+        "NO-GO": 0,
+        "INSUFFICIENT_EVIDENCE": 2
+      },
+      "NO-GO": {
+        "GO": 0,
+        "PIVOT": 0,
+        "NO-GO": 2,
+        "INSUFFICIENT_EVIDENCE": 2
+      },
+      "INSUFFICIENT_EVIDENCE": {
+        "GO": 0,
+        "PIVOT": 0,
+        "NO-GO": 0,
+        "INSUFFICIENT_EVIDENCE": 3
+      }
+    },
+    "agreement": 0.4166666666666667,
+    "unsafe_go_count": 0
+  }
+}

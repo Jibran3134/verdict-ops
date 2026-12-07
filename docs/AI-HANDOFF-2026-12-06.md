@@ -1,5 +1,22 @@
 # VerdictOps: complete continuation handoff
 
+## Required screenshot evidence update: 7 December 2026
+
+PR55 merged as9b26f87c02763eb791b2cb98a261051401961876; resulting main
+CI47755325350 passed. Follow-up branch `docs/required-screenshot-evidence` adds
+nine assignment-requested captures, making45 selected appendix pages; report
+remains ten pages. Source screenshots/JSON/HTML/manifest are under
+`docs/screenshots/required-evidence/20261207-102151/`.
+
+GitHub branch protection, PR54 required checks, actual green Actions47752850594
+and actual failed Actions47522716715 are authenticated API responses rendered
+locally. They are NOT GitHub web-UI screenshots. Drift/dashboard, retrieval,
+frozen model comparison and historical rollout/rollback receipts are likewise
+rendered actual saved outputs, not new experiments. The merge-conflict PR
+screenshot is still absent and must reflect genuine work, never fabricated.
+The report/appendix retain all original scope labels. Verify this follow-up PR
+and resulting main checks before final local packaging.
+
 ## Refreshed report and delivery checkpoint: 7 December 2026
 
 - Jenkins28 SUCCESS delivered c4f1370. Jenkins29 failed the GitHub SSH fetch before
