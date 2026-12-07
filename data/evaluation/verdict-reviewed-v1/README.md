@@ -1,5 +1,30 @@
 # Reviewed final-verdict cases
 
+## Completed experiment (supersedes preparation status below)
+
+The returned v2 T4 run completed 144 requests in 1,301.77 seconds. Its input,
+adapter and base revision match the frozen handoff. All final raw responses were
+revalidated. Results are in `artifacts/verdict-calibration-v1/`.
+
+Tuning agreement was 6/12 (50%) before and after selection. Held-out agreement was
+5/12 (41.7%) before and after. All 27 candidates tied on tuning agreement, so the
+minimum-change rule retained the existing configuration. No thresholds, required
+gates, labels, training data or weights were changed. Zero NO-GO-to-GO errors
+occurred among four held-out NO-GO references, but there were no GO predictions
+at all: this does not establish useful discrimination or safety.
+
+Only 87/144 outputs passed strict validation: 62 numeric and 25 valid abstentions.
+There were 57 failures after retry, including 53 null-score responses with citations,
+three JSON errors and one unknown citation. Risk had 23/24 invalid outputs. These
+failures remain raw and become explicit unavailable assessments in M11, never
+invented scores. The held-out predictions were 10 INSUFFICIENT_EVIDENCE and 2 NO-GO.
+
+`eval/verdict_labels.json` now contains only the 12 held-out cases with actual
+model-derived M11 inputs. All 24 cases, tuning trials, before/after matrices and
+per-case outcomes are preserved in the results artifact. This completes the
+calibration experiment; model quality and live browser acceptance remain limited.
+The historical preparation notes and import manifests below remain unchanged.
+
 The user confirmed completing `artifacts/Verdict-Calibration-Review.xlsx`.
 Its bytes are preserved; SHA-256 is
 `1516f0c767df262dce317ec329ba03043f579ac8ffb4d445bd1b5a813761a7b5`.

@@ -1,0 +1,13 @@
+{
+  "case-results.json": "39920bc8cf0a1806787faa8828a6f146ae9d8eeff1da693e60974aab7803866a",
+  "comparison.json": "0689f74d29fe57195ff673cd9a47fc20452eb561e2bb7cbb68aa14646c1bdc01",
+  "import-receipt.json": "655c8f7e5a0d5caa537d5eec47f037f80c2084c85cf2b519e5e109a6576a1565",
+  "predictions.jsonl": "6f45916e27645a6cc51a84ea2ff8bffb4afd1a684314e23464bef8e4ebf0836a",
+  "predictions.settings.json": "384d3389a8a396bb69efa6eeaf93fa92e2c62b5fc74a7a7f2c65a21fbe802a34",
+  "process-status.json": "794191ae3ffe6f470d0778214cb408a5956ac2cd45ff2875bf7beec08aedc466",
+  "README.txt": "5d290e8e92b34ad43d758ab045afc8bfcb77f40c6e58e84291d374673c8475c8",
+  "run-summary.json": "de66c1e2425cc4ffd7cabdb25cf03e6101bfe56e83edf2d946977d1e4599ebda",
+  "selected-config.json": "9692a5d2afdebbf3155edb0fc5449ca6f449c293f01fb049f3432cefbe758cc2",
+  "selection.json": "b3f2b5dd64a7a56af13ccded70ab1fa7c50655b1d912583b826ec31f1156fcd8",
+  "verdict-labels-with-inputs.json": "52e0739e0967914f6fb8fdd128ea4676e2be58aa77a2bf156297c569e7026b85"
+}
