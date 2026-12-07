@@ -1,0 +1,27 @@
+{
+  "id": 47522716715,
+  "html_url": "https://github.com/Jibran3134/verdict-ops/actions/runs/47522716715",
+  "head_sha": "d51aef33b891bab17d4cdccf9f005fe67433ee63",
+  "status": "completed",
+  "conclusion": "failure",
+  "created_at": "2026-12-05T13:01:19Z",
+  "jobs": [
+    {
+      "name": "containers",
+      "conclusion": "success",
+      "failed_steps": []
+    },
+    {
+      "name": "frontend",
+      "conclusion": "success",
+      "failed_steps": []
+    },
+    {
+      "name": "backend",
+      "conclusion": "failure",
+      "failed_steps": [
+        "Run pytest -q --junitxml=data/runtime/backend-tests.xml"
+      ]
+    }
+  ]
+}

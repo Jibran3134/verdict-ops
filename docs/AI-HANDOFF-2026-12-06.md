@@ -1,5 +1,42 @@
 # VerdictOps: complete continuation handoff
 
+## Verified Jenkins checkout recovery and package assembly
+
+Jenkins31 failed a full-history GitHub SSH fetch before tests/deployment. The
+matching bootstrap/live SCM configuration now fetches only the main tip at
+depth1, no tags, with a10-minute timeout and honored main-only refspec. No test,
+scan, protection or credential was relaxed. Recovery build32 SUCCESS delivered
+9b26f87, and its console confirmed --depth=1. Receipt:
+`artifacts/jenkins-report-refresh-20261207/checkout-recovery.json`.
+
+The new local package now EXISTS: root `artifacts/Submission-2026-12-07/` and
+`artifacts/VerdictOps-Submission-2026-12-07.zip`, initially91 files, report10pages,
+appendix45pages. CRC/byte hashes and old deadline hashes passed. Its initial
+PUBLICATION.json still marks evidence follow-up pending; refresh it and its file
+manifest/archive after this branch is merged and main checks are verified.
+Follow-up branch `docs/required-screenshot-evidence` now includes both required
+captures and the small M14 checkout reliability fix, separately committed.
+CLI API calls worked with GODEBUG=http2client=0. Large Git evidence upload finally
+succeeded with per-command HTTP1, postBuffer50MiB, pack.window0, compression0.
+Private header-only trace stays in root .secrets and MUST NOT enter Git/package.
+
+## Required screenshot evidence update: 7 December 2026
+
+PR55 merged as9b26f87c02763eb791b2cb98a261051401961876; resulting main
+CI47755325350 passed. Follow-up branch `docs/required-screenshot-evidence` adds
+nine assignment-requested captures, making45 selected appendix pages; report
+remains ten pages. Source screenshots/JSON/HTML/manifest are under
+`docs/screenshots/required-evidence/20261207-102151/`.
+
+GitHub branch protection, PR54 required checks, actual green Actions47752850594
+and actual failed Actions47522716715 are authenticated API responses rendered
+locally. They are NOT GitHub web-UI screenshots. Drift/dashboard, retrieval,
+frozen model comparison and historical rollout/rollback receipts are likewise
+rendered actual saved outputs, not new experiments. The merge-conflict PR
+screenshot is still absent and must reflect genuine work, never fabricated.
+The report/appendix retain all original scope labels. Verify this follow-up PR
+and resulting main checks before final local packaging.
+
 ## Refreshed report and delivery checkpoint: 7 December 2026
 
 - Jenkins28 SUCCESS delivered c4f1370. Jenkins29 failed the GitHub SSH fetch before

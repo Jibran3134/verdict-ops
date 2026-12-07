@@ -51,3 +51,19 @@ Historical entries above retain their original baseline/practice scope. The foll
 | [pods.png](platform/20261207-001001/pods.png) | 7 Dec: recorded actual pods command output rendered locally; provenance and original output in the same folder. This is command evidence, not a Kubernetes dashboard screenshot. |
 | [tools-public-egress.png](platform/20261207-001001/tools-public-egress.png) | 7 Dec: recorded actual tools-public-egress command output rendered locally; provenance and original output in the same folder. This is command evidence, not a Kubernetes dashboard screenshot. |
 | [verdict-public-egress.png](platform/20261207-001001/verdict-public-egress.png) | 7 Dec: recorded actual verdict-public-egress command output rendered locally; provenance and original output in the same folder. This is command evidence, not a Kubernetes dashboard screenshot. |
+
+## Additional required evidence: actual API/file outputs
+
+These screenshots render actual authenticated GitHub API responses or previously saved real measurements. They are not screenshots of GitHub Settings/Actions web pages or a newly executed rollback/model experiment. Source JSON, original dates/scopes and supporting URLs remain in the same folder.
+
+| Image | Caption |
+| --- | --- |
+| [protected-main.png](required-evidence/20261207-102151/protected-main.png) | Actual branch-protection API response rendered locally; not a screenshot of GitHub Settings UI. Approval count zero is the user-requested exception. Source: GitHub REST API: branches/main/protection. |
+| [checked-pull-request.png](required-evidence/20261207-102151/checked-pull-request.png) | Actual merged PR and required-check API responses rendered locally; not a GitHub PR UI screenshot. Source: GitHub REST API: PR54 and head check-runs. |
+| [actions-green.png](required-evidence/20261207-102151/actions-green.png) | Actual Actions run/job API response rendered locally; preserved historical outcome, not a GitHub UI screenshot. Source: GitHub REST API: actual Actions run and jobs. |
+| [actions-failed.png](required-evidence/20261207-102151/actions-failed.png) | Actual Actions run/job API response rendered locally; preserved historical outcome, not a GitHub UI screenshot. Source: GitHub REST API: actual Actions run and jobs. |
+| [agentops-metrics.png](required-evidence/20261207-102151/agentops-metrics.png) | Actual saved AgenticOps API response from the successful browser continuation, rendered locally; not a new measurement or dashboard UI screenshot. Source: Saved actual browser receipt: model-browser-20261207-095422.json. |
+| [agentops-drift.png](required-evidence/20261207-102151/agentops-drift.png) | Actual saved AgenticOps API response from the successful browser continuation, rendered locally; not a new measurement or dashboard UI screenshot. Source: Saved actual browser receipt: model-browser-20261207-095422.json. |
+| [rollout-rollback.png](required-evidence/20261207-102151/rollout-rollback.png) | Actual saved measurement/receipt rendered locally; original experiment scope and date remain those of the source. No new experiment claimed. Source: docs/validation/rollback.json. |
+| [retrieval-results.png](required-evidence/20261207-102151/retrieval-results.png) | Actual saved measurement/receipt rendered locally; original experiment scope and date remain those of the source. No new experiment claimed. Source: artifacts/jenkins-report-refresh-20261207/evaluation.json. |
+| [fine-tuning-comparison.png](required-evidence/20261207-102151/fine-tuning-comparison.png) | Actual saved measurement/receipt rendered locally; original experiment scope and date remain those of the source. No new experiment claimed. Source: artifacts/scorer-natural-v4-evaluation/comparison.json. |

@@ -1,0 +1,61 @@
+{
+  "scope": "Jenkins delivery checkout only; GitHub protections and test/deploy gates unchanged",
+  "branch": "*/main",
+  "refspec": "+refs/heads/main:refs/remotes/origin/main",
+  "clone_options": {
+    "shallow": "true",
+    "noTags": "true",
+    "depth": "1",
+    "honorRefspec": "true",
+    "timeout": "10"
+  },
+  "old_config_sha256": "67dec3367e1318d45971df6b91a0195f037b6614340f53825f7340fe99c2d177",
+  "new_config_sha256": "6b7e47afe1c877999665024da7b0813f452b4e044e38d842a5b15c837d03011f",
+  "reason": "Repeated GitHub SSH early-EOF during full-history clone; fetch main tip only",
+  "recovery_build": {
+    "number": 32,
+    "result": "SUCCESS",
+    "revisions": [
+      "9b26f87c02763eb791b2cb98a261051401961876"
+    ]
+  },
+  "stages": [
+    {
+      "name": "Checkout",
+      "status": "SUCCESS"
+    },
+    {
+      "name": "Backend and retrieval gate",
+      "status": "SUCCESS"
+    },
+    {
+      "name": "Frontend",
+      "status": "SUCCESS"
+    },
+    {
+      "name": "Build module images",
+      "status": "SUCCESS"
+    },
+    {
+      "name": "Image vulnerability gate",
+      "status": "SUCCESS"
+    },
+    {
+      "name": "Push immutable images",
+      "status": "SUCCESS"
+    },
+    {
+      "name": "Deploy and smoke test",
+      "status": "SUCCESS"
+    },
+    {
+      "name": "Nightly ingestion and live evaluation",
+      "status": "NOT_EXECUTED"
+    },
+    {
+      "name": "Declarative: Post Actions",
+      "status": "SUCCESS"
+    }
+  ],
+  "depth_one_checkout_observed": true
+}
