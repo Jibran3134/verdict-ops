@@ -1,0 +1,304 @@
+{
+  "title": "VerdictOps - Contribution Declaration",
+  "course": "CS4032 Software Construction and Development",
+  "identity_provenance": "Names and roll numbers explicitly confirmed by the user; hours not supplied and signatures intentionally blank.",
+  "git_snapshot_scope": "Actual PR authorship through PR60, all states, with authorized native reviews updated from their receipts. Account attribution includes disclosed AI assistance and is not a measure of human effort.",
+  "students": [
+    {
+      "name": "Muhammad Jibran",
+      "roll": "i24-3134",
+      "github": "Jibran3134",
+      "assigned_modules": "M1, M2, M3, M11, M13, M14",
+      "authored_prs": [
+        {
+          "number": 1,
+          "url": "https://github.com/Jibran3134/verdict-ops/pull/1",
+          "state": "MERGED"
+        },
+        {
+          "number": 2,
+          "url": "https://github.com/Jibran3134/verdict-ops/pull/2",
+          "state": "CLOSED"
+        },
+        {
+          "number": 3,
+          "url": "https://github.com/Jibran3134/verdict-ops/pull/3",
+          "state": "MERGED"
+        },
+        {
+          "number": 4,
+          "url": "https://github.com/Jibran3134/verdict-ops/pull/4",
+          "state": "MERGED"
+        },
+        {
+          "number": 5,
+          "url": "https://github.com/Jibran3134/verdict-ops/pull/5",
+          "state": "MERGED"
+        },
+        {
+          "number": 27,
+          "url": "https://github.com/Jibran3134/verdict-ops/pull/27",
+          "state": "MERGED"
+        },
+        {
+          "number": 28,
+          "url": "https://github.com/Jibran3134/verdict-ops/pull/28",
+          "state": "MERGED"
+        },
+        {
+          "number": 37,
+          "url": "https://github.com/Jibran3134/verdict-ops/pull/37",
+          "state": "MERGED"
+        },
+        {
+          "number": 39,
+          "url": "https://github.com/Jibran3134/verdict-ops/pull/39",
+          "state": "MERGED"
+        },
+        {
+          "number": 40,
+          "url": "https://github.com/Jibran3134/verdict-ops/pull/40",
+          "state": "MERGED"
+        },
+        {
+          "number": 42,
+          "url": "https://github.com/Jibran3134/verdict-ops/pull/42",
+          "state": "MERGED"
+        },
+        {
+          "number": 43,
+          "url": "https://github.com/Jibran3134/verdict-ops/pull/43",
+          "state": "MERGED"
+        },
+        {
+          "number": 44,
+          "url": "https://github.com/Jibran3134/verdict-ops/pull/44",
+          "state": "MERGED"
+        },
+        {
+          "number": 46,
+          "url": "https://github.com/Jibran3134/verdict-ops/pull/46",
+          "state": "MERGED"
+        },
+        {
+          "number": 47,
+          "url": "https://github.com/Jibran3134/verdict-ops/pull/47",
+          "state": "MERGED"
+        },
+        {
+          "number": 48,
+          "url": "https://github.com/Jibran3134/verdict-ops/pull/48",
+          "state": "MERGED"
+        },
+        {
+          "number": 52,
+          "url": "https://github.com/Jibran3134/verdict-ops/pull/52",
+          "state": "MERGED"
+        },
+        {
+          "number": 53,
+          "url": "https://github.com/Jibran3134/verdict-ops/pull/53",
+          "state": "MERGED"
+        },
+        {
+          "number": 54,
+          "url": "https://github.com/Jibran3134/verdict-ops/pull/54",
+          "state": "MERGED"
+        },
+        {
+          "number": 55,
+          "url": "https://github.com/Jibran3134/verdict-ops/pull/55",
+          "state": "MERGED"
+        },
+        {
+          "number": 56,
+          "url": "https://github.com/Jibran3134/verdict-ops/pull/56",
+          "state": "MERGED"
+        },
+        {
+          "number": 57,
+          "url": "https://github.com/Jibran3134/verdict-ops/pull/57",
+          "state": "MERGED"
+        },
+        {
+          "number": 59,
+          "url": "https://github.com/Jibran3134/verdict-ops/pull/59",
+          "state": "MERGED"
+        },
+        {
+          "number": 60,
+          "url": "https://github.com/Jibran3134/verdict-ops/pull/60",
+          "state": "MERGED"
+        }
+      ],
+      "recorded_reviews": [
+        {
+          "pr": 51,
+          "url": "https://github.com/Jibran3134/verdict-ops/pull/51#pullrequestreview-6216619263",
+          "state": "COMMENTED",
+          "body": "Post-merge review: I have reviewed this PR and everything seems fine. Recorded by Codex from Jibran\u2019s stated review finding.\n"
+        }
+      ],
+      "approximate_hours": null,
+      "signature": null
+    },
+    {
+      "name": "Alishba Nasir",
+      "roll": "i24-3176",
+      "github": "AlishbaNasir-eng",
+      "assigned_modules": "M4, M5, M6, M6i, M7, M8, M9, M10, M10t, M12",
+      "authored_prs": [
+        {
+          "number": 7,
+          "url": "https://github.com/Jibran3134/verdict-ops/pull/7",
+          "state": "MERGED"
+        },
+        {
+          "number": 9,
+          "url": "https://github.com/Jibran3134/verdict-ops/pull/9",
+          "state": "MERGED"
+        },
+        {
+          "number": 11,
+          "url": "https://github.com/Jibran3134/verdict-ops/pull/11",
+          "state": "MERGED"
+        },
+        {
+          "number": 13,
+          "url": "https://github.com/Jibran3134/verdict-ops/pull/13",
+          "state": "MERGED"
+        },
+        {
+          "number": 15,
+          "url": "https://github.com/Jibran3134/verdict-ops/pull/15",
+          "state": "MERGED"
+        },
+        {
+          "number": 16,
+          "url": "https://github.com/Jibran3134/verdict-ops/pull/16",
+          "state": "MERGED"
+        },
+        {
+          "number": 18,
+          "url": "https://github.com/Jibran3134/verdict-ops/pull/18",
+          "state": "MERGED"
+        },
+        {
+          "number": 20,
+          "url": "https://github.com/Jibran3134/verdict-ops/pull/20",
+          "state": "MERGED"
+        },
+        {
+          "number": 21,
+          "url": "https://github.com/Jibran3134/verdict-ops/pull/21",
+          "state": "MERGED"
+        },
+        {
+          "number": 22,
+          "url": "https://github.com/Jibran3134/verdict-ops/pull/22",
+          "state": "MERGED"
+        },
+        {
+          "number": 24,
+          "url": "https://github.com/Jibran3134/verdict-ops/pull/24",
+          "state": "MERGED"
+        },
+        {
+          "number": 25,
+          "url": "https://github.com/Jibran3134/verdict-ops/pull/25",
+          "state": "MERGED"
+        },
+        {
+          "number": 26,
+          "url": "https://github.com/Jibran3134/verdict-ops/pull/26",
+          "state": "MERGED"
+        },
+        {
+          "number": 29,
+          "url": "https://github.com/Jibran3134/verdict-ops/pull/29",
+          "state": "MERGED"
+        },
+        {
+          "number": 30,
+          "url": "https://github.com/Jibran3134/verdict-ops/pull/30",
+          "state": "MERGED"
+        },
+        {
+          "number": 31,
+          "url": "https://github.com/Jibran3134/verdict-ops/pull/31",
+          "state": "MERGED"
+        },
+        {
+          "number": 32,
+          "url": "https://github.com/Jibran3134/verdict-ops/pull/32",
+          "state": "MERGED"
+        },
+        {
+          "number": 33,
+          "url": "https://github.com/Jibran3134/verdict-ops/pull/33",
+          "state": "MERGED"
+        },
+        {
+          "number": 34,
+          "url": "https://github.com/Jibran3134/verdict-ops/pull/34",
+          "state": "MERGED"
+        },
+        {
+          "number": 35,
+          "url": "https://github.com/Jibran3134/verdict-ops/pull/35",
+          "state": "MERGED"
+        },
+        {
+          "number": 36,
+          "url": "https://github.com/Jibran3134/verdict-ops/pull/36",
+          "state": "MERGED"
+        },
+        {
+          "number": 38,
+          "url": "https://github.com/Jibran3134/verdict-ops/pull/38",
+          "state": "MERGED"
+        },
+        {
+          "number": 41,
+          "url": "https://github.com/Jibran3134/verdict-ops/pull/41",
+          "state": "MERGED"
+        },
+        {
+          "number": 45,
+          "url": "https://github.com/Jibran3134/verdict-ops/pull/45",
+          "state": "MERGED"
+        },
+        {
+          "number": 49,
+          "url": "https://github.com/Jibran3134/verdict-ops/pull/49",
+          "state": "MERGED"
+        },
+        {
+          "number": 50,
+          "url": "https://github.com/Jibran3134/verdict-ops/pull/50",
+          "state": "MERGED"
+        },
+        {
+          "number": 51,
+          "url": "https://github.com/Jibran3134/verdict-ops/pull/51",
+          "state": "MERGED"
+        }
+      ],
+      "recorded_reviews": [
+        {
+          "pr": 57,
+          "url": "https://github.com/Jibran3134/verdict-ops/pull/57#pullrequestreview-6217910646",
+          "state": "COMMENTED",
+          "body": "Post-merge review: I have read your work and everything is fine. Recorded by Codex from Alishba\u2019s review finding relayed by Jibran.\n"
+        }
+      ],
+      "approximate_hours": null,
+      "signature": null,
+      "reported_review": {
+        "pr": 57,
+        "finding": "I have read your work and everything is fine",
+        "provenance": "Jibran relayed the finding and explicitly confirmed Alishba authorizes its native post; published with the relay disclosed."
+      }
+    }
+  ]
+}

@@ -1,5 +1,55 @@
 # VerdictOps: complete continuation handoff
 
+## Current remaining-work outcome: 7 December 2026
+
+- Network defect repaired in PR57, main7dfebac, main CI47763634918 passed.
+  Internal ideation->tools/ready returned200; direct ideation internet remained
+  blocked. Both NetworkPolicy sides, generator and2 regression tests are fixed.
+- Required real conflict completed through issue58, intermediate PR59, final
+  protected-main PR60. Main3369f656ff0b22a250226373719c196de8fbcec4 passed
+  CI47766495409 and Jenkins36 SUCCESS. Actual conflicting/resolved Git/PR
+  observations, two-parent resolutionb1494b6 and screenshots are preserved.
+  Both exercise branches are Jibran-authored with disclosed AI assistance.
+- Both actual human findings are natively recorded after explicit authorization:
+  Jibran PR51 review6216619263; Alishba PR57 review6217910646. The latter finding
+  was relayed by Jibran and the post explicitly discloses that relay. Both are
+  COMMENTED/post-merge, not pre-merge approvals; no independent timing/test
+  execution, signatures or hours are invented. Full receipts in docs/validation/.
+- User confirmed registered names/rolls Muhammad Jibran/i24-3134 and Alishba
+  Nasir/i24-3176. User will add signatures later. Hours were not provided and
+  remain blank. docs/contribution-source.json + build_contribution_sheet.py
+  produce a one-page unsigned declaration with actual GitHub PR records through60.
+- Current Discover browser acceptance remains UNVERIFIED, external quota blocked.
+  Three real failed attempts retained in artifacts/discover-browser-followup-v1/:
+  c17f4b3d46fabe217fde missing route0cost;7a3d5365068cbc477241 completed
+  ideator/skeptic then daily quota at gap_analyst (.0019619USD,10851tokens);
+  68ccd58bfac2f9684a5b daily quota at ideator (0model output billed).
+  Last provider response: gpt-oss-20b daily limit200000, used197190, request5814,
+  retry-after21m37s for ONE request. A whole new multi-stage run needs more
+  headroom. Do not keep sending new runs at exhausted quota or claim success.
+- CACHE CORRECTION: discovery fingerprint includes run_id. Approval resumption
+  within that run reuses completed stages; NEW submissions do not reuse them.
+  Earlier cross-run reuse assumption was wrong and is explicitly corrected in
+  the failure summary/AI log. Do not tamper with DB statuses or seed fake outputs.
+- New browser helper supports synthetic account creation and optional ignored
+  owner storage; --resume requires original owner session and same active run.
+  --retry-of documents an earlier diagnosed failure but creates a NEW run.
+  It is not existing-run recovery. Await sufficient Groq capacity for the entire
+  workflow before running. No browser process currently active at this entry.
+- All raw failures remain in ignored runtime backups. Publication copies mask
+  only provider organization identifiers in error messages; costs/IDs/responses/
+  failure counts remain intact and hashes are recorded. No keys or weights.
+- Refreshed report is10pages, selected appendix49pages, declaration1page. The
+  report honestly distinguishes completed coding/collaboration from quota-blocked
+  live Discover verification. No new training, labels, thresholds or accuracy gains.
+  Current scorer verdict agreement remains5/12=41.7%, unchanged by calibration.
+- Publish this completed follow-up documentation/utility under Jibran's M1/M14
+  ownership; keep required checks and resulting main CI/delivery green. The live
+  acceptance task must stay open until real results exist. Preserve both earlier
+  submission versions and create artifacts/Submission-2026-12-07-v2/ plus a new
+  versioned ZIP. Student actual hours/signatures and private grader access remain
+  manual items; no automatic signature or invented access confirmation.
+
 ## Verified Jenkins checkout recovery and package assembly
 
 Jenkins31 failed a full-history GitHub SSH fetch before tests/deployment. The

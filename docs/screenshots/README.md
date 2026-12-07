@@ -76,3 +76,10 @@ Both branches were Jibran-authored with AI assistance. These images render actua
 | --- | --- |
 | [before.png](conflict/20261207-113845/before.png) | PR59 actually reported a conflict; Git returned1 with UU docs/contributions.md. Raw source is before.json. |
 | [after.png](conflict/20261207-113845/after.png) | Actual two-parent resolution preserved both intentions; PR59 merged after backend/frontend/containers passed. Raw source is after.json. |
+
+## Current Discover follow-up (unsuccessful attempts preserved)
+
+| Image | Caption |
+| --- | --- |
+| [failure.png](discover-model/20261207-111430/failure.png) | Actual Discover failure before model usage due to the subsequently repaired M8-to-M5 internal route. |
+| [failure.png](discover-model/20261207-131225/failure.png) | Actual new Discover attempt stopped on Groq daily quota; no successful current Discover result is claimed. |

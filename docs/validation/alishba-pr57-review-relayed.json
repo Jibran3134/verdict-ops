@@ -1,0 +1,11 @@
+{
+  "intended_reviewer": "AlishbaNasir-eng",
+  "pr": 57,
+  "finding": "I have read your work and everything is fine",
+  "provenance": "Jibran states Alishba read the work and relayed this exact finding.",
+  "github_post": {
+    "url": "https://github.com/Jibran3134/verdict-ops/pull/57#pullrequestreview-6217910646",
+    "state": "COMMENTED",
+    "authorized": true
+  }
+}
