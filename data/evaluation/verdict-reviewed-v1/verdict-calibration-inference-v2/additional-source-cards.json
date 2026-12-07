@@ -1,0 +1,457 @@
+[
+  {
+    "name": "Crontab Generator and Cron Expression Explainer",
+    "source": "linuxize.com",
+    "url": "https://linuxize.com/tools/crontab-generator/",
+    "independent_key": "https://linuxize.com/tools/crontab-generator",
+    "fetched_at": "2026-12-06T20:10:32.928492+00:00",
+    "niche_tags": [
+      "verdict-evaluation"
+    ],
+    "kind": "product",
+    "text": "The next-run times use your browser\u2019s timezone. Cron on a server runs in the system timezone, which is often UTC,",
+    "published_at": null
+  },
+  {
+    "name": "slaveofcode/goodwebtools pull request 161",
+    "source": "github",
+    "url": "https://github.com/slaveofcode/goodwebtools/pull/161",
+    "independent_key": "https://github.com/slaveofcode/goodwebtools/pull/161",
+    "fetched_at": "2026-12-06T20:10:32.492698+00:00",
+    "niche_tags": [
+      "verdict-evaluation"
+    ],
+    "kind": "proposal",
+    "text": "single commit.This suggestion is invalid because no changes were made to the code.Suggestions cannot be applied while the pull request",
+    "published_at": null
+  },
+  {
+    "name": "explaincron 0.2.0",
+    "source": "docs.rs",
+    "url": "https://docs.rs/explaincron",
+    "independent_key": "https://docs.rs/explaincron",
+    "fetched_at": "2026-12-06T20:10:31.304073+00:00",
+    "niche_tags": [
+      "verdict-evaluation"
+    ],
+    "kind": "product",
+    "text": "Crontab guru. Because I love crontab.guru, but sometimes whish it had a cli :) Human readable description of cron schedules.",
+    "published_at": null
+  },
+  {
+    "name": "Cron expressions explained: a complete guide with real examples",
+    "source": "dev.to",
+    "url": "https://dev.to/willivan0706/cron-expressions-explained-a-complete-guide-with-real-examples-4pj8",
+    "independent_key": "https://dev.to/willivan0706/cron-expressions-explained-a-complete-guide-with-real-examples-4pj8",
+    "fetched_at": "2026-12-06T20:10:30.060626+00:00",
+    "niche_tags": [
+      "verdict-evaluation"
+    ],
+    "kind": "documentation",
+    "text": "everywhere: Linux crontabs, GitHub Actions schedules, AWS EventBridge, Kubernetes CronJobs, Vercel cron functions, Railway cron jobs, and more. The syntax",
+    "published_at": null
+  },
+  {
+    "name": "Cron Trigger (Chainlink CRE docs)",
+    "source": "docs.chain.link",
+    "url": "https://docs.chain.link/cre/guides/workflow/using-triggers/cron-trigger-go.md",
+    "independent_key": "https://docs.chain.link/cre/guides/workflow/using-triggers/cron-trigger-go.md",
+    "fetched_at": "2026-12-06T20:10:31.181452+00:00",
+    "niche_tags": [
+      "verdict-evaluation"
+    ],
+    "kind": "documentation",
+    "text": "For help understanding or creating cron expressions, see [crontab.guru](https://crontab.guru/) (note: this tool supports 5-field expressions; add a seconds field at",
+    "published_at": null
+  },
+  {
+    "name": "shadowmors/resolve-merge-conflicts (copy of GitHub Skills course)",
+    "source": "github",
+    "url": "https://github.com/shadowmors/resolve-merge-conflicts",
+    "independent_key": "https://github.com/shadowmors/resolve-merge-conflicts",
+    "fetched_at": "2026-12-06T20:10:36.216216+00:00",
+    "niche_tags": [
+      "verdict-evaluation"
+    ],
+    "kind": "product",
+    "text": "merge conflicts don\u2019t have to be scary. This course guides you through the steps to finding the best merge conflict",
+    "published_at": null
+  },
+  {
+    "name": "steveperkins/when-git-attacks",
+    "source": "github",
+    "url": "https://github.com/steveperkins/when-git-attacks",
+    "independent_key": "https://github.com/steveperkins/when-git-attacks",
+    "fetched_at": "2026-12-06T20:10:38.057824+00:00",
+    "niche_tags": [
+      "verdict-evaluation"
+    ],
+    "kind": "product",
+    "text": "Wait, what happened? Git unstaged the file, but didn\u2019t discard the actual changes. That's good if you accidentally staged a",
+    "published_at": null
+  },
+  {
+    "name": "Git Merge Conflicts Code Challenge",
+    "source": "w3schools.com",
+    "url": "https://www.w3schools.com/git/git_challenges_merge_conflicts.asp",
+    "independent_key": "https://www.w3schools.com/git/git_challenges_merge_conflicts.asp",
+    "fetched_at": "2026-12-06T20:10:47.617770+00:00",
+    "niche_tags": [
+      "verdict-evaluation"
+    ],
+    "kind": "documentation",
+    "text": "Next \u276f Share Link Copied Challenge: Merge Conflicts Test your understanding of Git Merge Conflicts by completing a small coding",
+    "published_at": null
+  },
+  {
+    "name": "GitKit: Understanding Merge Conflicts",
+    "source": "runestone.academy",
+    "url": "https://runestone.academy/ns/books/published/gitkit2ed/topic-understanding-merge-conflicts.html",
+    "independent_key": "https://runestone.academy/ns/books/published/gitkit2ed/topic-understanding-merge-conflicts.html",
+    "fetched_at": "2026-12-06T20:10:47.200296+00:00",
+    "niche_tags": [
+      "verdict-evaluation"
+    ],
+    "kind": "documentation",
+    "text": "to be merged into the current main branch (in the right panel). The center panel shows the best common ancestor",
+    "published_at": null
+  },
+  {
+    "name": "Git merge practice (Duke CompSci classwork)",
+    "source": "courses.cs.duke.edu",
+    "url": "https://courses.cs.duke.edu/spring23/compsci308/classwork/03_git_teams/merge.php",
+    "independent_key": "https://courses.cs.duke.edu/spring23/compsci308/classwork/03_git_teams/merge.php",
+    "fetched_at": "2026-12-06T20:10:45.127901+00:00",
+    "niche_tags": [
+      "verdict-evaluation"
+    ],
+    "kind": "documentation",
+    "text": "Work together as a team to practice working in branches, merging changes, and dealing with merge conflicts. By alternating edits",
+    "published_at": null
+  },
+  {
+    "name": "Comparing offset-aware and offset-naive datetimes? (python-list, 2013)",
+    "source": "python.org",
+    "url": "https://www.python.org/pipermail/python-list/2013-January/789934.html",
+    "independent_key": "https://www.python.org/pipermail/python-list/2013-January/789934.html",
+    "fetched_at": "2026-12-06T20:10:41.157822+00:00",
+    "niche_tags": [
+      "verdict-evaluation"
+    ],
+    "kind": "question",
+    "text": "offset-naive. The other is offset-aware, but I happen to know its offset is 0 (i.e. GMT). How can I compare",
+    "published_at": null
+  },
+  {
+    "name": "Issue 38812: naive/aware time comparison error",
+    "source": "bugs.python.org",
+    "url": "https://bugs.python.org/issue38812",
+    "independent_key": "https://bugs.python.org/issue38812",
+    "fetched_at": "2026-12-06T20:10:38.123053+00:00",
+    "niche_tags": [
+      "verdict-evaluation"
+    ],
+    "kind": "question",
+    "text": "`None`. I think we can change the exception message to have a helpful hint like, \"cannot compare offset-naive and offset-aware",
+    "published_at": null
+  },
+  {
+    "name": "Making sense of timezones in Python",
+    "source": "medium.com",
+    "url": "https://medium.com/swlh/making-sense-of-timezones-in-python-16d8ae210c1c",
+    "independent_key": "https://medium.com/swlh/making-sense-of-timezones-in-python-16d8ae210c1c",
+    "fetched_at": "2026-12-06T20:10:38.400778+00:00",
+    "niche_tags": [
+      "verdict-evaluation"
+    ],
+    "kind": "documentation",
+    "text": "in your Python project? Here\u2019s a quick primer on how timezones work and how to convert between them (mostly because",
+    "published_at": null
+  },
+  {
+    "name": "Can't Compare Offset-naive and Offset-aware Datetimes: Solved!",
+    "source": "positioniseverything.net",
+    "url": "https://www.positioniseverything.net/cant-compare-offset-naive-and-offset-aware-datetimes/",
+    "independent_key": "https://www.positioniseverything.net/cant-compare-offset-naive-and-offset-aware-datetimes",
+    "fetched_at": "2026-12-06T20:10:37.255609+00:00",
+    "niche_tags": [
+      "verdict-evaluation"
+    ],
+    "kind": "documentation",
+    "text": "datetimes is an error that often pops up when using Python or Django to compare the present or current time",
+    "published_at": null
+  },
+  {
+    "name": "[Python-Dev] PEP 495 accepted (2015)",
+    "source": "python.org",
+    "url": "https://www.python.org/pipermail/python-dev/2015-September/141776.html",
+    "independent_key": "https://www.python.org/pipermail/python-dev/2015-September/141776.html",
+    "fetched_at": "2026-12-06T20:10:39.631941+00:00",
+    "niche_tags": [
+      "verdict-evaluation"
+    ],
+    "kind": "question",
+    "text": "> think this is a fair price to pay for convenience of s > t and s - t over",
+    "published_at": null
+  },
+  {
+    "name": "TabularisDB/explain-plan",
+    "source": "github",
+    "url": "https://github.com/TabularisDB/explain-plan",
+    "independent_key": "https://github.com/TabularisDB/explain-plan",
+    "fetched_at": "2026-12-06T20:10:43.718873+00:00",
+    "niche_tags": [
+      "verdict-evaluation"
+    ],
+    "kind": "product",
+    "text": "A free online EXPLAIN plan visualizer. Paste the EXPLAIN output of a PostgreSQL, MySQL/MariaDB, SQLite, SQL Server, Oracle or Db2",
+    "published_at": null
+  },
+  {
+    "name": "simonw/tools pull request 299: SQLite Query Explainer",
+    "source": "github",
+    "url": "https://github.com/simonw/tools/pull/299",
+    "independent_key": "https://github.com/simonw/tools/pull/299",
+    "fetched_at": "2026-12-06T20:10:47.420086+00:00",
+    "niche_tags": [
+      "verdict-evaluation"
+    ],
+    "kind": "proposal",
+    "text": "tool that uses Pyodide to run sql queries against a SQLite database and also runs explain (and explain query plan)",
+    "published_at": null
+  },
+  {
+    "name": "Explain Visualizer plugin for Beekeeper Studio",
+    "source": "beekeeperstudio.io",
+    "url": "https://www.beekeeperstudio.io/plugins/explain-visualizer/",
+    "independent_key": "https://www.beekeeperstudio.io/plugins/explain-visualizer",
+    "fetched_at": "2026-12-06T20:10:50.019444+00:00",
+    "niche_tags": [
+      "verdict-evaluation"
+    ],
+    "kind": "product",
+    "text": "Explain Visualizer Plugin | Beekeeper Studio account_tree Explain Visualizer Visualize query execution plans as an interactive diagram, and find the",
+    "published_at": null
+  },
+  {
+    "name": "daivikpurani/Visual-SQL-Query-Plan-Explorer",
+    "source": "github",
+    "url": "https://github.com/daivikpurani/Visual-SQL-Query-Plan-Explorer",
+    "independent_key": "https://github.com/daivikpurani/Visual-SQL-Query-Plan-Explorer",
+    "fetched_at": "2026-12-06T20:10:49.290998+00:00",
+    "niche_tags": [
+      "verdict-evaluation"
+    ],
+    "kind": "product",
+    "text": "Visual SQL Plan Explorer is a learning project designed to transform PostgreSQL query execution plans into actionable performance insights. Built",
+    "published_at": null
+  },
+  {
+    "name": "muk2/pgrsql issue 12: visual EXPLAIN ANALYZE viewer",
+    "source": "github",
+    "url": "https://github.com/muk2/pgrsql/issues/12",
+    "independent_key": "https://github.com/muk2/pgrsql/issues/12",
+    "fetched_at": "2026-12-06T20:10:45.462409+00:00",
+    "niche_tags": [
+      "verdict-evaluation"
+    ],
+    "kind": "proposal",
+    "text": "Parse EXPLAIN ANALYZE output and render it as a visual tree in the TUI, with color-coded cost annotations and timing",
+    "published_at": null
+  },
+  {
+    "name": "How image layers and the build cache work (Docker guide)",
+    "source": "docs.docker.com",
+    "url": "https://docs.docker.com/learn/content/how-image-layers-and-the-build-cache-work/",
+    "independent_key": "https://docs.docker.com/learn/content/how-image-layers-and-the-build-cache-work",
+    "fetched_at": "2026-12-06T20:10:34.412002+00:00",
+    "niche_tags": [
+      "verdict-evaluation"
+    ],
+    "kind": "documentation",
+    "text": "The terminals below are simulated. Nothing runs on your machine, and each one starts from the state the guide has",
+    "published_at": null
+  },
+  {
+    "name": "Images, Layers, and Why Your Builds Are Slow",
+    "source": "dev.to",
+    "url": "https://dev.to/yasasbanuka/images-layers-and-why-your-builds-are-slow-2c74",
+    "independent_key": "https://dev.to/yasasbanuka/images-layers-and-why-your-builds-are-slow-2c74",
+    "fetched_at": "2026-12-06T20:10:32.880072+00:00",
+    "niche_tags": [
+      "verdict-evaluation"
+    ],
+    "kind": "documentation",
+    "text": "for your first day with Docker. But it breaks down the moment you try to understand why builds are slow,",
+    "published_at": null
+  },
+  {
+    "name": "Docker cache isn't broken, you're invalidating it",
+    "source": "dev.to",
+    "url": "https://dev.to/saishanmukkha/docker-cache-isnt-broken-youre-invalidating-it-mof",
+    "independent_key": "https://dev.to/saishanmukkha/docker-cache-isnt-broken-youre-invalidating-it-mof",
+    "fetched_at": "2026-12-06T20:10:31.450110+00:00",
+    "niche_tags": [
+      "verdict-evaluation"
+    ],
+    "kind": "documentation",
+    "text": "The problem was that most engineers on the team didn't fully understand how Docker decides when a layer can be",
+    "published_at": null
+  },
+  {
+    "name": "How to optimize your Docker build cache",
+    "source": "freecodecamp.org",
+    "url": "https://www.freecodecamp.org/news/how-to-optimize-your-docker-build-cache",
+    "independent_key": "https://www.freecodecamp.org/news/how-to-optimize-your-docker-build-cache",
+    "fetched_at": "2026-12-06T20:10:35.923531+00:00",
+    "niche_tags": [
+      "verdict-evaluation"
+    ],
+    "kind": "documentation",
+    "text": "is sequential. If any layer's cache gets invalidated, every layer after it rebuilds from scratch, even if those later layers",
+    "published_at": null
+  },
+  {
+    "name": "How Cleaning Up My Docker Habits Made Me More Productive",
+    "source": "maketecheasier.com",
+    "url": "https://maketecheasier.com/clean-up-poor-docker-habits/",
+    "independent_key": "https://maketecheasier.com/clean-up-poor-docker-habits",
+    "fetched_at": "2026-12-06T20:10:35.270456+00:00",
+    "niche_tags": [
+      "verdict-evaluation"
+    ],
+    "kind": "documentation",
+    "text": "COPY .. is placed too early. Even if I changed a single JavaScript file, Docker had to reinstall all dependencies",
+    "published_at": null
+  },
+  {
+    "name": "Why small dependency changes trigger unexpected Docker rebuilds",
+    "source": "c-sharpcorner.com",
+    "url": "https://www.c-sharpcorner.com/article/why-small-dependency-changes-trigger-unexpected-docker-rebuilds",
+    "independent_key": "https://www.c-sharpcorner.com/article/why-small-dependency-changes-trigger-unexpected-docker-rebuilds",
+    "fetched_at": "2026-12-06T20:10:33.649230+00:00",
+    "niche_tags": [
+      "verdict-evaluation"
+    ],
+    "kind": "documentation",
+    "text": "This article explains why small dependency changes trigger unexpected Docker rebuilds, how Docker evaluates cache entries, how to structure Dockerfiles",
+    "published_at": null
+  },
+  {
+    "name": "How to fix UnicodeDecodeError on the OpenAi data preparation tool?",
+    "source": "community.openai.com",
+    "url": "https://community.openai.com/t/how-to-fix-unicodedecodeerror-on-the-openai-data-preparation-tool/15509",
+    "independent_key": "https://community.openai.com/t/how-to-fix-unicodedecodeerror-on-the-openai-data-preparation-tool/15509",
+    "fetched_at": "2026-12-06T20:10:42.753060+00:00",
+    "niche_tags": [
+      "verdict-evaluation"
+    ],
+    "kind": "question",
+    "text": "it appears that the CSV file format was not encoded originally in UTF-8, so when it came across that byte,",
+    "published_at": null
+  },
+  {
+    "name": "[Tutor] UnicodeDecodeError while parsing a .csv file (2013)",
+    "source": "mail.python.org",
+    "url": "https://mail.python.org/pipermail/tutor/2013-October/098164.html",
+    "independent_key": "https://mail.python.org/pipermail/tutor/2013-October/098164.html",
+    "fetched_at": "2026-12-06T20:10:43.831170+00:00",
+    "niche_tags": [
+      "verdict-evaluation"
+    ],
+    "kind": "question",
+    "text": "0xe9 in position 1173: invalid continuation byte $ I am not able to figure out the cause of this error.",
+    "published_at": null
+  },
+  {
+    "name": "How to fix utf-8 error when reading text file? (2024)",
+    "source": "discuss.python.org",
+    "url": "https://discuss.python.org/t/how-to-fix-utf-8-error-when-reading-text-file/50117",
+    "independent_key": "https://discuss.python.org/t/how-to-fix-utf-8-error-when-reading-text-file/50117",
+    "fetched_at": "2026-12-06T20:10:42.602364+00:00",
+    "niche_tags": [
+      "verdict-evaluation"
+    ],
+    "kind": "question",
+    "text": "be a tab-delimited file. However when the file is read I get this error: UnicodeDecodeError: 'utf-8' codec can't decode byte",
+    "published_at": null
+  },
+  {
+    "name": "rmax-contrib/python-ftfy (ftfy)",
+    "source": "github",
+    "url": "https://github.com/rmax-contrib/python-ftfy",
+    "independent_key": "https://github.com/rmax-contrib/python-ftfy",
+    "fetched_at": "2026-12-06T20:10:34.386925+00:00",
+    "niche_tags": [
+      "verdict-evaluation"
+    ],
+    "kind": "product",
+    "text": "\u201cftfy did the right thing right away, with no faffing about. Excellent work, solving a very tricky real-world (whole-world!) problem.\u201d",
+    "published_at": null
+  },
+  {
+    "name": "Legal Issues (Nmap Network Scanning book)",
+    "source": "nmap.org",
+    "url": "https://nmap.org/book/legal-issues.html",
+    "independent_key": "nmap.org:legal-issues",
+    "fetched_at": "2026-12-06T20:10:50.339298+00:00",
+    "niche_tags": [
+      "verdict-evaluation"
+    ],
+    "kind": "documentation",
+    "text": "scenarios, detecting fragile machines by crashing them is undesirable. In those cases you may want to perform very light scanning",
+    "published_at": null
+  },
+  {
+    "name": "Legal Issues (Nmap man page)",
+    "source": "nmap.org",
+    "url": "https://nmap.org/man/legal-issues.html",
+    "independent_key": "nmap.org:legal-issues",
+    "fetched_at": "2026-12-06T20:10:52.864062+00:00",
+    "niche_tags": [
+      "verdict-evaluation"
+    ],
+    "kind": "documentation",
+    "text": "Version scanning (-sV) and some of our NSE scripts (-sC or --script) risk crashing poorly written applications. Similarly, some buggy",
+    "published_at": null
+  },
+  {
+    "name": "Lec8 Networks (CS 5431, 2017)",
+    "source": "cs.cornell.edu",
+    "url": "https://www.cs.cornell.edu/courses/cs5431/2017sp/Lec8-Networks.pdf",
+    "independent_key": "https://www.cs.cornell.edu/courses/cs5431/2017sp/Lec8-Networks.pdf",
+    "fetched_at": "2026-12-06T20:10:48.399235+00:00",
+    "niche_tags": [
+      "verdict-evaluation"
+    ],
+    "kind": "documentation",
+    "text": "open source (e.g., nmap) and commercially, but the legality of scanning machines",
+    "published_at": null
+  },
+  {
+    "name": "DillanR1/PortScanner",
+    "source": "github",
+    "url": "https://github.com/DillanR1/PortScanner",
+    "independent_key": "https://github.com/DillanR1/PortScanner",
+    "fetched_at": "2026-12-06T20:10:39.914856+00:00",
+    "niche_tags": [
+      "verdict-evaluation"
+    ],
+    "kind": "product",
+    "text": "tutorial for the Port Scanner with Banner Grabbing and CVE Hints! This Python tool is designed for educational exploration, scanning",
+    "published_at": null
+  },
+  {
+    "name": "Naimf/reconx",
+    "source": "github",
+    "url": "https://github.com/Naimf/reconx",
+    "independent_key": "https://github.com/Naimf/reconx",
+    "fetched_at": "2026-12-06T20:10:41.816133+00:00",
+    "niche_tags": [
+      "verdict-evaluation"
+    ],
+    "kind": "product",
+    "text": "and educational purposes only. Only use RECONX against systems you own or have explicit written permission to test. Unauthorized scanning",
+    "published_at": null
+  }
+]

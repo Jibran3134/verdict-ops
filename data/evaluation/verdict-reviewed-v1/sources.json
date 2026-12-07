@@ -1,0 +1,692 @@
+[
+  {
+    "evidence_id": "card_014a1a2a027390a5#c0",
+    "source": "stackexchange",
+    "name": "Why is reading lines from stdin much slower in C++ than Python?",
+    "url": "https://stackoverflow.com/questions/9371238/why-is-reading-lines-from-stdin-much-slower-in-c-than-python",
+    "workbook_context": "Why is reading lines from stdin much slower in C++ than Python?\n I wanted to compare reading lines of string input from stdin using Python and C++ and was shocked to see my C++ code run an order of magnitude slower than the equivalent Python code. Since my C++ is rusty and I'm not yet an expert Pythonista, please tell me if I'm doing something wrong or if I'm misunderstanding something. \n \n ( TLDR answer:  include the statement:  cin.sync_with_stdio(false)  or just use  fgets  instead. \n  TLDR results:  scroll all the way down to the bottom of my question and look at the table.) \n \n  C++ code:  \n  #include <iostream>\n#include <time.h>\n\nusing namespace std;\n\nint main() {\n    string input_line;\n    long line_count = 0;\n    time_t start = time(NULL);\n    int sec;\n    int lps;\n\n    while (cin) {\n        getline(cin, input_line);\n        if (!cin.eof())\n            line_count++;\n    };\n\n    sec = (int) time(NULL) - start;\n    cerr << \"Read \" << line_count << \" lines in \" << sec << \" seconds.\";\n    if (sec > 0) {\n        lps = line_count / sec;\n        cerr << \" LPS: \" << lps << endl;\n    ",
+    "provenance_note": "From the original draft sheet (knowledge-base snapshot).",
+    "verification_status": "pending_source_verification",
+    "context_kind": "user-supplied paraphrase or excerpt; not a verified runtime quotation"
+  },
+  {
+    "evidence_id": "card_01b99db16e8bc55d#c0",
+    "source": "stackexchange",
+    "name": "Running shell command and capturing the output",
+    "url": "https://stackoverflow.com/questions/4760215/running-shell-command-and-capturing-the-output",
+    "workbook_context": "Running shell command and capturing the output\n I want to write a function that will execute a shell command and return its output  as a string , no matter, is it an error or success message. I just want to get the same result that I would have gotten with the command line. \n\n What would be a code example that would do such a thing? \n\n For example: \n\n  def run_command(cmd):\n    # ??????\n\nprint run_command('mysqladmin create test -uroot -pmysqladmin12')\n# Should output something like:\n# mysqladmin: CREATE DATABASE failed; error: 'Can't create database 'test'; database exists'\nSource: Stack Overflow. License: CC BY-SA 4.0",
+    "provenance_note": "From the original draft sheet (knowledge-base snapshot).",
+    "verification_status": "pending_source_verification",
+    "context_kind": "user-supplied paraphrase or excerpt; not a verified runtime quotation"
+  },
+  {
+    "evidence_id": "card_02ce25f3e873256f#c0",
+    "source": "stackexchange",
+    "name": "How can I do a line break (line continuation) in Python (split up a long line of source code)?",
+    "url": "https://stackoverflow.com/questions/53162/how-can-i-do-a-line-break-line-continuation-in-python-split-up-a-long-line-of",
+    "workbook_context": "How can I do a line break (line continuation) in Python (split up a long line of source code)?\n Given: \n  e = 'a' + 'b' + 'c' + 'd'\n  \n How do I write the above in two lines? \n  e = 'a' + 'b' +\n    'c' + 'd'\n  \n \n  See also:  How do I split the definition of a long string over multiple lines?  if there is a long  string literal  in the code that needs to be broken up to wrap the line nicely.\nSource: Stack Overflow. License: CC BY-SA 4.0",
+    "provenance_note": "From the original draft sheet (knowledge-base snapshot).",
+    "verification_status": "pending_source_verification",
+    "context_kind": "user-supplied paraphrase or excerpt; not a verified runtime quotation"
+  },
+  {
+    "evidence_id": "card_04aa3744e1ae44ce#c0",
+    "source": "github",
+    "name": "roboflow/supervision",
+    "url": "https://github.com/roboflow/supervision",
+    "workbook_context": "roboflow/supervision: We write your reusable computer vision tools. \ud83d\udc9c\nTopics: classification, coco, computer-vision, deep-learning, hacktoberfest, image-processing, instance-segmentation, low-code, machine-learning, metrics, object-detection, oriented-bounding-box, pascal-voc, python, pytorch, tensorflow, tracking, video-processing, yolo",
+    "provenance_note": "From the original draft sheet (knowledge-base snapshot).",
+    "verification_status": "pending_source_verification",
+    "context_kind": "user-supplied paraphrase or excerpt; not a verified runtime quotation"
+  },
+  {
+    "evidence_id": "card_0697d6092e2e76e1#c0",
+    "source": "stackexchange",
+    "name": "'pip' is not recognized as an internal or external command",
+    "url": "https://stackoverflow.com/questions/23708898/pip-is-not-recognized-as-an-internal-or-external-command",
+    "workbook_context": "'pip' is not recognized as an internal or external command\n I'm running into a weird error when trying to install Django on my computer. \n This is the sequence that I typed into my command line: \n  C:\\Python34> python get-pip.py\nRequirement already up-to-date: pip in c:\\python34\\lib\\site-packages\nCleaning up...\n\nC:\\Python34> pip install Django\n'pip' is not recognized as an internal or external command,\noperable program or batch file.\n\nC:\\Python34> lib\\site-packages\\pip install Django\n'lib\\site-packages\\pip' is not recognized as an internal or external command,\noperable program or batch file.\n  \n What could be causing this? \n This is what I get when I type in  echo %PATH% : \n  C:\\Python34>echo %PATH%\nC:\\Program Files\\ImageMagick-6.8.8-Q16;C:\\Program Files (x86)\\Intel\\iCLS Client\\\n;C:\\Program Files\\Intel\\iCLS Client\\;C:\\Windows\\system32;C:\\Windows;C:\\Windows\\S\nystem32\\Wbem;C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\;C:\\Program Files (x86)\\\nWindows Live\\Shared;C:\\Program Files (x86)\\Intel\\OpenCL SDK\\2.0\\bin\\x86;C:\\Progr\nam Files (x86)\\Intel\\OpenCL SDK\\2.0\\bin\\x64;C:\\Program Files\\Intel\\",
+    "provenance_note": "From the original draft sheet (knowledge-base snapshot).",
+    "verification_status": "pending_source_verification",
+    "context_kind": "user-supplied paraphrase or excerpt; not a verified runtime quotation"
+  },
+  {
+    "evidence_id": "card_08fb52700043e3e7#c0",
+    "source": "stackexchange",
+    "name": "Find full path of the Python interpreter (Python executable)?",
+    "url": "https://stackoverflow.com/questions/2589711/find-full-path-of-the-python-interpreter-python-executable",
+    "workbook_context": "Find full path of the Python interpreter (Python executable)?\n How do I find the full path of the currently running Python interpreter from within the currently executing Python script? \n \n   See  How do I check which version of Python is running my script?  if you are specifically interested in the  version  of Python for the currently running interpreter - for example, to bail out with an error message if your script doesn't support that Python version, or conditionally disable certain modules or code paths.\nSource: Stack Overflow. License: CC BY-SA 4.0",
+    "provenance_note": "From the original draft sheet (knowledge-base snapshot).",
+    "verification_status": "pending_source_verification",
+    "context_kind": "user-supplied paraphrase or excerpt; not a verified runtime quotation"
+  },
+  {
+    "evidence_id": "card_0bd2ed200f42d112#c0",
+    "source": "stackexchange",
+    "name": "Get HTML source of WebElement in Selenium WebDriver using Python",
+    "url": "https://stackoverflow.com/questions/7263824/get-html-source-of-webelement-in-selenium-webdriver-using-python",
+    "workbook_context": "Get HTML source of WebElement in Selenium WebDriver using Python\n I'm using the Python bindings to run Selenium WebDriver: \n  from selenium import webdriver\nwd = webdriver.Firefox()\n  \n I know I can grab a webelement like so: \n  elem = wd.find_element_by_css_selector('#my-id')\n  \n And I know I can get the full page source with... \n  wd.page_source\n  \n But is there a way to get the \"element source\"? \n  elem.source   # <-- returns the HTML as a string\n  \n The Selenium WebDriver documentation for Python are basically non-existent and I don't see anything in the code that seems to enable that functionality. \n What is the best way to access the HTML of an element (and its children)?\nSource: Stack Overflow. License: CC BY-SA 4.0",
+    "provenance_note": "From the original draft sheet (knowledge-base snapshot).",
+    "verification_status": "pending_source_verification",
+    "context_kind": "user-supplied paraphrase or excerpt; not a verified runtime quotation"
+  },
+  {
+    "evidence_id": "card_1428915792cc2440#c0",
+    "source": "github",
+    "name": "TecharoHQ/anubis",
+    "url": "https://github.com/TecharoHQ/anubis",
+    "workbook_context": "TecharoHQ/anubis: Weighs the soul of incoming HTTP requests to stop AI crawlers\nTopics: defense, security",
+    "provenance_note": "From the original draft sheet (knowledge-base snapshot).",
+    "verification_status": "pending_source_verification",
+    "context_kind": "user-supplied paraphrase or excerpt; not a verified runtime quotation"
+  },
+  {
+    "evidence_id": "card_1f316461442d5f35#c0",
+    "source": "github",
+    "name": "flet-dev/flet",
+    "url": "https://github.com/flet-dev/flet",
+    "workbook_context": "flet-dev/flet: Build realtime web, mobile and desktop apps in Python only. No frontend experience required.\nTopics: android, cross-platform, desktop, flutter, ios, python, server-driven-ui, web",
+    "provenance_note": "From the original draft sheet (knowledge-base snapshot).",
+    "verification_status": "pending_source_verification",
+    "context_kind": "user-supplied paraphrase or excerpt; not a verified runtime quotation"
+  },
+  {
+    "evidence_id": "card_24e447cfbf9d2165#c0",
+    "source": "github",
+    "name": "frenck/YAMLRocks",
+    "url": "https://github.com/frenck/YAMLRocks",
+    "workbook_context": "frenck/YAMLRocks: Rock-solid YAML for Python, written in Rust.\nTopics: python, python-library, python3, rust, rustlang, yaml, yaml-parser, yaml-schema",
+    "provenance_note": "From the original draft sheet (knowledge-base snapshot).",
+    "verification_status": "pending_source_verification",
+    "context_kind": "user-supplied paraphrase or excerpt; not a verified runtime quotation"
+  },
+  {
+    "evidence_id": "card_2a60281959994fde#c0",
+    "source": "stackexchange",
+    "name": "Difference between Python's Generators and Iterators",
+    "url": "https://stackoverflow.com/questions/2776829/difference-between-pythons-generators-and-iterators",
+    "workbook_context": "Difference between Python's Generators and Iterators\n What is the difference between iterators and generators? Some examples for when you would use each case would be helpful.\nSource: Stack Overflow. License: CC BY-SA 3.0",
+    "provenance_note": "From the original draft sheet (knowledge-base snapshot).",
+    "verification_status": "pending_source_verification",
+    "context_kind": "user-supplied paraphrase or excerpt; not a verified runtime quotation"
+  },
+  {
+    "evidence_id": "card_30549f8e6ed5810e#c0",
+    "source": "github",
+    "name": "vuiodev/vuio",
+    "url": "https://github.com/vuiodev/vuio",
+    "workbook_context": "vuiodev/vuio: DLNA Media Server written in Rust, x64/ARM, Linux, Mac, Windows and Docker support\nTopics: airplay, arm64, chromecast, dlna, dlna-server, dlna-upnp, docker, linux, macos, media, media-server, open-source, rust, server, upnp, windows, x64",
+    "provenance_note": "From the original draft sheet (knowledge-base snapshot).",
+    "verification_status": "pending_source_verification",
+    "context_kind": "user-supplied paraphrase or excerpt; not a verified runtime quotation"
+  },
+  {
+    "evidence_id": "card_342117eacbfda611#c0",
+    "source": "stackexchange",
+    "name": "How can I POST JSON data with Python's Requests library?",
+    "url": "https://stackoverflow.com/questions/9733638/how-can-i-post-json-data-with-pythons-requests-library",
+    "workbook_context": "How can I POST JSON data with Python's Requests library?\n I need to  POST  JSON content from a client to a server. I'm using Python 2.7.1 and  simplejson . The client is using  Requests . The server is  CherryPy . I can  GET  hard-coded JSON content from the server (the code is not shown), but when I try to POST JSON content to the server, I get \"400 Bad Request\". \n Here is my client code: \n  data = {'sender':   'Alice',\n    'receiver': 'Bob',\n    'message':  'We did it!'}\ndata_json = simplejson.dumps(data)\npayload = {'json_payload': data_json}\nr = requests.post(\"http://localhost:8080\", data=payload)\n  \n Here is the server code. \n  class Root(object):\n\n    def __init__(self, content):\n        self.content = content\n        print self.content  # This works\n\n    exposed = True\n\n    def GET(self):\n        cherrypy.response.headers['Content-Type'] = 'application/json'\n        return simplejson.dumps(self.content)\n\n    def POST(self):\n        self.content = simplejson.loads(cherrypy.request.body.read())\n  \n How can I fix this problem?\nSource: Stack Overflow. License: CC BY-SA 4.0",
+    "provenance_note": "From the original draft sheet (knowledge-base snapshot).",
+    "verification_status": "pending_source_verification",
+    "context_kind": "user-supplied paraphrase or excerpt; not a verified runtime quotation"
+  },
+  {
+    "evidence_id": "card_3de2200ad8243c2c#c0",
+    "source": "stackexchange",
+    "name": "Correct way to write line to file?",
+    "url": "https://stackoverflow.com/questions/6159900/correct-way-to-write-line-to-file",
+    "workbook_context": "Correct way to write line to file?\n How do I write a line to a file in modern Python? I heard that this is deprecated: \n  print >>f, \"hi there\"\n  \n Also, does  \"\\n\"  work on all platforms, or should I use  \"\\r\\n\"  on Windows?\nSource: Stack Overflow. License: CC BY-SA 4.0",
+    "provenance_note": "From the original draft sheet (knowledge-base snapshot).",
+    "verification_status": "pending_source_verification",
+    "context_kind": "user-supplied paraphrase or excerpt; not a verified runtime quotation"
+  },
+  {
+    "evidence_id": "card_4cdc9fc829418147#c0",
+    "source": "github",
+    "name": "rqlite/rqlite",
+    "url": "https://github.com/rqlite/rqlite",
+    "workbook_context": "rqlite/rqlite: The lightweight, fault-tolerant database built on SQLite. Designed to keep your data highly available with minimal effort.\nTopics: consensus, database, distributed-database, distributed-systems, fault-tolerance, go, high-availability, raft, relational-database, sql, sqlite",
+    "provenance_note": "From the original draft sheet (knowledge-base snapshot).",
+    "verification_status": "pending_source_verification",
+    "context_kind": "user-supplied paraphrase or excerpt; not a verified runtime quotation"
+  },
+  {
+    "evidence_id": "card_532578952c024c0e#c0",
+    "source": "github",
+    "name": "hongfaqiu/rokbot",
+    "url": "https://github.com/hongfaqiu/rokbot",
+    "workbook_context": "hongfaqiu/rokbot: Grok Bot \u79c1\u6709\u90e8\u7f72\u65b9\u6848\u3002\u81ea\u6258\u7ba1 Host\uff0c\u914d\u5957\u5b89\u5353\u3001iOS\u3001macOS\u3001Windows \u4e0e\u7f51\u9875\u5ba2\u6237\u7aef\uff0c\u652f\u6301\u81ea\u9009\u6a21\u578b\u3001\u4e91\u7535\u8111\u3001\u5b9a\u65f6\u4efb\u52a1\u548c Webhook\u3002\nTopics: ai-agent, ai-assistant, android, docker, electron, grokbot, ios, macos, react-native, rokbot, self-hosted, typescript, windows",
+    "provenance_note": "From the original draft sheet (knowledge-base snapshot).",
+    "verification_status": "pending_source_verification",
+    "context_kind": "user-supplied paraphrase or excerpt; not a verified runtime quotation"
+  },
+  {
+    "evidence_id": "card_6ee2c2a30826817d#c0",
+    "source": "github",
+    "name": "pytorch/pytorch",
+    "url": "https://github.com/pytorch/pytorch",
+    "workbook_context": "pytorch/pytorch: Tensors and Dynamic neural networks in Python with strong GPU acceleration\nTopics: autograd, deep-learning, gpu, machine-learning, neural-network, numpy, python, tensor",
+    "provenance_note": "From the original draft sheet (knowledge-base snapshot).",
+    "verification_status": "pending_source_verification",
+    "context_kind": "user-supplied paraphrase or excerpt; not a verified runtime quotation"
+  },
+  {
+    "evidence_id": "card_723fa8ace9bf30fd#c2",
+    "source": "stackexchange",
+    "name": "How can I make a datetime object aware (not naive)?",
+    "url": "https://stackoverflow.com/questions/7065164/how-can-i-make-a-datetime-object-aware-not-naive",
+    "workbook_context": "t not make the object aware.  I'm getting ready to fall back to doctoring the input string to have a time\u00a0zone before parsing it (I'm using  dateutil  for parsing, if that matters), but that seems incredibly kludgy. \n Also, I've tried this in both Python 2.6 and Python 2.7, with the same results. \n  Context  \n I am writing a parser for some data files. There is an old format I need to support where the date string does not have a time\u00a0zone indicator. I've already fixed the data source, but I still need to support the legacy data format. \n A one-time conversion of the legacy data is not an option for various business bovine fecal matter reasons. While in general, I do not like the idea of hard coding a default time\u00a0zone, in this case it seems like the best option. I know with reasonable confidence that all the legacy data in question is in  UTC , so I'm prepared to accept the risk of defaulting to that in this case.\nSource: Stack Overflow. License: CC BY-SA 4.0",
+    "provenance_note": "From the original draft sheet (knowledge-base snapshot).",
+    "verification_status": "pending_source_verification",
+    "context_kind": "user-supplied paraphrase or excerpt; not a verified runtime quotation"
+  },
+  {
+    "evidence_id": "card_7d5a70da4354b991#c0",
+    "source": "stackexchange",
+    "name": "\"Large data\" workflows using pandas",
+    "url": "https://stackoverflow.com/questions/14262433/large-data-workflows-using-pandas",
+    "workbook_context": "\"Large data\" workflows using pandas\n I have tried to puzzle out an answer to this question for many months while learning pandas.  I use SAS for my day-to-day work and it is great for it's out-of-core support.  However, SAS is horrible as a piece of software for numerous other reasons. \n\n One day I hope to replace my use of SAS with python and pandas, but I currently lack an out-of-core workflow for large datasets.  I'm not talking about \"big data\" that requires a distributed network, but rather files too large to fit in memory but small enough to fit on a hard-drive. \n\n My first thought is to use  HDFStore  to hold large datasets on disk and pull only the pieces I need into dataframes for analysis.  Others have mentioned MongoDB as an easier to use alternative.  My question is this: \n\n What are some best-practice workflows for accomplishing the following: \n\n \n Loading flat files into a permanent, on-disk database structure \n Querying that database to retrieve data to feed into a pandas data structure \n Updating the database after manipulating pieces in pandas \n \n\n Real-world example",
+    "provenance_note": "From the original draft sheet (knowledge-base snapshot).",
+    "verification_status": "pending_source_verification",
+    "context_kind": "user-supplied paraphrase or excerpt; not a verified runtime quotation"
+  },
+  {
+    "evidence_id": "card_94f2cbddbbe5486e#c0",
+    "source": "github",
+    "name": "linq2db/linq2db",
+    "url": "https://github.com/linq2db/linq2db",
+    "workbook_context": "linq2db/linq2db: Linq to database provider.\nTopics: access, bulk-inserts, clickhouse, database, db2, dotnet, firebird, informix, linq, mariadb, mssql, mysql, oracle, orm, postgresql, sap-hana, sql, sqlce, sqlite, sqlserver",
+    "provenance_note": "From the original draft sheet (knowledge-base snapshot).",
+    "verification_status": "pending_source_verification",
+    "context_kind": "user-supplied paraphrase or excerpt; not a verified runtime quotation"
+  },
+  {
+    "evidence_id": "card_98ad2f1e465fafda#c0",
+    "source": "github",
+    "name": "iplocate/free-proxy-list",
+    "url": "https://github.com/iplocate/free-proxy-list",
+    "workbook_context": "iplocate/free-proxy-list: \u26a1\ufe0f Free Verified HTTP, SOCKS5, & SOCKS4 Proxy List \u23f0 Updated every 30 minutes\nTopics: anonymity, anonymous, free-proxy, free-proxy-list, http, http-proxy, https-proxy, proxies, proxies-list, proxy, proxy-list, proxy-scraper, proxy-server, scraping, socks, socks-proxy, socks4-proxy, socks5, socks5-proxy",
+    "provenance_note": "From the original draft sheet (knowledge-base snapshot).",
+    "verification_status": "pending_source_verification",
+    "context_kind": "user-supplied paraphrase or excerpt; not a verified runtime quotation"
+  },
+  {
+    "evidence_id": "card_a22db4585245b1a3#c0",
+    "source": "github",
+    "name": "hyperlane-dev/hyperlane",
+    "url": "https://github.com/hyperlane-dev/hyperlane",
+    "workbook_context": "hyperlane-dev/hyperlane: High-Performance Multi-Protocol Asynchronous Rust HTTP/1.x \u00b7 HTTP/2 \u00b7 HTTP/3 Web Framework & Plugin Ecosystem.\nTopics: ",
+    "provenance_note": "From the original draft sheet (knowledge-base snapshot).",
+    "verification_status": "pending_source_verification",
+    "context_kind": "user-supplied paraphrase or excerpt; not a verified runtime quotation"
+  },
+  {
+    "evidence_id": "card_a5bbeca57c879170#c0",
+    "source": "github",
+    "name": "wannabespace/tamery",
+    "url": "https://github.com/wannabespace/tamery",
+    "workbook_context": "wannabespace/tamery: The database client for you and your agents. Postgres, MySQL, MariaDB, MSSQL, ClickHouse and SQLite.\nTopics: ai, clickhouse, connection, database, management, mssql, mysql, postgresql, sqlite",
+    "provenance_note": "From the original draft sheet (knowledge-base snapshot).",
+    "verification_status": "pending_source_verification",
+    "context_kind": "user-supplied paraphrase or excerpt; not a verified runtime quotation"
+  },
+  {
+    "evidence_id": "card_aad392689d530734#c0",
+    "source": "stackexchange",
+    "name": "How do I connect to a MySQL Database in Python?",
+    "url": "https://stackoverflow.com/questions/372885/how-do-i-connect-to-a-mysql-database-in-python",
+    "workbook_context": "How do I connect to a MySQL Database in Python?\n How do I connect to a MySQL database using a python program?\nSource: Stack Overflow. License: CC BY-SA 3.0",
+    "provenance_note": "From the original draft sheet (knowledge-base snapshot).",
+    "verification_status": "pending_source_verification",
+    "context_kind": "user-supplied paraphrase or excerpt; not a verified runtime quotation"
+  },
+  {
+    "evidence_id": "card_abfb32df625a1cf1#c0",
+    "source": "stackexchange",
+    "name": "In practice, what are the main uses for the \"yield from\" syntax in Python 3.3?",
+    "url": "https://stackoverflow.com/questions/9708902/in-practice-what-are-the-main-uses-for-the-yield-from-syntax-in-python-3-3",
+    "workbook_context": "In practice, what are the main uses for the \"yield from\" syntax in Python 3.3?\n I'm having a hard time wrapping my brain around  PEP 380 . \n \n What are the situations where  yield from  is useful? \n What is the classic use case? \n Why is it compared to micro-threads? \n \n So far I have used generators, but never really used coroutines (introduced by  PEP-342 ). Despite some similarities, generators and coroutines are basically two different concepts. Understanding coroutines (not only generators) is the key to understanding the new syntax. \n IMHO  coroutines are the most obscure Python feature , most books make it look useless and uninteresting. \n \n Thanks for the great answers, but special thanks to  agf  and his comment linking to  David Beazley presentations .\nSource: Stack Overflow. License: CC BY-SA 4.0",
+    "provenance_note": "From the original draft sheet (knowledge-base snapshot).",
+    "verification_status": "pending_source_verification",
+    "context_kind": "user-supplied paraphrase or excerpt; not a verified runtime quotation"
+  },
+  {
+    "evidence_id": "card_bd34242fe4d287db#c0",
+    "source": "github",
+    "name": "ohmyzsh/ohmyzsh",
+    "url": "https://github.com/ohmyzsh/ohmyzsh",
+    "workbook_context": "ohmyzsh/ohmyzsh: \ud83d\ude43 A delightful, community-driven framework for managing your zsh configuration. Built by 2,600+ contributors, with hundreds of plugins (git, rails, laravel, node, python, docker, kubectl, aws, and more), themes to spice up your terminal, and automatic updates to keep your command line feeling like home.\nTopics: cli, cli-app, oh-my-zsh, oh-my-zsh-plugin, oh-my-zsh-theme, ohmyzsh, plugin-framework, plugins, productivity, shell, terminal, theme, themes, zsh, zsh-configuration",
+    "provenance_note": "From the original draft sheet (knowledge-base snapshot).",
+    "verification_status": "pending_source_verification",
+    "context_kind": "user-supplied paraphrase or excerpt; not a verified runtime quotation"
+  },
+  {
+    "evidence_id": "card_c4d01e0fda7d5b99#c1",
+    "source": "stackexchange",
+    "name": "Can a website detect when you are using Selenium with chromedriver?",
+    "url": "https://stackoverflow.com/questions/33225947/can-a-website-detect-when-you-are-using-selenium-with-chromedriver",
+    "workbook_context": "river.ChromeOptions()\nchrome_options.add_argument('--disable-extensions')\nchrome_options.add_argument('--profile-directory=Default')\nchrome_options.add_argument(\"--incognito\")\nchrome_options.add_argument(\"--disable-plugins-discovery\");\nchrome_options.add_argument(\"--start-maximized\")\ndriver = webdriver.Chrome(chrome_options=chrome_options)\ndriver.delete_all_cookies()\ndriver.set_window_size(800,800)\ndriver.set_window_position(0,0)\nprint 'arguments done'\ndriver.get('http://stubhub.com')\n  \n If you browse around stubhub you'll get redirected and 'blocked' within one or two requests. I've been investigating this and I can't figure out how they can tell that a user is using Selenium. \n How do they do it? \n I installed the Selenium IDE plugin in Firefox and I got banned when I went to stubhub.com in the normal Firefox browser with only the additional plugin. \n When I use  Fiddler  to view the HTTP requests being sent back and forth I've noticed that the 'fake browser's' requests often have 'no-cache' in the response header. \n Results like this   Is there a way to detect that I'm in a Selen",
+    "provenance_note": "From the original draft sheet (knowledge-base snapshot).",
+    "verification_status": "pending_source_verification",
+    "context_kind": "user-supplied paraphrase or excerpt; not a verified runtime quotation"
+  },
+  {
+    "evidence_id": "card_df906a77348d5a74#c0",
+    "source": "stackexchange",
+    "name": "Error \"ImportError: No module named requests\"",
+    "url": "https://stackoverflow.com/questions/17309288/error-importerror-no-module-named-requests",
+    "workbook_context": "Error \"ImportError: No module named requests\"\n I tried importing   requests  : \n  import requests\n  \n But I get an error: \n \n ImportError: No module named requests\nSource: Stack Overflow. License: CC BY-SA 4.0",
+    "provenance_note": "From the original draft sheet (knowledge-base snapshot).",
+    "verification_status": "pending_source_verification",
+    "context_kind": "user-supplied paraphrase or excerpt; not a verified runtime quotation"
+  },
+  {
+    "evidence_id": "card_eea5aacfb9ab3349#c0",
+    "source": "github",
+    "name": "tmux-python/libtmux",
+    "url": "https://github.com/tmux-python/libtmux",
+    "workbook_context": "tmux-python/libtmux: \u2699\ufe0f Python API / wrapper for tmux\nTopics: api, cli, library, python, python-3, terminal, tmux",
+    "provenance_note": "From the original draft sheet (knowledge-base snapshot).",
+    "verification_status": "pending_source_verification",
+    "context_kind": "user-supplied paraphrase or excerpt; not a verified runtime quotation"
+  },
+  {
+    "evidence_id": "web_cron_chainlink#c0",
+    "source": "docs.chain.link",
+    "name": "Cron Trigger (Chainlink CRE docs)",
+    "url": "https://docs.chain.link/cre/guides/workflow/using-triggers/cron-trigger-go.md",
+    "workbook_context": "Paraphrase: docs accept 5 or 6 cron fields and note that crontab.guru only supports 5-field expressions.",
+    "provenance_note": "WEB-SOURCED DRAFT: found by web search, not a knowledge-base card. Ingest this page into your KB (or replace with your own cards) before using this case for tuning.",
+    "verification_status": "pending_source_verification",
+    "context_kind": "user-supplied paraphrase or excerpt; not a verified runtime quotation"
+  },
+  {
+    "evidence_id": "web_cron_cronhint#c0",
+    "source": "github",
+    "name": "johnmatthiggins/cronhint",
+    "url": "https://github.com/johnmatthiggins/cronhint",
+    "workbook_context": "Repo describes itself as a \"Crontab.guru inspired CLI tool\" that turns cron expressions into plain English.",
+    "provenance_note": "WEB-SOURCED DRAFT: found by web search, not a knowledge-base card. Ingest this page into your KB (or replace with your own cards) before using this case for tuning.",
+    "verification_status": "pending_source_verification",
+    "context_kind": "user-supplied paraphrase or excerpt; not a verified runtime quotation"
+  },
+  {
+    "evidence_id": "web_cron_devto#c0",
+    "source": "dev.to",
+    "name": "Cron expressions explained: a complete guide with real examples",
+    "url": "https://dev.to/willivan0706/cron-expressions-explained-a-complete-guide-with-real-examples-4pj8",
+    "workbook_context": "Paraphrase: guide says cron syntax is mostly shared across platforms but has variations. For example GitHub Actions uses five fields, always in UTC, with a 5-minute minimum.",
+    "provenance_note": "WEB-SOURCED DRAFT: found by web search, not a knowledge-base card. Ingest this page into your KB (or replace with your own cards) before using this case for tuning.",
+    "verification_status": "pending_source_verification",
+    "context_kind": "user-supplied paraphrase or excerpt; not a verified runtime quotation"
+  },
+  {
+    "evidence_id": "web_cron_explaincron#c0",
+    "source": "docs.rs",
+    "name": "explaincron 0.2.0",
+    "url": "https://docs.rs/explaincron",
+    "workbook_context": "Page says it is \"A cli version of Crontab guru\" that gives human-readable descriptions of cron schedules.",
+    "provenance_note": "WEB-SOURCED DRAFT: found by web search, not a knowledge-base card. Ingest this page into your KB (or replace with your own cards) before using this case for tuning.",
+    "verification_status": "pending_source_verification",
+    "context_kind": "user-supplied paraphrase or excerpt; not a verified runtime quotation"
+  },
+  {
+    "evidence_id": "web_cron_goodwebtools#c0",
+    "source": "github",
+    "name": "slaveofcode/goodwebtools pull request 161",
+    "url": "https://github.com/slaveofcode/goodwebtools/pull/161",
+    "workbook_context": "Paraphrase: merged pull request adds a browser cron explainer, described as being \"like crontab.guru\", with a next-runs list.",
+    "provenance_note": "WEB-SOURCED DRAFT: found by web search, not a knowledge-base card. Ingest this page into your KB (or replace with your own cards) before using this case for tuning.",
+    "verification_status": "pending_source_verification",
+    "context_kind": "user-supplied paraphrase or excerpt; not a verified runtime quotation"
+  },
+  {
+    "evidence_id": "web_cron_linuxize#c0",
+    "source": "linuxize.com",
+    "name": "Crontab Generator and Cron Expression Explainer",
+    "url": "https://linuxize.com/tools/crontab-generator/",
+    "workbook_context": "Paraphrase: free online tool that explains a cron expression in plain English and lists the next 5 runs. Warns that servers often run cron in UTC.",
+    "provenance_note": "WEB-SOURCED DRAFT: found by web search, not a knowledge-base card. Ingest this page into your KB (or replace with your own cards) before using this case for tuning.",
+    "verification_status": "pending_source_verification",
+    "context_kind": "user-supplied paraphrase or excerpt; not a verified runtime quotation"
+  },
+  {
+    "evidence_id": "web_docker_csharp#c0",
+    "source": "c-sharpcorner.com",
+    "name": "Why small dependency changes trigger unexpected Docker rebuilds",
+    "url": "https://www.c-sharpcorner.com/article/why-small-dependency-changes-trigger-unexpected-docker-rebuilds",
+    "workbook_context": "Paraphrase: article explains why small dependency changes cause rebuilds and how to structure Dockerfiles for cache reuse.",
+    "provenance_note": "WEB-SOURCED DRAFT: found by web search, not a knowledge-base card. Ingest this page into your KB (or replace with your own cards) before using this case for tuning.",
+    "verification_status": "pending_source_verification",
+    "context_kind": "user-supplied paraphrase or excerpt; not a verified runtime quotation"
+  },
+  {
+    "evidence_id": "web_docker_devto_cache#c0",
+    "source": "dev.to",
+    "name": "Docker cache isn't broken, you're invalidating it",
+    "url": "https://dev.to/saishanmukkha/docker-cache-isnt-broken-youre-invalidating-it-mof",
+    "workbook_context": "Paraphrase: says a common complaint is that the cache seems unreliable, but one changed layer makes every later layer rebuild.",
+    "provenance_note": "WEB-SOURCED DRAFT: found by web search, not a knowledge-base card. Ingest this page into your KB (or replace with your own cards) before using this case for tuning.",
+    "verification_status": "pending_source_verification",
+    "context_kind": "user-supplied paraphrase or excerpt; not a verified runtime quotation"
+  },
+  {
+    "evidence_id": "web_docker_devto_slow#c0",
+    "source": "dev.to",
+    "name": "Images, Layers, and Why Your Builds Are Slow",
+    "url": "https://dev.to/yasasbanuka/images-layers-and-why-your-builds-are-slow-2c74",
+    "workbook_context": "Paraphrase: post says slow builds come from Dockerfiles that ignore layer invalidation, and rebuild time changes a lot with good ordering.",
+    "provenance_note": "WEB-SOURCED DRAFT: found by web search, not a knowledge-base card. Ingest this page into your KB (or replace with your own cards) before using this case for tuning.",
+    "verification_status": "pending_source_verification",
+    "context_kind": "user-supplied paraphrase or excerpt; not a verified runtime quotation"
+  },
+  {
+    "evidence_id": "web_docker_fcc#c0",
+    "source": "freecodecamp.org",
+    "name": "How to optimize your Docker build cache",
+    "url": "https://www.freecodecamp.org/news/how-to-optimize-your-docker-build-cache",
+    "workbook_context": "Paraphrase: guide to fixing slow builds. Says the cache is sequential, so one invalidated layer rebuilds all layers after it.",
+    "provenance_note": "WEB-SOURCED DRAFT: found by web search, not a knowledge-base card. Ingest this page into your KB (or replace with your own cards) before using this case for tuning.",
+    "verification_status": "pending_source_verification",
+    "context_kind": "user-supplied paraphrase or excerpt; not a verified runtime quotation"
+  },
+  {
+    "evidence_id": "web_docker_guide#c0",
+    "source": "docs.docker.com",
+    "name": "How image layers and the build cache work (Docker guide)",
+    "url": "https://docs.docker.com/learn/content/how-image-layers-and-the-build-cache-work/",
+    "workbook_context": "Paraphrase: Docker's own guide shows the layers a Dockerfile creates and how to reorder it so the cache skips slow steps. It uses real Docker builds. This is a competitor.",
+    "provenance_note": "WEB-SOURCED DRAFT: found by web search, not a knowledge-base card. Ingest this page into your KB (or replace with your own cards) before using this case for tuning.",
+    "verification_status": "pending_source_verification",
+    "context_kind": "user-supplied paraphrase or excerpt; not a verified runtime quotation"
+  },
+  {
+    "evidence_id": "web_docker_mte#c0",
+    "source": "maketecheasier.com",
+    "name": "How Cleaning Up My Docker Habits Made Me More Productive",
+    "url": "https://maketecheasier.com/clean-up-poor-docker-habits/",
+    "workbook_context": "Paraphrase: author describes copying files too early, so one JavaScript change reinstalled all dependencies.",
+    "provenance_note": "WEB-SOURCED DRAFT: found by web search, not a knowledge-base card. Ingest this page into your KB (or replace with your own cards) before using this case for tuning.",
+    "verification_status": "pending_source_verification",
+    "context_kind": "user-supplied paraphrase or excerpt; not a verified runtime quotation"
+  },
+  {
+    "evidence_id": "web_dt_blog#c0",
+    "source": "positioniseverything.net",
+    "name": "Can't Compare Offset-naive and Offset-aware Datetimes: Solved!",
+    "url": "https://www.positioniseverything.net/cant-compare-offset-naive-and-offset-aware-datetimes/",
+    "workbook_context": "Paraphrase: blog says this error often shows up in Python and Django when comparing the current time with a model time, and lists fixes.",
+    "provenance_note": "WEB-SOURCED DRAFT: found by web search, not a knowledge-base card. Ingest this page into your KB (or replace with your own cards) before using this case for tuning.",
+    "verification_status": "pending_source_verification",
+    "context_kind": "user-supplied paraphrase or excerpt; not a verified runtime quotation"
+  },
+  {
+    "evidence_id": "web_dt_bpo#c0",
+    "source": "bugs.python.org",
+    "name": "Issue 38812: naive/aware time comparison error",
+    "url": "https://bugs.python.org/issue38812",
+    "workbook_context": "Paraphrase: bug thread where a naive-versus-aware comparison error is confusing, and a clearer error message hint is proposed.",
+    "provenance_note": "WEB-SOURCED DRAFT: found by web search, not a knowledge-base card. Ingest this page into your KB (or replace with your own cards) before using this case for tuning.",
+    "verification_status": "pending_source_verification",
+    "context_kind": "user-supplied paraphrase or excerpt; not a verified runtime quotation"
+  },
+  {
+    "evidence_id": "web_dt_medium#c0",
+    "source": "medium.com",
+    "name": "Making sense of timezones in Python",
+    "url": "https://medium.com/swlh/making-sense-of-timezones-in-python-16d8ae210c1c",
+    "workbook_context": "Paraphrase: short primer on naive versus aware datetimes and common pitfalls, written because the author keeps forgetting how.",
+    "provenance_note": "WEB-SOURCED DRAFT: found by web search, not a knowledge-base card. Ingest this page into your KB (or replace with your own cards) before using this case for tuning.",
+    "verification_status": "pending_source_verification",
+    "context_kind": "user-supplied paraphrase or excerpt; not a verified runtime quotation"
+  },
+  {
+    "evidence_id": "web_dt_pep495#c0",
+    "source": "python.org mailing list",
+    "name": "[Python-Dev] PEP 495 accepted (2015)",
+    "url": "https://www.python.org/pipermail/python-dev/2015-September/141776.html",
+    "workbook_context": "Paraphrase: core developers discuss naive-versus-aware comparison staying an error and how fold affects comparisons.",
+    "provenance_note": "WEB-SOURCED DRAFT: found by web search, not a knowledge-base card. Ingest this page into your KB (or replace with your own cards) before using this case for tuning.",
+    "verification_status": "pending_source_verification",
+    "context_kind": "user-supplied paraphrase or excerpt; not a verified runtime quotation"
+  },
+  {
+    "evidence_id": "web_dt_pylist#c0",
+    "source": "python.org mailing list",
+    "name": "Comparing offset-aware and offset-naive datetimes? (python-list, 2013)",
+    "url": "https://www.python.org/pipermail/python-list/2013-January/789934.html",
+    "workbook_context": "Paraphrase: a user asks how to compare a naive datetime with an aware one whose offset he knows is zero.",
+    "provenance_note": "WEB-SOURCED DRAFT: found by web search, not a knowledge-base card. Ingest this page into your KB (or replace with your own cards) before using this case for tuning.",
+    "verification_status": "pending_source_verification",
+    "context_kind": "user-supplied paraphrase or excerpt; not a verified runtime quotation"
+  },
+  {
+    "evidence_id": "web_dt_whenever#c0",
+    "source": "whenever.readthedocs.io",
+    "name": "The pitfalls of datetime",
+    "url": "https://whenever.readthedocs.io/en/0.10.3/_sources/stdlib-pitfalls/index.md.txt",
+    "workbook_context": "Paraphrase: lists recurring datetime problems (naive versus aware, DST arithmetic, ambiguous times) and a library built to avoid them. This is a library, not a teaching tool.",
+    "provenance_note": "WEB-SOURCED DRAFT: found by web search, not a knowledge-base card. Ingest this page into your KB (or replace with your own cards) before using this case for tuning.",
+    "verification_status": "pending_source_verification",
+    "context_kind": "user-supplied paraphrase or excerpt; not a verified runtime quotation"
+  },
+  {
+    "evidence_id": "web_enc_csvnorm#c0",
+    "source": "pypi.org",
+    "name": "csvnorm",
+    "url": "https://pypi.org/project/csvnorm/1.2.17/",
+    "workbook_context": "Paraphrase: command-line tool that converts CSV files to UTF-8 and can repair mojibake with ftfy. Describes mojibake as garbled text from decoding bytes with the wrong encoding.",
+    "provenance_note": "WEB-SOURCED DRAFT: found by web search, not a knowledge-base card. Ingest this page into your KB (or replace with your own cards) before using this case for tuning.",
+    "verification_status": "pending_source_verification",
+    "context_kind": "user-supplied paraphrase or excerpt; not a verified runtime quotation"
+  },
+  {
+    "evidence_id": "web_enc_discuss#c0",
+    "source": "discuss.python.org",
+    "name": "How to fix utf-8 error when reading text file? (2024)",
+    "url": "https://discuss.python.org/t/how-to-fix-utf-8-error-when-reading-text-file/50117",
+    "workbook_context": "Paraphrase: user on Windows gets the same byte 0xe9 error even though their editor reports the file as UTF-8.",
+    "provenance_note": "WEB-SOURCED DRAFT: found by web search, not a knowledge-base card. Ingest this page into your KB (or replace with your own cards) before using this case for tuning.",
+    "verification_status": "pending_source_verification",
+    "context_kind": "user-supplied paraphrase or excerpt; not a verified runtime quotation"
+  },
+  {
+    "evidence_id": "web_enc_ftfy#c0",
+    "source": "github",
+    "name": "rmax-contrib/python-ftfy (ftfy)",
+    "url": "https://github.com/rmax-contrib/python-ftfy",
+    "workbook_context": "Paraphrase: library that fixes text that was encoded with one standard and decoded with another (mojibake). A repair library, not a teaching tool.",
+    "provenance_note": "WEB-SOURCED DRAFT: found by web search, not a knowledge-base card. Ingest this page into your KB (or replace with your own cards) before using this case for tuning.",
+    "verification_status": "pending_source_verification",
+    "context_kind": "user-supplied paraphrase or excerpt; not a verified runtime quotation"
+  },
+  {
+    "evidence_id": "web_enc_openai#c0",
+    "source": "community.openai.com",
+    "name": "How to fix UnicodeDecodeError on the OpenAi data preparation tool?",
+    "url": "https://community.openai.com/t/how-to-fix-unicodedecodeerror-on-the-openai-data-preparation-tool/15509",
+    "workbook_context": "Paraphrase: user gets a utf-8 decode error on byte 0xe9 when uploading a CSV. Replies say the file was not UTF-8 and suggest detecting its encoding.",
+    "provenance_note": "WEB-SOURCED DRAFT: found by web search, not a knowledge-base card. Ingest this page into your KB (or replace with your own cards) before using this case for tuning.",
+    "verification_status": "pending_source_verification",
+    "context_kind": "user-supplied paraphrase or excerpt; not a verified runtime quotation"
+  },
+  {
+    "evidence_id": "web_enc_tutor#c0",
+    "source": "mail.python.org (Tutor list)",
+    "name": "[Tutor] UnicodeDecodeError while parsing a .csv file (2013)",
+    "url": "https://mail.python.org/pipermail/tutor/2013-October/098164.html",
+    "workbook_context": "Paraphrase: a beginner asks why reading a CSV file fails with an invalid continuation byte error.",
+    "provenance_note": "WEB-SOURCED DRAFT: found by web search, not a knowledge-base card. Ingest this page into your KB (or replace with your own cards) before using this case for tuning.",
+    "verification_status": "pending_source_verification",
+    "context_kind": "user-supplied paraphrase or excerpt; not a verified runtime quotation"
+  },
+  {
+    "evidence_id": "web_merge_duke#c0",
+    "source": "courses.cs.duke.edu",
+    "name": "Git merge practice (Duke CompSci classwork)",
+    "url": "https://courses.cs.duke.edu/spring23/compsci308/classwork/03_git_teams/merge.php",
+    "workbook_context": "Paraphrase: class exercise where students make tracked edits to a shared MERGE_PRACTICE.md on branches to practise merging.",
+    "provenance_note": "WEB-SOURCED DRAFT: found by web search, not a knowledge-base card. Ingest this page into your KB (or replace with your own cards) before using this case for tuning.",
+    "verification_status": "pending_source_verification",
+    "context_kind": "user-supplied paraphrase or excerpt; not a verified runtime quotation"
+  },
+  {
+    "evidence_id": "web_merge_ghskills#c0",
+    "source": "github",
+    "name": "shadowmors/resolve-merge-conflicts (copy of GitHub Skills course)",
+    "url": "https://github.com/shadowmors/resolve-merge-conflicts",
+    "workbook_context": "Repo About line: \"Learn why conflicts happen and how to resolve them.\" A guided course where the learner creates and fixes a conflict.",
+    "provenance_note": "WEB-SOURCED DRAFT: found by web search, not a knowledge-base card. Ingest this page into your KB (or replace with your own cards) before using this case for tuning.",
+    "verification_status": "pending_source_verification",
+    "context_kind": "user-supplied paraphrase or excerpt; not a verified runtime quotation"
+  },
+  {
+    "evidence_id": "web_merge_mslearn#c0",
+    "source": "learn.microsoft.com",
+    "name": "Exercise - Resolve merge conflicts",
+    "url": "https://learn.microsoft.com/en-us/training/modules/branch-merge-git/4-exercise-resolve-merge-conflicts",
+    "workbook_context": "Paraphrase: guided exercise where two people change the same line, which causes a merge conflict the learner then resolves.",
+    "provenance_note": "WEB-SOURCED DRAFT: found by web search, not a knowledge-base card. Ingest this page into your KB (or replace with your own cards) before using this case for tuning.",
+    "verification_status": "pending_source_verification",
+    "context_kind": "user-supplied paraphrase or excerpt; not a verified runtime quotation"
+  },
+  {
+    "evidence_id": "web_merge_runestone#c0",
+    "source": "runestone.academy",
+    "name": "GitKit: Understanding Merge Conflicts",
+    "url": "https://runestone.academy/ns/books/published/gitkit2ed/topic-understanding-merge-conflicts.html",
+    "workbook_context": "Paraphrase: textbook section with exercises on spotting and resolving conflicts. Includes a figure of a merge with a best common ancestor.",
+    "provenance_note": "WEB-SOURCED DRAFT: found by web search, not a knowledge-base card. Ingest this page into your KB (or replace with your own cards) before using this case for tuning.",
+    "verification_status": "pending_source_verification",
+    "context_kind": "user-supplied paraphrase or excerpt; not a verified runtime quotation"
+  },
+  {
+    "evidence_id": "web_merge_w3#c0",
+    "source": "w3schools.com",
+    "name": "Git Merge Conflicts Code Challenge",
+    "url": "https://www.w3schools.com/git/git_challenges_merge_conflicts.asp",
+    "workbook_context": "Paraphrase: short coding challenge to test understanding of merge conflicts.",
+    "provenance_note": "WEB-SOURCED DRAFT: found by web search, not a knowledge-base card. Ingest this page into your KB (or replace with your own cards) before using this case for tuning.",
+    "verification_status": "pending_source_verification",
+    "context_kind": "user-supplied paraphrase or excerpt; not a verified runtime quotation"
+  },
+  {
+    "evidence_id": "web_merge_whengit#c0",
+    "source": "github",
+    "name": "steveperkins/when-git-attacks",
+    "url": "https://github.com/steveperkins/when-git-attacks",
+    "workbook_context": "Repo describes \"Merging and local problem resolution exercises for git\" with worksheets for line and file conflicts.",
+    "provenance_note": "WEB-SOURCED DRAFT: found by web search, not a knowledge-base card. Ingest this page into your KB (or replace with your own cards) before using this case for tuning.",
+    "verification_status": "pending_source_verification",
+    "context_kind": "user-supplied paraphrase or excerpt; not a verified runtime quotation"
+  },
+  {
+    "evidence_id": "web_port_cornell#c0",
+    "source": "cs.cornell.edu",
+    "name": "Lec8 Networks (CS 5431, 2017)",
+    "url": "https://www.cs.cornell.edu/courses/cs5431/2017sp/Lec8-Networks.pdf",
+    "workbook_context": "Paraphrase: lecture notes say the legality of scanning without permission is complex and may break ISP terms. Shows an nmap scan of scanme.nmap.org.",
+    "provenance_note": "WEB-SOURCED DRAFT: found by web search, not a knowledge-base card. Ingest this page into your KB (or replace with your own cards) before using this case for tuning.",
+    "verification_status": "pending_source_verification",
+    "context_kind": "user-supplied paraphrase or excerpt; not a verified runtime quotation"
+  },
+  {
+    "evidence_id": "web_port_dillan#c0",
+    "source": "github",
+    "name": "DillanR1/PortScanner",
+    "url": "https://github.com/DillanR1/PortScanner",
+    "workbook_context": "Paraphrase: educational Python port scanner. Suggests scanme.nmap.org, localhost and testmyports.org as legal targets and warns against scanning other networks.",
+    "provenance_note": "WEB-SOURCED DRAFT: found by web search, not a knowledge-base card. Ingest this page into your KB (or replace with your own cards) before using this case for tuning.",
+    "verification_status": "pending_source_verification",
+    "context_kind": "user-supplied paraphrase or excerpt; not a verified runtime quotation"
+  },
+  {
+    "evidence_id": "web_port_infosec#c0",
+    "source": "infosecinstitute.com",
+    "name": "Penetration testing and the law",
+    "url": "https://infosecinstitute.com/resources/penetration-testing/penetration-testing-and-the-law/",
+    "workbook_context": "Paraphrase: advises confirming you have permission to scan before doing any testing.",
+    "provenance_note": "WEB-SOURCED DRAFT: found by web search, not a knowledge-base card. Ingest this page into your KB (or replace with your own cards) before using this case for tuning.",
+    "verification_status": "pending_source_verification",
+    "context_kind": "user-supplied paraphrase or excerpt; not a verified runtime quotation"
+  },
+  {
+    "evidence_id": "web_port_nmaplegal#c0",
+    "source": "nmap.org",
+    "name": "Legal Issues (Nmap Network Scanning book)",
+    "url": "https://nmap.org/book/legal-issues.html",
+    "workbook_context": "Paraphrase: says scanning networks without permission can get ISP accounts terminated, has led to court cases, and legal outcomes are uncertain.",
+    "provenance_note": "WEB-SOURCED DRAFT: found by web search, not a knowledge-base card. Ingest this page into your KB (or replace with your own cards) before using this case for tuning.",
+    "verification_status": "pending_source_verification",
+    "context_kind": "user-supplied paraphrase or excerpt; not a verified runtime quotation"
+  },
+  {
+    "evidence_id": "web_port_nmapman#c0",
+    "source": "nmap.org",
+    "name": "Legal Issues (Nmap man page)",
+    "url": "https://nmap.org/man/legal-issues.html",
+    "workbook_context": "Paraphrase: practical advice to make sure you have permission before scanning.",
+    "provenance_note": "WEB-SOURCED DRAFT: found by web search, not a knowledge-base card. Ingest this page into your KB (or replace with your own cards) before using this case for tuning.",
+    "verification_status": "pending_source_verification",
+    "context_kind": "user-supplied paraphrase or excerpt; not a verified runtime quotation"
+  },
+  {
+    "evidence_id": "web_port_reconx#c0",
+    "source": "github",
+    "name": "Naimf/reconx",
+    "url": "https://github.com/Naimf/reconx",
+    "workbook_context": "Paraphrase: recon tool with port scanning and banner grabbing. States it should only be used on systems you own or have written permission to test.",
+    "provenance_note": "WEB-SOURCED DRAFT: found by web search, not a knowledge-base card. Ingest this page into your KB (or replace with your own cards) before using this case for tuning.",
+    "verification_status": "pending_source_verification",
+    "context_kind": "user-supplied paraphrase or excerpt; not a verified runtime quotation"
+  },
+  {
+    "evidence_id": "web_sql_beekeeper#c0",
+    "source": "beekeeperstudio.io",
+    "name": "Explain Visualizer plugin for Beekeeper Studio",
+    "url": "https://www.beekeeperstudio.io/plugins/explain-visualizer/",
+    "workbook_context": "Paraphrase: community plugin that draws query plans as a diagram and supports SQLite EXPLAIN QUERY PLAN.",
+    "provenance_note": "WEB-SOURCED DRAFT: found by web search, not a knowledge-base card. Ingest this page into your KB (or replace with your own cards) before using this case for tuning.",
+    "verification_status": "pending_source_verification",
+    "context_kind": "user-supplied paraphrase or excerpt; not a verified runtime quotation"
+  },
+  {
+    "evidence_id": "web_sql_explainplan#c0",
+    "source": "github",
+    "name": "TabularisDB/explain-plan",
+    "url": "https://github.com/TabularisDB/explain-plan",
+    "workbook_context": "Paraphrase: free online visualizer where you paste EXPLAIN output from PostgreSQL, MySQL or SQLite and explore it as a graph. Runs in the browser.",
+    "provenance_note": "WEB-SOURCED DRAFT: found by web search, not a knowledge-base card. Ingest this page into your KB (or replace with your own cards) before using this case for tuning.",
+    "verification_status": "pending_source_verification",
+    "context_kind": "user-supplied paraphrase or excerpt; not a verified runtime quotation"
+  },
+  {
+    "evidence_id": "web_sql_pgrsql#c0",
+    "source": "github",
+    "name": "muk2/pgrsql issue 12: visual EXPLAIN ANALYZE viewer",
+    "url": "https://github.com/muk2/pgrsql/issues/12",
+    "workbook_context": "Paraphrase: feature request for a visual, colour-coded EXPLAIN ANALYZE tree in a terminal tool.",
+    "provenance_note": "WEB-SOURCED DRAFT: found by web search, not a knowledge-base card. Ingest this page into your KB (or replace with your own cards) before using this case for tuning.",
+    "verification_status": "pending_source_verification",
+    "context_kind": "user-supplied paraphrase or excerpt; not a verified runtime quotation"
+  },
+  {
+    "evidence_id": "web_sql_simonw#c0",
+    "source": "github",
+    "name": "simonw/tools pull request 299: SQLite Query Explainer",
+    "url": "https://github.com/simonw/tools/pull/299",
+    "workbook_context": "Paraphrase: merged tool that runs SQLite queries in the browser with Pyodide and annotates EXPLAIN QUERY PLAN and EXPLAIN with plain-English notes.",
+    "provenance_note": "WEB-SOURCED DRAFT: found by web search, not a knowledge-base card. Ingest this page into your KB (or replace with your own cards) before using this case for tuning.",
+    "verification_status": "pending_source_verification",
+    "context_kind": "user-supplied paraphrase or excerpt; not a verified runtime quotation"
+  },
+  {
+    "evidence_id": "web_sql_vsqlpe#c0",
+    "source": "github",
+    "name": "daivikpurani/Visual-SQL-Query-Plan-Explorer",
+    "url": "https://github.com/daivikpurani/Visual-SQL-Query-Plan-Explorer",
+    "workbook_context": "Paraphrase: learning project that turns PostgreSQL plans into visual insights, with side-by-side plan comparison. PostgreSQL only.",
+    "provenance_note": "WEB-SOURCED DRAFT: found by web search, not a knowledge-base card. Ingest this page into your KB (or replace with your own cards) before using this case for tuning.",
+    "verification_status": "pending_source_verification",
+    "context_kind": "user-supplied paraphrase or excerpt; not a verified runtime quotation"
+  }
+]
