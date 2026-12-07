@@ -8,9 +8,9 @@
       "paragraphs": [
         "VerdictOps helps students discover and validate project ideas using their goals, available time and constraints, a public-source knowledge base, evidence-backed dimension scores and a deterministic verdict engine. It implements the assignment M1-M14 roles with independent service endpoints and containers, persisted workflows, a React interface and operational controls.",
         "The interface supports registration and saved profiles, Discover and Validate, streaming progress, budget approvals, evidence views, challenge, history, comparison and a versioned what-if. A real baseline Kubernetes release and nightly ingestion have succeeded. The fine-tuned scorer has been trained and measured; a merged model has passed standalone and gateway integration checks.",
-        "This refreshed report includes reviewed verdict calibration, deployed model delivery and scoped browser validation evidence. Calibration did not improve held-out agreement (5/12, 41.7%). Model failures and abstentions remain substantial. The real two-branch conflict exercise is complete. Current model-mode Discover acceptance remains blocked by the hosted provider daily quota; no successful new Discover result is claimed.",
+        "The report includes executed fine-tuning, fixed-reference comparisons, verdict calibration, full model-mode Discover/Validate browser checks and deployed delivery. Held-out verdict reference agreement stayed at 5/12 (41.7%). Reference labels are reviewed judgments, not infallible truth. Structural failures, numeric coverage, reference agreement and score-reason consistency are reported separately. The genuine two-branch conflict is complete.",
         "Submission repository: https://github.com/Jibran3134/verdict-ops. It is private; access for the instructor must be confirmed by the students. The report follows Project (1).pdf and Project_Guide.pdf. Report pages are separate from the screenshot appendix. No minimum scorer accuracy percentage is specified by those documents.",
-        "Names: Muhammad Jibran (Jibran3134) and Alishba Nasir (AlishbaNasir-eng). Students must verify their full registered names, enter roll numbers and sign the supplied contribution sheet. AI-assisted implementation and analysis are disclosed in the included AI log."
+        "Confirmed students: Muhammad Jibran/i24-3134 (Jibran3134) and Alishba Nasir/i24-3176 (AlishbaNasir-eng). Actual hours and both students' own signatures remain to be entered. AI-assisted implementation and analysis are disclosed in the AI log; names and roll numbers no longer require confirmation."
       ],
       "after": [],
       "references": "Project (1).pdf; Project_Guide.pdf; docs/validation/; docs/scorer-training-run.md"
@@ -23,7 +23,7 @@
         "Discover retrieves question/complaint evidence separately from product metadata. When necessary it makes one bounded topic-specific Stack Exchange search. The model proposes at most three candidates, a skeptic raises objections and the critic checks cited excerpts. One bounded resolution round retains or drops proposals; surviving ideas enter ordinary validation.",
         "Validate retrieves evidence, runs four scoring groups covering six dimensions, checks claims and applies deterministic gates. Failures, budget pauses and approvals retain checkpoints. What-if creates version 2 rather than overwriting version 1; history and comparison preserve the earlier decision.",
         "Schema guards reject unknown dimensions, unsupported citation IDs and invalid score objects. Retries and local-to-hosted fallback are bounded and logged. Busy model admission fails quickly; nested HTTP/RPC limits account for slow CPU inference. Identical keep copies are accepted in debate resolution; changed proposals and unsupported drops remain constrained.",
-        "Actual browser acceptance now covers both Validate and model-mode Discover. Run run_1c9e9e35a195284d5448 completed one debate round and returned 3 ideas with six dimension assessments each. The browser verified trusted-whitelist citation membership, generated-idea prefill without another submission, persisted history and visible trace. PR57 repaired the internal network route; PR62/65 fixed short provider backoff and trusted feedback on rejected resolutions. Earlier network/quota failures are retained. Functional completion does not establish score accuracy; unavailable assessments and INSUFFICIENT_EVIDENCE remain legitimate. All three returned INSUFFICIENT_EVIDENCE because the retrieved evidence did not meet the two-platform gate."
+        "Actual browser acceptance now covers both Validate and model-mode Discover. Run run_1c9e9e35a195284d5448 completed one debate round and returned 3 ideas with six dimension assessments each. The browser verified trusted-whitelist citation membership, generated-idea prefill without another submission, persisted history and visible trace. PR 57 repaired the internal network route; PR 62/65 fixed short provider backoff and trusted feedback on rejected resolutions. Earlier network/quota failures are retained. Functional completion does not establish score accuracy; unavailable assessments and INSUFFICIENT_EVIDENCE remain legitimate. All three returned INSUFFICIENT_EVIDENCE because the retrieved evidence did not meet the two-platform gate."
       ],
       "after": [],
       "references": "app/orchestrator.py; app/discovery.py; app/verdict.py; services/; artifacts/app-integration-followup-v1/acceptance.json; docs/validation/model-browser-summary-20261207.json",
@@ -55,30 +55,30 @@
         "rows": [
           [
             "Startup",
-            25,
-            20,
-            20,
-            15,
-            15,
-            5
+            "25",
+            "20",
+            "20",
+            "15",
+            "15",
+            "5"
           ],
           [
             "Portfolio",
-            15,
-            15,
-            15,
-            25,
-            10,
-            20
+            "15",
+            "15",
+            "15",
+            "25",
+            "10",
+            "20"
           ],
           [
             "Course",
-            10,
-            10,
-            15,
-            35,
-            10,
-            20
+            "10",
+            "10",
+            "15",
+            "35",
+            "10",
+            "20"
           ]
         ]
       }
@@ -87,7 +87,7 @@
       "title": "4. Measured verdict calibration: before and after",
       "paragraphs": [
         "The user completed review of 24 accepted hypothetical idea/profile cases; two excluded cases are retained separately. Twelve idea families were separated into 12 tuning and 12 held-out cases. The references never entered scorer training or the 144-prompt GPU handoff. The existing adapter completed inference on a Tesla T4 in 1,301.77 seconds, with matching frozen input/model hashes and no fitting.",
-        "Selection considered 27 declared combinations of GO/NO-GO thresholds and course-project weight emphasis using only tuning cases. All tied at 6/12 agreement (50%); the minimum-change rule retained the existing configuration. Held-out agreement remained 5/12 (41.7%). Tables use human verdicts as rows and system predictions as columns; IE means INSUFFICIENT_EVIDENCE."
+        "Selection considered 27 declared combinations of GO/NO-GO thresholds and course-project weight emphasis using only tuning cases. All tied at 6/12 agreement (50%); the minimum-change rule retained the existing configuration. Held-out agreement remained 5/12 (41.7%). Tables use human verdicts as rows and system predictions as columns; IE means INSUFFICIENT_EVIDENCE. These are matches to reviewed reference verdicts, not independently adjudicated correctness; M11 computes the verdict from model assessments."
       ],
       "table": {
         "headers": [
@@ -102,130 +102,130 @@
           [
             "Tuning before",
             "GO",
-            0,
-            0,
-            1,
-            1
+            "0",
+            "0",
+            "1",
+            "1"
           ],
           [
             "Tuning before",
             "PIVOT",
-            0,
-            0,
-            0,
-            2
+            "0",
+            "0",
+            "0",
+            "2"
           ],
           [
             "Tuning before",
             "NO-GO",
-            0,
-            0,
-            3,
-            2
+            "0",
+            "0",
+            "3",
+            "2"
           ],
           [
             "Tuning before",
             "IE",
-            0,
-            0,
-            0,
-            3
+            "0",
+            "0",
+            "0",
+            "3"
           ],
           [
             "Tuning after",
             "GO",
-            0,
-            0,
-            1,
-            1
+            "0",
+            "0",
+            "1",
+            "1"
           ],
           [
             "Tuning after",
             "PIVOT",
-            0,
-            0,
-            0,
-            2
+            "0",
+            "0",
+            "0",
+            "2"
           ],
           [
             "Tuning after",
             "NO-GO",
-            0,
-            0,
-            3,
-            2
+            "0",
+            "0",
+            "3",
+            "2"
           ],
           [
             "Tuning after",
             "IE",
-            0,
-            0,
-            0,
-            3
+            "0",
+            "0",
+            "0",
+            "3"
           ],
           [
             "Held-out before",
             "GO",
-            0,
-            0,
-            0,
-            3
+            "0",
+            "0",
+            "0",
+            "3"
           ],
           [
             "Held-out before",
             "PIVOT",
-            0,
-            0,
-            0,
-            2
+            "0",
+            "0",
+            "0",
+            "2"
           ],
           [
             "Held-out before",
             "NO-GO",
-            0,
-            0,
-            2,
-            2
+            "0",
+            "0",
+            "2",
+            "2"
           ],
           [
             "Held-out before",
             "IE",
-            0,
-            0,
-            0,
-            3
+            "0",
+            "0",
+            "0",
+            "3"
           ],
           [
             "Held-out after",
             "GO",
-            0,
-            0,
-            0,
-            3
+            "0",
+            "0",
+            "0",
+            "3"
           ],
           [
             "Held-out after",
             "PIVOT",
-            0,
-            0,
-            0,
-            2
+            "0",
+            "0",
+            "0",
+            "2"
           ],
           [
             "Held-out after",
             "NO-GO",
-            0,
-            0,
-            2,
-            2
+            "0",
+            "0",
+            "2",
+            "2"
           ],
           [
             "Held-out after",
             "IE",
-            0,
-            0,
-            0,
-            3
+            "0",
+            "0",
+            "0",
+            "3"
           ]
         ]
       },
@@ -286,7 +286,7 @@
     {
       "title": "6. Final scorer data and executed fine-tuning",
       "paragraphs": [
-        "Reviewed natural v4 contains 972 dimension tasks for 162 ideas: 672 train, 156 validation and 144 final test. Splits isolate idea/source/entity families. The students confirmed reviewing the labels and both checking final-test cases. This user attestation is the review provenance; original AI labeling is disclosed and dates are not invented.",
+        "Reviewed natural v4 contains 972 dimension tasks for 162 ideas: 672 train, 156 validation and 144 final test. Splits isolate idea/source/entity families. The students confirmed reviewing the labels and both checking final-test cases. This user attestation is the review provenance; original AI labeling is disclosed and dates are not invented. Review attestation does not establish that every reference judgment is objectively correct.",
         "Real source wording is separated from explicit hypothetical proposal scope, student profiles, resources and safeguards. The corpus covers all six dimensions and score levels in training, but per-dimension gaps and concentrated classes remain limitations. Blank labels in older unlabeled pools are not abstentions; older shortcut-prone banks are preserved separately.",
         "A real QLoRA run completed on a Colab Tesla T4 with Qwen/Qwen2.5-1.5B-Instruct. Frozen final-test tasks never entered fitting or validation loss. The same reviewed data were retained throughout the validation investigations."
       ],
@@ -335,9 +335,9 @@
         "Base and adapter use Qwen2.5-1.5B-Instruct with greedy NF4 inference and a 512-new-token budget. Hosted comparison uses Groq openai/gpt-oss-20b, temperature0, low reasoning, JSON-object mode and a 1500-completion-token budget. Provider execution differences limit the comparison."
       ],
       "after": [
-        "Within-one uses all 50 numeric references, counting invalid outputs and unexpected abstentions as misses. MAE is conditional on covered numeric cases, so 0.8261 does not represent all-task accuracy. Evidence membership checks IDs, not semantic truth. GPU costs were not measured. Groq cost is a token-price equivalent, not an invoice; one HTTP400 was retained and successful calls excluded rate-limit waiting from latency.",
-        "Fine-tuning improved format adherence but over-abstained: 35 null outputs, including 26 numeric-reference cases. A train-only modal-score baseline reached 31/50 within-one (62%). Failure example request-2414379f46690889:competition has reference2; the adapter abstained despite category alternatives. Base included2 but invalid fields, so neither produced a valid correct numeric result.",
-        "This is the frozen final-test comparison. It does not establish a general reasoning ranking of the base and hosted models, which failed this strict prompt/schema contract."
+        "Of 50 numeric-reference cases, the adapter returned 23 numbers,26 valid abstentions and 1 invalid response. Among the 23 numeric pairs,15 match exactly and 17 are within one point (73.9%);17/50 (34%) uses all numeric references. MAE 0.8261 covers only those23 pairs. These measure reference agreement, not proven correctness. Abstentions can be justified; evidence-ID membership does not prove semantic support. Groq costs are token-price equivalents, not invoices;59 successful hosted latencies exclude rate-limit waiting.",
+        "Format adherence improved, while numeric coverage remained 23/50. A train-only modal baseline reached 31/50 within one. Example request-2414379f46690889:competition: reference2, adapter UNKNOWN, base included2 with invalid fields. Fine-tuning did not resolve this benchmark gap. The model cites insufficient active-product context; the true competition score requires evidence review rather than assuming the reference is correct.",
+        "The original frozen configuration is preserved. Low strict-contract results for base/hosted models do not establish a general reasoning ranking. Reference scores, actual outputs and both rationales are available for case-level review; no reference was changed to match a prediction."
       ],
       "references": "artifacts/scorer-natural-v4-evaluation/comparison.json; failure-cases.json; numeric-baseline.json; eval/scorer-comparison-v4.json",
       "table": {
@@ -373,13 +373,25 @@
             "0/50"
           ],
           [
+            "Within 1 / numeric answers",
+            "Unavailable",
+            "17/23 (73.9%)",
+            "Unavailable"
+          ],
+          [
+            "Exact / numeric answers",
+            "Unavailable",
+            "15/23 (65.2%)",
+            "Unavailable"
+          ],
+          [
             "MAE / valid numeric",
             "Unavailable",
             "0.8261 on 23",
             "Unavailable"
           ],
           [
-            "Expected abstentions correct",
+            "Reference UNKNOWN agreement",
             "0/10",
             "9/10",
             "0/10"
@@ -411,17 +423,17 @@
         "Subsequent investigations used 36 validation tasks only (33 numeric, 3 null), with unchanged weights/data. A clarified prompt worsened coverage and was rejected. Inherited repetition penalty1.1 favored abstention; setting it explicitly to1.0 improved numeric coverage without further training."
       ],
       "after": [
-        "The increase trades fewer unnecessary abstentions for two false numeric answers on required abstentions. MAEs cover different subsets; paired common cases do not show an error reduction. The simple modal baseline also reaches20/33. The 60.6% figure is validation within-one agreement, not exact accuracy or a replacement final-test result.",
+        "Neutral generation returns numbers for30/33 numeric references;20/30 answered cases are within one point (66.7%), equivalent to20/33 (60.6%) over all numeric references. On3 reference-UNKNOWN cases it returns 1 UNKNOWN and 2 numbers. These disagreements are unadjudicated, not automatically model errors. MAEs cover different subsets; paired cases show no reference-error reduction. The modal baseline also reaches 20/33. Validation figures remain separate from the frozen final test.",
         "The adapter was merged with a pinned restored base into a serving archive, with all eight artifact hashes verified. Greedy generation explicitly uses repetition penalty1.0. The archive SHA-256 is 561a9560c2fff7ffc362ef64cf9b822a84332474752ce9b3153eaa3a043f7c19. No weight fitting occurred during merge.",
-        "Standalone CPU serving passed /health, /ready, direct /score and M10->M5->runtime checks. A valid abstention took about41.5 seconds. FP16 was too slow on this AVX2 CPU; FP32 used about6.1GiB under an8GiB/4CPU envelope. One successful smoke is not broad numeric quality acceptance.",
-        "The offline PVC importer completed after a preserved 128Mi OOM attempt and successful 1Gi retry. The model runs in Kubernetes under an8GiB/4CPU limit. Jenkins23 and28 passed model-inclusive delivery; model smoke checks demonstrate completion/schema, not accuracy. Generation/RPC limits accommodate slow CPU inference. Later browser evidence and hosted fallback are described on pages2 and9."
+        "Standalone CPU serving passed /health, /ready, direct /score and M10->M5->runtime checks. A valid abstention took about41.5 seconds. FP16 was too slow on this AVX2 CPU; FP32 used about6.1 GiB under an8GiB/4CPU envelope. One successful smoke is not broad numeric quality acceptance.",
+        "The offline PVC importer completed after a preserved 128Mi OOM attempt and successful 1Gi retry. The model runs in Kubernetes under an8GiB/4CPU limit. Jenkins 23 and 28 passed model-inclusive delivery; model smoke checks demonstrate completion/schema, not accuracy. Generation/RPC limits accommodate slow CPU inference. Later browser evidence and hosted fallback are described on pages2 and 9."
       ],
       "references": "artifacts/scorer-neutral-generation-v1/; artifacts/scorer-serving-v2/; services/model-runtime/; k8s/model-runtime.yaml; scripts/model_runtime.py; artifacts/jenkins-trained-model-delivery/; docs/validation/model-browser-summary-20261207.json",
       "table": {
         "headers": [
           "Validation-only metric",
-          "Penalty1.1",
-          "Penalty1.0"
+          "Penalty 1.1",
+          "Penalty 1.0"
         ],
         "rows": [
           [
@@ -435,19 +447,19 @@
             "20/33 (60.6%)"
           ],
           [
-            "Unexpected abstentions",
+            "UNKNOWN on numeric refs",
             "16",
             "3"
           ],
           [
-            "Correct required abstentions",
+            "Reference UNKNOWN agreement",
             "3/3",
             "1/3"
           ],
           [
             "Numeric MAE / covered cases",
-            "1.1176 on17",
-            "1.4333 on30"
+            "1.1176 on 17",
+            "1.4333 on 30"
           ]
         ]
       }
@@ -457,11 +469,11 @@
       "paragraphs": [
         "Traces record run IDs, role/tool/model events, tokens, cost, latency, retry, caching, errors and decisions. Budgets reserve capacity before work and persist waiting-approval state. Known rejected local/provider calls refund reservations; uncertain charges remain conservative. Dashboard/drift outputs describe coverage, freshness and verdict-distribution changes rather than model accuracy.",
         "Behavioral tests cover malformed JSON, unknown citations, malicious/empty source content, tool timeouts, replay, approvals and version persistence. Historical and current browser captures have distinct scopes. GitHub protection/PR/Actions screenshots render authenticated API records; drift/retrieval/fine-tuning/rollback screenshots render saved actual results. They are labelled as recorded outputs, not service UI or new experiments. Historical annotation practice remains excluded from the selected appendix.",
-        "Protected main requires backend, frontend and containers checks, strict freshness and conversation resolution; direct/force pushes remain blocked. Alishba-assigned M5/M8 fixes PR62/65 merged with disclosed AI assistance. Main0a7ff42 passed Actions47823809809; 42 focused discovery/model-serving tests passed. No source judgments, scorer weights or verdict thresholds were changed.",
-        "At the user's request GitHub review approval is not a merge gate, which differs from the guide's peer-review gate. Jibran reviewed Alishba PR51; Alishba's PR57 finding was relayed by Jibran and explicitly authorized for posting. Both actual COMMENTED reviews are honestly labelled post-merge and recorded by Codex from the human findings. A real conflict between two Jibran-authored branches was resolved in PR59, then merged into protected main through PR60. AI assistance and attribution are explicit; signatures are not fabricated.",
-        "Jenkins tracks main using polling and a separate agent. Main-only depth1 checkout repaired earlier SSH failures. Full deliveries39 and40 passed all release gates, rollout and live smoke. Actual Jenkins UI screenshots and raw release/smoke/evaluation receipts are preserved. Browser Discover subsequently passed on the idle delivery40 checkpoint. Final documentation-publication checks are recorded separately in package PUBLICATION.json; neither delivery nor browser success establishes model quality.",
-        "Kubernetes uses separate module workloads, pinned multi-stage/non-root images, probes, resource requests/limits, ConfigMaps/Secrets, PostgreSQL/trace PVCs, gateway HPA and default-deny policies with public egress through M5. A historical controlled bad-image rollout retained a prior replica and rollback restored it; saved isolation checks blocked M11 external traffic and allowed M5. New captured command evidence on7December confirms non-M5 public egress fails while M5 can reach the public API. The real model is now activated; historical failed imports and rollbacks are preserved.",
-        "Historical measured resources include KB407Mi, orchestrator68Mi, PostgreSQL106Mi and three gateway replicas64-75Mi each. Measurements are workload-specific, not load-test capacity guarantees. Model CPU resources are based on the separate6.1GiB serving measurement. No new stress test is claimed."
+        "Protected main requires backend/frontend/containers, strict freshness and conversation resolution; direct/force pushes remain blocked. Alishba-assigned PR 62/65 fixed bounded provider backoff and trusted validation feedback. Jibran-assigned PR 67 published browser/report evidence. Main47c7a1f passed Actions 47830802734 and full Jenkins 41 delivery. AI assistance and account attribution are explicit; no labels or scorer weights changed.",
+        "At the user's request GitHub review approval is not a merge gate, which differs from the guide's peer-review gate. Jibran reviewed Alishba PR 51; Alishba's PR 57 finding was relayed by Jibran and explicitly authorized for posting. Both actual COMMENTED reviews are honestly labelled post-merge and recorded by Codex from the human findings. A real conflict between two Jibran-authored branches was resolved in PR 59, then merged into protected main through PR 60. AI assistance and attribution are explicit; signatures are not fabricated.",
+        "Jenkins polls main using a separate agent and verified depth1 checkout. Deliveries39-41 passed all release gates, rollout and live smoke. Current Discover browser acceptance passed on the idle delivery40 checkpoint. Actual UI screenshots and raw receipts are preserved. A fresh read-only inventory confirms all 18 long-running pods Running/Ready and 18 workloads at desired readiness; historical Job outcomes are retained separately. The screenshot coverage index records category, page and provenance. Later publication checkpoints are in package PUBLICATION.json; CI/browser success does not establish scoring correctness.",
+        "Kubernetes uses separate module workloads, pinned multi-stage/non-root images, probes, resource requests/limits, ConfigMaps/Secrets, PostgreSQL/trace PVCs, gateway HPA and default-deny policies with public egress through M5. A historical controlled bad-image rollout retained a prior replica and rollback restored it; saved isolation checks blocked M11 external traffic and allowed M5. New captured command evidence on 7December confirms non-M5 public egress fails while M5 can reach the public API. The real model is now activated; historical failed imports and rollbacks are preserved.",
+        "Historical measured resources include KB407Mi, orchestrator68Mi, PostgreSQL106Mi and three gateway replicas64-75Mi each. Measurements are workload-specific, not load-test capacity guarantees. Model CPU resources are based on the separate6.1 GiB serving measurement. No new stress test is claimed."
       ],
       "after": [],
       "references": "docs/validation/; docs/validation/resources.txt; artifacts/jenkins-main-restoration/; docs/screenshots/submission/20261206-224507/; .github/workflows/; Jenkinsfile; k8s/; artifacts/jenkins-report-refresh-20261207/{receipt,release,smoke,evaluation}.json; docs/validation/conflict-exercise-v1.json; docs/validation/jibran-pr51-human-review.json; artifacts/discover-browser-followup-v1/; artifacts/discover-browser-followup-v2/"
@@ -469,15 +481,15 @@
     {
       "title": "10. Requirement status, limitations and hand-in",
       "paragraphs": [
-        "Completed evidence includes modular application and UI, public KB above1500cards/three sources, 20 student-written retrieval queries with local metrics, reviewed scorer data above300training/60checked-test examples, executed1.5B QLoRA, fixed three-model test comparison, merged serving artifacts, baseline container/Kubernetes delivery, green and failed Jenkins evidence, AgenticOps receipts, four ADRs and an AI log. The verdict calibration experiment and scoped trained-mode Validate browser checks are now completed, with their poor scoring results reported explicitly. Current model-mode Discover browser acceptance is also completed, with actual results and screenshots.",
-        "The scorer remains experimental: over-abstention, limited numeric agreement, weak class coverage, hypothetical contexts and a small benchmark limit generalization. Citation membership is weaker than semantic correctness. Training-base revision provenance is incomplete. Frozen test and later validation numbers are kept separate.",
+        "Completed evidence includes M1-M14 application/UI, public KB above 1500 cards/three sources,20 student-written retrieval queries, reviewed scorer data above 300 train/60 checked-test examples, executed1.5B QLoRA, frozen three-model comparison, serving artifacts, verdict calibration, full Discover/Validate browser checks, container/Kubernetes delivery, green/failing CI/Jenkins evidence, AgenticOps, four ADRs and AI log.",
+        "The remaining quality question is whether scores and reasons are justified by the rubric and supplied evidence. References may be mistaken; model disagreement alone cannot settle correctness. A saved feasibility answer gives5 while mentioning missing prerequisites, requiring score-reason consistency review. Valid model abstentions must be distinguished from unavailable/invalid-response fallbacks. Structural failures are measurable; semantic disagreements remain unadjudicated. Small samples, hypothetical contexts, concentrated classes and incomplete training-base provenance limit generalization. No new labels, fitting or accuracy claim.",
         "Remaining student submission steps: enter actual approximate hours, add both students' own signatures and confirm grader access to the private repository. Both authorized post-merge reviews and the real conflict are recorded. Required functional follow-up and delivery checks have passed; scoring limitations remain. No extra fitting or evaluated-label retuning is claimed.",
-        "The students confirmed their registered names and roll numbers: Muhammad Jibran/i24-3134 and Alishba Nasir/i24-3176. A one-page contribution sheet lists actual GitHub identities and PR records through PR65. Actual hours were not supplied and remain blank, as do signatures for the students to add later. Assigned module ownership and AI-assisted account attribution do not establish unassisted human effort.",
+        "The students confirmed their registered names and roll numbers: Muhammad Jibran/i24-3134 and Alishba Nasir/i24-3176. A one-page contribution sheet lists actual GitHub identities and PR records through PR 65. Actual hours were not supplied and remain blank, as do signatures for the students to add later. Assigned module ownership and AI-assisted account attribution do not establish unassisted human effort.",
         "This package is versioned separately from all earlier submissions, which remain unchanged. Actual unsuccessful Discover attempts and the subsequent passing browser run are preserved. M8 checkpoints include run IDs: approval resumption reuses completed stages within a run; new submissions do not reuse old stages. Short provider waits remain bounded, rejected resolutions receive fixed trusted feedback and all evidence guards remain enforced. Credentials, model weights and private runtime sessions are excluded.",
         "Hand-in contents: this ten-section report; separate captioned screenshots; AI log; four decision records; contribution sheet requiring genuine verification/signatures; repository link and selected raw measurements. Historical baseline, actual model-mode screens and rendered command/measurement evidence are labelled distinctly. This package records failures and remaining requirements honestly."
       ],
       "after": [],
-      "references": "Project (1).pdf submission requirements; Project_Guide.pdf sections6,10,11; docs/contributions.md; docs/decisions/; package README.txt"
+      "references": "Project (1).pdf submission requirements; Project_Guide.pdf sections6,10,11; docs/contributions.md; docs/decisions/; package README.txt; docs/screenshot-coverage.md; docs/validation/screenshot-appendix-audit.json"
     }
   ],
   "screenshot_files": [
@@ -534,6 +546,8 @@
     "discover-model/20261207-182349/03-develop-generated-idea.png",
     "discover-model/20261207-182349/04-generated-idea-history.png",
     "discover-model/20261207-182349/05-discovery-trace.png",
-    "delivery/20261207-180039/jenkins-40.png"
+    "delivery/20261207-180039/jenkins-40.png",
+    "delivery/20261207-183422/jenkins-41.png",
+    "submission-audit/20261207-192612/pods-ready.png"
   ]
 }
