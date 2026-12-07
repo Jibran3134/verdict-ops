@@ -48,7 +48,7 @@ Historical entries above retain their original baseline/practice scope. The foll
 | [deployments.png](platform/20261207-001001/deployments.png) | 7 Dec: recorded actual deployments command output rendered locally; provenance and original output in the same folder. This is command evidence, not a Kubernetes dashboard screenshot. |
 | [model-rollout.png](platform/20261207-001001/model-rollout.png) | 7 Dec: recorded actual model-rollout command output rendered locally; provenance and original output in the same folder. This is command evidence, not a Kubernetes dashboard screenshot. |
 | [network-policies.png](platform/20261207-001001/network-policies.png) | 7 Dec: recorded actual network-policies command output rendered locally; provenance and original output in the same folder. This is command evidence, not a Kubernetes dashboard screenshot. |
-| [pods.png](platform/20261207-001001/pods.png) | 7 Dec: recorded actual pods command output rendered locally; provenance and original output in the same folder. This is command evidence, not a Kubernetes dashboard screenshot. |
+| [pods.png](platform/20261207-001001/pods.png) | Historical actual pod inventory during a model rollout, including a not-yet-ready replica and retained failed/completed Jobs; not the current all-ready check. See the fresh submission-audit readiness capture. |
 | [tools-public-egress.png](platform/20261207-001001/tools-public-egress.png) | 7 Dec: recorded actual tools-public-egress command output rendered locally; provenance and original output in the same folder. This is command evidence, not a Kubernetes dashboard screenshot. |
 | [verdict-public-egress.png](platform/20261207-001001/verdict-public-egress.png) | 7 Dec: recorded actual verdict-public-egress command output rendered locally; provenance and original output in the same folder. This is command evidence, not a Kubernetes dashboard screenshot. |
 
@@ -93,3 +93,10 @@ Both branches were Jibran-authored with AI assistance. These images render actua
 | [04-generated-idea-history.png](discover-model/20261207-182349/04-generated-idea-history.png) | Generated ideas persist in the signed-in test account history. |
 | [05-discovery-trace.png](discover-model/20261207-182349/05-discovery-trace.png) | Actual visible trace for the completed model-debate Discover workflow. |
 | [jenkins-40.png](delivery/20261207-180039/jenkins-40.png) | Actual Jenkins40 UI after successful full delivery of the checked main commit containing both runtime fixes. |
+
+## Report and screenshot audit update
+
+| Screenshot | Caption |
+| --- | --- |
+| [jenkins-41.png](delivery/20261207-183422/jenkins-41.png) | Actual Jenkins41 UI: complete successful delivery of main47c7a1f, verified against archived release and smoke receipts. |
+| [pods-ready.png](submission-audit/20261207-192612/pods-ready.png) | Fresh actual kubectl inventory rendered in Chrome: all18 long-running pods Running/Ready and18 workloads ready; historical Job outcomes are separately retained. |
