@@ -67,3 +67,12 @@ These screenshots render actual authenticated GitHub API responses or previously
 | [rollout-rollback.png](required-evidence/20261207-102151/rollout-rollback.png) | Actual saved measurement/receipt rendered locally; original experiment scope and date remain those of the source. No new experiment claimed. Source: docs/validation/rollback.json. |
 | [retrieval-results.png](required-evidence/20261207-102151/retrieval-results.png) | Actual saved measurement/receipt rendered locally; original experiment scope and date remain those of the source. No new experiment claimed. Source: artifacts/jenkins-report-refresh-20261207/evaluation.json. |
 | [fine-tuning-comparison.png](required-evidence/20261207-102151/fine-tuning-comparison.png) | Actual saved measurement/receipt rendered locally; original experiment scope and date remain those of the source. No new experiment claimed. Source: artifacts/scorer-natural-v4-evaluation/comparison.json. |
+
+## Actual deliberate merge-conflict exercise
+
+Both branches were Jibran-authored with AI assistance. These images render actual Git output and authenticated PR59 observations; they are not GitHub web-UI screenshots or evidence of Alishba participation.
+
+| Image | Caption |
+| --- | --- |
+| [before.png](conflict/20261207-113845/before.png) | PR59 actually reported a conflict; Git returned1 with UU docs/contributions.md. Raw source is before.json. |
+| [after.png](conflict/20261207-113845/after.png) | Actual two-parent resolution preserved both intentions; PR59 merged after backend/frontend/containers passed. Raw source is after.json. |

@@ -1,0 +1,42 @@
+{
+  "observed_at_Asia_Karachi": "2026-12-07T11:42:36.711450+05:00",
+  "scope": "Actual resolved Git conflict and merged intermediate PR; final protected-main PR follows",
+  "pull_request": {
+    "number": 59,
+    "html_url": "https://github.com/Jibran3134/verdict-ops/pull/59",
+    "state": "closed",
+    "merged": true,
+    "merge_commit_sha": "891ba5d8b1cd8da8ca8e66178966a7a2b245f917"
+  },
+  "resolution_commit": "b1494b6b79305e4f379dd3145eceaf785be4f8d5",
+  "resolution_parents": [
+    "0f5349ceeca62df84bf192ee52e406da4b2796cf",
+    "8ffbab674267a4a4819c137058b7e6f8a8a8889b"
+  ],
+  "checks": [
+    {
+      "name": "backend",
+      "status": "completed",
+      "conclusion": "success",
+      "html_url": "https://github.com/Jibran3134/verdict-ops/actions/runs/47765545079/job/146449762267"
+    },
+    {
+      "name": "frontend",
+      "status": "completed",
+      "conclusion": "success",
+      "html_url": "https://github.com/Jibran3134/verdict-ops/actions/runs/47765545079/job/146449762159"
+    },
+    {
+      "name": "containers",
+      "status": "completed",
+      "conclusion": "success",
+      "html_url": "https://github.com/Jibran3134/verdict-ops/actions/runs/47765545079/job/146449761862"
+    }
+  ],
+  "git_status": "",
+  "unmerged_paths": [],
+  "both_intentions_retained": true,
+  "conflict_markers_absent": true,
+  "combined_paragraph": "Each lead opens one issue per task and links its small feature PRs. The other member records a real review using their own account. Auto-merge proceeds after the required checks pass without an approval gate, as requested by the user; peer review is still an academic deliverable. Neither signatures nor contribution counts may be generated on behalf of a student. Distinguish functional execution evidence from scoring quality, and label any rendered API-output screenshots clearly. For delivery evidence, record the tested commit alongside backend, frontend, containers and Jenkins outcomes.",
+  "attribution": "Both branches and the AI-assisted resolution belong to Jibran; no Alishba participation or review is claimed."
+}

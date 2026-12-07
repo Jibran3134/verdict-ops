@@ -29,7 +29,7 @@ Module count is not an estimate of effort. GPU training/model evaluation dominat
 | 3 | Build separate human verdict labels and calibrate rules | Member 1 | Both label the same cases independently, then reconcile disagreements | Separate tuning/test cases, before/after confusion matrices, false-GO errors and justified final configuration saved; cases never enter scorer training |
 | 3 | Integrate and evaluate final Discover/Validate flows | Member 1 | Member 2 owns model/debate/critic fixes | Live model runs and UI tests demonstrate citations, bounded debate, abstention, challenge, approvals and what-if version 2 |
 | 4 | Restore local delivery and track main in Jenkins | Member 1 | Member 2 reviews deployment/model settings | Docker/Jenkins/cluster available; Jenkins follows main; actual green release/nightly, smoke, rollback, egress and resource evidence saved |
-| 4 | Demonstrate a deliberate merge conflict | Both | Each authors one small branch changing the same agreed documentation lines | Resolve the conflict in a PR, preserve both intentions, retain real branch/commit/PR evidence and capture the screenshot |
+| 4 | Demonstrate a deliberate merge conflict | Jibran (M14) | Alishba may inspect the resolution; no participation is assumed | Actual two-branch conflict resolved in [PR59](https://github.com/Jibran3134/verdict-ops/pull/59); both useful changes retained; raw before/after evidence in docs/screenshots/conflict/20261207-113845/ |
 | 5 | Finish report and submission | Both | Each reviews the other's sections | Report at most 10 pages excluding screenshots; real results/captions, grader access, AI log, at least three decision records and signed contribution table complete |
 
 Each lead opens one issue per task and links its small feature PRs. The other member records a real review using their own account. Auto-merge proceeds after the required checks pass without an approval gate, as requested by the user; peer review is still an academic deliverable. Neither signatures nor contribution counts may be generated on behalf of a student. Distinguish functional execution evidence from scoring quality, and label any rendered API-output screenshots clearly. For delivery evidence, record the tested commit alongside backend, frontend, containers and Jenkins outcomes.
@@ -41,7 +41,7 @@ Each lead opens one issue per task and links its small feature PRs. The other me
 | Assigned modules | M1, M2, M3, M11, M13, M14 | M4, M5, M6, M6i, M7, M8, M9, M10, M10t, M12 |
 | Modules actually implemented/reviewed | Pending evidence | Pending evidence |
 | PRs authored | Pending evidence | Pending evidence |
-| PRs reviewed | Pending evidence | Pending evidence |
+| PRs reviewed | [PR51](https://github.com/Jibran3134/verdict-ops/pull/51#pullrequestreview-6216619263): Jibran confirmed reading it and finding no issues; actual authorized post-merge review recorded | Pending genuine Alishba review |
 | Annotation/review case IDs | Pending genuine checks | Pending genuine checks |
 | Approximate hours | Enter actual hours | Enter actual hours |
 | Signature | Student to sign | Student to sign |

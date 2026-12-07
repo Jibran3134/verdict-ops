@@ -1,0 +1,25 @@
+{
+  "issue": 58,
+  "intermediate_pr": 59,
+  "scope": "Intentional two-branch documentation conflict for Guide4.2; both branches are Jibran-authored with AI assistance, not evidence of Alishba participation.",
+  "common_base": "7dfebace02954ddadad9d4c07ea9559800f4e402",
+  "conflicting_commits": {
+    "release": "0f5349ceeca62df84bf192ee52e406da4b2796cf",
+    "evidence": "8ffbab674267a4a4819c137058b7e6f8a8a8889b"
+  },
+  "observed_pr_was_conflicting": true,
+  "actual_git_conflict_paths": [
+    "docs/contributions.md"
+  ],
+  "resolution_commit": "b1494b6b79305e4f379dd3145eceaf785be4f8d5",
+  "resolution_parents": [
+    "0f5349ceeca62df84bf192ee52e406da4b2796cf",
+    "8ffbab674267a4a4819c137058b7e6f8a8a8889b"
+  ],
+  "intermediate_merge": "891ba5d8b1cd8da8ca8e66178966a7a2b245f917",
+  "all_three_checks_passed": true,
+  "both_intentions_retained": true,
+  "evidence_directory": "docs/screenshots/conflict/20261207-113845",
+  "final_target": "Protected main through a separate checked PR, linked by issue58",
+  "issue_url": "https://github.com/Jibran3134/verdict-ops/issues/58"
+}
