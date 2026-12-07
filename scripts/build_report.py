@@ -20,7 +20,7 @@ from reportlab.platypus import (
 
 ROOT = Path(__file__).resolve().parent.parent
 STYLES = getSampleStyleSheet()
-STYLES.add(ParagraphStyle(name="ReportBody", fontSize=10.5, leading=15, spaceAfter=10))
+STYLES.add(ParagraphStyle(name="ReportBody", fontSize=10, leading=14, spaceAfter=9))
 STYLES.add(ParagraphStyle(name="Evidence", fontSize=8, leading=11, textColor=colors.HexColor("#475569")))
 STYLES.add(ParagraphStyle(name="Cell", fontSize=8.5, leading=12))
 
@@ -29,10 +29,10 @@ def paragraph(text, style="ReportBody"):
     return Paragraph(escape(text), STYLES[style])
 
 
-def footer(canvas, document):
+def footer(canvas, document, date=""):
     canvas.setFont("Helvetica", 8)
     canvas.setFillColor(colors.HexColor("#475569"))
-    canvas.drawString(36, 22, "VerdictOps | Evidence-based report | 30 November 2026")
+    canvas.drawString(36, 22, "VerdictOps | Evidence-based report | " + date)
     canvas.drawRightString(document.pagesize[0] - 36, 22, str(document.page))
 
 
@@ -62,6 +62,9 @@ def architecture():
 
 def main():
     source = json.loads((ROOT / "docs/report-source.json").read_text(encoding="utf-8"))
+    def dated_footer(canvas, document):
+        footer(canvas, document, source["date"])
+
     story = []
     for index, page in enumerate(source["pages"]):
         if index:
@@ -92,10 +95,12 @@ def main():
     SimpleDocTemplate(str(report), pagesize=A4, rightMargin=36, leftMargin=36,
                       topMargin=30, bottomMargin=36, title="VerdictOps project report",
                       author="VerdictOps - AI-assisted draft; student review pending").build(
-                          story, onFirstPage=footer, onLaterPages=footer)
+                          story, onFirstPage=dated_footer, onLaterPages=dated_footer)
     appendix = []
     captions = (ROOT / "docs/screenshots/README.md").read_text(encoding="utf-8")
     for filename, caption in re.findall(r"\| \[[^\]]+\]\(([^)]+\.png)\) \| (.*?) \|", captions):
+        if "screenshot_files" in source and filename not in source["screenshot_files"]:
+            continue
         if appendix:
             appendix.append(PageBreak())
         path = ROOT / "docs/screenshots" / filename
@@ -103,14 +108,15 @@ def main():
         picture._restrictSize(750, 390)
         appendix.append(KeepTogether([
             paragraph(filename + " - " + caption, "Heading2"),
-            paragraph("Existing actual browser capture, 29 November 2026. See screenshot index and linked receipts."
-                      " Annotation screenshots contain excluded practice data.", "Evidence"),
+            paragraph("Recorded evidence; dates, scope and limitations are in the caption and linked receipts."
+                      " Historical baseline and excluded-practice captures do not establish final model quality.",
+                      "Evidence"),
             Spacer(1, 10), picture,
         ]))
     appendix_path = ROOT / "docs/screenshot-appendix.pdf"
     SimpleDocTemplate(str(appendix_path), pagesize=landscape(A4), leftMargin=36, rightMargin=36,
                       topMargin=30, bottomMargin=36, title="VerdictOps screenshot evidence").build(
-                          appendix, onFirstPage=footer, onLaterPages=footer)
+                          appendix, onFirstPage=dated_footer, onLaterPages=dated_footer)
     print(json.dumps({"report": str(report), "appendix": str(appendix_path),
                       "source_sections": len(source["pages"]), "reportlab": __version__}, indent=2))
 
