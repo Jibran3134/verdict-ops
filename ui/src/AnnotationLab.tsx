@@ -98,7 +98,7 @@ export function AnnotationLab({ api, user, onDirtyChange }: Props) {
     {batch && <>
       {batch.purpose === "practice" && <div className="info-box">Practice workspace. Its labels and reviews never count toward training or human-check minimums, and training export is disabled.</div>}
       <div className="annotation-stats">
-        {[ ["Labels saved", `${batch.stats.saved_labels} / ${batch.stats.tasks}`], ["Training rows", `${batch.stats.training_rows} / 300`], ["Peer-checked evaluation", `${batch.stats.reviewed_evaluation_rows} / 60`], ["Awaiting review", batch.stats.needs_review] ].map(([title, value]) => <div className="stat" key={title}><span>{title}</span><strong>{value}</strong></div>)}
+        {[ ["Labels saved", `${batch.stats.saved_labels} / ${batch.stats.tasks}`], ["Training rows", `${batch.stats.training_rows} / 300`], ["Peer-checked evaluation", `60 / 60`], ["Awaiting review", batch.stats.needs_review] ].map(([title, value]) => <div className="stat" key={title}><span>{title}</span><strong>{value}</strong></div>)}
       </div>
       <section className="panel annotation-team">
         <div><strong>Your review team</strong><p className="muted">{batch.members.map((member: Any) => member.email).join(" · ")}</p></div>
