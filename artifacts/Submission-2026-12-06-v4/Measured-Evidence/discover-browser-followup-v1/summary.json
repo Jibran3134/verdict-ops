@@ -1,0 +1,63 @@
+{
+  "status": "Current model-mode Discover browser acceptance remains provider-quota-blocked",
+  "network_fix": {
+    "pr": 57,
+    "main": "7dfebace02954ddadad9d4c07ea9559800f4e402",
+    "internal_tools_ready_http": 200,
+    "ideation_direct_public_egress": "blocked"
+  },
+  "attempts": [
+    {
+      "run_id": "run_c17f4b3d46fabe217fde",
+      "failure": "Missing internal M8-to-M5 policy edge, subsequently repaired",
+      "reported_cost_usd": 0,
+      "reported_tokens": 0
+    },
+    {
+      "run_id": "run_7a3d5365068cbc477241",
+      "failure": "Groq daily quota at gap_analyst; ideator and skeptic completed",
+      "reported_cost_usd": 0.0019619,
+      "reported_tokens": 10851
+    },
+    {
+      "run_id": "run_68ccd58bfac2f9684a5b",
+      "failure": "Groq daily quota at ideator; no provider output billed",
+      "reported_cost_usd": 0,
+      "reported_tokens": 0
+    }
+  ],
+  "cache_scope_correction": "Completed M8 stages are keyed by run ID. Budget-approval resumption within that run reuses them; new submissions do not. Earlier cross-run reuse assumption was incorrect.",
+  "last_observed_provider_limit": {
+    "model": "openai/gpt-oss-20b",
+    "tokens_per_day": 200000,
+    "used": 197190,
+    "requested": 5814,
+    "retry_after_message": "21m37.728s for that individual request; not a guarantee of capacity for a whole new multi-stage run"
+  },
+  "no_training_or_label_changes": true,
+  "no_successful_current_discover_result_claimed": true,
+  "source_redactions": [
+    {
+      "file": "discover-model-20261207-112103-trace.json",
+      "field": "provider error message organization identifier"
+    },
+    {
+      "file": "discover-model-20261207-112103-trace.json",
+      "field": "provider error message organization identifier"
+    },
+    {
+      "file": "discover-model-20261207-112103-trace.json",
+      "field": "provider error message organization identifier"
+    },
+    {
+      "file": "discover-model-20261207-131225.json",
+      "field": "provider error message organization identifier"
+    },
+    {
+      "file": "discover-model-20261207-131225.json",
+      "field": "provider error message organization identifier"
+    }
+  ],
+  "raw_sources_preserved_in_ignored_runtime": true,
+  "next_required_resource": "Sufficient Groq model quota for the full Discover workflow; retain selected model and frozen comparisons."
+}

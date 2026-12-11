@@ -1,0 +1,13 @@
+{
+  "archive": "artifacts\\VerdictOps-Submission-2026-12-06.zip",
+  "files": 106,
+  "report_pages": 10,
+  "screenshot_pages": 45,
+  "archive_bytes": 8848152,
+  "archive_sha256": "5eab5b4fba690a8ef5ea0f98cbb1609cb13903d9a15e0acd06f9f2919f363d80",
+  "main": "302dd6e1f208f186697bb6d3db8205d7c84e5aac",
+  "main_ci": 47757922390,
+  "jenkins": 33,
+  "deadline_files_unchanged": true,
+  "sha256": "5eab5b4fba690a8ef5ea0f98cbb1609cb13903d9a15e0acd06f9f2919f363d80"
+}

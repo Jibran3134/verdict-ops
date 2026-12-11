@@ -1,0 +1,15 @@
+{
+  "archive": "artifacts\\VerdictOps-Report-Improvements-2026-12-06.zip",
+  "sha256": "c0d7a967bef222a756ceff7b37ad2804587b366fcc42d0344f9bd0b8dde87194",
+  "files": 13,
+  "report_pages": 10,
+  "appendix_pages": 56,
+  "publication_pending": true,
+  "old_archives_preserved": {
+    "i243134_i243176_C.zip": "50e76d798d9a3f3a6afe305ef72d69af0fa1a8a48579744d270e775fe3b8d5fa",
+    "VerdictOps-Submission-2026-12-06.zip": "5eab5b4fba690a8ef5ea0f98cbb1609cb13903d9a15e0acd06f9f2919f363d80",
+    "VerdictOps-Submission-2026-12-06-v2.zip": "df8419f2849d1cb41bab464399c6b07dae8ab9f45c3b2607794316c3ed7fcd26",
+    "VerdictOps-Submission-2026-12-06-v3.zip": "469d9aef7a19b6dca7a1e65d2ee866c8c9d3fd41e73a34cc35a7c87fff90299f",
+    "VerdictOps-Submission-2026-12-06-v4.zip": "eab5135bd2f267e126cc0ca80d55a0cd419f15496a72665cf1c3129a59690b9b"
+  }
+}

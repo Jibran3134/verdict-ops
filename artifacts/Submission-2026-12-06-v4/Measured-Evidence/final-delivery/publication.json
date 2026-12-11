@@ -1,0 +1,56 @@
+{
+  "observed_at_Asia_Karachi": "2026-12-06T18:34:17.745255+05:00",
+  "repository": "https://github.com/Jibran3134/verdict-ops",
+  "main_commit": "47c7a1f4f830cdd5192523e2e9f478c2f5dabc80",
+  "main_required_checks": "SUCCESS",
+  "main_required_checks_run": 47830802734,
+  "required_checks": [
+    "backend",
+    "frontend",
+    "containers"
+  ],
+  "jenkins_delivery": {
+    "number": 41,
+    "result": "SUCCESS",
+    "revision": "47c7a1f4f830cdd5192523e2e9f478c2f5dabc80",
+    "stages": [
+      {
+        "name": "Checkout",
+        "status": "SUCCESS"
+      },
+      {
+        "name": "Backend and retrieval gate",
+        "status": "SUCCESS"
+      },
+      {
+        "name": "Frontend",
+        "status": "SUCCESS"
+      },
+      {
+        "name": "Build module images",
+        "status": "SUCCESS"
+      },
+      {
+        "name": "Image vulnerability gate",
+        "status": "SUCCESS"
+      },
+      {
+        "name": "Push immutable images",
+        "status": "SUCCESS"
+      },
+      {
+        "name": "Deploy and smoke test",
+        "status": "SUCCESS"
+      },
+      {
+        "name": "Nightly ingestion and live evaluation",
+        "status": "NOT_EXECUTED"
+      },
+      {
+        "name": "Declarative: Post Actions",
+        "status": "SUCCESS"
+      }
+    ]
+  },
+  "scope": "Verified CI/delivery checkpoint; model accuracy and browser acceptance remain separate"
+}

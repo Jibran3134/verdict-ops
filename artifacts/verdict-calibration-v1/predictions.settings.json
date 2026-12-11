@@ -1,0 +1,19 @@
+{
+  "inputs_sha256": "0210a7b49481b6c4e0ba6254de9587746053ceffc0b2b2ae2116d91f4cb92f35",
+  "adapter_sha256": "b2e7f985d64ae3a66d2243f6ddc62b76c1b3b3765a3dfa475651193bcb7cb4a5",
+  "adapter_config_sha256": "6eb77947b3b38b4c7a3f281212f09e2d161def0ca9a832f7f4670be83ed75afe",
+  "base": "Qwen/Qwen2.5-1.5B-Instruct",
+  "base_revision": "989aa7980e4cf806f80c7fef2b1adb7bc71aa306",
+  "max_new_tokens": 512,
+  "context_limit": 4096,
+  "repetition_penalty": 1.0,
+  "greedy": true,
+  "weight_fitting_performed": false,
+  "reference_answers_uploaded": false,
+  "hosted_api_calls": false,
+  "execution": "GPU FP16 base plus saved adapter, merged in memory; CPU deployment uses FP32 arithmetic",
+  "gpu": "Tesla T4",
+  "examples": 144,
+  "latency_scope": "Tokenization/generation/decoding, excluding model load",
+  "gpu_cost": "Not measured; no hosted API calls"
+}

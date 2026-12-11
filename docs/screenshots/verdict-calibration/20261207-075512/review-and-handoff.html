@@ -1,0 +1,59 @@
+<html><meta charset="utf-8"><style>body{font:18px Arial;margin:35px}pre{font:14px Consolas;white-space:pre-wrap;background:#edf1f5;padding:20px}</style><h1>VerdictOps recorded evidence: review-and-handoff</h1><p>20261207-075512 Asia/Karachi. Actual command/file outputs, rendered for readability.</p><p>Read preserved review/import and inference manifests</p><pre>{
+  &quot;review_import_snapshot&quot;: {
+    &quot;workbook_sha256&quot;: &quot;1516f0c767df262dce317ec329ba03043f579ac8ffb4d445bd1b5a813761a7b5&quot;,
+    &quot;accepted_cases&quot;: 24,
+    &quot;excluded_cases&quot;: 2,
+    &quot;families&quot;: 12,
+    &quot;splits&quot;: {
+      &quot;tuning&quot;: 12,
+      &quot;evaluation&quot;: 12
+    },
+    &quot;human_verdicts&quot;: {
+      &quot;INSUFFICIENT_EVIDENCE&quot;: 6,
+      &quot;NO-GO&quot;: 9,
+      &quot;GO&quot;: 5,
+      &quot;PIVOT&quot;: 4
+    },
+    &quot;sources&quot;: 69,
+    &quot;source_verification&quot;: &quot;pending; workbook web IDs are not runtime KB card IDs&quot;,
+    &quot;scorer_dataset_sha256&quot;: &quot;b81c9da34c272a669135849ee1ddd1c4ce902f17b34d76ffad2adb4e8c1c948b&quot;,
+    &quot;separation&quot;: &quot;IDs/titles and tuning/evaluation families checked; semantic overlap reviewed in workbook&quot;,
+    &quot;gate_order_note&quot;: &quot;Preserve evidence-first course gates; human disagreements are measured, not silently relabeled&quot;,
+    &quot;status&quot;: &quot;human_verdicts_imported; source_capture_and_system_predictions_pending&quot;,
+    &quot;weight_fitting_performed&quot;: false
+  },
+  &quot;prepared_inference&quot;: {
+    &quot;purpose&quot;: &quot;Inference only; no fitting or human reference answers&quot;,
+    &quot;examples&quot;: 144,
+    &quot;cases&quot;: 24,
+    &quot;adapter_sha256&quot;: &quot;b2e7f985d64ae3a66d2243f6ddc62b76c1b3b3765a3dfa475651193bcb7cb4a5&quot;,
+    &quot;inputs_sha256&quot;: &quot;0210a7b49481b6c4e0ba6254de9587746053ceffc0b2b2ae2116d91f4cb92f35&quot;,
+    &quot;prompt_tokens&quot;: {
+      &quot;min&quot;: 772,
+      &quot;max&quot;: 2595,
+      &quot;completion_allowance&quot;: 512,
+      &quot;context_limit&quot;: 4096
+    },
+    &quot;context_note&quot;: &quot;New verdict prompts are audited with a4096-token inference allowance. Original scorer training budget2560 and training data are unchanged.&quot;,
+    &quot;source_status_counts&quot;: {
+      &quot;captured_bounded_excerpt&quot;: 35,
+      &quot;snapshot_verified&quot;: 29,
+      &quot;unavailable&quot;: 3,
+      &quot;unusable_content_or_redirect&quot;: 2
+    },
+    &quot;runtime_equivalence_limit&quot;: &quot;GPU FP16 inference arithmetic differs from CPU FP32 deployment; same pinned base/adapter and locked prompt&quot;,
+    &quot;files&quot;: {
+      &quot;inputs.jsonl&quot;: &quot;0210a7b49481b6c4e0ba6254de9587746053ceffc0b2b2ae2116d91f4cb92f35&quot;,
+      &quot;adapter/adapter_config.json&quot;: &quot;6eb77947b3b38b4c7a3f281212f09e2d161def0ca9a832f7f4670be83ed75afe&quot;,
+      &quot;adapter/adapter_model.safetensors&quot;: &quot;b2e7f985d64ae3a66d2243f6ddc62b76c1b3b3765a3dfa475651193bcb7cb4a5&quot;,
+      &quot;app/__init__.py&quot;: &quot;7eb70257593da06f682a3ddda54a9d260d4fc514f645237f5ca74b08f8da61a6&quot;,
+      &quot;app/schemas.py&quot;: &quot;8125df71d0f2c3f38a34adf4b00debf186cb55fa72fbbeb20c9a95fc717094c9&quot;,
+      &quot;jobs/__init__.py&quot;: &quot;7eb70257593da06f682a3ddda54a9d260d4fc514f645237f5ca74b08f8da61a6&quot;,
+      &quot;jobs/finetune/__init__.py&quot;: &quot;7eb70257593da06f682a3ddda54a9d260d4fc514f645237f5ca74b08f8da61a6&quot;,
+      &quot;jobs/finetune/merge.py&quot;: &quot;24bee2efc777df1dfe736fb2a016fbfa1432506558efe3d830ab4398e1742484&quot;,
+      &quot;jobs/finetune/predict_verdict_inputs.py&quot;: &quot;65a859dbb0a8c19870b53431a0d917d6fa81bb8bdee1280c5d5ea453c0b8821a&quot;,
+      &quot;requirements-verdict-inference.txt&quot;: &quot;d2a6b90dce6b7828b56db8b7fe9f0c2bbc66f2a2e922da0317758cb8cd8fedb1&quot;
+    }
+  },
+  &quot;actual_inference_and_calibration&quot;: &quot;Pending manual Colab run; no new metrics&quot;
+}</pre></html>

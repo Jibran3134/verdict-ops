@@ -1,0 +1,5 @@
+jenkins-history.png: Actual Jenkins pipeline history; statuses are shown as observed. (http://localhost:8090/job/verdictops/)
+jenkins-build-11.png: Jenkins delivery 11: actual pre-refresh Kubernetes-access failure. (http://localhost:8090/job/verdictops/11/)
+jenkins-build-13.png: Jenkins delivery 13: successful baseline build, scan, registry push, rollout and smoke. (http://localhost:8090/job/verdictops/13/)
+jenkins-build-15.png: Jenkins nightly 15: completed ingestion and live-KB evaluation. (http://localhost:8090/job/verdictops/15/)
+application-entry.png: Current deployed application sign-in/registration entrance; no trained-model UI acceptance claim. (http://localhost:8088)

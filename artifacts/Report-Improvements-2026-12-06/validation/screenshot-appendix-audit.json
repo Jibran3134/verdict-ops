@@ -1,0 +1,996 @@
+{
+  "assignment_source": "Project (1).pdf page6 section6, screenshot list; Project_Guide.pdf section4.2 conflict",
+  "required_categories": 22,
+  "covered_categories": 22,
+  "missing_categories": [],
+  "appendix_pages": 56,
+  "all_pages_have_one_image_and_caption": true,
+  "all_images_inside_page": true,
+  "selected_files_match_pdf_pages": true,
+  "appendix_sha256": "01ab47a23b97d55cc0b30c70393b50411fc01822c2fdb9dce61c9e36b03d0311",
+  "report_pages": 10,
+  "scope": "Category/content integrity audit. Some records are rendered API/command/saved-result evidence, not service web UI. Instructor acceptance of that format is not established.",
+  "readability": "Full-resolution images embedded; long full-page captures require PDF zoom to read small text.",
+  "coverage": [
+    {
+      "requirement": "Protected main",
+      "pages": [
+        37
+      ],
+      "files": [
+        "required-evidence/20261207-102151/protected-main.png"
+      ],
+      "status": "covered",
+      "provenance": "Authenticated GitHub API record, rendered locally; approval-gate exception explicit"
+    },
+    {
+      "requirement": "Pull request with required checks",
+      "pages": [
+        38
+      ],
+      "files": [
+        "required-evidence/20261207-102151/checked-pull-request.png"
+      ],
+      "status": "covered",
+      "provenance": "Authenticated GitHub PR/check API records, rendered locally"
+    },
+    {
+      "requirement": "Merge-conflict pull request",
+      "pages": [
+        46,
+        47
+      ],
+      "files": [
+        "conflict/20261207-113845/before.png",
+        "conflict/20261207-113845/after.png"
+      ],
+      "status": "covered",
+      "provenance": "Actual Git/PR API observations before/after; not GitHub web UI"
+    },
+    {
+      "requirement": "Green GitHub Actions run",
+      "pages": [
+        39
+      ],
+      "files": [
+        "required-evidence/20261207-102151/actions-green.png"
+      ],
+      "status": "covered",
+      "provenance": "Actual saved Actions/job API record, rendered locally"
+    },
+    {
+      "requirement": "Failing GitHub Actions run",
+      "pages": [
+        40
+      ],
+      "files": [
+        "required-evidence/20261207-102151/actions-failed.png"
+      ],
+      "status": "covered",
+      "provenance": "Actual historical Actions/job API record, rendered locally"
+    },
+    {
+      "requirement": "Green Jenkins run",
+      "pages": [
+        55
+      ],
+      "files": [
+        "delivery/20261207-183422/jenkins-41.png"
+      ],
+      "status": "covered",
+      "provenance": "Actual Jenkins UI; full release verified against API/artifacts"
+    },
+    {
+      "requirement": "Failing Jenkins run",
+      "pages": [
+        16
+      ],
+      "files": [
+        "16-jenkins-failing-gate.png"
+      ],
+      "status": "covered",
+      "provenance": "Actual Jenkins UI, controlled retrieval gate failure before deployment"
+    },
+    {
+      "requirement": "All long-running pods Running/Ready",
+      "pages": [
+        56
+      ],
+      "files": [
+        "submission-audit/20261207-192612/pods-ready.png"
+      ],
+      "status": "covered",
+      "provenance": "Fresh read-only kubectl inventory rendered in Chrome; historical Job outcomes retained separately"
+    },
+    {
+      "requirement": "Rollout",
+      "pages": [
+        32,
+        55
+      ],
+      "files": [
+        "platform/20261207-001001/model-rollout.png",
+        "delivery/20261207-183422/jenkins-41.png"
+      ],
+      "status": "covered",
+      "provenance": "Historical actual rollout-history command plus successful full deployment UI"
+    },
+    {
+      "requirement": "Rollback",
+      "pages": [
+        43
+      ],
+      "files": [
+        "required-evidence/20261207-102151/rollout-rollback.png"
+      ],
+      "status": "covered",
+      "provenance": "Historical saved controlled bad-image/restore receipt; no new rollback claimed"
+    },
+    {
+      "requirement": "NetworkPolicy test",
+      "pages": [
+        35,
+        36
+      ],
+      "files": [
+        "platform/20261207-001001/tools-public-egress.png",
+        "platform/20261207-001001/verdict-public-egress.png"
+      ],
+      "status": "covered",
+      "provenance": "Actual commands: M5 public request succeeds; M11 fails; rendered locally"
+    },
+    {
+      "requirement": "Profile interface",
+      "pages": [
+        3
+      ],
+      "files": [
+        "03-profile.png"
+      ],
+      "status": "covered",
+      "provenance": "Actual baseline application UI; profile functionality distinct from model quality"
+    },
+    {
+      "requirement": "Discover results interface",
+      "pages": [
+        50
+      ],
+      "files": [
+        "discover-model/20261207-182349/02-model-discover-results.png"
+      ],
+      "status": "covered",
+      "provenance": "Actual completed current model-mode UI; three IE outcomes"
+    },
+    {
+      "requirement": "Verdict card interface",
+      "pages": [
+        20
+      ],
+      "files": [
+        "model-acceptance/20261207-095422/03-verdict.png"
+      ],
+      "status": "covered",
+      "provenance": "Actual deployed-model UI"
+    },
+    {
+      "requirement": "Challenge interface",
+      "pages": [
+        21
+      ],
+      "files": [
+        "model-acceptance/20261207-095422/04-challenge.png"
+      ],
+      "status": "covered",
+      "provenance": "Actual exact-source-excerpt challenge UI"
+    },
+    {
+      "requirement": "What-if version2 interface",
+      "pages": [
+        22
+      ],
+      "files": [
+        "model-acceptance/20261207-095422/05-version-two.png"
+      ],
+      "status": "covered",
+      "provenance": "Actual persisted version2 UI"
+    },
+    {
+      "requirement": "INSUFFICIENT_EVIDENCE interface",
+      "pages": [
+        20,
+        50
+      ],
+      "files": [
+        "model-acceptance/20261207-095422/03-verdict.png",
+        "discover-model/20261207-182349/02-model-discover-results.png"
+      ],
+      "status": "covered",
+      "provenance": "Actual UI rule outcomes; not independent numeric correctness adjudication"
+    },
+    {
+      "requirement": "Trace",
+      "pages": [
+        53
+      ],
+      "files": [
+        "discover-model/20261207-182349/05-discovery-trace.png"
+      ],
+      "status": "covered",
+      "provenance": "Actual completed workflow trace UI"
+    },
+    {
+      "requirement": "Dashboard",
+      "pages": [
+        24
+      ],
+      "files": [
+        "model-acceptance/20261207-095422/07-trace-and-metrics.png"
+      ],
+      "status": "covered",
+      "provenance": "Actual Agent Operations UI with runs/cost/cache/fallback/latency dashboard"
+    },
+    {
+      "requirement": "Drift report",
+      "pages": [
+        42
+      ],
+      "files": [
+        "required-evidence/20261207-102151/agentops-drift.png"
+      ],
+      "status": "covered",
+      "provenance": "Actual saved drift API response, rendered locally; not a separate drift web UI"
+    },
+    {
+      "requirement": "Retrieval result",
+      "pages": [
+        44
+      ],
+      "files": [
+        "required-evidence/20261207-102151/retrieval-results.png"
+      ],
+      "status": "covered",
+      "provenance": "Actual saved evaluation result, rendered locally"
+    },
+    {
+      "requirement": "Fine-tuning comparison",
+      "pages": [
+        45
+      ],
+      "files": [
+        "required-evidence/20261207-102151/fine-tuning-comparison.png"
+      ],
+      "status": "covered",
+      "provenance": "Actual saved original three-model measurements, rendered locally; reference agreement interpretation applies"
+    }
+  ],
+  "page_checks": [
+    {
+      "page": 1,
+      "file": "01-account.png",
+      "caption_present": true,
+      "image_present": true,
+      "image_within_page": true,
+      "nonuniform_image": true,
+      "source_png_sha256": "6705bbcad5a4ee73bc8d07380b696d64c89f823f8c6947e21a41c34be5eab198",
+      "embedded_pixels": [
+        1440,
+        1050
+      ]
+    },
+    {
+      "page": 2,
+      "file": "02-overview.png",
+      "caption_present": true,
+      "image_present": true,
+      "image_within_page": true,
+      "nonuniform_image": true,
+      "source_png_sha256": "dbff5b0548c759b61d3035efeb595a20082559ca873976a8eaa8fcdaf215691b",
+      "embedded_pixels": [
+        1440,
+        1468
+      ]
+    },
+    {
+      "page": 3,
+      "file": "03-profile.png",
+      "caption_present": true,
+      "image_present": true,
+      "image_within_page": true,
+      "nonuniform_image": true,
+      "source_png_sha256": "dc1215ed83b82194f1b949fcd5e4d216e339e3c6a394d21377b4f4b6aceb86ea",
+      "embedded_pixels": [
+        1440,
+        1050
+      ]
+    },
+    {
+      "page": 4,
+      "file": "04-verdict.png",
+      "caption_present": true,
+      "image_present": true,
+      "image_within_page": true,
+      "nonuniform_image": true,
+      "source_png_sha256": "12ecd0556c24f5cf954952366ee4b922cc428934236e8ed2d525cae52318f2ca",
+      "embedded_pixels": [
+        1440,
+        2436
+      ]
+    },
+    {
+      "page": 5,
+      "file": "05-challenge.png",
+      "caption_present": true,
+      "image_present": true,
+      "image_within_page": true,
+      "nonuniform_image": true,
+      "source_png_sha256": "422092f907c87e3c59ca9ce36b2cf640c82304ca289ed37ffa5f5c566f298f9d",
+      "embedded_pixels": [
+        1440,
+        5067
+      ]
+    },
+    {
+      "page": 6,
+      "file": "06-version-two.png",
+      "caption_present": true,
+      "image_present": true,
+      "image_within_page": true,
+      "nonuniform_image": true,
+      "source_png_sha256": "08f6c0cf814dd4fd6164b707ef55ccd721c0e9cdc9120e1f0113b5bdd833fc33",
+      "embedded_pixels": [
+        1440,
+        2436
+      ]
+    },
+    {
+      "page": 7,
+      "file": "07-history-and-comparison.png",
+      "caption_present": true,
+      "image_present": true,
+      "image_within_page": true,
+      "nonuniform_image": true,
+      "source_png_sha256": "7a63bf4c335cbfebd5a1d7240042ce973b2b812d04099fdefe7042af272fbcff",
+      "embedded_pixels": [
+        1440,
+        1059
+      ]
+    },
+    {
+      "page": 8,
+      "file": "08-discover.png",
+      "caption_present": true,
+      "image_present": true,
+      "image_within_page": true,
+      "nonuniform_image": true,
+      "source_png_sha256": "b75203cf8d1a467ad95de0b80a698af8ce85a31a7d5e1661b051e6bc0483f76e",
+      "embedded_pixels": [
+        1440,
+        2090
+      ]
+    },
+    {
+      "page": 9,
+      "file": "09-evidence.png",
+      "caption_present": true,
+      "image_present": true,
+      "image_within_page": true,
+      "nonuniform_image": true,
+      "source_png_sha256": "79e1fc07dd8ee770a126ebad97bbd21f5f2917dabb24cf44a44e8b166b25cfa8",
+      "embedded_pixels": [
+        1440,
+        3306
+      ]
+    },
+    {
+      "page": 10,
+      "file": "10-agent-activity.png",
+      "caption_present": true,
+      "image_present": true,
+      "image_within_page": true,
+      "nonuniform_image": true,
+      "source_png_sha256": "1a0ea069eb681a0c166c5b2c923509b6c5d4798cb401f21d7fe053a54bc8e83c",
+      "embedded_pixels": [
+        1440,
+        1549
+      ]
+    },
+    {
+      "page": 11,
+      "file": "11-mobile-overview.png",
+      "caption_present": true,
+      "image_present": true,
+      "image_within_page": true,
+      "nonuniform_image": true,
+      "source_png_sha256": "cdc25227ca61843c3da8ed3a67b8963638a8d408a20fad595f3783186b9f458b",
+      "embedded_pixels": [
+        390,
+        1829
+      ]
+    },
+    {
+      "page": 12,
+      "file": "12-budget-approval.png",
+      "caption_present": true,
+      "image_present": true,
+      "image_within_page": true,
+      "nonuniform_image": true,
+      "source_png_sha256": "4adc1ad95296bdeefbfafe929f424de4c9c29eb55ff9bb6d570c70457fce5d77",
+      "embedded_pixels": [
+        1440,
+        1719
+      ]
+    },
+    {
+      "page": 13,
+      "file": "13-source-refresh.png",
+      "caption_present": true,
+      "image_present": true,
+      "image_within_page": true,
+      "nonuniform_image": true,
+      "source_png_sha256": "a0942d362a65109aa7bf1b9516e4d8a0b34fdc8139f4e2001e9ef73c3a124044",
+      "embedded_pixels": [
+        1440,
+        2677
+      ]
+    },
+    {
+      "page": 14,
+      "file": "14-cooking-discovery.png",
+      "caption_present": true,
+      "image_present": true,
+      "image_within_page": true,
+      "nonuniform_image": true,
+      "source_png_sha256": "a33e9ce23cc583550f1b6e1eb48d3bab099c9df340e8a80f10bd3ea299a09434",
+      "embedded_pixels": [
+        1440,
+        2064
+      ]
+    },
+    {
+      "page": 15,
+      "file": "15-jenkins-pipeline.png",
+      "caption_present": true,
+      "image_present": true,
+      "image_within_page": true,
+      "nonuniform_image": true,
+      "source_png_sha256": "81588fe27950df42e99406e450eab23e74321460cabe552a41797baaa6490a03",
+      "embedded_pixels": [
+        1800,
+        1162
+      ]
+    },
+    {
+      "page": 16,
+      "file": "16-jenkins-failing-gate.png",
+      "caption_present": true,
+      "image_present": true,
+      "image_within_page": true,
+      "nonuniform_image": true,
+      "source_png_sha256": "80e1a3819ad8bca2f9da621a3adef6f9979335b08b168db90de0303ca9e7a9a9",
+      "embedded_pixels": [
+        1800,
+        1100
+      ]
+    },
+    {
+      "page": 17,
+      "file": "17-jenkins-delivery.png",
+      "caption_present": true,
+      "image_present": true,
+      "image_within_page": true,
+      "nonuniform_image": true,
+      "source_png_sha256": "d0c17fb89959fadb9fbba829c095db94556c749ce7b6f50d40b348366ed4bacd",
+      "embedded_pixels": [
+        1800,
+        1100
+      ]
+    },
+    {
+      "page": 18,
+      "file": "18-jenkins-nightly.png",
+      "caption_present": true,
+      "image_present": true,
+      "image_within_page": true,
+      "nonuniform_image": true,
+      "source_png_sha256": "407309db3a6fe16308ddeeb932761536fe58654c0ef9e96d1996cc7abfcfb5fe",
+      "embedded_pixels": [
+        1800,
+        1100
+      ]
+    },
+    {
+      "page": 19,
+      "file": "model-acceptance/20261207-095422/01-overview.png",
+      "caption_present": true,
+      "image_present": true,
+      "image_within_page": true,
+      "nonuniform_image": true,
+      "source_png_sha256": "a1550ae71979a8fefdf1d83d057805ac6d2024093766035da75b763da7973241",
+      "embedded_pixels": [
+        1440,
+        1387
+      ]
+    },
+    {
+      "page": 20,
+      "file": "model-acceptance/20261207-095422/03-verdict.png",
+      "caption_present": true,
+      "image_present": true,
+      "image_within_page": true,
+      "nonuniform_image": true,
+      "source_png_sha256": "3e2c2fe788b8feeed873f9f1003aeaacffa03631f98315074924c1c2485caeba",
+      "embedded_pixels": [
+        1440,
+        2556
+      ]
+    },
+    {
+      "page": 21,
+      "file": "model-acceptance/20261207-095422/04-challenge.png",
+      "caption_present": true,
+      "image_present": true,
+      "image_within_page": true,
+      "nonuniform_image": true,
+      "source_png_sha256": "5de5853c5078ea223722df86c9b1278f5e238b60b7fd0741dbf3e019a1a84711",
+      "embedded_pixels": [
+        1440,
+        5255
+      ]
+    },
+    {
+      "page": 22,
+      "file": "model-acceptance/20261207-095422/05-version-two.png",
+      "caption_present": true,
+      "image_present": true,
+      "image_within_page": true,
+      "nonuniform_image": true,
+      "source_png_sha256": "5a49df2087e6acb4ac5132ef489801388fbf35ead938ba14f4b93625a692db77",
+      "embedded_pixels": [
+        1440,
+        2608
+      ]
+    },
+    {
+      "page": 23,
+      "file": "model-acceptance/20261207-095422/06-history.png",
+      "caption_present": true,
+      "image_present": true,
+      "image_within_page": true,
+      "nonuniform_image": true,
+      "source_png_sha256": "70f2fde4e989ba36927b4876bbe8bba557b459288a3e694dc00e5b51f0d66043",
+      "embedded_pixels": [
+        1440,
+        1100
+      ]
+    },
+    {
+      "page": 24,
+      "file": "model-acceptance/20261207-095422/07-trace-and-metrics.png",
+      "caption_present": true,
+      "image_present": true,
+      "image_within_page": true,
+      "nonuniform_image": true,
+      "source_png_sha256": "cc60488e6c97ca5207a1cbcddc9364ccf965975183f4f2ac5f1d546b4e5be0cc",
+      "embedded_pixels": [
+        1440,
+        1565
+      ]
+    },
+    {
+      "page": 25,
+      "file": "model-acceptance/20261207-094336/failure.png",
+      "caption_present": true,
+      "image_present": true,
+      "image_within_page": true,
+      "nonuniform_image": true,
+      "source_png_sha256": "cc09bad3b94971753efded9234822f1377a895b4a2963482dc839ca977905c2a",
+      "embedded_pixels": [
+        1440,
+        1559
+      ]
+    },
+    {
+      "page": 26,
+      "file": "verdict-calibration/20261207-094245/run-summary.png",
+      "caption_present": true,
+      "image_present": true,
+      "image_within_page": true,
+      "nonuniform_image": true,
+      "source_png_sha256": "86f76bcc946d45edc9efcda0a9cba7544fba9bc3841fe231c221d5e18d30b599",
+      "embedded_pixels": [
+        1400,
+        1158
+      ]
+    },
+    {
+      "page": 27,
+      "file": "verdict-calibration/20261207-094245/comparison.png",
+      "caption_present": true,
+      "image_present": true,
+      "image_within_page": true,
+      "nonuniform_image": true,
+      "source_png_sha256": "7689e2fcce59e3c924d6ea6b746c938b1a3c431e383878fe89d46b541feac604",
+      "embedded_pixels": [
+        1400,
+        3804
+      ]
+    },
+    {
+      "page": 28,
+      "file": "delivery/20261207-101048/jenkins-28.png",
+      "caption_present": true,
+      "image_present": true,
+      "image_within_page": true,
+      "nonuniform_image": true,
+      "source_png_sha256": "86e03c2d9fc794405499ab9316c8284cbf92d318217622435db9a4d24f9155d8",
+      "embedded_pixels": [
+        1600,
+        1037
+      ]
+    },
+    {
+      "page": 29,
+      "file": "delivery/20261207-101048/jenkins-29.png",
+      "caption_present": true,
+      "image_present": true,
+      "image_within_page": true,
+      "nonuniform_image": true,
+      "source_png_sha256": "bd08c8ee5aa20f2afbb80f1405a46c8b0ac5eb42535b8f7984f2f5cf8fb9352a",
+      "embedded_pixels": [
+        1600,
+        1000
+      ]
+    },
+    {
+      "page": 30,
+      "file": "delivery/20261207-101207/jenkins-30.png",
+      "caption_present": true,
+      "image_present": true,
+      "image_within_page": true,
+      "nonuniform_image": true,
+      "source_png_sha256": "c4c075938d14831ce513717be2463a0d3e3b6b2aff8a43428c2ba3afd7293c49",
+      "embedded_pixels": [
+        1600,
+        1208
+      ]
+    },
+    {
+      "page": 31,
+      "file": "platform/20261207-001001/deployments.png",
+      "caption_present": true,
+      "image_present": true,
+      "image_within_page": true,
+      "nonuniform_image": true,
+      "source_png_sha256": "55cdfcde8b8778cfe0de04a33225b93386507578f7639988e10352993a65b061",
+      "embedded_pixels": [
+        1700,
+        1100
+      ]
+    },
+    {
+      "page": 32,
+      "file": "platform/20261207-001001/model-rollout.png",
+      "caption_present": true,
+      "image_present": true,
+      "image_within_page": true,
+      "nonuniform_image": true,
+      "source_png_sha256": "dd6a497c6c7d6020a5d3631de77ebd51c889cb3ab16f0eb6a4723863ad23bdbc",
+      "embedded_pixels": [
+        1700,
+        1100
+      ]
+    },
+    {
+      "page": 33,
+      "file": "platform/20261207-001001/network-policies.png",
+      "caption_present": true,
+      "image_present": true,
+      "image_within_page": true,
+      "nonuniform_image": true,
+      "source_png_sha256": "651c520f8ea71344c972bcf297fa97993efd6e0928ddef493965c76dee2f6b04",
+      "embedded_pixels": [
+        1700,
+        1672
+      ]
+    },
+    {
+      "page": 34,
+      "file": "platform/20261207-001001/pods.png",
+      "caption_present": true,
+      "image_present": true,
+      "image_within_page": true,
+      "nonuniform_image": true,
+      "source_png_sha256": "5f48cbb41c2b85bd871f35ca4ee1cf3bc3582535dfafe76e83d051590725f66c",
+      "embedded_pixels": [
+        1700,
+        1100
+      ]
+    },
+    {
+      "page": 35,
+      "file": "platform/20261207-001001/tools-public-egress.png",
+      "caption_present": true,
+      "image_present": true,
+      "image_within_page": true,
+      "nonuniform_image": true,
+      "source_png_sha256": "808bdc859a51d2f073783a38403010beec71f35cbf904b86c2922d70ac8d6eea",
+      "embedded_pixels": [
+        1700,
+        1100
+      ]
+    },
+    {
+      "page": 36,
+      "file": "platform/20261207-001001/verdict-public-egress.png",
+      "caption_present": true,
+      "image_present": true,
+      "image_within_page": true,
+      "nonuniform_image": true,
+      "source_png_sha256": "b0452c98f21a0c55f01903eafb57c90295bc296f61b015cfb525eb3374003283",
+      "embedded_pixels": [
+        1700,
+        1100
+      ]
+    },
+    {
+      "page": 37,
+      "file": "required-evidence/20261207-102151/protected-main.png",
+      "caption_present": true,
+      "image_present": true,
+      "image_within_page": true,
+      "nonuniform_image": true,
+      "source_png_sha256": "5cfa34bee7d50be22cb33c223bd7b8f7bfbea28e36e73c5c2f636a7f27bb7c9b",
+      "embedded_pixels": [
+        1600,
+        1000
+      ]
+    },
+    {
+      "page": 38,
+      "file": "required-evidence/20261207-102151/checked-pull-request.png",
+      "caption_present": true,
+      "image_present": true,
+      "image_within_page": true,
+      "nonuniform_image": true,
+      "source_png_sha256": "395be67d29c7c995ba677c456003172ec2ed2e87a4e489a694ca2449b31e3def",
+      "embedded_pixels": [
+        1600,
+        1000
+      ]
+    },
+    {
+      "page": 39,
+      "file": "required-evidence/20261207-102151/actions-green.png",
+      "caption_present": true,
+      "image_present": true,
+      "image_within_page": true,
+      "nonuniform_image": true,
+      "source_png_sha256": "ce3eb5ab1009a9075d536ec30224b0a223a3d7e2a4f8d50c46f42bc4dbecf2b5",
+      "embedded_pixels": [
+        1600,
+        1000
+      ]
+    },
+    {
+      "page": 40,
+      "file": "required-evidence/20261207-102151/actions-failed.png",
+      "caption_present": true,
+      "image_present": true,
+      "image_within_page": true,
+      "nonuniform_image": true,
+      "source_png_sha256": "1c4b120c4854a22e8f89a95eea1df4e834775b10c5a5eac5b1845788575f37d0",
+      "embedded_pixels": [
+        1600,
+        1000
+      ]
+    },
+    {
+      "page": 41,
+      "file": "required-evidence/20261207-102151/agentops-metrics.png",
+      "caption_present": true,
+      "image_present": true,
+      "image_within_page": true,
+      "nonuniform_image": true,
+      "source_png_sha256": "f7771e9e764b9580d7d278eb6eee4e8f4542b6000c1a0db14f33c811adf07ea0",
+      "embedded_pixels": [
+        1600,
+        1000
+      ]
+    },
+    {
+      "page": 42,
+      "file": "required-evidence/20261207-102151/agentops-drift.png",
+      "caption_present": true,
+      "image_present": true,
+      "image_within_page": true,
+      "nonuniform_image": true,
+      "source_png_sha256": "2717c5a99f0debf4490bee840f5fd22839251ae44f335cb4f8c3afee6938373e",
+      "embedded_pixels": [
+        1600,
+        1000
+      ]
+    },
+    {
+      "page": 43,
+      "file": "required-evidence/20261207-102151/rollout-rollback.png",
+      "caption_present": true,
+      "image_present": true,
+      "image_within_page": true,
+      "nonuniform_image": true,
+      "source_png_sha256": "dd6fd9ed0417414c528cd3b755a96426475eae7112a0352c6a8f3e0d57551e89",
+      "embedded_pixels": [
+        1600,
+        1000
+      ]
+    },
+    {
+      "page": 44,
+      "file": "required-evidence/20261207-102151/retrieval-results.png",
+      "caption_present": true,
+      "image_present": true,
+      "image_within_page": true,
+      "nonuniform_image": true,
+      "source_png_sha256": "26cf621ffe47d28707d8428c25e6b73ed8f69d67fc6bc54c72dade84c0c40297",
+      "embedded_pixels": [
+        1600,
+        1255
+      ]
+    },
+    {
+      "page": 45,
+      "file": "required-evidence/20261207-102151/fine-tuning-comparison.png",
+      "caption_present": true,
+      "image_present": true,
+      "image_within_page": true,
+      "nonuniform_image": true,
+      "source_png_sha256": "b4def7cf889ca06a4825b94383653e7f763bb49eef10dc1a820a33b21a40cc0d",
+      "embedded_pixels": [
+        1600,
+        1000
+      ]
+    },
+    {
+      "page": 46,
+      "file": "conflict/20261207-113845/before.png",
+      "caption_present": true,
+      "image_present": true,
+      "image_within_page": true,
+      "nonuniform_image": true,
+      "source_png_sha256": "5d7c76468e60bc81d0af03b2fdf640dace24b03ab3930d66f87fa882afe43c0b",
+      "embedded_pixels": [
+        1600,
+        1100
+      ]
+    },
+    {
+      "page": 47,
+      "file": "conflict/20261207-113845/after.png",
+      "caption_present": true,
+      "image_present": true,
+      "image_within_page": true,
+      "nonuniform_image": true,
+      "source_png_sha256": "9ade99ab0ffe3b5fc18309021f6bcf93a7173d6ade1becfe62e38701ba23be11",
+      "embedded_pixels": [
+        1600,
+        1100
+      ]
+    },
+    {
+      "page": 48,
+      "file": "discover-model/20261207-111430/failure.png",
+      "caption_present": true,
+      "image_present": true,
+      "image_within_page": true,
+      "nonuniform_image": true,
+      "source_png_sha256": "c7acea92831827f6db52f888fc0d3f5fabe5b689a4764c35430e36999a69b954",
+      "embedded_pixels": [
+        1440,
+        1148
+      ]
+    },
+    {
+      "page": 49,
+      "file": "discover-model/20261207-131225/failure.png",
+      "caption_present": true,
+      "image_present": true,
+      "image_within_page": true,
+      "nonuniform_image": true,
+      "source_png_sha256": "8816df837e6f1f30848e76bae81bbbdbba734ff13dff496e2f43c7e4c62e4bba",
+      "embedded_pixels": [
+        1440,
+        1418
+      ]
+    },
+    {
+      "page": 50,
+      "file": "discover-model/20261207-182349/02-model-discover-results.png",
+      "caption_present": true,
+      "image_present": true,
+      "image_within_page": true,
+      "nonuniform_image": true,
+      "source_png_sha256": "8eecf564be070d9c32206a96d7ed9fce68e8cd04de9ee4026421589283a314f7",
+      "embedded_pixels": [
+        1440,
+        2115
+      ]
+    },
+    {
+      "page": 51,
+      "file": "discover-model/20261207-182349/03-develop-generated-idea.png",
+      "caption_present": true,
+      "image_present": true,
+      "image_within_page": true,
+      "nonuniform_image": true,
+      "source_png_sha256": "daee066240f28b575327c372a0f994ef06a0b537da6531ffb714ad85a20b9fed",
+      "embedded_pixels": [
+        1440,
+        1100
+      ]
+    },
+    {
+      "page": 52,
+      "file": "discover-model/20261207-182349/04-generated-idea-history.png",
+      "caption_present": true,
+      "image_present": true,
+      "image_within_page": true,
+      "nonuniform_image": true,
+      "source_png_sha256": "3edb7af3e60d67775a5cae7b7bcf400232bffcd4eabca3a7c3a32ead831cd9f9",
+      "embedded_pixels": [
+        1440,
+        1100
+      ]
+    },
+    {
+      "page": 53,
+      "file": "discover-model/20261207-182349/05-discovery-trace.png",
+      "caption_present": true,
+      "image_present": true,
+      "image_within_page": true,
+      "nonuniform_image": true,
+      "source_png_sha256": "543a8596b169424f069173ef14f84fd59653ba1d85a4937e7d2447c00e0d49f7",
+      "embedded_pixels": [
+        1440,
+        2004
+      ]
+    },
+    {
+      "page": 54,
+      "file": "delivery/20261207-180039/jenkins-40.png",
+      "caption_present": true,
+      "image_present": true,
+      "image_within_page": true,
+      "nonuniform_image": true,
+      "source_png_sha256": "324fc29a6f22ded7cb6114338aa5929377a967fe354b1afec2a5e830520af195",
+      "embedded_pixels": [
+        1600,
+        1053
+      ]
+    },
+    {
+      "page": 55,
+      "file": "delivery/20261207-183422/jenkins-41.png",
+      "caption_present": true,
+      "image_present": true,
+      "image_within_page": true,
+      "nonuniform_image": true,
+      "source_png_sha256": "3e0192a13dfcd730934dfc40d5589491aacb8bc4fcf4939adf535090b19b7fd1",
+      "embedded_pixels": [
+        1600,
+        1022
+      ]
+    },
+    {
+      "page": 56,
+      "file": "submission-audit/20261207-192612/pods-ready.png",
+      "caption_present": true,
+      "image_present": true,
+      "image_within_page": true,
+      "nonuniform_image": true,
+      "source_png_sha256": "65876c2c9e10db912ecb3305590c06f0d2cf56d7e52b6aeba8ee9e8830d15b80",
+      "embedded_pixels": [
+        1500,
+        1100
+      ]
+    }
+  ]
+}

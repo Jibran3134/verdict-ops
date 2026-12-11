@@ -1,0 +1,86 @@
+{
+  "archive": "artifacts\\VerdictOps-Submission-2026-12-06-v2.zip",
+  "sha256": "df8419f2849d1cb41bab464399c6b07dae8ab9f45c3b2607794316c3ed7fcd26",
+  "files": 125,
+  "report_pages": 10,
+  "appendix_pages": 49,
+  "contribution_pages": 1,
+  "prior_archives_preserved": {
+    "artifacts\\i243134_i243176_C.zip": "50e76d798d9a3f3a6afe305ef72d69af0fa1a8a48579744d270e775fe3b8d5fa",
+    "artifacts\\VerdictOps-Submission-2026-12-06.zip": "5eab5b4fba690a8ef5ea0f98cbb1609cb13903d9a15e0acd06f9f2919f363d80"
+  },
+  "publication": {
+    "observed_at_Asia_Karachi": "2026-12-06T15:32:44.734795+05:00",
+    "repository": "https://github.com/Jibran3134/verdict-ops",
+    "main_commit": "97ed1df7e3cb9b76c9a599ef06deeceb455db836",
+    "publication_pr": 61,
+    "main_required_checks": "SUCCESS",
+    "main_required_checks_run": 47798567810,
+    "required_checks": [
+      "backend",
+      "frontend",
+      "containers"
+    ],
+    "jenkins_delivery": {
+      "number": 38,
+      "result": "SUCCESS",
+      "revision": "97ed1df7e3cb9b76c9a599ef06deeceb455db836",
+      "stages": [
+        {
+          "name": "Checkout",
+          "status": "SUCCESS"
+        },
+        {
+          "name": "Backend and retrieval gate",
+          "status": "SUCCESS"
+        },
+        {
+          "name": "Frontend",
+          "status": "SUCCESS"
+        },
+        {
+          "name": "Build module images",
+          "status": "SUCCESS"
+        },
+        {
+          "name": "Image vulnerability gate",
+          "status": "SUCCESS"
+        },
+        {
+          "name": "Push immutable images",
+          "status": "SUCCESS"
+        },
+        {
+          "name": "Deploy and smoke test",
+          "status": "SUCCESS"
+        },
+        {
+          "name": "Nightly ingestion and live evaluation",
+          "status": "NOT_EXECUTED"
+        },
+        {
+          "name": "Declarative: Post Actions",
+          "status": "SUCCESS"
+        }
+      ]
+    },
+    "earlier_verification": {
+      "jenkins": 37,
+      "result": "SUCCESS",
+      "deploy_parameter": false,
+      "scope": "Verification only; deployment stages were correctly skipped"
+    },
+    "development_identity": "Jibran3134: platform/browser/report follow-up",
+    "remaining": [
+      "Current model-mode Discover browser completion requires adequate Groq quota",
+      "Students enter actual hours and their own signatures",
+      "Verify private repository grader access"
+    ],
+    "scope": "CI and delivery checkpoints; no full current Discover acceptance or model-quality improvement claimed",
+    "reviews": {
+      "Jibran_PR51": 6216619263,
+      "Alishba_PR57": 6217910646,
+      "scope": "Actual explicitly authorized COMMENTED post-merge findings; Alishba relay disclosed"
+    }
+  }
+}

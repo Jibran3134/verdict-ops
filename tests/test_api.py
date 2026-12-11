@@ -142,3 +142,12 @@ def test_sse_is_owned_and_replayable(client, repo):
     assert (
         client.get(f"/api/runs/{run_id}/events", headers={"Last-Event-ID": "not-a-number"}).status_code == 400
     )
+
+
+def test_discover_sets_multi_stage_token_and_step_limits(client):
+    register(client)
+    run_id = client.post("/api/discover", json={"niche": "python tools", "budget_usd": 0.05}).json()["run_id"]
+    run = client.get(f"/api/runs/{run_id}").json()
+    assert run["limits"]["cost"] == 0.05
+    assert run["limits"]["tokens"] == 80000
+    assert run["limits"]["steps"] == 80

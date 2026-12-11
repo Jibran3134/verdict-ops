@@ -1,0 +1,379 @@
+{
+  "scope": "Actual successful model-inclusive delivery; not a scorer-accuracy claim",
+  "build": {
+    "_class": "org.jenkinsci.plugins.workflow.job.WorkflowRun",
+    "actions": [
+      {
+        "_class": "hudson.model.CauseAction"
+      },
+      {},
+      {
+        "_class": "hudson.model.ParametersAction"
+      },
+      {},
+      {
+        "_class": "hudson.plugins.git.util.BuildData",
+        "lastBuiltRevision": {
+          "SHA1": "160f0f261e3b947a4dc1641c146d762b5f02b4cf"
+        }
+      },
+      {},
+      {
+        "_class": "org.jenkinsci.plugins.workflow.libs.LibrariesAction"
+      },
+      {},
+      {
+        "_class": "org.jenkinsci.plugins.workflow.cps.EnvActionImpl"
+      },
+      {
+        "_class": "hudson.tasks.junit.TestResultAction"
+      },
+      {},
+      {},
+      {},
+      {},
+      {
+        "_class": "org.jenkinsci.plugins.displayurlapi.actions.RunDisplayAction"
+      },
+      {
+        "_class": "org.jenkinsci.plugins.pipeline.modeldefinition.actions.RestartDeclarativePipelineAction"
+      },
+      {},
+      {
+        "_class": "org.jenkinsci.plugins.workflow.job.views.FlowGraphAction"
+      },
+      {},
+      {}
+    ],
+    "building": false,
+    "duration": 430507,
+    "number": 25,
+    "result": "SUCCESS",
+    "url": "http://localhost:8090/job/verdictops/25/"
+  },
+  "release.json": {
+    "tag": "160f0f261e3b",
+    "registry": "localhost:5055",
+    "previous_images": {
+      "gateway": "localhost:5055/verdictops-gateway:c59b8d0990cd",
+      "profile": "localhost:5055/verdictops-profile:c59b8d0990cd",
+      "orchestrator": "localhost:5055/verdictops-orchestrator:c59b8d0990cd",
+      "scouts": "localhost:5055/verdictops-scouts:c59b8d0990cd",
+      "tools": "localhost:5055/verdictops-tools:c59b8d0990cd",
+      "kb": "localhost:5055/verdictops-kb:c59b8d0990cd",
+      "analyst": "localhost:5055/verdictops-analyst:c59b8d0990cd",
+      "ideation": "localhost:5055/verdictops-ideation:c59b8d0990cd",
+      "validators": "localhost:5055/verdictops-validators:c59b8d0990cd",
+      "scorer": "localhost:5055/verdictops-scorer:c59b8d0990cd",
+      "verdict": "localhost:5055/verdictops-verdict:c59b8d0990cd",
+      "critic": "localhost:5055/verdictops-critic:c59b8d0990cd",
+      "agentops": "localhost:5055/verdictops-agentops:c59b8d0990cd",
+      "ingestion": "localhost:5055/verdictops-ingestion:c59b8d0990cd",
+      "ui": "localhost:5055/verdictops-ui:c59b8d0990cd",
+      "model-runtime": "localhost:5055/verdictops-model-runtime:c59b8d0990cd"
+    },
+    "status": "deployed_and_smoke_passed"
+  },
+  "smoke.json": {
+    "run_id": "run_f4e8c8b72961655e1a1c",
+    "model_mode": "local",
+    "status": "passed",
+    "result": {
+      "run_id": "run_f4e8c8b72961655e1a1c",
+      "status": "completed",
+      "kind": "validate",
+      "stage": "complete",
+      "result": {
+        "verdict": "INSUFFICIENT_EVIDENCE",
+        "stability": "STABLE",
+        "score": null,
+        "confidence": 0.0,
+        "gates": {
+          "evidence": {
+            "status": "fail",
+            "reason": "8 independent sources across 1 platforms"
+          },
+          "feasibility": {
+            "status": "not_checked",
+            "reason": "Earlier gate stopped evaluation"
+          },
+          "risk": {
+            "status": "not_checked",
+            "reason": "Earlier gate stopped evaluation"
+          },
+          "duplicate": {
+            "status": "not_checked",
+            "reason": "Earlier gate stopped evaluation"
+          }
+        },
+        "scores": [
+          {
+            "dimension": "demand_pain",
+            "score": null,
+            "confidence": 0.0,
+            "evidence_ids": [],
+            "features": {},
+            "reason": "Model unavailable, unsupported, or invalid after retry/fallback.",
+            "rubric_version": "v1",
+            "model": "computed-features-v1"
+          },
+          {
+            "dimension": "competition",
+            "score": 1.0,
+            "confidence": 0.7,
+            "evidence_ids": [
+              "card_2a60281959994fde#c0",
+              "card_abfb32df625a1cf1#c0",
+              "card_1cea1c84035cb109#c0",
+              "card_162756e3610866dc#c0",
+              "card_af11bfff45a4254e#c0",
+              "card_4013cfa01fe453ef#c0"
+            ],
+            "features": {
+              "independent_sources": 8.0,
+              "products": 0.0,
+              "pain_items": 8.0
+            },
+            "reason": "The supplied evidence consists of multiple Stack Exchange questions and answers that discuss Python generators, yield syntax, and related debugging topics. These indicate that there is a substantial body of existing content and tools addressing the same niche. Therefore, the market is crowded with direct competitors, warranting a score of 1 on the rubric.",
+            "rubric_version": "v1",
+            "model": "openai/gpt-oss-20b"
+          },
+          {
+            "dimension": "differentiation",
+            "score": null,
+            "confidence": 0.0,
+            "evidence_ids": [],
+            "features": {},
+            "reason": "Model unavailable, unsupported, or invalid after retry/fallback.",
+            "rubric_version": "v1",
+            "model": "computed-features-v1"
+          },
+          {
+            "dimension": "feasibility",
+            "score": null,
+            "confidence": 0.0,
+            "evidence_ids": [],
+            "features": {},
+            "reason": "Model unavailable, unsupported, or invalid after retry/fallback.",
+            "rubric_version": "v1",
+            "model": "computed-features-v1"
+          },
+          {
+            "dimension": "risk",
+            "score": null,
+            "confidence": 0.0,
+            "evidence_ids": [],
+            "features": {},
+            "reason": "Model unavailable, unsupported, or invalid after retry/fallback.",
+            "rubric_version": "v1",
+            "model": "computed-features-v1"
+          },
+          {
+            "dimension": "learning",
+            "score": null,
+            "confidence": 0.0,
+            "evidence_ids": [],
+            "features": {},
+            "reason": "Model unavailable, unsupported, or invalid after retry/fallback.",
+            "rubric_version": "v1",
+            "model": "computed-features-v1"
+          }
+        ],
+        "weights": {
+          "demand_pain": 10.0,
+          "competition": 10.0,
+          "differentiation": 15.0,
+          "feasibility": 35.0,
+          "risk": 10.0,
+          "learning": 20.0
+        },
+        "thresholds": {
+          "T_go": 70.0,
+          "T_no": 50.0,
+          "floor": 1.5
+        },
+        "reason": "Need at least 3 independent sources across at least 2 platforms.",
+        "versions": {
+          "engine": "engine-v1",
+          "rubrics": "v1",
+          "profile": 1,
+          "model": "scorer-natural-v4-reviewed",
+          "evidence_snapshot": "6635d7f59c618286078e5d0110892ef0745ba2ac9fcf2e966725c351b9003a04",
+          "input_fingerprint": "28c07f80fca75acb9c4a1afaf94240f43bdfbc8b53ec9f92d94852c32dbe30cc"
+        },
+        "sensitivity": {
+          "runs": 0,
+          "flipped": 0,
+          "changes": []
+        },
+        "what_would_make_go": [],
+        "blocking_requirements": [
+          "Need at least 3 independent sources across at least 2 platforms."
+        ],
+        "evidence": [
+          {
+            "evidence_id": "card_2a60281959994fde#c0",
+            "card_id": "card_2a60281959994fde",
+            "name": "Difference between Python's Generators and Iterators",
+            "quote": "Difference between Python's Generators and Iterators\n What is the difference between iterators and generators? Some examples for when you would use each case would be helpful.\nSource: Stack Overflow. License: CC BY-SA 3.0",
+            "source": "stackexchange",
+            "url": "https://stackoverflow.com/questions/2776829/difference-between-pythons-generators-and-iterators",
+            "independent_key": "stackoverflow:2776829",
+            "published_at": "2010-05-05T21:14:08+00:00",
+            "fetched_at": "2026-11-28T22:44:35.751151+00:00",
+            "niche_tags": [
+              "developer-tools"
+            ],
+            "relevance": 0.034522,
+            "kind": "question"
+          },
+          {
+            "evidence_id": "card_abfb32df625a1cf1#c0",
+            "card_id": "card_abfb32df625a1cf1",
+            "name": "In practice, what are the main uses for the \"yield from\" syntax in Python 3.3?",
+            "quote": "In practice, what are the main uses for the \"yield from\" syntax in Python 3.3?\n I'm having a hard time wrapping my brain around  PEP 380 . \n \n What are the situations where  yield from  is useful? \n What is the classic use case? \n Why is it compared to micro-threads? \n \n So far I have used generators, but never really used coroutines (introduced by  PEP-342 ). Despite some similarities, generators and coroutines are basically two different concepts. Understanding coroutines (not only generators) is the key to understanding the new syntax. \n IMHO  coroutines are the most obscure Python feature , most books make it look useless and uninteresting. \n \n Thanks for the great answers, but special thanks to  agf  and his comment linking to  David Beazley presentations .\nSource: Stack Overflow. License: CC BY-SA 4.0",
+            "source": "stackexchange",
+            "url": "https://stackoverflow.com/questions/9708902/in-practice-what-are-the-main-uses-for-the-yield-from-syntax-in-python-3-3",
+            "independent_key": "stackoverflow:9708902",
+            "published_at": "2012-03-14T19:33:41+00:00",
+            "fetched_at": "2026-11-28T22:44:36.481597+00:00",
+            "niche_tags": [
+              "developer-tools"
+            ],
+            "relevance": 0.032778,
+            "kind": "question"
+          },
+          {
+            "evidence_id": "card_1cea1c84035cb109#c0",
+            "card_id": "card_1cea1c84035cb109",
+            "name": "Hidden features of Python",
+            "quote": "Hidden features of Python\n What are the lesser-known but useful features of the Python programming language? \n \n Try to limit answers to Python core. \n One feature per answer. \n Give an example and short description of the feature, not just a link to documentation. \n Label the feature using a title as the first line. \n \n Quick links to answers: \n \n  Argument Unpacking  \n  Braces  \n  Chaining Comparison Operators  \n  Decorators  \n  Default Argument Gotchas / Dangers of Mutable Default arguments  \n  Descriptors  \n  Dictionary default  .get  value  \n  Docstring Tests  \n  Ellipsis Slicing Syntax  \n  Enumeration  \n  For/else  \n  Function as iter() argument  \n  Generator expressions  \n   import this   \n  In Place Value Swapping  \n  List stepping  \n   __missing__  items  \n  Multi-line Regex  \n  Named string formatting  \n  Nested list/generator comprehensions  \n  New types at runtime  \n   .pth  files  \n  ROT13 Encoding  \n  Regex Debugging  \n  Sending to Generators  \n  Tab Completion in Interactive Interpreter  \n  Ternary Expression  \n   try/except/else   \n  Unpacking+ print()  function  \n   ",
+            "source": "stackexchange",
+            "url": "https://stackoverflow.com/questions/101268/hidden-features-of-python",
+            "independent_key": "stackoverflow:101268",
+            "published_at": "2008-09-19T11:50:36+00:00",
+            "fetched_at": "2026-11-28T22:44:30.861755+00:00",
+            "niche_tags": [
+              "developer-tools"
+            ],
+            "relevance": 0.028921,
+            "kind": "question"
+          },
+          {
+            "evidence_id": "card_162756e3610866dc#c0",
+            "card_id": "card_162756e3610866dc",
+            "name": "Which exception should I raise on bad/illegal argument combinations in Python?",
+            "quote": "Which exception should I raise on bad/illegal argument combinations in Python?\n I was wondering about the best practices for indicating invalid argument combinations in Python. I've come across a few situations where you have a function like so: \n\n  def import_to_orm(name, save=False, recurse=False):\n    \"\"\"\n    :param name: Name of some external entity to import.\n    :param save: Save the ORM object before returning.\n    :param recurse: Attempt to import associated objects as well. Because you\n        need the original object to have a key to relate to, save must be\n        `True` for recurse to be `True`.\n    :raise BadValueError: If `recurse and not save`.\n    :return: The ORM object.\n    \"\"\"\n    pass\n  \n\n The only annoyance with this is that every package has its own, usually slightly differing  BadValueError . I know that in Java there exists  java.lang.IllegalArgumentException  -- is it well understood that everybody will be creating their own  BadValueError s in Python or is there another, preferred method?\nSource: Stack Overflow. License: CC BY-SA",
+            "source": "stackexchange",
+            "url": "https://stackoverflow.com/questions/256222/which-exception-should-i-raise-on-bad-illegal-argument-combinations-in-python",
+            "independent_key": "stackoverflow:256222",
+            "published_at": "2008-11-01T23:02:36+00:00",
+            "fetched_at": "2026-11-28T22:44:34.673990+00:00",
+            "niche_tags": [
+              "developer-tools"
+            ],
+            "relevance": 0.0236,
+            "kind": "question"
+          },
+          {
+            "evidence_id": "card_af11bfff45a4254e#c0",
+            "card_id": "card_af11bfff45a4254e",
+            "name": "What does the \"yield\" keyword do in Python?",
+            "quote": "What does the \"yield\" keyword do in Python?\n What functionality does the   yield   keyword in Python provide? \n For example, I'm trying to understand this code  1  : \n  def _get_child_candidates(self, distance, min_dist, max_dist):\n    if self._leftchild and distance - max_dist < self._median:\n        yield self._leftchild\n    if self._rightchild and distance + max_dist >= self._median:\n        yield self._rightchild  \n  \n And this is the caller: \n  result, candidates = [], [self]\nwhile candidates:\n    node = candidates.pop()\n    distance = node._get_dist(obj)\n    if distance <= max_dist and distance >= min_dist:\n        result.extend(node._values)\n    candidates.extend(node._get_child_candidates(distance, min_dist, max_dist))\nreturn result\n  \n What happens when the method  _get_child_candidates  is called?\nIs a list returned? A single element? Is it called again? When will subsequent calls stop? \n\n \n \n1. This piece of code was written by Jochen Schulz (jrschulz), who made a great Python library for metric spaces. This is the link to the complete source:  Module mspace .\nSource: stac",
+            "source": "stackexchange",
+            "url": "https://stackoverflow.com/questions/231767/what-does-the-yield-keyword-do-in-python",
+            "independent_key": "stackoverflow:231767",
+            "published_at": "2008-10-23T22:21:11+00:00",
+            "fetched_at": "2026-12-06T18:00:22.614095+00:00",
+            "niche_tags": [
+              "developer-tools"
+            ],
+            "relevance": 0.022001,
+            "kind": "question"
+          },
+          {
+            "evidence_id": "card_4013cfa01fe453ef#c0",
+            "card_id": "card_4013cfa01fe453ef",
+            "name": "Manually raising (throwing) an exception in Python",
+            "quote": "Manually raising (throwing) an exception in Python\n How do I raise an exception in Python so that it can later be caught via an  except  block?\nSource: stackoverflow. License: CC BY-SA 4.0",
+            "source": "stackexchange",
+            "url": "https://stackoverflow.com/questions/2052390/manually-raising-throwing-an-exception-in-python",
+            "independent_key": "stackoverflow:2052390",
+            "published_at": "2010-01-12T21:07:40+00:00",
+            "fetched_at": "2026-12-06T18:00:23.331679+00:00",
+            "niche_tags": [
+              "developer-tools"
+            ],
+            "relevance": 0.019976,
+            "kind": "question"
+          },
+          {
+            "evidence_id": "card_13374bc46726d05d#c0",
+            "card_id": "card_13374bc46726d05d",
+            "name": "Replacements for switch statement in Python?",
+            "quote": "Replacements for switch statement in Python?\n I want to write a function in Python that returns different fixed values based on the value of an input index.   \n\n In other languages I would use a  switch  or  case  statement, but Python does not appear to have a  switch  statement.  What are the recommended Python solutions in this scenario?\nSource: Stack Overflow. License: CC BY-SA 4.0",
+            "source": "stackexchange",
+            "url": "https://stackoverflow.com/questions/60208/replacements-for-switch-statement-in-python",
+            "independent_key": "stackoverflow:60208",
+            "published_at": "2008-09-13T00:36:30+00:00",
+            "fetched_at": "2026-11-28T22:44:30.272677+00:00",
+            "niche_tags": [
+              "developer-tools"
+            ],
+            "relevance": 0.019707,
+            "kind": "question"
+          },
+          {
+            "evidence_id": "card_a5bf2e481867906f#c0",
+            "card_id": "card_a5bf2e481867906f",
+            "name": "Alternatives for returning multiple values from a Python function",
+            "quote": "Alternatives for returning multiple values from a Python function\n The canonical way to return multiple values in languages that support it is often  tupling . \n Option: Using a tuple \n Consider this trivial example: \n  def f(x):\n  y0 = x + 1\n  y1 = x * 3\n  y2 = y0 ** y3\n  return (y0, y1, y2)\n  \n However, this quickly gets problematic as the number of values returned increases. What if you want to return four or five values? Sure, you could keep tupling them, but it gets easy to forget which value is where. It's also rather ugly to unpack them wherever you want to receive them. \n Option: Using a dictionary \n The next logical step seems to be to introduce some sort of 'record notation'. In Python, the obvious way to do this is by means of a  dict . \n Consider the following: \n  def g(x):\n  y0 = x + 1\n  y1 = x * 3\n  y2 = y0 ** y3\n  return {'y0': y0, 'y1': y1 ,'y2': y2}\n  \n (Just to be clear, y0, y1, and y2 are just meant as abstract identifiers. As pointed out, in practice you'd use meaningful identifiers.) \n Now, we have a mechanism whereby we can project out a particular member of the",
+            "source": "stackexchange",
+            "url": "https://stackoverflow.com/questions/354883/alternatives-for-returning-multiple-values-from-a-python-function",
+            "independent_key": "stackoverflow:354883",
+            "published_at": "2008-12-10T01:55:50+00:00",
+            "fetched_at": "2026-11-28T22:44:32.066661+00:00",
+            "niche_tags": [
+              "developer-tools",
+              "data-tools"
+            ],
+            "relevance": 0.019345,
+            "kind": "question"
+          }
+        ],
+        "retrieval_mode": "hybrid-semantic",
+        "cache_hit": true,
+        "gate_inputs": {
+          "independent_sources": 8,
+          "platforms": 1,
+          "estimated_hours": 20.0,
+          "available_hours": 60.0,
+          "risk_blocker": null,
+          "duplicate_product": null,
+          "risk_assessed": false,
+          "duplicate_assessed": false
+        },
+        "goal": "course_project",
+        "scoring_mode": "local",
+        "idea_id": "idea_c891f731b75ceed13eff",
+        "version": 1
+      },
+      "error": null,
+      "cost_usd": 0.0,
+      "reserved_usd": 0.0,
+      "tokens": 0,
+      "steps": 1,
+      "pages": 0,
+      "limits": {
+        "cost": 0.05,
+        "steps": 100,
+        "tokens": 100000,
+        "pages": 20
+      },
+      "question": null,
+      "approval_request": null
+    },
+    "trace_events": 5,
+    "elapsed_seconds": 4.151570461999654
+  }
+}

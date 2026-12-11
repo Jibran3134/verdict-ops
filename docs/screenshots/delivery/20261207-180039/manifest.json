@@ -1,0 +1,106 @@
+{
+  "captured_at_Asia_Karachi": "20261207-180039",
+  "method": "Actual Jenkins UI in isolated Chrome; outcomes verified against Jenkins API",
+  "builds": [
+    {
+      "_class": "org.jenkinsci.plugins.workflow.job.WorkflowRun",
+      "actions": [
+        {
+          "_class": "hudson.model.CauseAction"
+        },
+        {},
+        {
+          "_class": "hudson.model.ParametersAction"
+        },
+        {},
+        {
+          "_class": "hudson.plugins.git.util.BuildData",
+          "lastBuiltRevision": {
+            "SHA1": "46a0c7d2f6e4e2600737fc0ee722f0a83e9b9e3d"
+          }
+        },
+        {},
+        {
+          "_class": "org.jenkinsci.plugins.workflow.libs.LibrariesAction"
+        },
+        {},
+        {
+          "_class": "org.jenkinsci.plugins.workflow.cps.EnvActionImpl"
+        },
+        {
+          "_class": "hudson.tasks.junit.TestResultAction"
+        },
+        {},
+        {},
+        {},
+        {},
+        {
+          "_class": "org.jenkinsci.plugins.displayurlapi.actions.RunDisplayAction"
+        },
+        {
+          "_class": "org.jenkinsci.plugins.pipeline.modeldefinition.actions.RestartDeclarativePipelineAction"
+        },
+        {},
+        {
+          "_class": "org.jenkinsci.plugins.workflow.job.views.FlowGraphAction"
+        },
+        {},
+        {}
+      ],
+      "building": false,
+      "number": 39,
+      "result": "SUCCESS",
+      "url": "http://localhost:8090/job/verdictops/39/"
+    },
+    {
+      "_class": "org.jenkinsci.plugins.workflow.job.WorkflowRun",
+      "actions": [
+        {
+          "_class": "hudson.model.ParametersAction"
+        },
+        {
+          "_class": "hudson.model.CauseAction"
+        },
+        {},
+        {},
+        {
+          "_class": "hudson.plugins.git.util.BuildData",
+          "lastBuiltRevision": {
+            "SHA1": "0a7ff428d702bd19f9ef5c10c262395c51cfcd94"
+          }
+        },
+        {},
+        {
+          "_class": "org.jenkinsci.plugins.workflow.libs.LibrariesAction"
+        },
+        {},
+        {
+          "_class": "org.jenkinsci.plugins.workflow.cps.EnvActionImpl"
+        },
+        {
+          "_class": "hudson.tasks.junit.TestResultAction"
+        },
+        {},
+        {},
+        {},
+        {},
+        {
+          "_class": "org.jenkinsci.plugins.displayurlapi.actions.RunDisplayAction"
+        },
+        {
+          "_class": "org.jenkinsci.plugins.pipeline.modeldefinition.actions.RestartDeclarativePipelineAction"
+        },
+        {},
+        {
+          "_class": "org.jenkinsci.plugins.workflow.job.views.FlowGraphAction"
+        },
+        {},
+        {}
+      ],
+      "building": false,
+      "number": 40,
+      "result": "SUCCESS",
+      "url": "http://localhost:8090/job/verdictops/40/"
+    }
+  ]
+}

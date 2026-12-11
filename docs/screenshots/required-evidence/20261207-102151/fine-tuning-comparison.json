@@ -1,0 +1,35 @@
+{
+  "base": {
+    "examples": 60,
+    "scored_examples": 0,
+    "mae": null,
+    "within_one_point": 0.0,
+    "numeric_score_coverage": 0.0,
+    "abstention_agreement": 0.0,
+    "schema_valid_rate": 0.0,
+    "mean_latency_ms": 7885.788215583352,
+    "mean_cost_usd": 0
+  },
+  "fine_tuned": {
+    "examples": 60,
+    "scored_examples": 23,
+    "mae": 0.8260869565217391,
+    "within_one_point": 0.34,
+    "numeric_score_coverage": 0.46,
+    "abstention_agreement": 0.9,
+    "schema_valid_rate": 0.9833333333333333,
+    "mean_latency_ms": 7845.285753000023,
+    "mean_cost_usd": 0
+  },
+  "hosted": {
+    "examples": 60,
+    "scored_examples": 0,
+    "mae": null,
+    "within_one_point": 0.0,
+    "numeric_score_coverage": 0.0,
+    "abstention_agreement": 0.0,
+    "schema_valid_rate": 0.0,
+    "mean_latency_ms": 1024.197791525216,
+    "mean_cost_usd": 0.0002505291666666667
+  }
+}

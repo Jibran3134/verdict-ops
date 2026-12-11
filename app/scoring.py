@@ -7,6 +7,7 @@ import os
 import httpx
 
 from app.db import BudgetExceeded, Repository
+from app.score_guard import ScoreContractError, retry_guidance, validate_score_consistency
 from app.schemas import DimensionScore, IdeaInput, Profile
 
 async def score_dimensions(repo: Repository, payload: dict) -> dict:
@@ -40,6 +41,8 @@ async def score_dimensions(repo: Repository, payload: dict) -> dict:
                 provider_messages[0]["content"] += (
                     f" OUTPUT CONTRACT: dimension must be exactly '{dimension.value}'. "
                     "Return only a JSON object. features must be an object (use {}), never an array. "
+                    "Every non-null score MUST cite at least one supplied evidence_id in evidence_ids "
+                    "(never return a numeric score with evidence_ids:[]). "
                     "For abstention use score:null, confidence:0, evidence_ids:[]. "
                     "Use only supplied evidence IDs and rubric_version:'v1'. "
                     "Questions demonstrate problems, not direct competing products. "
@@ -78,6 +81,7 @@ async def score_dimensions(repo: Repository, payload: dict) -> dict:
                         raise ValueError("Wrong dimension or unknown evidence IDs")
                     if score.score is None and (score.confidence != 0 or score.evidence_ids):
                         raise ValueError("Abstention must have zero confidence and no citations")
+                    validate_score_consistency(score, evidence, idea, profile)
                     score.model = response["model"]
                     score.features = computed[dimension.value]
                     if assessment.get("risk_blocker") or assessment.get("duplicate_product"):
@@ -104,6 +108,11 @@ async def score_dimensions(repo: Repository, payload: dict) -> dict:
                         retries=attempt,
                         error=type(exc).__name__,
                     )
+                    if attempt == 0 and isinstance(exc, ScoreContractError):
+                        provider_messages = [
+                            *provider_messages,
+                            {"role": "system", "content": retry_guidance(exc)},
+                        ]
                     await asyncio.sleep(0)
             if answer is not None:
                 break

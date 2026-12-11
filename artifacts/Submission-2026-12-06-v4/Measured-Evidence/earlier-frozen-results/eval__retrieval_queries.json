@@ -1,0 +1,142 @@
+[
+  {
+    "query": "what does yield do inside a python function",
+    "relevant_card_ids": [
+      "card_af11bfff45a4254e"
+    ],
+    "label_status": "Student-written query and relevance review; completion confirmed by user"
+  },
+  {
+    "query": "why do people write if __name__ == \"__main__\" in scripts",
+    "relevant_card_ids": [
+      "card_dcf5423c954d84b2"
+    ],
+    "label_status": "Student-written query and relevance review; completion confirmed by user"
+  },
+  {
+    "query": "is there a one line if else in python",
+    "relevant_card_ids": [
+      "card_638394bbb656c4be"
+    ],
+    "label_status": "Student-written query and relevance review; completion confirmed by user"
+  },
+  {
+    "query": "what are metaclasses and when would i use one",
+    "relevant_card_ids": [
+      "card_598ab27715612d3c"
+    ],
+    "label_status": "Student-written query and relevance review; completion confirmed by user"
+  },
+  {
+    "query": "how do i check if a file is there before opening it",
+    "relevant_card_ids": [
+      "card_367b653a913ce6e8"
+    ],
+    "label_status": "Student-written query and relevance review; completion confirmed by user"
+  },
+  {
+    "query": "how to combine two dictionaries into one",
+    "relevant_card_ids": [
+      "card_747fb8bbbf620808"
+    ],
+    "label_status": "Student-written query and relevance review; completion confirmed by user"
+  },
+  {
+    "query": "how can i run a terminal command from python",
+    "relevant_card_ids": [
+      "card_574f87952336d119"
+    ],
+    "label_status": "Student-written query and relevance review; completion confirmed by user"
+  },
+  {
+    "query": "make a folder and any missing folders above it",
+    "relevant_card_ids": [
+      "card_7e863c7f6ef1f538"
+    ],
+    "label_status": "Student-written query and relevance review; completion confirmed by user"
+  },
+  {
+    "query": "get the index number while looping over a list",
+    "relevant_card_ids": [
+      "card_f26db023f19ba762"
+    ],
+    "label_status": "Student-written query and relevance review; completion confirmed by user"
+  },
+  {
+    "query": "turn a list of lists into one single list",
+    "relevant_card_ids": [
+      "card_7e3deaceedb39904"
+    ],
+    "label_status": "Student-written query and relevance review; completion confirmed by user"
+  },
+  {
+    "query": "difference between static method and class method",
+    "relevant_card_ids": [
+      "card_31d368b862268714"
+    ],
+    "label_status": "Student-written query and relevance review; completion confirmed by user"
+  },
+  {
+    "query": "how does a[1:3] work when i cut a list",
+    "relevant_card_ids": [
+      "card_be089866db6184c2"
+    ],
+    "label_status": "Student-written query and relevance review; completion confirmed by user"
+  },
+  {
+    "query": "loop through each row of a pandas dataframe",
+    "relevant_card_ids": [
+      "card_c8bf3198059471c4"
+    ],
+    "label_status": "Student-written query and relevance review; completion confirmed by user"
+  },
+  {
+    "query": "how do i get the current time in python",
+    "relevant_card_ids": [
+      "card_feb95fb93aa5ab6d"
+    ],
+    "label_status": "Student-written query and relevance review; completion confirmed by user"
+  },
+  {
+    "query": "copy a file from one folder to another",
+    "relevant_card_ids": [
+      "card_e09235c972f530f6"
+    ],
+    "label_status": "Student-written query and relevance review; completion confirmed by user"
+  },
+  {
+    "query": "handle two different errors in one except line",
+    "relevant_card_ids": [
+      "card_faff1cb4754e6391"
+    ],
+    "label_status": "Student-written query and relevance review; completion confirmed by user"
+  },
+  {
+    "query": "change bytes into a normal string",
+    "relevant_card_ids": [
+      "card_07db1599219f65c1"
+    ],
+    "label_status": "Student-written query and relevance review; completion confirmed by user"
+  },
+  {
+    "query": "what is the difference between str and repr",
+    "relevant_card_ids": [
+      "card_6856d606a9d13ab1"
+    ],
+    "label_status": "Student-written query and relevance review; completion confirmed by user"
+  },
+  {
+    "query": "how to read an environment variable",
+    "relevant_card_ids": [
+      "card_0622e75ed812fef9"
+    ],
+    "label_status": "Student-written query and relevance review; completion confirmed by user"
+  },
+  {
+    "query": "sort a dict by its values",
+    "relevant_card_ids": [
+      "card_9c84169afb945a71"
+    ],
+    "label_status": "Student-written query and relevance review; completion confirmed by user"
+  }
+]

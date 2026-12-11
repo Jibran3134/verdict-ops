@@ -1,0 +1,33 @@
+{
+  "purpose": "Inference only; no fitting or human reference answers",
+  "examples": 144,
+  "cases": 24,
+  "adapter_sha256": "b2e7f985d64ae3a66d2243f6ddc62b76c1b3b3765a3dfa475651193bcb7cb4a5",
+  "inputs_sha256": "66ab18883d5c2a822b610e066ad5f92a6db6803cb1cfdd7b8184d4328025f654",
+  "prompt_tokens": {
+    "min": 772,
+    "max": 2595,
+    "completion_allowance": 512,
+    "context_limit": 4096
+  },
+  "context_note": "New verdict inputs need 2595 prompt tokens; inference allowance4096. Original scorer training budget2560 and training data are unchanged.",
+  "source_status_counts": {
+    "captured_bounded_excerpt": 35,
+    "snapshot_verified": 29,
+    "unavailable": 3,
+    "unusable_content_or_redirect": 2
+  },
+  "runtime_equivalence_limit": "GPU FP16 inference arithmetic differs from CPU FP32 deployment; same pinned base/adapter and locked prompt",
+  "files": {
+    "inputs.jsonl": "66ab18883d5c2a822b610e066ad5f92a6db6803cb1cfdd7b8184d4328025f654",
+    "adapter/adapter_config.json": "6eb77947b3b38b4c7a3f281212f09e2d161def0ca9a832f7f4670be83ed75afe",
+    "adapter/adapter_model.safetensors": "b2e7f985d64ae3a66d2243f6ddc62b76c1b3b3765a3dfa475651193bcb7cb4a5",
+    "app/__init__.py": "7eb70257593da06f682a3ddda54a9d260d4fc514f645237f5ca74b08f8da61a6",
+    "app/schemas.py": "8125df71d0f2c3f38a34adf4b00debf186cb55fa72fbbeb20c9a95fc717094c9",
+    "jobs/__init__.py": "7eb70257593da06f682a3ddda54a9d260d4fc514f645237f5ca74b08f8da61a6",
+    "jobs/finetune/__init__.py": "7eb70257593da06f682a3ddda54a9d260d4fc514f645237f5ca74b08f8da61a6",
+    "jobs/finetune/merge.py": "24bee2efc777df1dfe736fb2a016fbfa1432506558efe3d830ab4398e1742484",
+    "jobs/finetune/predict_verdict_inputs.py": "65a859dbb0a8c19870b53431a0d917d6fa81bb8bdee1280c5d5ea453c0b8821a",
+    "requirements-verdict-inference.txt": "d2a6b90dce6b7828b56db8b7fe9f0c2bbc66f2a2e922da0317758cb8cd8fedb1"
+  }
+}

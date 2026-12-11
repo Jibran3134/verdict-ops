@@ -1,0 +1,262 @@
+[
+  {
+    "file": "AI-Usage-Log.md",
+    "bytes": 15480,
+    "sha256": "26ce6c0df5213dd889f2a1032e431cd1784646423850c00f7ed528650a6c8c24"
+  },
+  {
+    "file": "Contribution-Sheet-TO-SIGN.pdf",
+    "bytes": 2854,
+    "sha256": "db452c2498e7aad8fd8a3bd0be32ba069a51f9195e9cb1b8a4c8ba0126e15835"
+  },
+  {
+    "file": "Decision-Records/001-verdict-engine.md",
+    "bytes": 1149,
+    "sha256": "327c9fb55c038a64f00615c3effdfa489709dd5bb6c977ef30357004dc40c9a2"
+  },
+  {
+    "file": "Decision-Records/002-shared-code-separate-services.md",
+    "bytes": 1133,
+    "sha256": "3b0e67ed6927b7bfc27a3b325c90a75965b213ed32de12c240f1d47ca3f4d64b"
+  },
+  {
+    "file": "Decision-Records/003-evidence-and-model-fallback.md",
+    "bytes": 1369,
+    "sha256": "74c4703ce36cff2cdf28e04a5e63dd4d89dd07fd54f92bcdef412a20a5f0e9ec"
+  },
+  {
+    "file": "Decision-Records/004-robots-matching.md",
+    "bytes": 1123,
+    "sha256": "960714433e32f8acd949545ed7d54e0ec697b846f5271b12a7df035888022087"
+  },
+  {
+    "file": "Measured-Evidence/artifacts__retrieval-review-acceptance.json",
+    "bytes": 415,
+    "sha256": "41b8c64739fbde2c16d25695ddced08644c54816d0b5371abed2caf56e75346e"
+  },
+  {
+    "file": "Measured-Evidence/artifacts__retrieval-reviewed-evaluation.json",
+    "bytes": 6071,
+    "sha256": "d12f300f01ef374530d4dc8f3943c1c4c8dcded5bfcd461e2828d8f369529f0f"
+  },
+  {
+    "file": "Measured-Evidence/artifacts__scorer-natural-v4-evaluation__comparison.json",
+    "bytes": 1675,
+    "sha256": "e5bc34a5b8261c73a1a44cdf8a4083763b8cc88b6fec29716725b194fc6c2e4d"
+  },
+  {
+    "file": "Measured-Evidence/artifacts__scorer-natural-v4-evaluation__failure-cases.json",
+    "bytes": 6105,
+    "sha256": "a2efc91cee79e0d9c85aaa970b4242ececb85add138b8163799d28b65f63729d"
+  },
+  {
+    "file": "Measured-Evidence/artifacts__scorer-natural-v4-evaluation__numeric-baseline.json",
+    "bytes": 591,
+    "sha256": "01151b23547e3b4a6feb4d2bbfab6192baffa4b962d0b1367e80633853b70428"
+  },
+  {
+    "file": "Measured-Evidence/artifacts__scorer-neutral-generation-v1__comparison.json",
+    "bytes": 11499,
+    "sha256": "715acf9feb6a0c5d1f9db67f1bbf3b98efcb84009abbbc1c322ccd74d694708f"
+  },
+  {
+    "file": "Measured-Evidence/docs__validation__resources.txt",
+    "bytes": 1010,
+    "sha256": "950bfe1c04a640b9ccf5f1a75c900aacbdcb20e0bb558f411df1683b26fab2d5"
+  },
+  {
+    "file": "Measured-Evidence/docs__validation__rollback.json",
+    "bytes": 309,
+    "sha256": "592eeddd6f7166d0e6cd6f694ac117d0eb72e0ff0e3799d7b5ee0c694337cb99"
+  },
+  {
+    "file": "Measured-Evidence/docs__validation__semantic-evaluation.json",
+    "bytes": 6943,
+    "sha256": "a0f2e343445b2607783663c8c2b6626aac856aee7ff11f70c6b737455d30a824"
+  },
+  {
+    "file": "Measured-Evidence/docs__validation__verification.json",
+    "bytes": 5692,
+    "sha256": "503a7c9ca99cc9d0423ab8a3ff8ba37197d2eee121d3228433152dacbbb4a11c"
+  },
+  {
+    "file": "Measured-Evidence/eval__retrieval_baseline.json",
+    "bytes": 403,
+    "sha256": "384166587a4a2c5f2f6a76cb6474c10a623390ccb8f05c27f311df128f38b39f"
+  },
+  {
+    "file": "Measured-Evidence/eval__retrieval_queries.json",
+    "bytes": 4685,
+    "sha256": "6ff74bc73220a6b4b491e4cb9c60a57943528d541c5c397cd02423fe18793ba7"
+  },
+  {
+    "file": "Project-Report.pdf",
+    "bytes": 23016,
+    "sha256": "b3ab85bb0b8874953961144b9aed3f4485ce672092c8419158d2ecec3c55b94f"
+  },
+  {
+    "file": "README.txt",
+    "bytes": 1653,
+    "sha256": "7b7e454ed7e540eeed2e0ba38cfe497d2d755d4cc97c4a29661ad918019c5dc0"
+  },
+  {
+    "file": "report-source.json",
+    "bytes": 23697,
+    "sha256": "6567e96136ce44c48be06e6bb402734015349c4a408e9bc7a097c6e7d768c8b5"
+  },
+  {
+    "file": "Retrieval-Queries-Review.xlsx",
+    "bytes": 13470,
+    "sha256": "b8726170e7feed05ef4348f3b4eb5bef7cdc5064fe9ac962ef1476bee4153bba"
+  },
+  {
+    "file": "Screenshot-Appendix.pdf",
+    "bytes": 3681574,
+    "sha256": "88f15368a5c4fc3061d778840b0d16a1b355b6e7f1735e24d567abbe90bac96f"
+  },
+  {
+    "file": "screenshots/01-01-account.png",
+    "bytes": 71059,
+    "sha256": "6705bbcad5a4ee73bc8d07380b696d64c89f823f8c6947e21a41c34be5eab198"
+  },
+  {
+    "file": "screenshots/02-02-overview.png",
+    "bytes": 144508,
+    "sha256": "dbff5b0548c759b61d3035efeb595a20082559ca873976a8eaa8fcdaf215691b"
+  },
+  {
+    "file": "screenshots/03-03-profile.png",
+    "bytes": 69641,
+    "sha256": "dc1215ed83b82194f1b949fcd5e4d216e339e3c6a394d21377b4f4b6aceb86ea"
+  },
+  {
+    "file": "screenshots/04-04-verdict.png",
+    "bytes": 176999,
+    "sha256": "12ecd0556c24f5cf954952366ee4b922cc428934236e8ed2d525cae52318f2ca"
+  },
+  {
+    "file": "screenshots/05-05-challenge.png",
+    "bytes": 332412,
+    "sha256": "422092f907c87e3c59ca9ce36b2cf640c82304ca289ed37ffa5f5c566f298f9d"
+  },
+  {
+    "file": "screenshots/06-06-version-two.png",
+    "bytes": 177080,
+    "sha256": "08f6c0cf814dd4fd6164b707ef55ccd721c0e9cdc9120e1f0113b5bdd833fc33"
+  },
+  {
+    "file": "screenshots/07-07-history-and-comparison.png",
+    "bytes": 79135,
+    "sha256": "7a63bf4c335cbfebd5a1d7240042ce973b2b812d04099fdefe7042af272fbcff"
+  },
+  {
+    "file": "screenshots/08-08-discover.png",
+    "bytes": 200679,
+    "sha256": "b75203cf8d1a467ad95de0b80a698af8ce85a31a7d5e1661b051e6bc0483f76e"
+  },
+  {
+    "file": "screenshots/09-09-evidence.png",
+    "bytes": 235104,
+    "sha256": "79e1fc07dd8ee770a126ebad97bbd21f5f2917dabb24cf44a44e8b166b25cfa8"
+  },
+  {
+    "file": "screenshots/10-10-agent-activity.png",
+    "bytes": 114555,
+    "sha256": "1a0ea069eb681a0c166c5b2c923509b6c5d4798cb401f21d7fe053a54bc8e83c"
+  },
+  {
+    "file": "screenshots/11-11-mobile-overview.png",
+    "bytes": 92307,
+    "sha256": "cdc25227ca61843c3da8ed3a67b8963638a8d408a20fad595f3783186b9f458b"
+  },
+  {
+    "file": "screenshots/12-12-budget-approval.png",
+    "bytes": 128966,
+    "sha256": "4adc1ad95296bdeefbfafe929f424de4c9c29eb55ff9bb6d570c70457fce5d77"
+  },
+  {
+    "file": "screenshots/13-13-source-refresh.png",
+    "bytes": 205784,
+    "sha256": "a0942d362a65109aa7bf1b9516e4d8a0b34fdc8139f4e2001e9ef73c3a124044"
+  },
+  {
+    "file": "screenshots/14-14-cooking-discovery.png",
+    "bytes": 191677,
+    "sha256": "a33e9ce23cc583550f1b6e1eb48d3bab099c9df340e8a80f10bd3ea299a09434"
+  },
+  {
+    "file": "screenshots/15-15-jenkins-pipeline.png",
+    "bytes": 116583,
+    "sha256": "81588fe27950df42e99406e450eab23e74321460cabe552a41797baaa6490a03"
+  },
+  {
+    "file": "screenshots/16-16-jenkins-failing-gate.png",
+    "bytes": 65367,
+    "sha256": "80e1a3819ad8bca2f9da621a3adef6f9979335b08b168db90de0303ca9e7a9a9"
+  },
+  {
+    "file": "screenshots/17-17-jenkins-delivery.png",
+    "bytes": 71647,
+    "sha256": "d0c17fb89959fadb9fbba829c095db94556c749ce7b6f50d40b348366ed4bacd"
+  },
+  {
+    "file": "screenshots/18-18-jenkins-nightly.png",
+    "bytes": 79934,
+    "sha256": "407309db3a6fe16308ddeeb932761536fe58654c0ef9e96d1996cc7abfcfb5fe"
+  },
+  {
+    "file": "screenshots/19-19-annotation-pilot.png",
+    "bytes": 220654,
+    "sha256": "f60440111dad60bbfd3540472b7fb1e44c74795123598038b6ea8f72426d89e3"
+  },
+  {
+    "file": "screenshots/20-20-annotation-labels.png",
+    "bytes": 267514,
+    "sha256": "bf87dac949332945918ae2a416cb704d6bff0206daad4b21811c8597075d64c5"
+  },
+  {
+    "file": "screenshots/21-21-annotation-review.png",
+    "bytes": 255308,
+    "sha256": "c73108baa149fd86412615f0aca638740101e1f7563acd9e77b6d84bc6c2ebbd"
+  },
+  {
+    "file": "screenshots/22-22-annotation-mobile.png",
+    "bytes": 187135,
+    "sha256": "82f6212e5440b2ec0a3fe23e5aea09dd6e5b662c0051a7d9367567cc5a0a03be"
+  },
+  {
+    "file": "screenshots/23-jenkins-history.png",
+    "bytes": 70710,
+    "sha256": "5056607588cad4b9e953e43892819628e5fe71a319fcb0803fa12fc949336a76"
+  },
+  {
+    "file": "screenshots/24-jenkins-build-11.png",
+    "bytes": 71915,
+    "sha256": "c476f380fcc77ad3fbdbcd20fc67a37c58b42f511f47fcb6c428a95e9c27d215"
+  },
+  {
+    "file": "screenshots/25-jenkins-build-13.png",
+    "bytes": 103755,
+    "sha256": "44a7a440fa75b2d88f92d8500cff8a0d1b5181641e1181472eb3f20ef6938a52"
+  },
+  {
+    "file": "screenshots/26-jenkins-build-15.png",
+    "bytes": 76061,
+    "sha256": "67967c7ff4a7e72ec452b8bc71da953edca766707ef9af3c48995767b0fabef7"
+  },
+  {
+    "file": "screenshots/27-application-entry.png",
+    "bytes": 72499,
+    "sha256": "162d854eefcef6b20cdb1dd7a66942f8c2e2ef7373e447da680bedd20669f044"
+  },
+  {
+    "file": "screenshots/captions.txt",
+    "bytes": 5046,
+    "sha256": "f9067d9e240c6cc61af83849cd361d9617a204dff715cbfde17d9750fc8dfd9d"
+  },
+  {
+    "file": "screenshots/latest-capture-manifest.json",
+    "bytes": 1258,
+    "sha256": "6dae97faf3a5840e98c86591a5de2b3a67ecf1a333147dc730e34de7c33f5426"
+  }
+]

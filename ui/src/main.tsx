@@ -1427,6 +1427,20 @@ function RunPanel({
   onAnswer?: (hours: number) => void;
   onApproval?: (approved: boolean) => void;
 }) {
+  const readableRunError = (message: string) =>
+    message.includes("HTTPStatusError")
+      ? "A scoring service temporarily rejected a request. Retry or fallback was attempted."
+      : message;
+  const readableTraceError = (event: Any) => {
+    if (event.error !== "HTTPStatusError") return event.error;
+    if (event.status_code === 503 && event.model === "scorer-natural-v4") {
+      return "Local scorer busy; hosted fallback attempted";
+    }
+    if (event.status_code === 429) {
+      return "Hosted scorer rate limited; retry/fallback attempted";
+    }
+    return "Scoring service request failed; retry/fallback attempted";
+  };
   return (
     <section className="panel run-panel" aria-live="polite">
       <div className="section-heading">
@@ -1445,7 +1459,7 @@ function RunPanel({
       </div>
       {run.error && (
         <div role="alert" className="alert error">
-          {run.error}
+          {readableRunError(run.error)}
         </div>
       )}
       {run.status === "waiting_answer" && onAnswer && (
@@ -1494,7 +1508,7 @@ function RunPanel({
               <span>{event.decision || event.tool || event.kind}</span>
               {event.cache_hit && <em>cached</em>}
               {event.error && (
-                <span className="trace-error">{event.error}</span>
+                <span className="trace-error">{readableTraceError(event)}</span>
               )}
             </div>
           ))
@@ -1515,6 +1529,27 @@ export function VerdictCard({
   onChallenge?: (claim: string, ids: string[]) => void;
 }) {
   const [challenge, setChallenge] = useState(false);
+  const aggregateWithheld = result.verdict === "INSUFFICIENT_EVIDENCE" && result.score == null;
+  const scoredDimensions = (result.scores || []).filter((score: Any) => score.score != null);
+  const scoredWeight = scoredDimensions.reduce(
+    (total: number, score: Any) => total + Number(result.weights?.[score.dimension] || 0),
+    0,
+  );
+  const provisionalScore = scoredWeight
+    ? (scoredDimensions.reduce(
+        (total: number, score: Any) =>
+          total + Number(result.weights?.[score.dimension] || 0) * score.score / 5,
+        0,
+      ) / scoredWeight) * 100
+    : null;
+  const provisionalConfidence = scoredWeight
+    ? scoredDimensions.reduce(
+        (total: number, score: Any) =>
+          total + Number(result.weights?.[score.dimension] || 0) * score.confidence,
+        0,
+      ) / scoredWeight
+    : null;
+  const showProvisional = aggregateWithheld && provisionalScore != null;
   return (
     <section className="panel verdict-card">
       <div className="section-heading">
@@ -1539,23 +1574,50 @@ export function VerdictCard({
       <div className="verdict-summary">
         <div>
           <strong>
-            {result.score == null ? "—" : result.score.toFixed(1)}
+            {result.score != null
+              ? result.score.toFixed(1)
+              : showProvisional
+                ? provisionalScore!.toFixed(1)
+                : "—"}
             <small>/ 100</small>
           </strong>
-          <span>Weighted score</span>
+          <span>
+            {showProvisional
+              ? `Provisional weighted score · ${scoredWeight}% of dimensions`
+              : aggregateWithheld
+                ? "Weighted score withheld"
+                : "Weighted score"}
+          </span>
         </div>
         <div>
           <strong>
-            {Math.round(result.confidence * 100)}
-            <small>%</small>
+            {result.score != null
+              ? Math.round(result.confidence * 100)
+              : showProvisional
+                ? Math.round((provisionalConfidence || 0) * 100)
+                : "—"}
+            {(result.score != null || showProvisional) && <small>%</small>}
           </strong>
-          <span>Confidence</span>
+          <span>
+            {showProvisional
+              ? "Confidence across scored dimensions"
+              : aggregateWithheld
+                ? "Overall confidence not calculated"
+                : "Confidence"}
+          </span>
         </div>
         <div>
           <strong className="stability">{result.stability}</strong>
           <span>{result.sensitivity?.flipped || 0} sensitivity flips</span>
         </div>
       </div>
+      {aggregateWithheld && (
+        <div className="info-box">
+          {showProvisional
+            ? `The hard evidence gate still withholds the final verdict. This provisional score is normalized over the ${scoredWeight}% of dimension weight with numeric scores; confidence is for those dimensions only. It does not replace the final aggregate.`
+            : "The evidence gates stopped the aggregate calculation. Dimension scores below are provisional; the missing evidence requirements are shown in the gate details."}
+        </div>
+      )}
       <h3>First, the hard gates</h3>
       <div className="gates">
         {Object.entries(result.gates || {}).map(([key, value]) => {

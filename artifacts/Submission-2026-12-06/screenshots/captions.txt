@@ -1,0 +1,80 @@
+01-01-account.png: Account creation and sign-in entrance.
+Historical baseline browser evidence. Annotation captures use excluded practice data.
+
+02-02-overview.png: Workspace overview after profile and evidence counts load.
+Historical baseline browser evidence. Annotation captures use excluded practice data.
+
+03-03-profile.png: Editable student constraints and saved team-hour allocation.
+Historical baseline browser evidence. Annotation captures use excluded practice data.
+
+04-04-verdict.png: Deterministic verdict card with explicit insufficient evidence.
+Historical baseline browser evidence. Annotation captures use excluded practice data.
+
+05-05-challenge.png: Critic checks an actual source excerpt and defends the supported claim.
+Historical baseline browser evidence. Annotation captures use excluded practice data.
+
+06-06-version-two.png: Applying a changed effort estimate creates and evaluates version 2.
+Historical baseline browser evidence. Annotation captures use excluded practice data.
+
+07-07-history-and-comparison.png: Saved idea versions and comparison across all six dimensions.
+Historical baseline browser evidence. Annotation captures use excluded practice data.
+
+08-08-discover.png: Evidence-derived Discover candidates with baseline verdicts.
+Historical baseline browser evidence. Annotation captures use excluded practice data.
+
+09-09-evidence.png: Public source evidence with stable citation IDs and URLs.
+Historical baseline browser evidence. Annotation captures use excluded practice data.
+
+10-10-agent-activity.png: Agent events, measured latency, cache activity and recorded spend.
+Historical baseline browser evidence. Annotation captures use excluded practice data.
+
+11-11-mobile-overview.png: Responsive overview at 390 pixels wide without horizontal overflow.
+Historical baseline browser evidence. Annotation captures use excluded practice data.
+
+12-12-budget-approval.png: A real source refresh pauses before exceeding the page budget.
+Historical baseline browser evidence. Annotation captures use excluded practice data.
+
+13-13-source-refresh.png: The approved refresh completes across three official public APIs.
+Historical baseline browser evidence. Annotation captures use excluded practice data.
+
+14-14-cooking-discovery.png: Cooking opportunities after targeted question collection; completed results automatically enter the viewport.
+Historical baseline browser evidence. Annotation captures use excluded practice data.
+
+15-15-jenkins-pipeline.png: Actual Jenkins pipeline history and stage results.
+Historical baseline browser evidence. Annotation captures use excluded practice data.
+
+16-16-jenkins-failing-gate.png: Controlled strict retrieval gate failure, before image delivery.
+Historical baseline browser evidence. Annotation captures use excluded practice data.
+
+17-17-jenkins-delivery.png: Successful release including image scanning, registry push, rollout and smoke test.
+Historical baseline browser evidence. Annotation captures use excluded practice data.
+
+18-18-jenkins-nightly.png: Successful bounded ingestion and evaluation against the running KB.
+Historical baseline browser evidence. Annotation captures use excluded practice data.
+
+19-19-annotation-pilot.png: Private 12-case pilot with empty labels, in excluded practice mode.
+Historical baseline browser evidence. Annotation captures use excluded practice data.
+
+20-20-annotation-labels.png: Six saved practice labels, chosen citations and an explicit rubric. No qualifying training rows.
+Historical baseline browser evidence. Annotation captures use excluded practice data.
+
+21-21-annotation-review.png: Separate-account practice review locks the case; practice data remains excluded from training.
+Historical baseline browser evidence. Annotation captures use excluded practice data.
+
+22-22-annotation-mobile.png: Annotation workspace at 390 pixels without horizontal overflow.
+Historical baseline browser evidence. Annotation captures use excluded practice data.
+
+23-jenkins-history.png: Actual Jenkins pipeline history; statuses are shown as observed.
+Actual Chrome capture: 2026-12-06T22:45:07.111251+05:00 | http://localhost:8090/job/verdictops/
+
+24-jenkins-build-11.png: Jenkins delivery 11: actual pre-refresh Kubernetes-access failure.
+Actual Chrome capture: 2026-12-06T22:45:07.111251+05:00 | http://localhost:8090/job/verdictops/11/
+
+25-jenkins-build-13.png: Jenkins delivery 13: successful baseline build, scan, registry push, rollout and smoke.
+Actual Chrome capture: 2026-12-06T22:45:07.111251+05:00 | http://localhost:8090/job/verdictops/13/
+
+26-jenkins-build-15.png: Jenkins nightly 15: completed ingestion and live-KB evaluation.
+Actual Chrome capture: 2026-12-06T22:45:07.111251+05:00 | http://localhost:8090/job/verdictops/15/
+
+27-application-entry.png: Current deployed application sign-in/registration entrance; no trained-model UI acceptance claim.
+Actual Chrome capture: 2026-12-06T22:45:07.111251+05:00 | http://localhost:8088

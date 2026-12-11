@@ -1,0 +1,322 @@
+{
+  "card_1f316461442d5f35#c0": {
+    "card_id": "card_1f316461442d5f35",
+    "url": "https://github.com/flet-dev/flet",
+    "scope": "isolated evaluation KB; not deployed live KB"
+  },
+  "card_eea5aacfb9ab3349#c0": {
+    "card_id": "card_eea5aacfb9ab3349",
+    "url": "https://github.com/tmux-python/libtmux",
+    "scope": "isolated evaluation KB; not deployed live KB"
+  },
+  "card_6ee2c2a30826817d#c0": {
+    "card_id": "card_6ee2c2a30826817d",
+    "url": "https://github.com/pytorch/pytorch",
+    "scope": "isolated evaluation KB; not deployed live KB"
+  },
+  "card_abfb32df625a1cf1#c0": {
+    "card_id": "card_abfb32df625a1cf1",
+    "url": "https://stackoverflow.com/questions/9708902/in-practice-what-are-the-main-uses-for-the-yield-from-syntax-in-python-3-3",
+    "scope": "isolated evaluation KB; not deployed live KB"
+  },
+  "card_2a60281959994fde#c0": {
+    "card_id": "card_2a60281959994fde",
+    "url": "https://stackoverflow.com/questions/2776829/difference-between-pythons-generators-and-iterators",
+    "scope": "isolated evaluation KB; not deployed live KB"
+  },
+  "card_0bd2ed200f42d112#c0": {
+    "card_id": "card_0bd2ed200f42d112",
+    "url": "https://stackoverflow.com/questions/7263824/get-html-source-of-webelement-in-selenium-webdriver-using-python",
+    "scope": "isolated evaluation KB; not deployed live KB"
+  },
+  "card_1428915792cc2440#c0": {
+    "card_id": "card_1428915792cc2440",
+    "url": "https://github.com/TecharoHQ/anubis",
+    "scope": "isolated evaluation KB; not deployed live KB"
+  },
+  "card_a22db4585245b1a3#c0": {
+    "card_id": "card_a22db4585245b1a3",
+    "url": "https://github.com/hyperlane-dev/hyperlane",
+    "scope": "isolated evaluation KB; not deployed live KB"
+  },
+  "card_98ad2f1e465fafda#c0": {
+    "card_id": "card_98ad2f1e465fafda",
+    "url": "https://github.com/iplocate/free-proxy-list",
+    "scope": "isolated evaluation KB; not deployed live KB"
+  },
+  "card_342117eacbfda611#c0": {
+    "card_id": "card_342117eacbfda611",
+    "url": "https://stackoverflow.com/questions/9733638/how-can-i-post-json-data-with-pythons-requests-library",
+    "scope": "isolated evaluation KB; not deployed live KB"
+  },
+  "card_df906a77348d5a74#c0": {
+    "card_id": "card_df906a77348d5a74",
+    "url": "https://stackoverflow.com/questions/17309288/error-importerror-no-module-named-requests",
+    "scope": "isolated evaluation KB; not deployed live KB"
+  },
+  "card_c4d01e0fda7d5b99#c1": {
+    "card_id": "card_c4d01e0fda7d5b99",
+    "url": "https://stackoverflow.com/questions/33225947/can-a-website-detect-when-you-are-using-selenium-with-chromedriver",
+    "scope": "isolated evaluation KB; not deployed live KB"
+  },
+  "card_4cdc9fc829418147#c0": {
+    "card_id": "card_4cdc9fc829418147",
+    "url": "https://github.com/rqlite/rqlite",
+    "scope": "isolated evaluation KB; not deployed live KB"
+  },
+  "card_a5bbeca57c879170#c0": {
+    "card_id": "card_a5bbeca57c879170",
+    "url": "https://github.com/wannabespace/tamery",
+    "scope": "isolated evaluation KB; not deployed live KB"
+  },
+  "card_94f2cbddbbe5486e#c0": {
+    "card_id": "card_94f2cbddbbe5486e",
+    "url": "https://github.com/linq2db/linq2db",
+    "scope": "isolated evaluation KB; not deployed live KB"
+  },
+  "card_7d5a70da4354b991#c0": {
+    "card_id": "card_7d5a70da4354b991",
+    "url": "https://stackoverflow.com/questions/14262433/large-data-workflows-using-pandas",
+    "scope": "isolated evaluation KB; not deployed live KB"
+  },
+  "card_aad392689d530734#c0": {
+    "card_id": "card_aad392689d530734",
+    "url": "https://stackoverflow.com/questions/372885/how-do-i-connect-to-a-mysql-database-in-python",
+    "scope": "isolated evaluation KB; not deployed live KB"
+  },
+  "card_01b99db16e8bc55d#c0": {
+    "card_id": "card_01b99db16e8bc55d",
+    "url": "https://stackoverflow.com/questions/4760215/running-shell-command-and-capturing-the-output",
+    "scope": "isolated evaluation KB; not deployed live KB"
+  },
+  "card_24e447cfbf9d2165#c0": {
+    "card_id": "card_24e447cfbf9d2165",
+    "url": "https://github.com/frenck/YAMLRocks",
+    "scope": "isolated evaluation KB; not deployed live KB"
+  },
+  "card_04aa3744e1ae44ce#c0": {
+    "card_id": "card_04aa3744e1ae44ce",
+    "url": "https://github.com/roboflow/supervision",
+    "scope": "isolated evaluation KB; not deployed live KB"
+  },
+  "card_08fb52700043e3e7#c0": {
+    "card_id": "card_08fb52700043e3e7",
+    "url": "https://stackoverflow.com/questions/2589711/find-full-path-of-the-python-interpreter-python-executable",
+    "scope": "isolated evaluation KB; not deployed live KB"
+  },
+  "card_723fa8ace9bf30fd#c2": {
+    "card_id": "card_723fa8ace9bf30fd",
+    "url": "https://stackoverflow.com/questions/7065164/how-can-i-make-a-datetime-object-aware-not-naive",
+    "scope": "isolated evaluation KB; not deployed live KB"
+  },
+  "card_014a1a2a027390a5#c0": {
+    "card_id": "card_014a1a2a027390a5",
+    "url": "https://stackoverflow.com/questions/9371238/why-is-reading-lines-from-stdin-much-slower-in-c-than-python",
+    "scope": "isolated evaluation KB; not deployed live KB"
+  },
+  "card_30549f8e6ed5810e#c0": {
+    "card_id": "card_30549f8e6ed5810e",
+    "url": "https://github.com/vuiodev/vuio",
+    "scope": "isolated evaluation KB; not deployed live KB"
+  },
+  "card_bd34242fe4d287db#c0": {
+    "card_id": "card_bd34242fe4d287db",
+    "url": "https://github.com/ohmyzsh/ohmyzsh",
+    "scope": "isolated evaluation KB; not deployed live KB"
+  },
+  "card_532578952c024c0e#c0": {
+    "card_id": "card_532578952c024c0e",
+    "url": "https://github.com/hongfaqiu/rokbot",
+    "scope": "isolated evaluation KB; not deployed live KB"
+  },
+  "card_3de2200ad8243c2c#c0": {
+    "card_id": "card_3de2200ad8243c2c",
+    "url": "https://stackoverflow.com/questions/6159900/correct-way-to-write-line-to-file",
+    "scope": "isolated evaluation KB; not deployed live KB"
+  },
+  "card_0697d6092e2e76e1#c0": {
+    "card_id": "card_0697d6092e2e76e1",
+    "url": "https://stackoverflow.com/questions/23708898/pip-is-not-recognized-as-an-internal-or-external-command",
+    "scope": "isolated evaluation KB; not deployed live KB"
+  },
+  "card_02ce25f3e873256f#c0": {
+    "card_id": "card_02ce25f3e873256f",
+    "url": "https://stackoverflow.com/questions/53162/how-can-i-do-a-line-break-line-continuation-in-python-split-up-a-long-line-of",
+    "scope": "isolated evaluation KB; not deployed live KB"
+  },
+  "card_be57079b1ae32130#c0": {
+    "card_id": "card_be57079b1ae32130",
+    "url": "https://linuxize.com/tools/crontab-generator/",
+    "scope": "isolated evaluation KB; not deployed live KB"
+  },
+  "card_cd223da090c4ea91#c0": {
+    "card_id": "card_cd223da090c4ea91",
+    "url": "https://github.com/slaveofcode/goodwebtools/pull/161",
+    "scope": "isolated evaluation KB; not deployed live KB"
+  },
+  "card_71e65dfbe36c051a#c0": {
+    "card_id": "card_71e65dfbe36c051a",
+    "url": "https://docs.rs/explaincron",
+    "scope": "isolated evaluation KB; not deployed live KB"
+  },
+  "card_8ee99ce68b332fe0#c0": {
+    "card_id": "card_8ee99ce68b332fe0",
+    "url": "https://dev.to/willivan0706/cron-expressions-explained-a-complete-guide-with-real-examples-4pj8",
+    "scope": "isolated evaluation KB; not deployed live KB"
+  },
+  "card_15acb16dbeb0753d#c0": {
+    "card_id": "card_15acb16dbeb0753d",
+    "url": "https://docs.chain.link/cre/guides/workflow/using-triggers/cron-trigger-go.md",
+    "scope": "isolated evaluation KB; not deployed live KB"
+  },
+  "card_d12bc875a685d9c6#c0": {
+    "card_id": "card_d12bc875a685d9c6",
+    "url": "https://github.com/shadowmors/resolve-merge-conflicts",
+    "scope": "isolated evaluation KB; not deployed live KB"
+  },
+  "card_dca88b57868c8934#c0": {
+    "card_id": "card_dca88b57868c8934",
+    "url": "https://github.com/steveperkins/when-git-attacks",
+    "scope": "isolated evaluation KB; not deployed live KB"
+  },
+  "card_e20dffb40ca1c6ff#c0": {
+    "card_id": "card_e20dffb40ca1c6ff",
+    "url": "https://www.w3schools.com/git/git_challenges_merge_conflicts.asp",
+    "scope": "isolated evaluation KB; not deployed live KB"
+  },
+  "card_11a3267f9982fcd3#c0": {
+    "card_id": "card_11a3267f9982fcd3",
+    "url": "https://runestone.academy/ns/books/published/gitkit2ed/topic-understanding-merge-conflicts.html",
+    "scope": "isolated evaluation KB; not deployed live KB"
+  },
+  "card_73837ffc8fe811b5#c0": {
+    "card_id": "card_73837ffc8fe811b5",
+    "url": "https://courses.cs.duke.edu/spring23/compsci308/classwork/03_git_teams/merge.php",
+    "scope": "isolated evaluation KB; not deployed live KB"
+  },
+  "card_2daf6b35f8865d96#c0": {
+    "card_id": "card_2daf6b35f8865d96",
+    "url": "https://www.python.org/pipermail/python-list/2013-January/789934.html",
+    "scope": "isolated evaluation KB; not deployed live KB"
+  },
+  "card_83ef5d10c5b4d4b7#c0": {
+    "card_id": "card_83ef5d10c5b4d4b7",
+    "url": "https://bugs.python.org/issue38812",
+    "scope": "isolated evaluation KB; not deployed live KB"
+  },
+  "card_6eb277e3cccafcc6#c0": {
+    "card_id": "card_6eb277e3cccafcc6",
+    "url": "https://medium.com/swlh/making-sense-of-timezones-in-python-16d8ae210c1c",
+    "scope": "isolated evaluation KB; not deployed live KB"
+  },
+  "card_b395d77157f1d7a5#c0": {
+    "card_id": "card_b395d77157f1d7a5",
+    "url": "https://www.positioniseverything.net/cant-compare-offset-naive-and-offset-aware-datetimes/",
+    "scope": "isolated evaluation KB; not deployed live KB"
+  },
+  "card_57573e0839e90ede#c0": {
+    "card_id": "card_57573e0839e90ede",
+    "url": "https://www.python.org/pipermail/python-dev/2015-September/141776.html",
+    "scope": "isolated evaluation KB; not deployed live KB"
+  },
+  "card_d035b6040f4e7ef0#c0": {
+    "card_id": "card_d035b6040f4e7ef0",
+    "url": "https://github.com/TabularisDB/explain-plan",
+    "scope": "isolated evaluation KB; not deployed live KB"
+  },
+  "card_6b17239656f9babf#c0": {
+    "card_id": "card_6b17239656f9babf",
+    "url": "https://github.com/simonw/tools/pull/299",
+    "scope": "isolated evaluation KB; not deployed live KB"
+  },
+  "card_84ae94d5b116fb89#c0": {
+    "card_id": "card_84ae94d5b116fb89",
+    "url": "https://www.beekeeperstudio.io/plugins/explain-visualizer/",
+    "scope": "isolated evaluation KB; not deployed live KB"
+  },
+  "card_fe646fd4fa13efbc#c0": {
+    "card_id": "card_fe646fd4fa13efbc",
+    "url": "https://github.com/daivikpurani/Visual-SQL-Query-Plan-Explorer",
+    "scope": "isolated evaluation KB; not deployed live KB"
+  },
+  "card_53d2457f1f1a260f#c0": {
+    "card_id": "card_53d2457f1f1a260f",
+    "url": "https://github.com/muk2/pgrsql/issues/12",
+    "scope": "isolated evaluation KB; not deployed live KB"
+  },
+  "card_6f10089c0b5d6e5f#c0": {
+    "card_id": "card_6f10089c0b5d6e5f",
+    "url": "https://docs.docker.com/learn/content/how-image-layers-and-the-build-cache-work/",
+    "scope": "isolated evaluation KB; not deployed live KB"
+  },
+  "card_4c143dcba950c1db#c0": {
+    "card_id": "card_4c143dcba950c1db",
+    "url": "https://dev.to/yasasbanuka/images-layers-and-why-your-builds-are-slow-2c74",
+    "scope": "isolated evaluation KB; not deployed live KB"
+  },
+  "card_5618d38c9bd84919#c0": {
+    "card_id": "card_5618d38c9bd84919",
+    "url": "https://dev.to/saishanmukkha/docker-cache-isnt-broken-youre-invalidating-it-mof",
+    "scope": "isolated evaluation KB; not deployed live KB"
+  },
+  "card_ce054e4fbfe6d1b6#c0": {
+    "card_id": "card_ce054e4fbfe6d1b6",
+    "url": "https://www.freecodecamp.org/news/how-to-optimize-your-docker-build-cache",
+    "scope": "isolated evaluation KB; not deployed live KB"
+  },
+  "card_b2c9707e0de6ba01#c0": {
+    "card_id": "card_b2c9707e0de6ba01",
+    "url": "https://maketecheasier.com/clean-up-poor-docker-habits/",
+    "scope": "isolated evaluation KB; not deployed live KB"
+  },
+  "card_49003691f3eff9de#c0": {
+    "card_id": "card_49003691f3eff9de",
+    "url": "https://www.c-sharpcorner.com/article/why-small-dependency-changes-trigger-unexpected-docker-rebuilds",
+    "scope": "isolated evaluation KB; not deployed live KB"
+  },
+  "card_f92b6767b515fec1#c0": {
+    "card_id": "card_f92b6767b515fec1",
+    "url": "https://community.openai.com/t/how-to-fix-unicodedecodeerror-on-the-openai-data-preparation-tool/15509",
+    "scope": "isolated evaluation KB; not deployed live KB"
+  },
+  "card_e233c89a754bdc23#c0": {
+    "card_id": "card_e233c89a754bdc23",
+    "url": "https://mail.python.org/pipermail/tutor/2013-October/098164.html",
+    "scope": "isolated evaluation KB; not deployed live KB"
+  },
+  "card_a4123e7dd3bf510e#c0": {
+    "card_id": "card_a4123e7dd3bf510e",
+    "url": "https://discuss.python.org/t/how-to-fix-utf-8-error-when-reading-text-file/50117",
+    "scope": "isolated evaluation KB; not deployed live KB"
+  },
+  "card_1205471abe21f36a#c0": {
+    "card_id": "card_1205471abe21f36a",
+    "url": "https://github.com/rmax-contrib/python-ftfy",
+    "scope": "isolated evaluation KB; not deployed live KB"
+  },
+  "card_412c26ebc4663320#c0": {
+    "card_id": "card_412c26ebc4663320",
+    "url": "https://nmap.org/book/legal-issues.html",
+    "scope": "isolated evaluation KB; not deployed live KB"
+  },
+  "card_e2307b37d1d76e11#c0": {
+    "card_id": "card_e2307b37d1d76e11",
+    "url": "https://nmap.org/man/legal-issues.html",
+    "scope": "isolated evaluation KB; not deployed live KB"
+  },
+  "card_ca9178ce19902684#c0": {
+    "card_id": "card_ca9178ce19902684",
+    "url": "https://www.cs.cornell.edu/courses/cs5431/2017sp/Lec8-Networks.pdf",
+    "scope": "isolated evaluation KB; not deployed live KB"
+  },
+  "card_376f8a23e6c03092#c0": {
+    "card_id": "card_376f8a23e6c03092",
+    "url": "https://github.com/DillanR1/PortScanner",
+    "scope": "isolated evaluation KB; not deployed live KB"
+  },
+  "card_9defae0849d2ea7c#c0": {
+    "card_id": "card_9defae0849d2ea7c",
+    "url": "https://github.com/Naimf/reconx",
+    "scope": "isolated evaluation KB; not deployed live KB"
+  }
+}

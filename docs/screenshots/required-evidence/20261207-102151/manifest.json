@@ -1,0 +1,51 @@
+{
+  "captured_at_Asia_Karachi": "20261207-102151",
+  "method": "Screenshots of actual API/file responses rendered locally, never presented as service UI",
+  "records": [
+    {
+      "name": "protected-main",
+      "source": "GitHub REST API: branches/main/protection",
+      "caption": "Actual branch-protection API response rendered locally; not a screenshot of GitHub Settings UI. Approval count zero is the user-requested exception."
+    },
+    {
+      "name": "checked-pull-request",
+      "source": "GitHub REST API: PR54 and head check-runs",
+      "caption": "Actual merged PR and required-check API responses rendered locally; not a GitHub PR UI screenshot."
+    },
+    {
+      "name": "actions-green",
+      "source": "GitHub REST API: actual Actions run and jobs",
+      "caption": "Actual Actions run/job API response rendered locally; preserved historical outcome, not a GitHub UI screenshot."
+    },
+    {
+      "name": "actions-failed",
+      "source": "GitHub REST API: actual Actions run and jobs",
+      "caption": "Actual Actions run/job API response rendered locally; preserved historical outcome, not a GitHub UI screenshot."
+    },
+    {
+      "name": "agentops-metrics",
+      "source": "Saved actual browser receipt: model-browser-20261207-095422.json",
+      "caption": "Actual saved AgenticOps API response from the successful browser continuation, rendered locally; not a new measurement or dashboard UI screenshot."
+    },
+    {
+      "name": "agentops-drift",
+      "source": "Saved actual browser receipt: model-browser-20261207-095422.json",
+      "caption": "Actual saved AgenticOps API response from the successful browser continuation, rendered locally; not a new measurement or dashboard UI screenshot."
+    },
+    {
+      "name": "rollout-rollback",
+      "source": "docs/validation/rollback.json",
+      "caption": "Actual saved measurement/receipt rendered locally; original experiment scope and date remain those of the source. No new experiment claimed."
+    },
+    {
+      "name": "retrieval-results",
+      "source": "artifacts/jenkins-report-refresh-20261207/evaluation.json",
+      "caption": "Actual saved measurement/receipt rendered locally; original experiment scope and date remain those of the source. No new experiment claimed."
+    },
+    {
+      "name": "fine-tuning-comparison",
+      "source": "artifacts/scorer-natural-v4-evaluation/comparison.json",
+      "caption": "Actual saved measurement/receipt rendered locally; original experiment scope and date remain those of the source. No new experiment claimed."
+    }
+  ]
+}

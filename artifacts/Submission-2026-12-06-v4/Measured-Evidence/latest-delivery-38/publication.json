@@ -1,0 +1,74 @@
+{
+  "observed_at_Asia_Karachi": "2026-12-06T15:32:44.734795+05:00",
+  "repository": "https://github.com/Jibran3134/verdict-ops",
+  "main_commit": "97ed1df7e3cb9b76c9a599ef06deeceb455db836",
+  "publication_pr": 61,
+  "main_required_checks": "SUCCESS",
+  "main_required_checks_run": 47798567810,
+  "required_checks": [
+    "backend",
+    "frontend",
+    "containers"
+  ],
+  "jenkins_delivery": {
+    "number": 38,
+    "result": "SUCCESS",
+    "revision": "97ed1df7e3cb9b76c9a599ef06deeceb455db836",
+    "stages": [
+      {
+        "name": "Checkout",
+        "status": "SUCCESS"
+      },
+      {
+        "name": "Backend and retrieval gate",
+        "status": "SUCCESS"
+      },
+      {
+        "name": "Frontend",
+        "status": "SUCCESS"
+      },
+      {
+        "name": "Build module images",
+        "status": "SUCCESS"
+      },
+      {
+        "name": "Image vulnerability gate",
+        "status": "SUCCESS"
+      },
+      {
+        "name": "Push immutable images",
+        "status": "SUCCESS"
+      },
+      {
+        "name": "Deploy and smoke test",
+        "status": "SUCCESS"
+      },
+      {
+        "name": "Nightly ingestion and live evaluation",
+        "status": "NOT_EXECUTED"
+      },
+      {
+        "name": "Declarative: Post Actions",
+        "status": "SUCCESS"
+      }
+    ]
+  },
+  "earlier_verification": {
+    "jenkins": 37,
+    "result": "SUCCESS",
+    "deploy_parameter": false,
+    "scope": "Verification only; deployment stages were correctly skipped"
+  },
+  "development_identity": "Jibran3134: platform/browser/report follow-up",
+  "remaining": [
+    "Current model-mode Discover browser completion requires adequate Groq quota",
+    "Students enter actual hours and their own signatures",
+    "Verify private repository grader access"
+  ],
+  "scope": "CI and delivery checkpoints; no full current Discover acceptance or model-quality improvement claimed",
+  "reviews": {
+    "Jibran_PR51": 6216619263,
+    "Alishba_PR57": 6217910646,
+    "scope": "Actual explicitly authorized COMMENTED post-merge findings; Alishba relay disclosed"
+  }
+}

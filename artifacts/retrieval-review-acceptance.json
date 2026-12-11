@@ -1,0 +1,8 @@
+{
+  "queries": 20,
+  "user_confirmation": "Workbook completed",
+  "workbook_sha256": "b8726170e7feed05ef4348f3b4eb5bef7cdc5064fe9ac962ef1476bee4153bba",
+  "export_sha256": "6ff74bc73220a6b4b491e4cb9c60a57943528d541c5c397cd02423fe18793ba7",
+  "scope": "Retrieval evaluation only; scorer data and weights unchanged",
+  "review_identity": "User confirmation; no individual authorship or review dates invented"
+}

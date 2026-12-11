@@ -1,0 +1,99 @@
+{
+  "archive": "artifacts\\VerdictOps-Submission-2026-12-06-v3.zip",
+  "sha256": "469d9aef7a19b6dca7a1e65d2ee866c8c9d3fd41e73a34cc35a7c87fff90299f",
+  "files": 150,
+  "report_pages": 10,
+  "appendix_pages": 54,
+  "contribution_pages": 1,
+  "prior_archives_preserved": {
+    "i243134_i243176_C.zip": "50e76d798d9a3f3a6afe305ef72d69af0fa1a8a48579744d270e775fe3b8d5fa",
+    "VerdictOps-Submission-2026-12-06.zip": "5eab5b4fba690a8ef5ea0f98cbb1609cb13903d9a15e0acd06f9f2919f363d80",
+    "VerdictOps-Submission-2026-12-06-v2.zip": "df8419f2849d1cb41bab464399c6b07dae8ab9f45c3b2607794316c3ed7fcd26"
+  },
+  "publication": {
+    "observed_at_Asia_Karachi": "2026-12-06T18:34:17.745255+05:00",
+    "repository": "https://github.com/Jibran3134/verdict-ops",
+    "main_commit": "47c7a1f4f830cdd5192523e2e9f478c2f5dabc80",
+    "main_required_checks": "SUCCESS",
+    "main_required_checks_run": 47830802734,
+    "required_checks": [
+      "backend",
+      "frontend",
+      "containers"
+    ],
+    "jenkins_delivery": {
+      "number": 41,
+      "result": "SUCCESS",
+      "revision": "47c7a1f4f830cdd5192523e2e9f478c2f5dabc80",
+      "stages": [
+        {
+          "name": "Checkout",
+          "status": "SUCCESS"
+        },
+        {
+          "name": "Backend and retrieval gate",
+          "status": "SUCCESS"
+        },
+        {
+          "name": "Frontend",
+          "status": "SUCCESS"
+        },
+        {
+          "name": "Build module images",
+          "status": "SUCCESS"
+        },
+        {
+          "name": "Image vulnerability gate",
+          "status": "SUCCESS"
+        },
+        {
+          "name": "Push immutable images",
+          "status": "SUCCESS"
+        },
+        {
+          "name": "Deploy and smoke test",
+          "status": "SUCCESS"
+        },
+        {
+          "name": "Nightly ingestion and live evaluation",
+          "status": "NOT_EXECUTED"
+        },
+        {
+          "name": "Declarative: Post Actions",
+          "status": "SUCCESS"
+        }
+      ]
+    },
+    "scope": "Verified CI/delivery checkpoint; model accuracy and browser acceptance remain separate"
+  },
+  "acceptance": {
+    "status": "passed",
+    "run_id": "run_1c9e9e35a195284d5448",
+    "scenarios": [
+      "model_debate_and_evidence_cited_six_dimension_results",
+      "generated_idea_prefills_validate_without_another_submission",
+      "generated_ideas_persist_in_history",
+      "visible_discovery_trace"
+    ],
+    "idea_count": 3,
+    "tokens": 86012,
+    "cost_usd": 0.011543419999999999,
+    "generation_observed_wait_seconds": 1382.3467128000048,
+    "browser_recheck_wait_seconds": 0.016885500022908673,
+    "resumed_from": "discover-model-20261207-175926.json",
+    "recheck_added_model_tokens": 0,
+    "initial_harness_failure": "Expected heading in history; actual UI uses buttons. Original receipt retained.",
+    "citation_membership_scope": "Checked against traced trusted model-input whitelist",
+    "scope": "Real functional browser acceptance; no new accuracy measurement or model improvement",
+    "tested_main": "0a7ff428d702bd19f9ef5c10c262395c51cfcd94",
+    "main_ci": 47823809809,
+    "jenkins_delivery": 40,
+    "remaining": [
+      "Actual student hours/signatures",
+      "Private repository grader access"
+    ],
+    "verdict_counts": {
+      "INSUFFICIENT_EVIDENCE": 3
+    }
+  }
+}

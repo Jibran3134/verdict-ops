@@ -1,0 +1,47 @@
+{
+  "scope": "Actual automated browser acceptance, not human review or model accuracy",
+  "status": "failed",
+  "screenshots": "docs\\screenshots\\discover-model\\20261207-111430",
+  "resumed_from": null,
+  "approvals": [],
+  "page_errors": [],
+  "api_failures": [],
+  "poll_errors": [],
+  "scenarios": [],
+  "system": {
+    "name": "VerdictOps",
+    "model_mode": "local",
+    "model_configured": true,
+    "semantic_embeddings": true,
+    "source_counts": {
+      "hackernews": 330,
+      "github": 997,
+      "stackexchange": 712
+    },
+    "total_cards": 2039,
+    "deployment": "distributed"
+  },
+  "run_id": "run_c17f4b3d46fabe217fde",
+  "last_state": {
+    "run_id": "run_c17f4b3d46fabe217fde",
+    "status": "failed",
+    "kind": "discover",
+    "stage": "intake",
+    "result": null,
+    "error": "HTTPStatusError: workflow step failed",
+    "cost_usd": 0.0,
+    "reserved_usd": 0.0,
+    "tokens": 0,
+    "steps": 0,
+    "pages": 0,
+    "limits": {
+      "cost": 0.05,
+      "steps": 40,
+      "tokens": 16000,
+      "pages": 20
+    },
+    "question": null,
+    "approval_request": null
+  },
+  "error": "AssertionError: {'run_id': 'run_c17f4b3d46fabe217fde', 'status': 'failed', 'kind': 'discover', 'stage': 'intake', 'result': None, 'error': 'HTTPStatusError: workflow step failed', 'cost_usd': 0.0, 'reserved_usd': 0.0, 'tokens': 0, 'steps': 0, 'pages': 0, 'limits': {'cost': 0.05, 'steps': 40, 'tokens': 16000, 'pages': 20}, 'question': None, 'approval_request': None}"
+}

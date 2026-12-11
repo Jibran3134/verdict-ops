@@ -1,0 +1,1 @@
+Actual Jenkins UI screenshot, captured after API confirmed build38 SUCCESS on main97ed1df. This is separate from the 49-page selected report appendix. Jenkins37 was verification-only;38 performed deployment and live smoke.

@@ -1,0 +1,32 @@
+{
+  "captured_at_Asia_Karachi": "2026-12-06T22:45:07.111251+05:00",
+  "method": "Actual isolated headless Chrome screenshots",
+  "scope": "No generated UI, fabricated outcomes, student reviews or signatures",
+  "screenshots": [
+    {
+      "file": "jenkins-history.png",
+      "url": "http://localhost:8090/job/verdictops/",
+      "caption": "Actual Jenkins pipeline history; statuses are shown as observed."
+    },
+    {
+      "file": "jenkins-build-11.png",
+      "url": "http://localhost:8090/job/verdictops/11/",
+      "caption": "Jenkins delivery 11: actual pre-refresh Kubernetes-access failure."
+    },
+    {
+      "file": "jenkins-build-13.png",
+      "url": "http://localhost:8090/job/verdictops/13/",
+      "caption": "Jenkins delivery 13: successful baseline build, scan, registry push, rollout and smoke."
+    },
+    {
+      "file": "jenkins-build-15.png",
+      "url": "http://localhost:8090/job/verdictops/15/",
+      "caption": "Jenkins nightly 15: completed ingestion and live-KB evaluation."
+    },
+    {
+      "file": "application-entry.png",
+      "url": "http://localhost:8088",
+      "caption": "Current deployed application sign-in/registration entrance; no trained-model UI acceptance claim."
+    }
+  ]
+}

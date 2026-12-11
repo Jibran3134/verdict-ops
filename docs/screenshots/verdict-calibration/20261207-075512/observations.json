@@ -1,0 +1,126 @@
+{
+  "observed_at_Asia_Karachi": "20261207-075512",
+  "scope": "Recorded outputs rendered for readability; not a screenshot of GitHub UI or proof of GPU execution",
+  "items": [
+    {
+      "name": "pull-request",
+      "command": "gh pr view 53 --repo Jibran3134/verdict-ops --json number,url,state,mergeCommit,statusCheckRollup",
+      "output": {
+        "mergeCommit": {
+          "oid": "cab1ccffd830a2d1e68388ffff5c08229c5a43ac"
+        },
+        "number": 53,
+        "state": "MERGED",
+        "statusCheckRollup": [
+          {
+            "__typename": "CheckRun",
+            "completedAt": "2026-12-06T02:52:26Z",
+            "conclusion": "SUCCESS",
+            "detailsUrl": "https://github.com/Jibran3134/verdict-ops/actions/runs/47738425202/job/146363801901",
+            "name": "backend",
+            "startedAt": "2026-12-06T02:51:46Z",
+            "status": "COMPLETED",
+            "workflowName": "Required checks"
+          },
+          {
+            "__typename": "CheckRun",
+            "completedAt": "2026-12-06T02:52:03Z",
+            "conclusion": "SUCCESS",
+            "detailsUrl": "https://github.com/Jibran3134/verdict-ops/actions/runs/47738425202/job/146363801695",
+            "name": "frontend",
+            "startedAt": "2026-12-06T02:51:46Z",
+            "status": "COMPLETED",
+            "workflowName": "Required checks"
+          },
+          {
+            "__typename": "CheckRun",
+            "completedAt": "2026-12-06T02:53:16Z",
+            "conclusion": "SUCCESS",
+            "detailsUrl": "https://github.com/Jibran3134/verdict-ops/actions/runs/47738425202/job/146363801973",
+            "name": "containers",
+            "startedAt": "2026-12-06T02:51:46Z",
+            "status": "COMPLETED",
+            "workflowName": "Required checks"
+          }
+        ],
+        "url": "https://github.com/Jibran3134/verdict-ops/pull/53"
+      }
+    },
+    {
+      "name": "main-checks",
+      "command": "gh run list --repo Jibran3134/verdict-ops --branch main --limit 1 --json databaseId,headSha,status,conclusion,url",
+      "output": [
+        {
+          "conclusion": "success",
+          "databaseId": 47738598339,
+          "headSha": "cab1ccffd830a2d1e68388ffff5c08229c5a43ac",
+          "status": "completed",
+          "url": "https://github.com/Jibran3134/verdict-ops/actions/runs/47738598339"
+        }
+      ]
+    },
+    {
+      "name": "review-and-handoff",
+      "command": "Read preserved review/import and inference manifests",
+      "output": {
+        "review_import_snapshot": {
+          "workbook_sha256": "1516f0c767df262dce317ec329ba03043f579ac8ffb4d445bd1b5a813761a7b5",
+          "accepted_cases": 24,
+          "excluded_cases": 2,
+          "families": 12,
+          "splits": {
+            "tuning": 12,
+            "evaluation": 12
+          },
+          "human_verdicts": {
+            "INSUFFICIENT_EVIDENCE": 6,
+            "NO-GO": 9,
+            "GO": 5,
+            "PIVOT": 4
+          },
+          "sources": 69,
+          "source_verification": "pending; workbook web IDs are not runtime KB card IDs",
+          "scorer_dataset_sha256": "b81c9da34c272a669135849ee1ddd1c4ce902f17b34d76ffad2adb4e8c1c948b",
+          "separation": "IDs/titles and tuning/evaluation families checked; semantic overlap reviewed in workbook",
+          "gate_order_note": "Preserve evidence-first course gates; human disagreements are measured, not silently relabeled",
+          "status": "human_verdicts_imported; source_capture_and_system_predictions_pending",
+          "weight_fitting_performed": false
+        },
+        "prepared_inference": {
+          "purpose": "Inference only; no fitting or human reference answers",
+          "examples": 144,
+          "cases": 24,
+          "adapter_sha256": "b2e7f985d64ae3a66d2243f6ddc62b76c1b3b3765a3dfa475651193bcb7cb4a5",
+          "inputs_sha256": "0210a7b49481b6c4e0ba6254de9587746053ceffc0b2b2ae2116d91f4cb92f35",
+          "prompt_tokens": {
+            "min": 772,
+            "max": 2595,
+            "completion_allowance": 512,
+            "context_limit": 4096
+          },
+          "context_note": "New verdict prompts are audited with a4096-token inference allowance. Original scorer training budget2560 and training data are unchanged.",
+          "source_status_counts": {
+            "captured_bounded_excerpt": 35,
+            "snapshot_verified": 29,
+            "unavailable": 3,
+            "unusable_content_or_redirect": 2
+          },
+          "runtime_equivalence_limit": "GPU FP16 inference arithmetic differs from CPU FP32 deployment; same pinned base/adapter and locked prompt",
+          "files": {
+            "inputs.jsonl": "0210a7b49481b6c4e0ba6254de9587746053ceffc0b2b2ae2116d91f4cb92f35",
+            "adapter/adapter_config.json": "6eb77947b3b38b4c7a3f281212f09e2d161def0ca9a832f7f4670be83ed75afe",
+            "adapter/adapter_model.safetensors": "b2e7f985d64ae3a66d2243f6ddc62b76c1b3b3765a3dfa475651193bcb7cb4a5",
+            "app/__init__.py": "7eb70257593da06f682a3ddda54a9d260d4fc514f645237f5ca74b08f8da61a6",
+            "app/schemas.py": "8125df71d0f2c3f38a34adf4b00debf186cb55fa72fbbeb20c9a95fc717094c9",
+            "jobs/__init__.py": "7eb70257593da06f682a3ddda54a9d260d4fc514f645237f5ca74b08f8da61a6",
+            "jobs/finetune/__init__.py": "7eb70257593da06f682a3ddda54a9d260d4fc514f645237f5ca74b08f8da61a6",
+            "jobs/finetune/merge.py": "24bee2efc777df1dfe736fb2a016fbfa1432506558efe3d830ab4398e1742484",
+            "jobs/finetune/predict_verdict_inputs.py": "65a859dbb0a8c19870b53431a0d917d6fa81bb8bdee1280c5d5ea453c0b8821a",
+            "requirements-verdict-inference.txt": "d2a6b90dce6b7828b56db8b7fe9f0c2bbc66f2a2e922da0317758cb8cd8fedb1"
+          }
+        },
+        "actual_inference_and_calibration": "Pending manual Colab run; no new metrics"
+      }
+    }
+  ]
+}

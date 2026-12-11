@@ -1,0 +1,30 @@
+{
+  "status": "passed",
+  "run_id": "run_1c9e9e35a195284d5448",
+  "scenarios": [
+    "model_debate_and_evidence_cited_six_dimension_results",
+    "generated_idea_prefills_validate_without_another_submission",
+    "generated_ideas_persist_in_history",
+    "visible_discovery_trace"
+  ],
+  "idea_count": 3,
+  "tokens": 86012,
+  "cost_usd": 0.011543419999999999,
+  "generation_observed_wait_seconds": 1382.3467128000048,
+  "browser_recheck_wait_seconds": 0.016885500022908673,
+  "resumed_from": "discover-model-20261207-175926.json",
+  "recheck_added_model_tokens": 0,
+  "initial_harness_failure": "Expected heading in history; actual UI uses buttons. Original receipt retained.",
+  "citation_membership_scope": "Checked against traced trusted model-input whitelist",
+  "scope": "Real functional browser acceptance; no new accuracy measurement or model improvement",
+  "tested_main": "0a7ff428d702bd19f9ef5c10c262395c51cfcd94",
+  "main_ci": 47823809809,
+  "jenkins_delivery": 40,
+  "remaining": [
+    "Actual student hours/signatures",
+    "Private repository grader access"
+  ],
+  "verdict_counts": {
+    "INSUFFICIENT_EVIDENCE": 3
+  }
+}

@@ -1,0 +1,113 @@
+{
+  "scope": "Documentation extracts of existing actual observations plus one read-only resource sample",
+  "discover_agentops": {
+    "run_id": "run_1c9e9e35a195284d5448",
+    "generation_wait_seconds": 1382.3467128000048,
+    "recorded_tokens": 86012,
+    "price_equivalent_usd": 0.011543419999999999,
+    "automated_budget_approvals": 4,
+    "trace_events": 189,
+    "cache_checkpoint_reuse_events": 10,
+    "retry_fallback_decisions": 44,
+    "provider_rate_wait_events": 23
+  },
+  "earlier_dashboard": {
+    "runs": 2,
+    "completed": 2,
+    "cost_usd": 0.00610621,
+    "cost_per_completed_run": 0.003053105,
+    "tokens_reserved": 59034,
+    "cache_hits": 7,
+    "fallbacks": 40,
+    "blocked_injections": 0,
+    "approvals": 3,
+    "agent_latency_ms": {
+      "scorer": 50201.0,
+      "demand_scorer": 110327.0,
+      "competition_scorer": 153406.5,
+      "feasibility_scorer": 12548.0,
+      "risk_scorer": 12940.5
+    },
+    "recent_runs": [
+      {
+        "id": "run_082fe11d794d2f74efdb",
+        "status": "completed",
+        "cost": 0.0,
+        "created_at": "2026-12-06T19:34:17.279262+00:00"
+      },
+      {
+        "id": "run_26d94eb075a85a21dd93",
+        "status": "completed",
+        "cost": 0.00610621,
+        "created_at": "2026-12-06T04:43:40.725001+00:00"
+      }
+    ]
+  },
+  "earlier_drift": {
+    "latest": {
+      "ts": "2026-12-06T00:03:46.603837+00:00",
+      "total_cards": 1936,
+      "source_counts": {
+        "hackernews": 293,
+        "github": 931,
+        "stackexchange": 712
+      },
+      "fresh_cards": 1936,
+      "niche_coverage": {
+        "developer-tools": 987,
+        "general": 634,
+        "ai-tools": 423,
+        "data-tools": 236,
+        "productivity": 122,
+        "education": 72,
+        "cooking": 12
+      },
+      "verdict_distribution": {
+        "INSUFFICIENT_EVIDENCE": 1.0
+      },
+      "distribution_total_variation": 0.0,
+      "baseline_available": true
+    },
+    "recorded_reports": 38
+  },
+  "resource_sample": "docs/validation/report-resource-sample-20261207.json",
+  "rubric_endpoints": [
+    [
+      "Demand/pain",
+      "No supported problem",
+      "Widespread recurring pain with historical growth evidence"
+    ],
+    [
+      "Competition",
+      "Dominant direct clones",
+      "No strong direct competitor in adequately covered evidence"
+    ],
+    [
+      "Differentiation",
+      "Exact same-user clone",
+      "Multiple independently supported unmet needs served distinctly"
+    ],
+    [
+      "Feasibility",
+      "Cannot fit hours or compute",
+      "Fits hours, skills and compute with substantial margin"
+    ],
+    [
+      "Risk",
+      "Legal or safety blocker",
+      "No material concern after an explicit evidence-backed assessment"
+    ],
+    [
+      "Learning/portfolio",
+      "No alignment or demonstrable outcome",
+      "Excellent goal alignment and distinctive demonstrable work"
+    ]
+  ],
+  "no_labels_or_predictions_changed": true,
+  "limitations": [
+    "Scopes/timestamps differ; do not pool snapshot counters",
+    "Costs are configured token-price equivalents, not invoices",
+    "Resource points do not establish peaks or load-optimal envelopes",
+    "KB sample exceeds request, not limit; retuning remains future work"
+  ]
+}

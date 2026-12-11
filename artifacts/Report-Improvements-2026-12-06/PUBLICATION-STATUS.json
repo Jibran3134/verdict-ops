@@ -1,0 +1,70 @@
+{
+  "observed_at_Asia_Karachi": "2026-12-06T22:39:25.232450+05:00",
+  "local_report_status": "complete_and_render_verified",
+  "report_pages": 10,
+  "appendix_pages": 56,
+  "report_criteria_present": 12,
+  "screenshot_categories_present": 22,
+  "github_publication_status": "pending_automatic_approval_service_timeouts",
+  "new_commits_or_pushes_performed": false,
+  "new_main_ci_or_delivery_claimed": false,
+  "last_verified_published_checkpoint": {
+    "observed_at_Asia_Karachi": "2026-12-06T19:51:24.156364+05:00",
+    "repository": "https://github.com/Jibran3134/verdict-ops",
+    "main_commit": "abb8c0a86050c188ddc90dffa603adc2cdcafc30",
+    "main_required_checks": "SUCCESS",
+    "main_required_checks_run": 47843763643,
+    "required_checks": [
+      "backend",
+      "frontend",
+      "containers"
+    ],
+    "jenkins_delivery": {
+      "number": 42,
+      "result": "SUCCESS",
+      "revision": "abb8c0a86050c188ddc90dffa603adc2cdcafc30",
+      "stages": [
+        {
+          "name": "Checkout",
+          "status": "SUCCESS"
+        },
+        {
+          "name": "Backend and retrieval gate",
+          "status": "SUCCESS"
+        },
+        {
+          "name": "Frontend",
+          "status": "SUCCESS"
+        },
+        {
+          "name": "Build module images",
+          "status": "SUCCESS"
+        },
+        {
+          "name": "Image vulnerability gate",
+          "status": "SUCCESS"
+        },
+        {
+          "name": "Push immutable images",
+          "status": "SUCCESS"
+        },
+        {
+          "name": "Deploy and smoke test",
+          "status": "SUCCESS"
+        },
+        {
+          "name": "Nightly ingestion and live evaluation",
+          "status": "NOT_EXECUTED"
+        },
+        {
+          "name": "Declarative: Post Actions",
+          "status": "SUCCESS"
+        }
+      ]
+    },
+    "scope": "Verified CI/delivery checkpoint; model accuracy and browser acceptance remain separate"
+  },
+  "reason": "Automatic permission approval review did not finish before its deadline, twice. No unsafe-action judgment was issued.",
+  "next": "Verify Jibran account, commit/push prepared branch, protected PR/main checks, full Jenkins delivery, then create full new submission version.",
+  "source_branch": "docs/report-required-details"
+}

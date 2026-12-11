@@ -1,0 +1,16 @@
+[
+  {
+    "idea_id": "verdict-v1-regex-fixtures-a",
+    "human_verdict": "INSUFFICIENT_EVIDENCE",
+    "human_reason": "Fits the time (24h vs 80h). Only the re.compile question is somewhat about regular expressions. The rest (YAML parser, flet, libtmux, merging dicts, which IDE to use) are not. One loosely related source is not enough.",
+    "case_decision": "Exclude/revise",
+    "overlap_review": "request-1adbaef81c9f507d \"Regex to validate answer to text question\": same mechanism (a user pattern matched with a timeout). High overlap, so Exclude/revise."
+  },
+  {
+    "idea_id": "verdict-v1-regex-fixtures-b",
+    "human_verdict": "NO-GO",
+    "human_reason": "Same weak evidence as the A case (one loosely related source), and 120h is 40h more than the 80h available. NO-GO because of the hours gap, which does not depend on evidence.",
+    "case_decision": "Exclude/revise",
+    "overlap_review": "request-1adbaef81c9f507d \"Regex to validate answer to text question\": same mechanism (a user pattern matched with a timeout). High overlap, so Exclude/revise."
+  }
+]

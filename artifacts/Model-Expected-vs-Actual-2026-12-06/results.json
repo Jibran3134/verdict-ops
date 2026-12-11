@@ -1,0 +1,117 @@
+{
+  "scope": "Read-only analysis of saved outputs; no new labels or inference",
+  "final_test": {
+    "examples": 60,
+    "scored_examples": 23,
+    "mae": 0.8260869565217391,
+    "within_one_point": 0.34,
+    "numeric_score_coverage": 0.46,
+    "abstention_agreement": 0.9,
+    "valid_json_rate": 0.9833333333333333,
+    "schema_valid_rate": 0.9833333333333333,
+    "parseable_json_rate": 0.9833333333333333,
+    "api_error_rate": 0.0,
+    "dimension_match_rate": 0.9833333333333333,
+    "task_valid_rate": 0.9833333333333333,
+    "real_evidence_rate": 1.0,
+    "mean_latency_ms": 7845.285753000023,
+    "latency_measured_examples": 60,
+    "mean_cost_usd": 0
+  },
+  "by_dimension": {
+    "demand_pain": {
+      "cases": 10,
+      "reference_numeric": 7,
+      "actual_numeric": 7,
+      "numeric_pairs": 6,
+      "within_one": 6,
+      "exact_numeric_agreement": 5,
+      "reference_unknown": 3,
+      "actual_unknown": 3,
+      "both_unknown": 2,
+      "unknown_on_numeric_reference": 1,
+      "numeric_on_unknown_reference": 1
+    },
+    "competition": {
+      "cases": 10,
+      "reference_numeric": 7,
+      "actual_unknown": 9,
+      "unknown_on_numeric_reference": 6,
+      "invalid": 1,
+      "invalid_on_numeric_reference": 1,
+      "reference_unknown": 3,
+      "both_unknown": 3
+    },
+    "differentiation": {
+      "cases": 10,
+      "reference_numeric": 10,
+      "actual_numeric": 4,
+      "numeric_pairs": 4,
+      "within_one": 3,
+      "exact_numeric_agreement": 2,
+      "actual_unknown": 6,
+      "unknown_on_numeric_reference": 6
+    },
+    "feasibility": {
+      "cases": 10,
+      "reference_numeric": 10,
+      "actual_numeric": 7,
+      "numeric_pairs": 7,
+      "within_one": 4,
+      "exact_numeric_agreement": 4,
+      "actual_unknown": 3,
+      "unknown_on_numeric_reference": 3
+    },
+    "risk": {
+      "cases": 10,
+      "reference_unknown": 4,
+      "actual_unknown": 10,
+      "both_unknown": 4,
+      "reference_numeric": 6,
+      "unknown_on_numeric_reference": 6
+    },
+    "learning": {
+      "cases": 10,
+      "reference_numeric": 10,
+      "actual_unknown": 4,
+      "unknown_on_numeric_reference": 4,
+      "actual_numeric": 6,
+      "numeric_pairs": 6,
+      "within_one": 4,
+      "exact_numeric_agreement": 4
+    }
+  },
+  "neutral_validation": {
+    "examples": 36,
+    "scored_examples": 30,
+    "mae": 1.4333333333333333,
+    "within_one_point": 0.6060606060606061,
+    "numeric_score_coverage": 0.9090909090909091,
+    "abstention_agreement": 0.3333333333333333,
+    "valid_json_rate": 1.0,
+    "schema_valid_rate": 1.0,
+    "parseable_json_rate": 1.0,
+    "api_error_rate": 0.0,
+    "dimension_match_rate": 1.0,
+    "task_valid_rate": 1.0,
+    "real_evidence_rate": 1.0,
+    "mean_latency_ms": 9798.42589833336,
+    "latency_measured_examples": 36,
+    "mean_cost_usd": 0,
+    "raw_abstentions": 4,
+    "raw_unexpected_abstentions": 3,
+    "numeric_on_required_abstention": 2
+  },
+  "held_out_expected_verdict_counts": {
+    "INSUFFICIENT_EVIDENCE": 3,
+    "NO-GO": 4,
+    "GO": 3,
+    "PIVOT": 2
+  },
+  "held_out_actual_verdict_counts": {
+    "INSUFFICIENT_EVIDENCE": 10,
+    "NO-GO": 2
+  },
+  "held_out_verdict_reference_agreement": 5,
+  "workbook": "C:\\Users\\Jibran\\Desktop\\SCD Project\\artifacts\\Model-Expected-vs-Actual-2026-12-06\\Expected-vs-Actual.xlsx"
+}

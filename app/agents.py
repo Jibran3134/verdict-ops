@@ -12,6 +12,7 @@ import httpx
 from app import retrieval, tools
 from app.db import BudgetExceeded, Repository, cards
 from app.schemas import Dimension, DimensionScore, IdeaInput, Profile
+from app.scoring_context import SCORING_CONTEXT_VERSION
 
 ROOT = Path(__file__).resolve().parent.parent
 GROUPS = {
@@ -26,15 +27,15 @@ async def call(repo: Repository, role: str, path: str, payload: dict):
     if os.getenv("SERVICE_MODE", "local") == "distributed":
         url = os.getenv(role.upper() + "_URL", f"http://{role}:8000")
         # A scorer group can run two dimensions, each with two local attempts
-        # (110s) and two hosted attempts (including bounded quota backoff). Its caller must outlive that
+        # (200s) and two hosted attempts (including bounded quota backoff). Its caller must outlive that
         # bounded retry/fallback work; the validator waits for all four groups.
-        timeout = 1000 if role == "scorer" and path == "/score" else 120
+        timeout = 1500 if role == "scorer" and path == "/score" else 120
         if role == "tools" and path == "/model":
-            timeout = 150
+            timeout = 240
         if role == "ideation" and path == "/generate":
             timeout = 900
         if role == "validators" and path == "/validate":
-            timeout = 1060
+            timeout = 1560
         async with httpx.AsyncClient(timeout=timeout, trust_env=False) as client:
             response = await client.post(
                 url + path, json=payload, headers={"X-Internal-Token": os.environ["INTERNAL_TOKEN"]}
@@ -164,6 +165,7 @@ async def validate_scores(repo: Repository, payload: dict) -> dict:
                     "group": group,
                     "model_mode": os.getenv("MODEL_MODE", "features"),
                     "model_version": os.getenv("MODEL_VERSION", "v1"),
+                    "scoring_context_version": SCORING_CONTEXT_VERSION,
                     "hosted_model": os.getenv("HOSTED_MODEL", ""),
                     "local_model": os.getenv("LOCAL_MODEL_NAME", ""),
                     "rubrics": {
@@ -195,11 +197,23 @@ async def validate_scores(repo: Repository, payload: dict) -> dict:
         )
         return result
 
-    results = await asyncio.gather(*(worker(g) for g in GROUPS), return_exceptions=True)
-    # gather waits for all siblings before a budget pause: no calls continue behind the approval prompt.
-    budget_errors = [r for r in results if isinstance(r, BudgetExceeded)]
-    if budget_errors:
-        raise budget_errors[0]
+    if os.getenv("MODEL_MODE", "features") == "features":
+        results = await asyncio.gather(*(worker(g) for g in GROUPS), return_exceptions=True)
+        # gather waits for all siblings before a budget pause: no calls continue behind the approval prompt.
+        budget_errors = [r for r in results if isinstance(r, BudgetExceeded)]
+        if budget_errors:
+            raise budget_errors[0]
+    else:
+        # Local CPU inference handles one generation at a time and hosted fallback
+        # shares tight provider TPM limits; serialize groups to avoid self-inflicted 503/429 bursts.
+        results = []
+        for group in GROUPS:
+            try:
+                results.append(await worker(group))
+            except BudgetExceeded:
+                raise
+            except Exception as exc:
+                results.append(exc)
     scores, assessment = [], {}
     for group, result in zip(GROUPS, results):
         if isinstance(result, BaseException):

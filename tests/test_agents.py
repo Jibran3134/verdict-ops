@@ -29,8 +29,42 @@ def run_payload(repo):
             "independent_key": "tool",
         }
     )
+    repo.upsert_card(
+        {
+            "name": "A Python traceback dashboard",
+            "text": "A hosted dashboard that groups Python tracebacks and reports exceptions for software teams.",
+            "url": "https://github.com/example/traceback-dashboard",
+            "source": "github",
+            "independent_key": "github:example/traceback-dashboard",
+            "kind": "product",
+        }
+    )
+    repo.upsert_card(
+        {
+            "name": "Python exception aggregation",
+            "text": "A hosted product aggregates Python traceback events and displays application errors for teams.",
+            "url": "https://news.ycombinator.com/item?id=123456",
+            "source": "hackernews",
+            "independent_key": "exception-monitor.example",
+            "kind": "product",
+        }
+    )
+    repo.upsert_card(
+        {
+            "name": "A Python traceback question",
+            "text": "A developer cannot diagnose a Python traceback and asks how to find the error in a stack trace.",
+            "url": "https://stackoverflow.com/questions/123456/python-traceback-test",
+            "source": "stackexchange",
+            "independent_key": "stackoverflow:123456",
+            "kind": "question",
+        }
+    )
     from app.retrieval import search
 
+    evidence = [
+        *search(repo, "python traceback", kind="question")["evidence"],
+        *search(repo, "python traceback", kind="product")["evidence"],
+    ]
     return {
         "run_id": "agent-test",
         "group": "demand",
@@ -38,7 +72,7 @@ def run_payload(repo):
             title="Trace inspector", description="Inspect Python tracebacks for students.", estimated_hours=10
         ).model_dump(),
         "profile": Profile().model_dump(),
-        "evidence": search(repo, "python")["evidence"],
+        "evidence": evidence,
     }
 
 
@@ -138,3 +172,83 @@ def test_recorded_response_is_accepted(repo, monkeypatch):
 
     monkeypatch.setattr(agents, "call", recorded)
     assert asyncio.run(agents.score_group(repo, payload))["scores"][0]["score"] == 3
+
+
+def test_validate_scores_serializes_local_groups_without_self_contention(repo, monkeypatch):
+    payload = run_payload(repo)
+    monkeypatch.setenv("MODEL_MODE", "local")
+    in_flight = 0
+    max_in_flight = 0
+
+    async def sequential_scorer(repo, role, path, body):
+        nonlocal in_flight, max_in_flight
+        in_flight += 1
+        max_in_flight = max(max_in_flight, in_flight)
+        await asyncio.sleep(0.01)
+        in_flight -= 1
+        return {
+            "scores": [
+                {
+                    "dimension": d.value,
+                    "score": 3,
+                    "confidence": 0.7,
+                    "evidence_ids": [payload["evidence"][0]["evidence_id"]],
+                    "reason": "Recorded local score",
+                }
+                for d in agents.GROUPS[body["group"]]
+            ],
+            "risk_assessed": body["group"] == "risk",
+            "duplicate_assessed": body["group"] == "competition",
+        }
+
+    monkeypatch.setattr(agents, "call", sequential_scorer)
+    result = asyncio.run(agents.validate_scores(repo, payload))
+    assert max_in_flight == 1
+    assert len(result["scores"]) == 6
+
+
+def test_hosted_missing_evidence_retry_receives_citation_feedback(repo, monkeypatch):
+    payload = run_payload(repo)
+    monkeypatch.setenv("MODEL_MODE", "hosted")
+    prompts = []
+
+    async def recorded(repo, role, path, body):
+        prompts.append(body["messages"])
+        if len(prompts) == 1:
+            return {
+                "text": json.dumps(
+                    {
+                        "dimension": "demand_pain",
+                        "score": 4,
+                        "confidence": 0.9,
+                        "evidence_ids": [],
+                        "features": {},
+                        "reason": "Unsupported missing citation",
+                        "rubric_version": "v1",
+                        "model": "fixture",
+                    }
+                ),
+                "model": "fixture",
+            }
+        return {
+            "text": json.dumps(
+                {
+                    "dimension": "demand_pain",
+                    "score": 4,
+                    "confidence": 0.9,
+                    "evidence_ids": [payload["evidence"][0]["evidence_id"]],
+                    "features": {},
+                    "reason": "Supported with citation",
+                    "rubric_version": "v1",
+                    "model": "fixture",
+                }
+            ),
+            "model": "fixture",
+        }
+
+    monkeypatch.setattr(agents, "call", recorded)
+    result = asyncio.run(agents.score_group(repo, payload))
+    assert len(prompts) == 2
+    assert "cite at least one supplied evidence_id" in prompts[0][0]["content"].lower()
+    assert "cite at least one supplied evidence_id" in prompts[1][-1]["content"].lower()
+    assert result["scores"][0]["score"] == 4

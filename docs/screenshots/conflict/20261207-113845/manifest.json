@@ -1,0 +1,30 @@
+{
+  "method": "Actual Git/PR API observations rendered in Chrome; not GitHub web UI",
+  "scope": "Both exercise branches and resolution are Jibran-authored with AI assistance",
+  "records": [
+    {
+      "file": "after.html",
+      "sha256": "2fda68500ffa98d3db1b704fed31e398ab4aee2d376135a84717a71d689936d3"
+    },
+    {
+      "file": "after.json",
+      "sha256": "708afa7849e0df833d773df458ba02cb98f2b5a052139188d535ae5eba857814"
+    },
+    {
+      "file": "after.png",
+      "sha256": "9ade99ab0ffe3b5fc18309021f6bcf93a7173d6ade1becfe62e38701ba23be11"
+    },
+    {
+      "file": "before.html",
+      "sha256": "38cdf966a46d80da47ca86b4a053b67588151a7a9df49c590f6209c066ad38b1"
+    },
+    {
+      "file": "before.json",
+      "sha256": "57762744d1afff0abf07098bae0baaa62134c7ba4fd9d74771d02aaeb30ddc34"
+    },
+    {
+      "file": "before.png",
+      "sha256": "5d7c76468e60bc81d0af03b2fdf640dace24b03ab3930d66f87fa882afe43c0b"
+    }
+  ]
+}

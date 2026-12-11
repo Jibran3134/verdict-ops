@@ -1,0 +1,182 @@
+{
+  "assignment": "Project (1).pdf page6 section6 report requirements; screenshot and other hand-in items are separate",
+  "report_pages": 10,
+  "criteria_checked": 12,
+  "criteria_present": 12,
+  "missing_criteria": [],
+  "architecture_figure_present": true,
+  "new_rubric_agentops_resource_table_cells_present": true,
+  "report_sha256": "3b692d759fc1d0e08bf5ba1a166a0a9df49be8f4cdae5e1b8941baf3ea82622d",
+  "coverage": [
+    {
+      "criterion": "Summary and explicit retained architecture/implementation choices",
+      "pages": [
+        1
+      ],
+      "status": "present",
+      "verified_markers": [
+        "Architecture retained:",
+        "Implementation choices:"
+      ]
+    },
+    {
+      "criterion": "Modules and architecture figure",
+      "pages": [
+        2
+      ],
+      "status": "present",
+      "verified_markers": [
+        "M10t",
+        "M14",
+        "M11 alone computes verdicts"
+      ]
+    },
+    {
+      "criterion": "Verdict gates, weights, thresholds and confidence",
+      "pages": [
+        3
+      ],
+      "status": "present",
+      "verified_markers": [
+        "three independent sources",
+        "70",
+        "50",
+        "1.5",
+        "0.7"
+      ]
+    },
+    {
+      "criterion": "Six rubric low/high anchors and UNKNOWN behavior",
+      "pages": [
+        3
+      ],
+      "status": "present",
+      "verified_markers": [
+        "Locked rubric endpoints",
+        "Score 0",
+        "Score 5",
+        "UNKNOWN/null",
+        "confidence 0"
+      ]
+    },
+    {
+      "criterion": "Before/after tuning and held-out confusion matrices",
+      "pages": [
+        4
+      ],
+      "status": "present",
+      "verified_markers": [
+        "Tuning before",
+        "Tuning after",
+        "Held-out before",
+        "Held-out after"
+      ]
+    },
+    {
+      "criterion": "Worked verdict example",
+      "pages": [
+        3
+      ],
+      "status": "present",
+      "verified_markers": [
+        "70.5",
+        "69.9"
+      ]
+    },
+    {
+      "criterion": "KB sources, card counts and retrieval results",
+      "pages": [
+        5
+      ],
+      "status": "present",
+      "verified_markers": [
+        "1,545",
+        "Hacker News",
+        "GitHub",
+        "Stack Exchange",
+        "Recall@5",
+        "MRR"
+      ]
+    },
+    {
+      "criterion": "Fine-tuning data/settings/comparison/no-help case",
+      "pages": [
+        6,
+        7,
+        8
+      ],
+      "status": "present",
+      "verified_markers": [
+        "672 train",
+        "QLoRA",
+        "168",
+        "Base Qwen",
+        "Fine-tuned Qwen",
+        "Groq",
+        "did not resolve this benchmark gap"
+      ]
+    },
+    {
+      "criterion": "Quantitative AgenticOps results with scope distinctions",
+      "pages": [
+        9
+      ],
+      "status": "present",
+      "verified_markers": [
+        "86,012",
+        "$0.01154342",
+        "189 trace events",
+        "4 automated test approvals",
+        "total variation 0.0"
+      ]
+    },
+    {
+      "criterion": "Pipeline and Kubernetes design",
+      "pages": [
+        9
+      ],
+      "status": "present",
+      "verified_markers": [
+        "Jenkins",
+        "container scan",
+        "statefulset",
+        "PVC",
+        "default-deny"
+      ]
+    },
+    {
+      "criterion": "Resource measurement method, requests/limits and limitations",
+      "pages": [
+        9
+      ],
+      "status": "present",
+      "verified_markers": [
+        "kubectl -n idea-validator top pods",
+        "Observed CPU",
+        "Request CPU",
+        "Limit CPU",
+        "529Mi",
+        "512Mi",
+        "not peaks"
+      ]
+    },
+    {
+      "criterion": "Known limitations and explicit technical next steps",
+      "pages": [
+        10
+      ],
+      "status": "present",
+      "verified_markers": [
+        "References may be mistaken",
+        "Technical next steps:",
+        "profile CPU latency"
+      ]
+    }
+  ],
+  "scope": "Document content/rendering coverage, not independent verification of scientific correctness or grading outcome",
+  "honest_limitations": [
+    "Resource capture is a point sample, not peak/concurrent load",
+    "KB usage exceeds request but is below limit; retuning not performed",
+    "Reference agreement is not independently adjudicated correctness"
+  ]
+}

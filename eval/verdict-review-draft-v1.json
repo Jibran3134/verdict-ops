@@ -1,0 +1,1593 @@
+[
+  {
+    "idea_id": "verdict-v1-generator-trace-a",
+    "group_id": "verdict-v1:generator-trace",
+    "split": "tuning",
+    "idea": {
+      "title": "Generator state timeline workbook (A)",
+      "description": "Build a local teaching workbook that steps through tiny hand-authored generator fixtures and displays suspension, resume and yielded values as a timeline. No submitted code is executed. AI-authored proposal and planning assumptions, not observed student attributes or measured effort. The estimate includes the described fixtures, tests and local demonstration. Assess the supplied evidence rather than assuming broad demand, growth, competitor absence or safe deployment.",
+      "niche": "python generators yield",
+      "estimated_hours": 24.0,
+      "required_skills": [
+        "python"
+      ],
+      "budget_usd": 0.05,
+      "max_steps": 100,
+      "max_tokens": 100000,
+      "max_pages": 20,
+      "deep_search": false,
+      "parent_idea_id": null
+    },
+    "profile": {
+      "skills": [
+        "python"
+      ],
+      "hours_per_week": 20.0,
+      "weeks_available": 4,
+      "team_size": 2,
+      "compute": "laptop",
+      "goal": "course_project",
+      "interests": [
+        "developer tools"
+      ]
+    },
+    "candidate_evidence": [
+      {
+        "evidence_id": "card_1f316461442d5f35#c0",
+        "card_id": "card_1f316461442d5f35",
+        "name": "flet-dev/flet",
+        "quote": "flet-dev/flet: Build realtime web, mobile and desktop apps in Python only. No frontend experience required.\nTopics: android, cross-platform, desktop, flutter, ios, python, server-driven-ui, web",
+        "source": "github",
+        "url": "https://github.com/flet-dev/flet",
+        "independent_key": "github:flet-dev/flet",
+        "published_at": "2022-03-24T15:44:12Z",
+        "fetched_at": "2026-11-28T22:43:48.674610+00:00",
+        "niche_tags": [
+          "developer-tools"
+        ],
+        "relevance": 0.031545,
+        "kind": "product"
+      },
+      {
+        "evidence_id": "card_eea5aacfb9ab3349#c0",
+        "card_id": "card_eea5aacfb9ab3349",
+        "name": "tmux-python/libtmux",
+        "quote": "tmux-python/libtmux: \u2699\ufe0f Python API / wrapper for tmux\nTopics: api, cli, library, python, python-3, terminal, tmux",
+        "source": "github",
+        "url": "https://github.com/tmux-python/libtmux",
+        "independent_key": "github:tmux-python/libtmux",
+        "published_at": "2016-05-22T11:46:12Z",
+        "fetched_at": "2026-11-28T22:43:16.249440+00:00",
+        "niche_tags": [
+          "developer-tools"
+        ],
+        "relevance": 0.031054,
+        "kind": "product"
+      },
+      {
+        "evidence_id": "card_6ee2c2a30826817d#c0",
+        "card_id": "card_6ee2c2a30826817d",
+        "name": "pytorch/pytorch",
+        "quote": "pytorch/pytorch: Tensors and Dynamic neural networks in Python with strong GPU acceleration\nTopics: autograd, deep-learning, gpu, machine-learning, neural-network, numpy, python, tensor",
+        "source": "github",
+        "url": "https://github.com/pytorch/pytorch",
+        "independent_key": "github:pytorch/pytorch",
+        "published_at": "2016-08-13T05:26:41Z",
+        "fetched_at": "2026-11-28T22:43:23.303059+00:00",
+        "niche_tags": [
+          "developer-tools",
+          "education"
+        ],
+        "relevance": 0.03101,
+        "kind": "product"
+      },
+      {
+        "evidence_id": "card_abfb32df625a1cf1#c0",
+        "card_id": "card_abfb32df625a1cf1",
+        "name": "In practice, what are the main uses for the \"yield from\" syntax in Python 3.3?",
+        "quote": "In practice, what are the main uses for the \"yield from\" syntax in Python 3.3?\n I'm having a hard time wrapping my brain around  PEP 380 . \n \n What are the situations where  yield from  is useful? \n What is the classic use case? \n Why is it compared to micro-threads? \n \n So far I have used generators, but never really used coroutines (introduced by  PEP-342 ). Despite some similarities, generators and coroutines are basically two different concepts. Understanding coroutines (not only generators) is the key to understanding the new syntax. \n IMHO  coroutines are the most obscure Python feature , most books make it look useless and uninteresting. \n \n Thanks for the great answers, but special thanks to  agf  and his comment linking to  David Beazley presentations .\nSource: Stack Overflow. License: CC BY-SA 4.0",
+        "source": "stackexchange",
+        "url": "https://stackoverflow.com/questions/9708902/in-practice-what-are-the-main-uses-for-the-yield-from-syntax-in-python-3-3",
+        "independent_key": "stackoverflow:9708902",
+        "published_at": "2012-03-14T19:33:41+00:00",
+        "fetched_at": "2026-11-28T22:44:36.481597+00:00",
+        "niche_tags": [
+          "developer-tools"
+        ],
+        "relevance": 0.034522,
+        "kind": "question"
+      },
+      {
+        "evidence_id": "card_2a60281959994fde#c0",
+        "card_id": "card_2a60281959994fde",
+        "name": "Difference between Python's Generators and Iterators",
+        "quote": "Difference between Python's Generators and Iterators\n What is the difference between iterators and generators? Some examples for when you would use each case would be helpful.\nSource: Stack Overflow. License: CC BY-SA 3.0",
+        "source": "stackexchange",
+        "url": "https://stackoverflow.com/questions/2776829/difference-between-pythons-generators-and-iterators",
+        "independent_key": "stackoverflow:2776829",
+        "published_at": "2010-05-05T21:14:08+00:00",
+        "fetched_at": "2026-11-28T22:44:35.751151+00:00",
+        "niche_tags": [
+          "developer-tools"
+        ],
+        "relevance": 0.033746,
+        "kind": "question"
+      },
+      {
+        "evidence_id": "card_0bd2ed200f42d112#c0",
+        "card_id": "card_0bd2ed200f42d112",
+        "name": "Get HTML source of WebElement in Selenium WebDriver using Python",
+        "quote": "Get HTML source of WebElement in Selenium WebDriver using Python\n I'm using the Python bindings to run Selenium WebDriver: \n  from selenium import webdriver\nwd = webdriver.Firefox()\n  \n I know I can grab a webelement like so: \n  elem = wd.find_element_by_css_selector('#my-id')\n  \n And I know I can get the full page source with... \n  wd.page_source\n  \n But is there a way to get the \"element source\"? \n  elem.source   # <-- returns the HTML as a string\n  \n The Selenium WebDriver documentation for Python are basically non-existent and I don't see anything in the code that seems to enable that functionality. \n What is the best way to access the HTML of an element (and its children)?\nSource: Stack Overflow. License: CC BY-SA 4.0",
+        "source": "stackexchange",
+        "url": "https://stackoverflow.com/questions/7263824/get-html-source-of-webelement-in-selenium-webdriver-using-python",
+        "independent_key": "stackoverflow:7263824",
+        "published_at": "2011-08-31T21:44:11+00:00",
+        "fetched_at": "2026-11-28T22:44:38.515433+00:00",
+        "niche_tags": [
+          "developer-tools"
+        ],
+        "relevance": 0.029139,
+        "kind": "question"
+      }
+    ],
+    "human_verdict": null,
+    "human_reason": null,
+    "case_acceptance": null,
+    "provenance": "AI case draft; no human verdict or review is claimed",
+    "nearest_scorer_title": "Asset timeline visualization",
+    "title_context_jaccard": 0.04
+  },
+  {
+    "idea_id": "verdict-v1-generator-trace-b",
+    "group_id": "verdict-v1:generator-trace",
+    "split": "tuning",
+    "idea": {
+      "title": "Generator state timeline workbook (B)",
+      "description": "Build a local teaching workbook that steps through tiny hand-authored generator fixtures and displays suspension, resume and yielded values as a timeline. No submitted code is executed. AI-authored proposal and planning assumptions, not observed student attributes or measured effort. The estimate includes the described fixtures, tests and local demonstration. Assess the supplied evidence rather than assuming broad demand, growth, competitor absence or safe deployment.",
+      "niche": "python generators yield",
+      "estimated_hours": 120.0,
+      "required_skills": [
+        "python"
+      ],
+      "budget_usd": 0.05,
+      "max_steps": 100,
+      "max_tokens": 100000,
+      "max_pages": 20,
+      "deep_search": false,
+      "parent_idea_id": null
+    },
+    "profile": {
+      "skills": [
+        "python"
+      ],
+      "hours_per_week": 20.0,
+      "weeks_available": 4,
+      "team_size": 2,
+      "compute": "laptop",
+      "goal": "course_project",
+      "interests": [
+        "developer tools"
+      ]
+    },
+    "candidate_evidence": [
+      {
+        "evidence_id": "card_1f316461442d5f35#c0",
+        "card_id": "card_1f316461442d5f35",
+        "name": "flet-dev/flet",
+        "quote": "flet-dev/flet: Build realtime web, mobile and desktop apps in Python only. No frontend experience required.\nTopics: android, cross-platform, desktop, flutter, ios, python, server-driven-ui, web",
+        "source": "github",
+        "url": "https://github.com/flet-dev/flet",
+        "independent_key": "github:flet-dev/flet",
+        "published_at": "2022-03-24T15:44:12Z",
+        "fetched_at": "2026-11-28T22:43:48.674610+00:00",
+        "niche_tags": [
+          "developer-tools"
+        ],
+        "relevance": 0.031545,
+        "kind": "product"
+      },
+      {
+        "evidence_id": "card_eea5aacfb9ab3349#c0",
+        "card_id": "card_eea5aacfb9ab3349",
+        "name": "tmux-python/libtmux",
+        "quote": "tmux-python/libtmux: \u2699\ufe0f Python API / wrapper for tmux\nTopics: api, cli, library, python, python-3, terminal, tmux",
+        "source": "github",
+        "url": "https://github.com/tmux-python/libtmux",
+        "independent_key": "github:tmux-python/libtmux",
+        "published_at": "2016-05-22T11:46:12Z",
+        "fetched_at": "2026-11-28T22:43:16.249440+00:00",
+        "niche_tags": [
+          "developer-tools"
+        ],
+        "relevance": 0.031054,
+        "kind": "product"
+      },
+      {
+        "evidence_id": "card_6ee2c2a30826817d#c0",
+        "card_id": "card_6ee2c2a30826817d",
+        "name": "pytorch/pytorch",
+        "quote": "pytorch/pytorch: Tensors and Dynamic neural networks in Python with strong GPU acceleration\nTopics: autograd, deep-learning, gpu, machine-learning, neural-network, numpy, python, tensor",
+        "source": "github",
+        "url": "https://github.com/pytorch/pytorch",
+        "independent_key": "github:pytorch/pytorch",
+        "published_at": "2016-08-13T05:26:41Z",
+        "fetched_at": "2026-11-28T22:43:23.303059+00:00",
+        "niche_tags": [
+          "developer-tools",
+          "education"
+        ],
+        "relevance": 0.03101,
+        "kind": "product"
+      },
+      {
+        "evidence_id": "card_abfb32df625a1cf1#c0",
+        "card_id": "card_abfb32df625a1cf1",
+        "name": "In practice, what are the main uses for the \"yield from\" syntax in Python 3.3?",
+        "quote": "In practice, what are the main uses for the \"yield from\" syntax in Python 3.3?\n I'm having a hard time wrapping my brain around  PEP 380 . \n \n What are the situations where  yield from  is useful? \n What is the classic use case? \n Why is it compared to micro-threads? \n \n So far I have used generators, but never really used coroutines (introduced by  PEP-342 ). Despite some similarities, generators and coroutines are basically two different concepts. Understanding coroutines (not only generators) is the key to understanding the new syntax. \n IMHO  coroutines are the most obscure Python feature , most books make it look useless and uninteresting. \n \n Thanks for the great answers, but special thanks to  agf  and his comment linking to  David Beazley presentations .\nSource: Stack Overflow. License: CC BY-SA 4.0",
+        "source": "stackexchange",
+        "url": "https://stackoverflow.com/questions/9708902/in-practice-what-are-the-main-uses-for-the-yield-from-syntax-in-python-3-3",
+        "independent_key": "stackoverflow:9708902",
+        "published_at": "2012-03-14T19:33:41+00:00",
+        "fetched_at": "2026-11-28T22:44:36.481597+00:00",
+        "niche_tags": [
+          "developer-tools"
+        ],
+        "relevance": 0.034522,
+        "kind": "question"
+      },
+      {
+        "evidence_id": "card_2a60281959994fde#c0",
+        "card_id": "card_2a60281959994fde",
+        "name": "Difference between Python's Generators and Iterators",
+        "quote": "Difference between Python's Generators and Iterators\n What is the difference between iterators and generators? Some examples for when you would use each case would be helpful.\nSource: Stack Overflow. License: CC BY-SA 3.0",
+        "source": "stackexchange",
+        "url": "https://stackoverflow.com/questions/2776829/difference-between-pythons-generators-and-iterators",
+        "independent_key": "stackoverflow:2776829",
+        "published_at": "2010-05-05T21:14:08+00:00",
+        "fetched_at": "2026-11-28T22:44:35.751151+00:00",
+        "niche_tags": [
+          "developer-tools"
+        ],
+        "relevance": 0.033746,
+        "kind": "question"
+      },
+      {
+        "evidence_id": "card_0bd2ed200f42d112#c0",
+        "card_id": "card_0bd2ed200f42d112",
+        "name": "Get HTML source of WebElement in Selenium WebDriver using Python",
+        "quote": "Get HTML source of WebElement in Selenium WebDriver using Python\n I'm using the Python bindings to run Selenium WebDriver: \n  from selenium import webdriver\nwd = webdriver.Firefox()\n  \n I know I can grab a webelement like so: \n  elem = wd.find_element_by_css_selector('#my-id')\n  \n And I know I can get the full page source with... \n  wd.page_source\n  \n But is there a way to get the \"element source\"? \n  elem.source   # <-- returns the HTML as a string\n  \n The Selenium WebDriver documentation for Python are basically non-existent and I don't see anything in the code that seems to enable that functionality. \n What is the best way to access the HTML of an element (and its children)?\nSource: Stack Overflow. License: CC BY-SA 4.0",
+        "source": "stackexchange",
+        "url": "https://stackoverflow.com/questions/7263824/get-html-source-of-webelement-in-selenium-webdriver-using-python",
+        "independent_key": "stackoverflow:7263824",
+        "published_at": "2011-08-31T21:44:11+00:00",
+        "fetched_at": "2026-11-28T22:44:38.515433+00:00",
+        "niche_tags": [
+          "developer-tools"
+        ],
+        "relevance": 0.029139,
+        "kind": "question"
+      }
+    ],
+    "human_verdict": null,
+    "human_reason": null,
+    "case_acceptance": null,
+    "provenance": "AI case draft; no human verdict or review is claimed",
+    "nearest_scorer_title": "Asset timeline visualization",
+    "title_context_jaccard": 0.04
+  },
+  {
+    "idea_id": "verdict-v1-cache-lab-a",
+    "group_id": "verdict-v1:cache-lab",
+    "split": "tuning",
+    "idea": {
+      "title": "HTTP cache explanation lab (A)",
+      "description": "Build a local teaching lab that replays hand-authored HTTP request and response fixtures, showing why a cached response is reused or invalidated. It never intercepts real traffic or stores real credentials. AI-authored proposal and planning assumptions, not observed student attributes or measured effort. The estimate includes the described fixtures, tests and local demonstration. Assess the supplied evidence rather than assuming broad demand, growth, competitor absence or safe deployment.",
+      "niche": "http cache requests",
+      "estimated_hours": 24.0,
+      "required_skills": [
+        "python"
+      ],
+      "budget_usd": 0.05,
+      "max_steps": 100,
+      "max_tokens": 100000,
+      "max_pages": 20,
+      "deep_search": false,
+      "parent_idea_id": null
+    },
+    "profile": {
+      "skills": [
+        "python"
+      ],
+      "hours_per_week": 20.0,
+      "weeks_available": 4,
+      "team_size": 2,
+      "compute": "laptop",
+      "goal": "course_project",
+      "interests": [
+        "developer tools"
+      ]
+    },
+    "candidate_evidence": [
+      {
+        "evidence_id": "card_1428915792cc2440#c0",
+        "card_id": "card_1428915792cc2440",
+        "name": "TecharoHQ/anubis",
+        "quote": "TecharoHQ/anubis: Weighs the soul of incoming HTTP requests to stop AI crawlers\nTopics: defense, security",
+        "source": "github",
+        "url": "https://github.com/TecharoHQ/anubis",
+        "independent_key": "github:techarohq/anubis",
+        "published_at": "2025-03-17T17:35:28Z",
+        "fetched_at": "2026-11-28T22:43:35.474241+00:00",
+        "niche_tags": [
+          "ai-tools"
+        ],
+        "relevance": 0.032522,
+        "kind": "product"
+      },
+      {
+        "evidence_id": "card_a22db4585245b1a3#c0",
+        "card_id": "card_a22db4585245b1a3",
+        "name": "hyperlane-dev/hyperlane",
+        "quote": "hyperlane-dev/hyperlane: High-Performance Multi-Protocol Asynchronous Rust HTTP/1.x \u00b7 HTTP/2 \u00b7 HTTP/3 Web Framework & Plugin Ecosystem.\nTopics: ",
+        "source": "github",
+        "url": "https://github.com/hyperlane-dev/hyperlane",
+        "independent_key": "github:hyperlane-dev/hyperlane",
+        "published_at": "2024-12-21T10:42:34Z",
+        "fetched_at": "2026-11-28T22:43:22.383234+00:00",
+        "niche_tags": [
+          "general"
+        ],
+        "relevance": 0.032522,
+        "kind": "product"
+      },
+      {
+        "evidence_id": "card_98ad2f1e465fafda#c0",
+        "card_id": "card_98ad2f1e465fafda",
+        "name": "iplocate/free-proxy-list",
+        "quote": "iplocate/free-proxy-list: \u26a1\ufe0f Free Verified HTTP, SOCKS5, & SOCKS4 Proxy List \u23f0 Updated every 30 minutes\nTopics: anonymity, anonymous, free-proxy, free-proxy-list, http, http-proxy, https-proxy, proxies, proxies-list, proxy, proxy-list, proxy-scraper, proxy-server, scraping, socks, socks-proxy, socks4-proxy, socks5, socks5-proxy",
+        "source": "github",
+        "url": "https://github.com/iplocate/free-proxy-list",
+        "independent_key": "github:iplocate/free-proxy-list",
+        "published_at": "2025-07-08T11:42:01Z",
+        "fetched_at": "2026-11-28T22:43:09.738830+00:00",
+        "niche_tags": [
+          "developer-tools"
+        ],
+        "relevance": 0.031498,
+        "kind": "product"
+      },
+      {
+        "evidence_id": "card_342117eacbfda611#c0",
+        "card_id": "card_342117eacbfda611",
+        "name": "How can I POST JSON data with Python's Requests library?",
+        "quote": "How can I POST JSON data with Python's Requests library?\n I need to  POST  JSON content from a client to a server. I'm using Python 2.7.1 and  simplejson . The client is using  Requests . The server is  CherryPy . I can  GET  hard-coded JSON content from the server (the code is not shown), but when I try to POST JSON content to the server, I get \"400 Bad Request\". \n Here is my client code: \n  data = {'sender':   'Alice',\n    'receiver': 'Bob',\n    'message':  'We did it!'}\ndata_json = simplejson.dumps(data)\npayload = {'json_payload': data_json}\nr = requests.post(\"http://localhost:8080\", data=payload)\n  \n Here is the server code. \n  class Root(object):\n\n    def __init__(self, content):\n        self.content = content\n        print self.content  # This works\n\n    exposed = True\n\n    def GET(self):\n        cherrypy.response.headers['Content-Type'] = 'application/json'\n        return simplejson.dumps(self.content)\n\n    def POST(self):\n        self.content = simplejson.loads(cherrypy.request.body.read())\n  \n How can I fix this problem?\nSource: Stack Overflow. License: CC BY-SA 4.0",
+        "source": "stackexchange",
+        "url": "https://stackoverflow.com/questions/9733638/how-can-i-post-json-data-with-pythons-requests-library",
+        "independent_key": "stackoverflow:9733638",
+        "published_at": "2012-03-16T07:46:49+00:00",
+        "fetched_at": "2026-11-28T22:44:32.524794+00:00",
+        "niche_tags": [
+          "developer-tools",
+          "data-tools"
+        ],
+        "relevance": 0.032545,
+        "kind": "question"
+      },
+      {
+        "evidence_id": "card_df906a77348d5a74#c0",
+        "card_id": "card_df906a77348d5a74",
+        "name": "Error \"ImportError: No module named requests\"",
+        "quote": "Error \"ImportError: No module named requests\"\n I tried importing   requests  : \n  import requests\n  \n But I get an error: \n \n ImportError: No module named requests\nSource: Stack Overflow. License: CC BY-SA 4.0",
+        "source": "stackexchange",
+        "url": "https://stackoverflow.com/questions/17309288/error-importerror-no-module-named-requests",
+        "independent_key": "stackoverflow:17309288",
+        "published_at": "2013-06-25T23:34:58+00:00",
+        "fetched_at": "2026-11-28T22:44:33.795881+00:00",
+        "niche_tags": [
+          "general"
+        ],
+        "relevance": 0.032319,
+        "kind": "question"
+      },
+      {
+        "evidence_id": "card_c4d01e0fda7d5b99#c1",
+        "card_id": "card_c4d01e0fda7d5b99",
+        "name": "Can a website detect when you are using Selenium with chromedriver?",
+        "quote": "river.ChromeOptions()\nchrome_options.add_argument('--disable-extensions')\nchrome_options.add_argument('--profile-directory=Default')\nchrome_options.add_argument(\"--incognito\")\nchrome_options.add_argument(\"--disable-plugins-discovery\");\nchrome_options.add_argument(\"--start-maximized\")\ndriver = webdriver.Chrome(chrome_options=chrome_options)\ndriver.delete_all_cookies()\ndriver.set_window_size(800,800)\ndriver.set_window_position(0,0)\nprint 'arguments done'\ndriver.get('http://stubhub.com')\n  \n If you browse around stubhub you'll get redirected and 'blocked' within one or two requests. I've been investigating this and I can't figure out how they can tell that a user is using Selenium. \n How do they do it? \n I installed the Selenium IDE plugin in Firefox and I got banned when I went to stubhub.com in the normal Firefox browser with only the additional plugin. \n When I use  Fiddler  to view the HTTP requests being sent back and forth I've noticed that the 'fake browser's' requests often have 'no-cache' in the response header. \n Results like this   Is there a way to detect that I'm in a Selen",
+        "source": "stackexchange",
+        "url": "https://stackoverflow.com/questions/33225947/can-a-website-detect-when-you-are-using-selenium-with-chromedriver",
+        "independent_key": "stackoverflow:33225947",
+        "published_at": "2015-10-20T00:08:57+00:00",
+        "fetched_at": "2026-11-28T22:44:39.700603+00:00",
+        "niche_tags": [
+          "developer-tools",
+          "ai-tools"
+        ],
+        "relevance": 0.032258,
+        "kind": "question"
+      }
+    ],
+    "human_verdict": null,
+    "human_reason": null,
+    "case_acceptance": null,
+    "provenance": "AI case draft; no human verdict or review is claimed",
+    "nearest_scorer_title": "Feature request: optional Card ID and Note ID columns in Browse",
+    "title_context_jaccard": 0.0625
+  },
+  {
+    "idea_id": "verdict-v1-cache-lab-b",
+    "group_id": "verdict-v1:cache-lab",
+    "split": "tuning",
+    "idea": {
+      "title": "HTTP cache explanation lab (B)",
+      "description": "Build a local teaching lab that replays hand-authored HTTP request and response fixtures, showing why a cached response is reused or invalidated. It never intercepts real traffic or stores real credentials. AI-authored proposal and planning assumptions, not observed student attributes or measured effort. The estimate includes the described fixtures, tests and local demonstration. Assess the supplied evidence rather than assuming broad demand, growth, competitor absence or safe deployment.",
+      "niche": "http cache requests",
+      "estimated_hours": 120.0,
+      "required_skills": [
+        "python"
+      ],
+      "budget_usd": 0.05,
+      "max_steps": 100,
+      "max_tokens": 100000,
+      "max_pages": 20,
+      "deep_search": false,
+      "parent_idea_id": null
+    },
+    "profile": {
+      "skills": [
+        "python"
+      ],
+      "hours_per_week": 20.0,
+      "weeks_available": 4,
+      "team_size": 2,
+      "compute": "laptop",
+      "goal": "course_project",
+      "interests": [
+        "developer tools"
+      ]
+    },
+    "candidate_evidence": [
+      {
+        "evidence_id": "card_1428915792cc2440#c0",
+        "card_id": "card_1428915792cc2440",
+        "name": "TecharoHQ/anubis",
+        "quote": "TecharoHQ/anubis: Weighs the soul of incoming HTTP requests to stop AI crawlers\nTopics: defense, security",
+        "source": "github",
+        "url": "https://github.com/TecharoHQ/anubis",
+        "independent_key": "github:techarohq/anubis",
+        "published_at": "2025-03-17T17:35:28Z",
+        "fetched_at": "2026-11-28T22:43:35.474241+00:00",
+        "niche_tags": [
+          "ai-tools"
+        ],
+        "relevance": 0.032522,
+        "kind": "product"
+      },
+      {
+        "evidence_id": "card_a22db4585245b1a3#c0",
+        "card_id": "card_a22db4585245b1a3",
+        "name": "hyperlane-dev/hyperlane",
+        "quote": "hyperlane-dev/hyperlane: High-Performance Multi-Protocol Asynchronous Rust HTTP/1.x \u00b7 HTTP/2 \u00b7 HTTP/3 Web Framework & Plugin Ecosystem.\nTopics: ",
+        "source": "github",
+        "url": "https://github.com/hyperlane-dev/hyperlane",
+        "independent_key": "github:hyperlane-dev/hyperlane",
+        "published_at": "2024-12-21T10:42:34Z",
+        "fetched_at": "2026-11-28T22:43:22.383234+00:00",
+        "niche_tags": [
+          "general"
+        ],
+        "relevance": 0.032522,
+        "kind": "product"
+      },
+      {
+        "evidence_id": "card_98ad2f1e465fafda#c0",
+        "card_id": "card_98ad2f1e465fafda",
+        "name": "iplocate/free-proxy-list",
+        "quote": "iplocate/free-proxy-list: \u26a1\ufe0f Free Verified HTTP, SOCKS5, & SOCKS4 Proxy List \u23f0 Updated every 30 minutes\nTopics: anonymity, anonymous, free-proxy, free-proxy-list, http, http-proxy, https-proxy, proxies, proxies-list, proxy, proxy-list, proxy-scraper, proxy-server, scraping, socks, socks-proxy, socks4-proxy, socks5, socks5-proxy",
+        "source": "github",
+        "url": "https://github.com/iplocate/free-proxy-list",
+        "independent_key": "github:iplocate/free-proxy-list",
+        "published_at": "2025-07-08T11:42:01Z",
+        "fetched_at": "2026-11-28T22:43:09.738830+00:00",
+        "niche_tags": [
+          "developer-tools"
+        ],
+        "relevance": 0.031498,
+        "kind": "product"
+      },
+      {
+        "evidence_id": "card_342117eacbfda611#c0",
+        "card_id": "card_342117eacbfda611",
+        "name": "How can I POST JSON data with Python's Requests library?",
+        "quote": "How can I POST JSON data with Python's Requests library?\n I need to  POST  JSON content from a client to a server. I'm using Python 2.7.1 and  simplejson . The client is using  Requests . The server is  CherryPy . I can  GET  hard-coded JSON content from the server (the code is not shown), but when I try to POST JSON content to the server, I get \"400 Bad Request\". \n Here is my client code: \n  data = {'sender':   'Alice',\n    'receiver': 'Bob',\n    'message':  'We did it!'}\ndata_json = simplejson.dumps(data)\npayload = {'json_payload': data_json}\nr = requests.post(\"http://localhost:8080\", data=payload)\n  \n Here is the server code. \n  class Root(object):\n\n    def __init__(self, content):\n        self.content = content\n        print self.content  # This works\n\n    exposed = True\n\n    def GET(self):\n        cherrypy.response.headers['Content-Type'] = 'application/json'\n        return simplejson.dumps(self.content)\n\n    def POST(self):\n        self.content = simplejson.loads(cherrypy.request.body.read())\n  \n How can I fix this problem?\nSource: Stack Overflow. License: CC BY-SA 4.0",
+        "source": "stackexchange",
+        "url": "https://stackoverflow.com/questions/9733638/how-can-i-post-json-data-with-pythons-requests-library",
+        "independent_key": "stackoverflow:9733638",
+        "published_at": "2012-03-16T07:46:49+00:00",
+        "fetched_at": "2026-11-28T22:44:32.524794+00:00",
+        "niche_tags": [
+          "developer-tools",
+          "data-tools"
+        ],
+        "relevance": 0.032545,
+        "kind": "question"
+      },
+      {
+        "evidence_id": "card_df906a77348d5a74#c0",
+        "card_id": "card_df906a77348d5a74",
+        "name": "Error \"ImportError: No module named requests\"",
+        "quote": "Error \"ImportError: No module named requests\"\n I tried importing   requests  : \n  import requests\n  \n But I get an error: \n \n ImportError: No module named requests\nSource: Stack Overflow. License: CC BY-SA 4.0",
+        "source": "stackexchange",
+        "url": "https://stackoverflow.com/questions/17309288/error-importerror-no-module-named-requests",
+        "independent_key": "stackoverflow:17309288",
+        "published_at": "2013-06-25T23:34:58+00:00",
+        "fetched_at": "2026-11-28T22:44:33.795881+00:00",
+        "niche_tags": [
+          "general"
+        ],
+        "relevance": 0.032319,
+        "kind": "question"
+      },
+      {
+        "evidence_id": "card_c4d01e0fda7d5b99#c1",
+        "card_id": "card_c4d01e0fda7d5b99",
+        "name": "Can a website detect when you are using Selenium with chromedriver?",
+        "quote": "river.ChromeOptions()\nchrome_options.add_argument('--disable-extensions')\nchrome_options.add_argument('--profile-directory=Default')\nchrome_options.add_argument(\"--incognito\")\nchrome_options.add_argument(\"--disable-plugins-discovery\");\nchrome_options.add_argument(\"--start-maximized\")\ndriver = webdriver.Chrome(chrome_options=chrome_options)\ndriver.delete_all_cookies()\ndriver.set_window_size(800,800)\ndriver.set_window_position(0,0)\nprint 'arguments done'\ndriver.get('http://stubhub.com')\n  \n If you browse around stubhub you'll get redirected and 'blocked' within one or two requests. I've been investigating this and I can't figure out how they can tell that a user is using Selenium. \n How do they do it? \n I installed the Selenium IDE plugin in Firefox and I got banned when I went to stubhub.com in the normal Firefox browser with only the additional plugin. \n When I use  Fiddler  to view the HTTP requests being sent back and forth I've noticed that the 'fake browser's' requests often have 'no-cache' in the response header. \n Results like this   Is there a way to detect that I'm in a Selen",
+        "source": "stackexchange",
+        "url": "https://stackoverflow.com/questions/33225947/can-a-website-detect-when-you-are-using-selenium-with-chromedriver",
+        "independent_key": "stackoverflow:33225947",
+        "published_at": "2015-10-20T00:08:57+00:00",
+        "fetched_at": "2026-11-28T22:44:39.700603+00:00",
+        "niche_tags": [
+          "developer-tools",
+          "ai-tools"
+        ],
+        "relevance": 0.032258,
+        "kind": "question"
+      }
+    ],
+    "human_verdict": null,
+    "human_reason": null,
+    "case_acceptance": null,
+    "provenance": "AI case draft; no human verdict or review is claimed",
+    "nearest_scorer_title": "Feature request: optional Card ID and Note ID columns in Browse",
+    "title_context_jaccard": 0.0625
+  },
+  {
+    "idea_id": "verdict-v1-rollback-rehearsal-a",
+    "group_id": "verdict-v1:rollback-rehearsal",
+    "split": "tuning",
+    "idea": {
+      "title": "SQLite rollback rehearsal (A)",
+      "description": "Build a disposable SQLite teaching lab that records each fixture transaction, deliberately triggers a controlled failure and shows which rows survive rollback. It never connects to a production database. AI-authored proposal and planning assumptions, not observed student attributes or measured effort. The estimate includes the described fixtures, tests and local demonstration. Assess the supplied evidence rather than assuming broad demand, growth, competitor absence or safe deployment.",
+      "niche": "sqlite database transaction",
+      "estimated_hours": 24.0,
+      "required_skills": [
+        "python"
+      ],
+      "budget_usd": 0.05,
+      "max_steps": 100,
+      "max_tokens": 100000,
+      "max_pages": 20,
+      "deep_search": false,
+      "parent_idea_id": null
+    },
+    "profile": {
+      "skills": [
+        "python"
+      ],
+      "hours_per_week": 20.0,
+      "weeks_available": 4,
+      "team_size": 2,
+      "compute": "laptop",
+      "goal": "course_project",
+      "interests": [
+        "developer tools"
+      ]
+    },
+    "candidate_evidence": [
+      {
+        "evidence_id": "card_4cdc9fc829418147#c0",
+        "card_id": "card_4cdc9fc829418147",
+        "name": "rqlite/rqlite",
+        "quote": "rqlite/rqlite: The lightweight, fault-tolerant database built on SQLite. Designed to keep your data highly available with minimal effort.\nTopics: consensus, database, distributed-database, distributed-systems, fault-tolerance, go, high-availability, raft, relational-database, sql, sqlite",
+        "source": "github",
+        "url": "https://github.com/rqlite/rqlite",
+        "independent_key": "github:rqlite/rqlite",
+        "published_at": "2014-08-23T04:31:18Z",
+        "fetched_at": "2026-11-28T22:43:29.279141+00:00",
+        "niche_tags": [
+          "data-tools"
+        ],
+        "relevance": 0.032522,
+        "kind": "product"
+      },
+      {
+        "evidence_id": "card_a5bbeca57c879170#c0",
+        "card_id": "card_a5bbeca57c879170",
+        "name": "wannabespace/tamery",
+        "quote": "wannabespace/tamery: The database client for you and your agents. Postgres, MySQL, MariaDB, MSSQL, ClickHouse and SQLite.\nTopics: ai, clickhouse, connection, database, management, mssql, mysql, postgresql, sqlite",
+        "source": "github",
+        "url": "https://github.com/wannabespace/tamery",
+        "independent_key": "github:wannabespace/tamery",
+        "published_at": "2024-11-27T14:39:45Z",
+        "fetched_at": "2026-11-28T22:43:28.837829+00:00",
+        "niche_tags": [
+          "ai-tools",
+          "data-tools"
+        ],
+        "relevance": 0.032266,
+        "kind": "product"
+      },
+      {
+        "evidence_id": "card_94f2cbddbbe5486e#c0",
+        "card_id": "card_94f2cbddbbe5486e",
+        "name": "linq2db/linq2db",
+        "quote": "linq2db/linq2db: Linq to database provider.\nTopics: access, bulk-inserts, clickhouse, database, db2, dotnet, firebird, informix, linq, mariadb, mssql, mysql, oracle, orm, postgresql, sap-hana, sql, sqlce, sqlite, sqlserver",
+        "source": "github",
+        "url": "https://github.com/linq2db/linq2db",
+        "independent_key": "github:linq2db/linq2db",
+        "published_at": "2011-06-18T16:24:37Z",
+        "fetched_at": "2026-11-28T22:43:35.752618+00:00",
+        "niche_tags": [
+          "data-tools"
+        ],
+        "relevance": 0.032002,
+        "kind": "product"
+      },
+      {
+        "evidence_id": "card_7d5a70da4354b991#c0",
+        "card_id": "card_7d5a70da4354b991",
+        "name": "\"Large data\" workflows using pandas",
+        "quote": "\"Large data\" workflows using pandas\n I have tried to puzzle out an answer to this question for many months while learning pandas.  I use SAS for my day-to-day work and it is great for it's out-of-core support.  However, SAS is horrible as a piece of software for numerous other reasons. \n\n One day I hope to replace my use of SAS with python and pandas, but I currently lack an out-of-core workflow for large datasets.  I'm not talking about \"big data\" that requires a distributed network, but rather files too large to fit in memory but small enough to fit on a hard-drive. \n\n My first thought is to use  HDFStore  to hold large datasets on disk and pull only the pieces I need into dataframes for analysis.  Others have mentioned MongoDB as an easier to use alternative.  My question is this: \n\n What are some best-practice workflows for accomplishing the following: \n\n \n Loading flat files into a permanent, on-disk database structure \n Querying that database to retrieve data to feed into a pandas data structure \n Updating the database after manipulating pieces in pandas \n \n\n Real-world example",
+        "source": "stackexchange",
+        "url": "https://stackoverflow.com/questions/14262433/large-data-workflows-using-pandas",
+        "independent_key": "stackoverflow:14262433",
+        "published_at": "2013-01-10T16:20:32+00:00",
+        "fetched_at": "2026-11-28T22:44:32.198797+00:00",
+        "niche_tags": [
+          "developer-tools",
+          "education",
+          "productivity",
+          "ai-tools",
+          "data-tools"
+        ],
+        "relevance": 0.032522,
+        "kind": "question"
+      },
+      {
+        "evidence_id": "card_aad392689d530734#c0",
+        "card_id": "card_aad392689d530734",
+        "name": "How do I connect to a MySQL Database in Python?",
+        "quote": "How do I connect to a MySQL Database in Python?\n How do I connect to a MySQL database using a python program?\nSource: Stack Overflow. License: CC BY-SA 3.0",
+        "source": "stackexchange",
+        "url": "https://stackoverflow.com/questions/372885/how-do-i-connect-to-a-mysql-database-in-python",
+        "independent_key": "stackoverflow:372885",
+        "published_at": "2008-12-16T21:49:09+00:00",
+        "fetched_at": "2026-11-28T22:44:31.916858+00:00",
+        "niche_tags": [
+          "developer-tools",
+          "data-tools"
+        ],
+        "relevance": 0.032514,
+        "kind": "question"
+      },
+      {
+        "evidence_id": "card_01b99db16e8bc55d#c0",
+        "card_id": "card_01b99db16e8bc55d",
+        "name": "Running shell command and capturing the output",
+        "quote": "Running shell command and capturing the output\n I want to write a function that will execute a shell command and return its output  as a string , no matter, is it an error or success message. I just want to get the same result that I would have gotten with the command line. \n\n What would be a code example that would do such a thing? \n\n For example: \n\n  def run_command(cmd):\n    # ??????\n\nprint run_command('mysqladmin create test -uroot -pmysqladmin12')\n# Should output something like:\n# mysqladmin: CREATE DATABASE failed; error: 'Can't create database 'test'; database exists'\nSource: Stack Overflow. License: CC BY-SA 4.0",
+        "source": "stackexchange",
+        "url": "https://stackoverflow.com/questions/4760215/running-shell-command-and-capturing-the-output",
+        "independent_key": "stackoverflow:4760215",
+        "published_at": "2011-01-21T14:55:44+00:00",
+        "fetched_at": "2026-11-28T22:44:30.651110+00:00",
+        "niche_tags": [
+          "developer-tools",
+          "data-tools"
+        ],
+        "relevance": 0.032018,
+        "kind": "question"
+      }
+    ],
+    "human_verdict": null,
+    "human_reason": null,
+    "case_acceptance": null,
+    "provenance": "AI case draft; no human verdict or review is claimed",
+    "nearest_scorer_title": "Feature rejected by the database is regarded as saved and lost with toggling edit mode",
+    "title_context_jaccard": 0.05714285714285714
+  },
+  {
+    "idea_id": "verdict-v1-rollback-rehearsal-b",
+    "group_id": "verdict-v1:rollback-rehearsal",
+    "split": "tuning",
+    "idea": {
+      "title": "SQLite rollback rehearsal (B)",
+      "description": "Build a disposable SQLite teaching lab that records each fixture transaction, deliberately triggers a controlled failure and shows which rows survive rollback. It never connects to a production database. AI-authored proposal and planning assumptions, not observed student attributes or measured effort. The estimate includes the described fixtures, tests and local demonstration. Assess the supplied evidence rather than assuming broad demand, growth, competitor absence or safe deployment.",
+      "niche": "sqlite database transaction",
+      "estimated_hours": 120.0,
+      "required_skills": [
+        "python"
+      ],
+      "budget_usd": 0.05,
+      "max_steps": 100,
+      "max_tokens": 100000,
+      "max_pages": 20,
+      "deep_search": false,
+      "parent_idea_id": null
+    },
+    "profile": {
+      "skills": [
+        "python"
+      ],
+      "hours_per_week": 20.0,
+      "weeks_available": 4,
+      "team_size": 2,
+      "compute": "laptop",
+      "goal": "course_project",
+      "interests": [
+        "developer tools"
+      ]
+    },
+    "candidate_evidence": [
+      {
+        "evidence_id": "card_4cdc9fc829418147#c0",
+        "card_id": "card_4cdc9fc829418147",
+        "name": "rqlite/rqlite",
+        "quote": "rqlite/rqlite: The lightweight, fault-tolerant database built on SQLite. Designed to keep your data highly available with minimal effort.\nTopics: consensus, database, distributed-database, distributed-systems, fault-tolerance, go, high-availability, raft, relational-database, sql, sqlite",
+        "source": "github",
+        "url": "https://github.com/rqlite/rqlite",
+        "independent_key": "github:rqlite/rqlite",
+        "published_at": "2014-08-23T04:31:18Z",
+        "fetched_at": "2026-11-28T22:43:29.279141+00:00",
+        "niche_tags": [
+          "data-tools"
+        ],
+        "relevance": 0.032522,
+        "kind": "product"
+      },
+      {
+        "evidence_id": "card_a5bbeca57c879170#c0",
+        "card_id": "card_a5bbeca57c879170",
+        "name": "wannabespace/tamery",
+        "quote": "wannabespace/tamery: The database client for you and your agents. Postgres, MySQL, MariaDB, MSSQL, ClickHouse and SQLite.\nTopics: ai, clickhouse, connection, database, management, mssql, mysql, postgresql, sqlite",
+        "source": "github",
+        "url": "https://github.com/wannabespace/tamery",
+        "independent_key": "github:wannabespace/tamery",
+        "published_at": "2024-11-27T14:39:45Z",
+        "fetched_at": "2026-11-28T22:43:28.837829+00:00",
+        "niche_tags": [
+          "ai-tools",
+          "data-tools"
+        ],
+        "relevance": 0.032266,
+        "kind": "product"
+      },
+      {
+        "evidence_id": "card_94f2cbddbbe5486e#c0",
+        "card_id": "card_94f2cbddbbe5486e",
+        "name": "linq2db/linq2db",
+        "quote": "linq2db/linq2db: Linq to database provider.\nTopics: access, bulk-inserts, clickhouse, database, db2, dotnet, firebird, informix, linq, mariadb, mssql, mysql, oracle, orm, postgresql, sap-hana, sql, sqlce, sqlite, sqlserver",
+        "source": "github",
+        "url": "https://github.com/linq2db/linq2db",
+        "independent_key": "github:linq2db/linq2db",
+        "published_at": "2011-06-18T16:24:37Z",
+        "fetched_at": "2026-11-28T22:43:35.752618+00:00",
+        "niche_tags": [
+          "data-tools"
+        ],
+        "relevance": 0.032002,
+        "kind": "product"
+      },
+      {
+        "evidence_id": "card_7d5a70da4354b991#c0",
+        "card_id": "card_7d5a70da4354b991",
+        "name": "\"Large data\" workflows using pandas",
+        "quote": "\"Large data\" workflows using pandas\n I have tried to puzzle out an answer to this question for many months while learning pandas.  I use SAS for my day-to-day work and it is great for it's out-of-core support.  However, SAS is horrible as a piece of software for numerous other reasons. \n\n One day I hope to replace my use of SAS with python and pandas, but I currently lack an out-of-core workflow for large datasets.  I'm not talking about \"big data\" that requires a distributed network, but rather files too large to fit in memory but small enough to fit on a hard-drive. \n\n My first thought is to use  HDFStore  to hold large datasets on disk and pull only the pieces I need into dataframes for analysis.  Others have mentioned MongoDB as an easier to use alternative.  My question is this: \n\n What are some best-practice workflows for accomplishing the following: \n\n \n Loading flat files into a permanent, on-disk database structure \n Querying that database to retrieve data to feed into a pandas data structure \n Updating the database after manipulating pieces in pandas \n \n\n Real-world example",
+        "source": "stackexchange",
+        "url": "https://stackoverflow.com/questions/14262433/large-data-workflows-using-pandas",
+        "independent_key": "stackoverflow:14262433",
+        "published_at": "2013-01-10T16:20:32+00:00",
+        "fetched_at": "2026-11-28T22:44:32.198797+00:00",
+        "niche_tags": [
+          "developer-tools",
+          "education",
+          "productivity",
+          "ai-tools",
+          "data-tools"
+        ],
+        "relevance": 0.032522,
+        "kind": "question"
+      },
+      {
+        "evidence_id": "card_aad392689d530734#c0",
+        "card_id": "card_aad392689d530734",
+        "name": "How do I connect to a MySQL Database in Python?",
+        "quote": "How do I connect to a MySQL Database in Python?\n How do I connect to a MySQL database using a python program?\nSource: Stack Overflow. License: CC BY-SA 3.0",
+        "source": "stackexchange",
+        "url": "https://stackoverflow.com/questions/372885/how-do-i-connect-to-a-mysql-database-in-python",
+        "independent_key": "stackoverflow:372885",
+        "published_at": "2008-12-16T21:49:09+00:00",
+        "fetched_at": "2026-11-28T22:44:31.916858+00:00",
+        "niche_tags": [
+          "developer-tools",
+          "data-tools"
+        ],
+        "relevance": 0.032514,
+        "kind": "question"
+      },
+      {
+        "evidence_id": "card_01b99db16e8bc55d#c0",
+        "card_id": "card_01b99db16e8bc55d",
+        "name": "Running shell command and capturing the output",
+        "quote": "Running shell command and capturing the output\n I want to write a function that will execute a shell command and return its output  as a string , no matter, is it an error or success message. I just want to get the same result that I would have gotten with the command line. \n\n What would be a code example that would do such a thing? \n\n For example: \n\n  def run_command(cmd):\n    # ??????\n\nprint run_command('mysqladmin create test -uroot -pmysqladmin12')\n# Should output something like:\n# mysqladmin: CREATE DATABASE failed; error: 'Can't create database 'test'; database exists'\nSource: Stack Overflow. License: CC BY-SA 4.0",
+        "source": "stackexchange",
+        "url": "https://stackoverflow.com/questions/4760215/running-shell-command-and-capturing-the-output",
+        "independent_key": "stackoverflow:4760215",
+        "published_at": "2011-01-21T14:55:44+00:00",
+        "fetched_at": "2026-11-28T22:44:30.651110+00:00",
+        "niche_tags": [
+          "developer-tools",
+          "data-tools"
+        ],
+        "relevance": 0.032018,
+        "kind": "question"
+      }
+    ],
+    "human_verdict": null,
+    "human_reason": null,
+    "case_acceptance": null,
+    "provenance": "AI case draft; no human verdict or review is claimed",
+    "nearest_scorer_title": "Feature rejected by the database is regarded as saved and lost with toggling edit mode",
+    "title_context_jaccard": 0.05714285714285714
+  },
+  {
+    "idea_id": "verdict-v1-csv-preview-a",
+    "group_id": "verdict-v1:csv-preview",
+    "split": "evaluation",
+    "idea": {
+      "title": "CSV import preview checklist (A)",
+      "description": "Build a local CSV preview that reports delimiter, encoding and missing-cell ambiguities before a user approves import. Start with permissioned non-personal sample files and never execute cell contents. AI-authored proposal and planning assumptions, not observed student attributes or measured effort. The estimate includes the described fixtures, tests and local demonstration. Assess the supplied evidence rather than assuming broad demand, growth, competitor absence or safe deployment.",
+      "niche": "python csv parsing",
+      "estimated_hours": 24.0,
+      "required_skills": [
+        "python"
+      ],
+      "budget_usd": 0.05,
+      "max_steps": 100,
+      "max_tokens": 100000,
+      "max_pages": 20,
+      "deep_search": false,
+      "parent_idea_id": null
+    },
+    "profile": {
+      "skills": [
+        "python"
+      ],
+      "hours_per_week": 20.0,
+      "weeks_available": 4,
+      "team_size": 2,
+      "compute": "laptop",
+      "goal": "course_project",
+      "interests": [
+        "developer tools"
+      ]
+    },
+    "candidate_evidence": [
+      {
+        "evidence_id": "card_1f316461442d5f35#c0",
+        "card_id": "card_1f316461442d5f35",
+        "name": "flet-dev/flet",
+        "quote": "flet-dev/flet: Build realtime web, mobile and desktop apps in Python only. No frontend experience required.\nTopics: android, cross-platform, desktop, flutter, ios, python, server-driven-ui, web",
+        "source": "github",
+        "url": "https://github.com/flet-dev/flet",
+        "independent_key": "github:flet-dev/flet",
+        "published_at": "2022-03-24T15:44:12Z",
+        "fetched_at": "2026-11-28T22:43:48.674610+00:00",
+        "niche_tags": [
+          "developer-tools"
+        ],
+        "relevance": 0.031778,
+        "kind": "product"
+      },
+      {
+        "evidence_id": "card_24e447cfbf9d2165#c0",
+        "card_id": "card_24e447cfbf9d2165",
+        "name": "frenck/YAMLRocks",
+        "quote": "frenck/YAMLRocks: Rock-solid YAML for Python, written in Rust.\nTopics: python, python-library, python3, rust, rustlang, yaml, yaml-parser, yaml-schema",
+        "source": "github",
+        "url": "https://github.com/frenck/YAMLRocks",
+        "independent_key": "github:frenck/yamlrocks",
+        "published_at": "2026-06-06T14:39:09Z",
+        "fetched_at": "2026-11-28T22:43:22.521488+00:00",
+        "niche_tags": [
+          "developer-tools"
+        ],
+        "relevance": 0.031281,
+        "kind": "product"
+      },
+      {
+        "evidence_id": "card_04aa3744e1ae44ce#c0",
+        "card_id": "card_04aa3744e1ae44ce",
+        "name": "roboflow/supervision",
+        "quote": "roboflow/supervision: We write your reusable computer vision tools. \ud83d\udc9c\nTopics: classification, coco, computer-vision, deep-learning, hacktoberfest, image-processing, instance-segmentation, low-code, machine-learning, metrics, object-detection, oriented-bounding-box, pascal-voc, python, pytorch, tensorflow, tracking, video-processing, yolo",
+        "source": "github",
+        "url": "https://github.com/roboflow/supervision",
+        "independent_key": "github:roboflow/supervision",
+        "published_at": "2022-11-28T14:08:44Z",
+        "fetched_at": "2026-11-28T22:43:29.575577+00:00",
+        "niche_tags": [
+          "developer-tools",
+          "education"
+        ],
+        "relevance": 0.030835,
+        "kind": "product"
+      },
+      {
+        "evidence_id": "card_08fb52700043e3e7#c0",
+        "card_id": "card_08fb52700043e3e7",
+        "name": "Find full path of the Python interpreter (Python executable)?",
+        "quote": "Find full path of the Python interpreter (Python executable)?\n How do I find the full path of the currently running Python interpreter from within the currently executing Python script? \n \n   See  How do I check which version of Python is running my script?  if you are specifically interested in the  version  of Python for the currently running interpreter - for example, to bail out with an error message if your script doesn't support that Python version, or conditionally disable certain modules or code paths.\nSource: Stack Overflow. License: CC BY-SA 4.0",
+        "source": "stackexchange",
+        "url": "https://stackoverflow.com/questions/2589711/find-full-path-of-the-python-interpreter-python-executable",
+        "independent_key": "stackoverflow:2589711",
+        "published_at": "2010-04-07T02:50:25+00:00",
+        "fetched_at": "2026-11-28T22:44:38.574582+00:00",
+        "niche_tags": [
+          "developer-tools"
+        ],
+        "relevance": 0.03001,
+        "kind": "question"
+      },
+      {
+        "evidence_id": "card_723fa8ace9bf30fd#c2",
+        "card_id": "card_723fa8ace9bf30fd",
+        "name": "How can I make a datetime object aware (not naive)?",
+        "quote": "t not make the object aware.  I'm getting ready to fall back to doctoring the input string to have a time\u00a0zone before parsing it (I'm using  dateutil  for parsing, if that matters), but that seems incredibly kludgy. \n Also, I've tried this in both Python 2.6 and Python 2.7, with the same results. \n  Context  \n I am writing a parser for some data files. There is an old format I need to support where the date string does not have a time\u00a0zone indicator. I've already fixed the data source, but I still need to support the legacy data format. \n A one-time conversion of the legacy data is not an option for various business bovine fecal matter reasons. While in general, I do not like the idea of hard coding a default time\u00a0zone, in this case it seems like the best option. I know with reasonable confidence that all the legacy data in question is in  UTC , so I'm prepared to accept the risk of defaulting to that in this case.\nSource: Stack Overflow. License: CC BY-SA 4.0",
+        "source": "stackexchange",
+        "url": "https://stackoverflow.com/questions/7065164/how-can-i-make-a-datetime-object-aware-not-naive",
+        "independent_key": "stackoverflow:7065164",
+        "published_at": "2011-08-15T12:55:44+00:00",
+        "fetched_at": "2026-11-28T22:44:34.636307+00:00",
+        "niche_tags": [
+          "developer-tools",
+          "data-tools"
+        ],
+        "relevance": 0.029828,
+        "kind": "question"
+      },
+      {
+        "evidence_id": "card_014a1a2a027390a5#c0",
+        "card_id": "card_014a1a2a027390a5",
+        "name": "Why is reading lines from stdin much slower in C++ than Python?",
+        "quote": "Why is reading lines from stdin much slower in C++ than Python?\n I wanted to compare reading lines of string input from stdin using Python and C++ and was shocked to see my C++ code run an order of magnitude slower than the equivalent Python code. Since my C++ is rusty and I'm not yet an expert Pythonista, please tell me if I'm doing something wrong or if I'm misunderstanding something. \n \n ( TLDR answer:  include the statement:  cin.sync_with_stdio(false)  or just use  fgets  instead. \n  TLDR results:  scroll all the way down to the bottom of my question and look at the table.) \n \n  C++ code:  \n  #include <iostream>\n#include <time.h>\n\nusing namespace std;\n\nint main() {\n    string input_line;\n    long line_count = 0;\n    time_t start = time(NULL);\n    int sec;\n    int lps;\n\n    while (cin) {\n        getline(cin, input_line);\n        if (!cin.eof())\n            line_count++;\n    };\n\n    sec = (int) time(NULL) - start;\n    cerr << \"Read \" << line_count << \" lines in \" << sec << \" seconds.\";\n    if (sec > 0) {\n        lps = line_count / sec;\n        cerr << \" LPS: \" << lps << endl;\n    ",
+        "source": "stackexchange",
+        "url": "https://stackoverflow.com/questions/9371238/why-is-reading-lines-from-stdin-much-slower-in-c-than-python",
+        "independent_key": "stackoverflow:9371238",
+        "published_at": "2012-02-21T02:17:50+00:00",
+        "fetched_at": "2026-11-28T22:44:29.397155+00:00",
+        "niche_tags": [
+          "developer-tools",
+          "productivity"
+        ],
+        "relevance": 0.028501,
+        "kind": "question"
+      }
+    ],
+    "human_verdict": null,
+    "human_reason": null,
+    "case_acceptance": null,
+    "provenance": "AI case draft; no human verdict or review is claimed",
+    "nearest_scorer_title": "Exporting Areas as CSV and/or KML",
+    "title_context_jaccard": 0.06666666666666667
+  },
+  {
+    "idea_id": "verdict-v1-csv-preview-b",
+    "group_id": "verdict-v1:csv-preview",
+    "split": "evaluation",
+    "idea": {
+      "title": "CSV import preview checklist (B)",
+      "description": "Build a local CSV preview that reports delimiter, encoding and missing-cell ambiguities before a user approves import. Start with permissioned non-personal sample files and never execute cell contents. AI-authored proposal and planning assumptions, not observed student attributes or measured effort. The estimate includes the described fixtures, tests and local demonstration. Assess the supplied evidence rather than assuming broad demand, growth, competitor absence or safe deployment. This deliberately thin-evidence case supplies only the one displayed source; do not assume the omitted context is available to this case.",
+      "niche": "python csv parsing",
+      "estimated_hours": 24.0,
+      "required_skills": [
+        "python"
+      ],
+      "budget_usd": 0.05,
+      "max_steps": 100,
+      "max_tokens": 100000,
+      "max_pages": 20,
+      "deep_search": false,
+      "parent_idea_id": null
+    },
+    "profile": {
+      "skills": [
+        "python"
+      ],
+      "hours_per_week": 20.0,
+      "weeks_available": 4,
+      "team_size": 2,
+      "compute": "laptop",
+      "goal": "course_project",
+      "interests": [
+        "developer tools"
+      ]
+    },
+    "candidate_evidence": [
+      {
+        "evidence_id": "card_1f316461442d5f35#c0",
+        "card_id": "card_1f316461442d5f35",
+        "name": "flet-dev/flet",
+        "quote": "flet-dev/flet: Build realtime web, mobile and desktop apps in Python only. No frontend experience required.\nTopics: android, cross-platform, desktop, flutter, ios, python, server-driven-ui, web",
+        "source": "github",
+        "url": "https://github.com/flet-dev/flet",
+        "independent_key": "github:flet-dev/flet",
+        "published_at": "2022-03-24T15:44:12Z",
+        "fetched_at": "2026-11-28T22:43:48.674610+00:00",
+        "niche_tags": [
+          "developer-tools"
+        ],
+        "relevance": 0.031778,
+        "kind": "product"
+      }
+    ],
+    "human_verdict": null,
+    "human_reason": null,
+    "case_acceptance": null,
+    "provenance": "AI case draft; no human verdict or review is claimed",
+    "nearest_scorer_title": "Exporting Areas as CSV and/or KML",
+    "title_context_jaccard": 0.06666666666666667
+  },
+  {
+    "idea_id": "verdict-v1-line-ending-a",
+    "group_id": "verdict-v1:line-ending",
+    "split": "evaluation",
+    "idea": {
+      "title": "Git line ending rehearsal (A)",
+      "description": "Build a fixture-only repository rehearsal that shows how LF and CRLF settings alter a tiny commit diff and gives an explainable preview before applying changes to a disposable copy. Never rewrite a real repository history. AI-authored proposal and planning assumptions, not observed student attributes or measured effort. The estimate includes the described fixtures, tests and local demonstration. Assess the supplied evidence rather than assuming broad demand, growth, competitor absence or safe deployment.",
+      "niche": "git windows line endings",
+      "estimated_hours": 24.0,
+      "required_skills": [
+        "python"
+      ],
+      "budget_usd": 0.05,
+      "max_steps": 100,
+      "max_tokens": 100000,
+      "max_pages": 20,
+      "deep_search": false,
+      "parent_idea_id": null
+    },
+    "profile": {
+      "skills": [
+        "python"
+      ],
+      "hours_per_week": 20.0,
+      "weeks_available": 4,
+      "team_size": 2,
+      "compute": "laptop",
+      "goal": "course_project",
+      "interests": [
+        "developer tools"
+      ]
+    },
+    "candidate_evidence": [
+      {
+        "evidence_id": "card_30549f8e6ed5810e#c0",
+        "card_id": "card_30549f8e6ed5810e",
+        "name": "vuiodev/vuio",
+        "quote": "vuiodev/vuio: DLNA Media Server written in Rust, x64/ARM, Linux, Mac, Windows and Docker support\nTopics: airplay, arm64, chromecast, dlna, dlna-server, dlna-upnp, docker, linux, macos, media, media-server, open-source, rust, server, upnp, windows, x64",
+        "source": "github",
+        "url": "https://github.com/vuiodev/vuio",
+        "independent_key": "github:vuiodev/vuio",
+        "published_at": "2025-08-12T07:35:28Z",
+        "fetched_at": "2026-11-28T22:43:10.414231+00:00",
+        "niche_tags": [
+          "general"
+        ],
+        "relevance": 0.032266,
+        "kind": "product"
+      },
+      {
+        "evidence_id": "card_bd34242fe4d287db#c0",
+        "card_id": "card_bd34242fe4d287db",
+        "name": "ohmyzsh/ohmyzsh",
+        "quote": "ohmyzsh/ohmyzsh: \ud83d\ude43 A delightful, community-driven framework for managing your zsh configuration. Built by 2,600+ contributors, with hundreds of plugins (git, rails, laravel, node, python, docker, kubectl, aws, and more), themes to spice up your terminal, and automatic updates to keep your command line feeling like home.\nTopics: cli, cli-app, oh-my-zsh, oh-my-zsh-plugin, oh-my-zsh-theme, ohmyzsh, plugin-framework, plugins, productivity, shell, terminal, theme, themes, zsh, zsh-configuration",
+        "source": "github",
+        "url": "https://github.com/ohmyzsh/ohmyzsh",
+        "independent_key": "github:ohmyzsh/ohmyzsh",
+        "published_at": "2009-08-28T18:15:37Z",
+        "fetched_at": "2026-11-28T22:43:47.710695+00:00",
+        "niche_tags": [
+          "developer-tools",
+          "productivity"
+        ],
+        "relevance": 0.030835,
+        "kind": "product"
+      },
+      {
+        "evidence_id": "card_532578952c024c0e#c0",
+        "card_id": "card_532578952c024c0e",
+        "name": "hongfaqiu/rokbot",
+        "quote": "hongfaqiu/rokbot: Grok Bot \u79c1\u6709\u90e8\u7f72\u65b9\u6848\u3002\u81ea\u6258\u7ba1 Host\uff0c\u914d\u5957\u5b89\u5353\u3001iOS\u3001macOS\u3001Windows \u4e0e\u7f51\u9875\u5ba2\u6237\u7aef\uff0c\u652f\u6301\u81ea\u9009\u6a21\u578b\u3001\u4e91\u7535\u8111\u3001\u5b9a\u65f6\u4efb\u52a1\u548c Webhook\u3002\nTopics: ai-agent, ai-assistant, android, docker, electron, grokbot, ios, macos, react-native, rokbot, self-hosted, typescript, windows",
+        "source": "github",
+        "url": "https://github.com/hongfaqiu/rokbot",
+        "independent_key": "github:hongfaqiu/rokbot",
+        "published_at": "2026-11-19T17:44:14Z",
+        "fetched_at": "2026-11-28T22:43:28.946563+00:00",
+        "niche_tags": [
+          "ai-tools"
+        ],
+        "relevance": 0.030777,
+        "kind": "product"
+      },
+      {
+        "evidence_id": "card_3de2200ad8243c2c#c0",
+        "card_id": "card_3de2200ad8243c2c",
+        "name": "Correct way to write line to file?",
+        "quote": "Correct way to write line to file?\n How do I write a line to a file in modern Python? I heard that this is deprecated: \n  print >>f, \"hi there\"\n  \n Also, does  \"\\n\"  work on all platforms, or should I use  \"\\r\\n\"  on Windows?\nSource: Stack Overflow. License: CC BY-SA 4.0",
+        "source": "stackexchange",
+        "url": "https://stackoverflow.com/questions/6159900/correct-way-to-write-line-to-file",
+        "independent_key": "stackoverflow:6159900",
+        "published_at": "2011-05-28T05:44:53+00:00",
+        "fetched_at": "2026-11-28T22:44:30.933196+00:00",
+        "niche_tags": [
+          "developer-tools"
+        ],
+        "relevance": 0.033522,
+        "kind": "question"
+      },
+      {
+        "evidence_id": "card_0697d6092e2e76e1#c0",
+        "card_id": "card_0697d6092e2e76e1",
+        "name": "'pip' is not recognized as an internal or external command",
+        "quote": "'pip' is not recognized as an internal or external command\n I'm running into a weird error when trying to install Django on my computer. \n This is the sequence that I typed into my command line: \n  C:\\Python34> python get-pip.py\nRequirement already up-to-date: pip in c:\\python34\\lib\\site-packages\nCleaning up...\n\nC:\\Python34> pip install Django\n'pip' is not recognized as an internal or external command,\noperable program or batch file.\n\nC:\\Python34> lib\\site-packages\\pip install Django\n'lib\\site-packages\\pip' is not recognized as an internal or external command,\noperable program or batch file.\n  \n What could be causing this? \n This is what I get when I type in  echo %PATH% : \n  C:\\Python34>echo %PATH%\nC:\\Program Files\\ImageMagick-6.8.8-Q16;C:\\Program Files (x86)\\Intel\\iCLS Client\\\n;C:\\Program Files\\Intel\\iCLS Client\\;C:\\Windows\\system32;C:\\Windows;C:\\Windows\\S\nystem32\\Wbem;C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\;C:\\Program Files (x86)\\\nWindows Live\\Shared;C:\\Program Files (x86)\\Intel\\OpenCL SDK\\2.0\\bin\\x86;C:\\Progr\nam Files (x86)\\Intel\\OpenCL SDK\\2.0\\bin\\x64;C:\\Program Files\\Intel\\",
+        "source": "stackexchange",
+        "url": "https://stackoverflow.com/questions/23708898/pip-is-not-recognized-as-an-internal-or-external-command",
+        "independent_key": "stackoverflow:23708898",
+        "published_at": "2014-05-17T07:45:57+00:00",
+        "fetched_at": "2026-11-28T22:44:40.255409+00:00",
+        "niche_tags": [
+          "developer-tools",
+          "data-tools"
+        ],
+        "relevance": 0.031545,
+        "kind": "question"
+      },
+      {
+        "evidence_id": "card_02ce25f3e873256f#c0",
+        "card_id": "card_02ce25f3e873256f",
+        "name": "How can I do a line break (line continuation) in Python (split up a long line of source code)?",
+        "quote": "How can I do a line break (line continuation) in Python (split up a long line of source code)?\n Given: \n  e = 'a' + 'b' + 'c' + 'd'\n  \n How do I write the above in two lines? \n  e = 'a' + 'b' +\n    'c' + 'd'\n  \n \n  See also:  How do I split the definition of a long string over multiple lines?  if there is a long  string literal  in the code that needs to be broken up to wrap the line nicely.\nSource: Stack Overflow. License: CC BY-SA 4.0",
+        "source": "stackexchange",
+        "url": "https://stackoverflow.com/questions/53162/how-can-i-do-a-line-break-line-continuation-in-python-split-up-a-long-line-of",
+        "independent_key": "stackoverflow:53162",
+        "published_at": "2008-09-09T23:45:30+00:00",
+        "fetched_at": "2026-11-28T22:44:30.830863+00:00",
+        "niche_tags": [
+          "developer-tools"
+        ],
+        "relevance": 0.028885,
+        "kind": "question"
+      }
+    ],
+    "human_verdict": null,
+    "human_reason": null,
+    "case_acceptance": null,
+    "provenance": "AI case draft; no human verdict or review is claimed",
+    "nearest_scorer_title": "feature(design-tokens): Option to export Tokens to Git repository",
+    "title_context_jaccard": 0.05714285714285714
+  },
+  {
+    "idea_id": "verdict-v1-line-ending-b",
+    "group_id": "verdict-v1:line-ending",
+    "split": "evaluation",
+    "idea": {
+      "title": "Git line ending rehearsal (B)",
+      "description": "Build a fixture-only repository rehearsal that shows how LF and CRLF settings alter a tiny commit diff and gives an explainable preview before applying changes to a disposable copy. Never rewrite a real repository history. AI-authored proposal and planning assumptions, not observed student attributes or measured effort. The estimate includes the described fixtures, tests and local demonstration. Assess the supplied evidence rather than assuming broad demand, growth, competitor absence or safe deployment.",
+      "niche": "git windows line endings",
+      "estimated_hours": 120.0,
+      "required_skills": [
+        "python"
+      ],
+      "budget_usd": 0.05,
+      "max_steps": 100,
+      "max_tokens": 100000,
+      "max_pages": 20,
+      "deep_search": false,
+      "parent_idea_id": null
+    },
+    "profile": {
+      "skills": [
+        "python"
+      ],
+      "hours_per_week": 20.0,
+      "weeks_available": 4,
+      "team_size": 2,
+      "compute": "laptop",
+      "goal": "course_project",
+      "interests": [
+        "developer tools"
+      ]
+    },
+    "candidate_evidence": [
+      {
+        "evidence_id": "card_30549f8e6ed5810e#c0",
+        "card_id": "card_30549f8e6ed5810e",
+        "name": "vuiodev/vuio",
+        "quote": "vuiodev/vuio: DLNA Media Server written in Rust, x64/ARM, Linux, Mac, Windows and Docker support\nTopics: airplay, arm64, chromecast, dlna, dlna-server, dlna-upnp, docker, linux, macos, media, media-server, open-source, rust, server, upnp, windows, x64",
+        "source": "github",
+        "url": "https://github.com/vuiodev/vuio",
+        "independent_key": "github:vuiodev/vuio",
+        "published_at": "2025-08-12T07:35:28Z",
+        "fetched_at": "2026-11-28T22:43:10.414231+00:00",
+        "niche_tags": [
+          "general"
+        ],
+        "relevance": 0.032266,
+        "kind": "product"
+      },
+      {
+        "evidence_id": "card_bd34242fe4d287db#c0",
+        "card_id": "card_bd34242fe4d287db",
+        "name": "ohmyzsh/ohmyzsh",
+        "quote": "ohmyzsh/ohmyzsh: \ud83d\ude43 A delightful, community-driven framework for managing your zsh configuration. Built by 2,600+ contributors, with hundreds of plugins (git, rails, laravel, node, python, docker, kubectl, aws, and more), themes to spice up your terminal, and automatic updates to keep your command line feeling like home.\nTopics: cli, cli-app, oh-my-zsh, oh-my-zsh-plugin, oh-my-zsh-theme, ohmyzsh, plugin-framework, plugins, productivity, shell, terminal, theme, themes, zsh, zsh-configuration",
+        "source": "github",
+        "url": "https://github.com/ohmyzsh/ohmyzsh",
+        "independent_key": "github:ohmyzsh/ohmyzsh",
+        "published_at": "2009-08-28T18:15:37Z",
+        "fetched_at": "2026-11-28T22:43:47.710695+00:00",
+        "niche_tags": [
+          "developer-tools",
+          "productivity"
+        ],
+        "relevance": 0.030835,
+        "kind": "product"
+      },
+      {
+        "evidence_id": "card_532578952c024c0e#c0",
+        "card_id": "card_532578952c024c0e",
+        "name": "hongfaqiu/rokbot",
+        "quote": "hongfaqiu/rokbot: Grok Bot \u79c1\u6709\u90e8\u7f72\u65b9\u6848\u3002\u81ea\u6258\u7ba1 Host\uff0c\u914d\u5957\u5b89\u5353\u3001iOS\u3001macOS\u3001Windows \u4e0e\u7f51\u9875\u5ba2\u6237\u7aef\uff0c\u652f\u6301\u81ea\u9009\u6a21\u578b\u3001\u4e91\u7535\u8111\u3001\u5b9a\u65f6\u4efb\u52a1\u548c Webhook\u3002\nTopics: ai-agent, ai-assistant, android, docker, electron, grokbot, ios, macos, react-native, rokbot, self-hosted, typescript, windows",
+        "source": "github",
+        "url": "https://github.com/hongfaqiu/rokbot",
+        "independent_key": "github:hongfaqiu/rokbot",
+        "published_at": "2026-11-19T17:44:14Z",
+        "fetched_at": "2026-11-28T22:43:28.946563+00:00",
+        "niche_tags": [
+          "ai-tools"
+        ],
+        "relevance": 0.030777,
+        "kind": "product"
+      },
+      {
+        "evidence_id": "card_3de2200ad8243c2c#c0",
+        "card_id": "card_3de2200ad8243c2c",
+        "name": "Correct way to write line to file?",
+        "quote": "Correct way to write line to file?\n How do I write a line to a file in modern Python? I heard that this is deprecated: \n  print >>f, \"hi there\"\n  \n Also, does  \"\\n\"  work on all platforms, or should I use  \"\\r\\n\"  on Windows?\nSource: Stack Overflow. License: CC BY-SA 4.0",
+        "source": "stackexchange",
+        "url": "https://stackoverflow.com/questions/6159900/correct-way-to-write-line-to-file",
+        "independent_key": "stackoverflow:6159900",
+        "published_at": "2011-05-28T05:44:53+00:00",
+        "fetched_at": "2026-11-28T22:44:30.933196+00:00",
+        "niche_tags": [
+          "developer-tools"
+        ],
+        "relevance": 0.033522,
+        "kind": "question"
+      },
+      {
+        "evidence_id": "card_0697d6092e2e76e1#c0",
+        "card_id": "card_0697d6092e2e76e1",
+        "name": "'pip' is not recognized as an internal or external command",
+        "quote": "'pip' is not recognized as an internal or external command\n I'm running into a weird error when trying to install Django on my computer. \n This is the sequence that I typed into my command line: \n  C:\\Python34> python get-pip.py\nRequirement already up-to-date: pip in c:\\python34\\lib\\site-packages\nCleaning up...\n\nC:\\Python34> pip install Django\n'pip' is not recognized as an internal or external command,\noperable program or batch file.\n\nC:\\Python34> lib\\site-packages\\pip install Django\n'lib\\site-packages\\pip' is not recognized as an internal or external command,\noperable program or batch file.\n  \n What could be causing this? \n This is what I get when I type in  echo %PATH% : \n  C:\\Python34>echo %PATH%\nC:\\Program Files\\ImageMagick-6.8.8-Q16;C:\\Program Files (x86)\\Intel\\iCLS Client\\\n;C:\\Program Files\\Intel\\iCLS Client\\;C:\\Windows\\system32;C:\\Windows;C:\\Windows\\S\nystem32\\Wbem;C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\;C:\\Program Files (x86)\\\nWindows Live\\Shared;C:\\Program Files (x86)\\Intel\\OpenCL SDK\\2.0\\bin\\x86;C:\\Progr\nam Files (x86)\\Intel\\OpenCL SDK\\2.0\\bin\\x64;C:\\Program Files\\Intel\\",
+        "source": "stackexchange",
+        "url": "https://stackoverflow.com/questions/23708898/pip-is-not-recognized-as-an-internal-or-external-command",
+        "independent_key": "stackoverflow:23708898",
+        "published_at": "2014-05-17T07:45:57+00:00",
+        "fetched_at": "2026-11-28T22:44:40.255409+00:00",
+        "niche_tags": [
+          "developer-tools",
+          "data-tools"
+        ],
+        "relevance": 0.031545,
+        "kind": "question"
+      },
+      {
+        "evidence_id": "card_02ce25f3e873256f#c0",
+        "card_id": "card_02ce25f3e873256f",
+        "name": "How can I do a line break (line continuation) in Python (split up a long line of source code)?",
+        "quote": "How can I do a line break (line continuation) in Python (split up a long line of source code)?\n Given: \n  e = 'a' + 'b' + 'c' + 'd'\n  \n How do I write the above in two lines? \n  e = 'a' + 'b' +\n    'c' + 'd'\n  \n \n  See also:  How do I split the definition of a long string over multiple lines?  if there is a long  string literal  in the code that needs to be broken up to wrap the line nicely.\nSource: Stack Overflow. License: CC BY-SA 4.0",
+        "source": "stackexchange",
+        "url": "https://stackoverflow.com/questions/53162/how-can-i-do-a-line-break-line-continuation-in-python-split-up-a-long-line-of",
+        "independent_key": "stackoverflow:53162",
+        "published_at": "2008-09-09T23:45:30+00:00",
+        "fetched_at": "2026-11-28T22:44:30.830863+00:00",
+        "niche_tags": [
+          "developer-tools"
+        ],
+        "relevance": 0.028885,
+        "kind": "question"
+      }
+    ],
+    "human_verdict": null,
+    "human_reason": null,
+    "case_acceptance": null,
+    "provenance": "AI case draft; no human verdict or review is claimed",
+    "nearest_scorer_title": "feature(design-tokens): Option to export Tokens to Git repository",
+    "title_context_jaccard": 0.05714285714285714
+  },
+  {
+    "idea_id": "verdict-v1-regex-fixtures-a",
+    "group_id": "verdict-v1:regex-fixtures",
+    "split": "evaluation",
+    "idea": {
+      "title": "Regular expression fixture notebook (A)",
+      "description": "Build a local notebook of hand-authored regular-expression fixtures, highlighting matched spans, unmatched examples and bounded-input timing. It does not scrape data or accept unlimited untrusted patterns. AI-authored proposal and planning assumptions, not observed student attributes or measured effort. The estimate includes the described fixtures, tests and local demonstration. Assess the supplied evidence rather than assuming broad demand, growth, competitor absence or safe deployment.",
+      "niche": "python regular expression",
+      "estimated_hours": 24.0,
+      "required_skills": [
+        "python"
+      ],
+      "budget_usd": 0.05,
+      "max_steps": 100,
+      "max_tokens": 100000,
+      "max_pages": 20,
+      "deep_search": false,
+      "parent_idea_id": null
+    },
+    "profile": {
+      "skills": [
+        "python"
+      ],
+      "hours_per_week": 20.0,
+      "weeks_available": 4,
+      "team_size": 2,
+      "compute": "laptop",
+      "goal": "course_project",
+      "interests": [
+        "developer tools"
+      ]
+    },
+    "candidate_evidence": [
+      {
+        "evidence_id": "card_24e447cfbf9d2165#c0",
+        "card_id": "card_24e447cfbf9d2165",
+        "name": "frenck/YAMLRocks",
+        "quote": "frenck/YAMLRocks: Rock-solid YAML for Python, written in Rust.\nTopics: python, python-library, python3, rust, rustlang, yaml, yaml-parser, yaml-schema",
+        "source": "github",
+        "url": "https://github.com/frenck/YAMLRocks",
+        "independent_key": "github:frenck/yamlrocks",
+        "published_at": "2026-06-06T14:39:09Z",
+        "fetched_at": "2026-11-28T22:43:22.521488+00:00",
+        "niche_tags": [
+          "developer-tools"
+        ],
+        "relevance": 0.031754,
+        "kind": "product"
+      },
+      {
+        "evidence_id": "card_1f316461442d5f35#c0",
+        "card_id": "card_1f316461442d5f35",
+        "name": "flet-dev/flet",
+        "quote": "flet-dev/flet: Build realtime web, mobile and desktop apps in Python only. No frontend experience required.\nTopics: android, cross-platform, desktop, flutter, ios, python, server-driven-ui, web",
+        "source": "github",
+        "url": "https://github.com/flet-dev/flet",
+        "independent_key": "github:flet-dev/flet",
+        "published_at": "2022-03-24T15:44:12Z",
+        "fetched_at": "2026-11-28T22:43:48.674610+00:00",
+        "niche_tags": [
+          "developer-tools"
+        ],
+        "relevance": 0.031319,
+        "kind": "product"
+      },
+      {
+        "evidence_id": "card_eea5aacfb9ab3349#c0",
+        "card_id": "card_eea5aacfb9ab3349",
+        "name": "tmux-python/libtmux",
+        "quote": "tmux-python/libtmux: \u2699\ufe0f Python API / wrapper for tmux\nTopics: api, cli, library, python, python-3, terminal, tmux",
+        "source": "github",
+        "url": "https://github.com/tmux-python/libtmux",
+        "independent_key": "github:tmux-python/libtmux",
+        "published_at": "2016-05-22T11:46:12Z",
+        "fetched_at": "2026-11-28T22:43:16.249440+00:00",
+        "niche_tags": [
+          "developer-tools"
+        ],
+        "relevance": 0.031054,
+        "kind": "product"
+      },
+      {
+        "evidence_id": "card_747fb8bbbf620808#c0",
+        "card_id": "card_747fb8bbbf620808",
+        "name": "How do I merge two dictionaries in a single expression in Python?",
+        "quote": "How do I merge two dictionaries in a single expression in Python?\n I want to merge two dictionaries into a new dictionary. \n  x = {'a': 1, 'b': 2}\ny = {'b': 3, 'c': 4}\nz = merge(x, y)\n\n>>> z\n{'a': 1, 'b': 3, 'c': 4}\n  \n Whenever a key  k  is present in both dictionaries, only the value  y[k]  should be kept.\nSource: Stack Overflow. License: CC BY-SA 4.0",
+        "source": "stackexchange",
+        "url": "https://stackoverflow.com/questions/38987/how-do-i-merge-two-dictionaries-in-a-single-expression-in-python",
+        "independent_key": "stackoverflow:38987",
+        "published_at": "2008-09-02T07:44:30+00:00",
+        "fetched_at": "2026-11-28T22:44:28.954154+00:00",
+        "niche_tags": [
+          "developer-tools"
+        ],
+        "relevance": 0.03086,
+        "kind": "question"
+      },
+      {
+        "evidence_id": "card_4b8f9ef08afe2911#c0",
+        "card_id": "card_4b8f9ef08afe2911",
+        "name": "Is it worth using Python's re.compile?",
+        "quote": "Is it worth using Python's re.compile?\n Is there any benefit in using compile for regular expressions in Python? \n\n  h = re.compile('hello')\nh.match('hello world')\n  \n\n vs \n\n  re.match('hello', 'hello world')\nSource: Stack Overflow. License: CC BY-SA 2.5",
+        "source": "stackexchange",
+        "url": "https://stackoverflow.com/questions/452104/is-it-worth-using-pythons-re-compile",
+        "independent_key": "stackoverflow:452104",
+        "published_at": "2009-01-16T21:31:57+00:00",
+        "fetched_at": "2026-11-28T22:44:38.918969+00:00",
+        "niche_tags": [
+          "developer-tools"
+        ],
+        "relevance": 0.02995,
+        "kind": "question"
+      },
+      {
+        "evidence_id": "card_14942f488c2eb380#c0",
+        "card_id": "card_14942f488c2eb380",
+        "name": "What IDE to use for Python?",
+        "quote": "What IDE to use for Python?\n What IDEs (\"GUIs/editors\") do others use for Python coding?\nSource: Stack Overflow. License: CC BY-SA",
+        "source": "stackexchange",
+        "url": "https://stackoverflow.com/questions/81584/what-ide-to-use-for-python",
+        "independent_key": "stackoverflow:81584",
+        "published_at": "2008-09-17T09:53:15+00:00",
+        "fetched_at": "2026-11-28T22:44:32.868156+00:00",
+        "niche_tags": [
+          "developer-tools"
+        ],
+        "relevance": 0.028119,
+        "kind": "question"
+      }
+    ],
+    "human_verdict": null,
+    "human_reason": null,
+    "case_acceptance": null,
+    "provenance": "AI case draft; no human verdict or review is claimed",
+    "nearest_scorer_title": "Review and implement Patient access to chart data in portal.",
+    "title_context_jaccard": 0.0625
+  },
+  {
+    "idea_id": "verdict-v1-regex-fixtures-b",
+    "group_id": "verdict-v1:regex-fixtures",
+    "split": "evaluation",
+    "idea": {
+      "title": "Regular expression fixture notebook (B)",
+      "description": "Build a local notebook of hand-authored regular-expression fixtures, highlighting matched spans, unmatched examples and bounded-input timing. It does not scrape data or accept unlimited untrusted patterns. AI-authored proposal and planning assumptions, not observed student attributes or measured effort. The estimate includes the described fixtures, tests and local demonstration. Assess the supplied evidence rather than assuming broad demand, growth, competitor absence or safe deployment.",
+      "niche": "python regular expression",
+      "estimated_hours": 120.0,
+      "required_skills": [
+        "python"
+      ],
+      "budget_usd": 0.05,
+      "max_steps": 100,
+      "max_tokens": 100000,
+      "max_pages": 20,
+      "deep_search": false,
+      "parent_idea_id": null
+    },
+    "profile": {
+      "skills": [
+        "python"
+      ],
+      "hours_per_week": 20.0,
+      "weeks_available": 4,
+      "team_size": 2,
+      "compute": "laptop",
+      "goal": "course_project",
+      "interests": [
+        "developer tools"
+      ]
+    },
+    "candidate_evidence": [
+      {
+        "evidence_id": "card_24e447cfbf9d2165#c0",
+        "card_id": "card_24e447cfbf9d2165",
+        "name": "frenck/YAMLRocks",
+        "quote": "frenck/YAMLRocks: Rock-solid YAML for Python, written in Rust.\nTopics: python, python-library, python3, rust, rustlang, yaml, yaml-parser, yaml-schema",
+        "source": "github",
+        "url": "https://github.com/frenck/YAMLRocks",
+        "independent_key": "github:frenck/yamlrocks",
+        "published_at": "2026-06-06T14:39:09Z",
+        "fetched_at": "2026-11-28T22:43:22.521488+00:00",
+        "niche_tags": [
+          "developer-tools"
+        ],
+        "relevance": 0.031754,
+        "kind": "product"
+      },
+      {
+        "evidence_id": "card_1f316461442d5f35#c0",
+        "card_id": "card_1f316461442d5f35",
+        "name": "flet-dev/flet",
+        "quote": "flet-dev/flet: Build realtime web, mobile and desktop apps in Python only. No frontend experience required.\nTopics: android, cross-platform, desktop, flutter, ios, python, server-driven-ui, web",
+        "source": "github",
+        "url": "https://github.com/flet-dev/flet",
+        "independent_key": "github:flet-dev/flet",
+        "published_at": "2022-03-24T15:44:12Z",
+        "fetched_at": "2026-11-28T22:43:48.674610+00:00",
+        "niche_tags": [
+          "developer-tools"
+        ],
+        "relevance": 0.031319,
+        "kind": "product"
+      },
+      {
+        "evidence_id": "card_eea5aacfb9ab3349#c0",
+        "card_id": "card_eea5aacfb9ab3349",
+        "name": "tmux-python/libtmux",
+        "quote": "tmux-python/libtmux: \u2699\ufe0f Python API / wrapper for tmux\nTopics: api, cli, library, python, python-3, terminal, tmux",
+        "source": "github",
+        "url": "https://github.com/tmux-python/libtmux",
+        "independent_key": "github:tmux-python/libtmux",
+        "published_at": "2016-05-22T11:46:12Z",
+        "fetched_at": "2026-11-28T22:43:16.249440+00:00",
+        "niche_tags": [
+          "developer-tools"
+        ],
+        "relevance": 0.031054,
+        "kind": "product"
+      },
+      {
+        "evidence_id": "card_747fb8bbbf620808#c0",
+        "card_id": "card_747fb8bbbf620808",
+        "name": "How do I merge two dictionaries in a single expression in Python?",
+        "quote": "How do I merge two dictionaries in a single expression in Python?\n I want to merge two dictionaries into a new dictionary. \n  x = {'a': 1, 'b': 2}\ny = {'b': 3, 'c': 4}\nz = merge(x, y)\n\n>>> z\n{'a': 1, 'b': 3, 'c': 4}\n  \n Whenever a key  k  is present in both dictionaries, only the value  y[k]  should be kept.\nSource: Stack Overflow. License: CC BY-SA 4.0",
+        "source": "stackexchange",
+        "url": "https://stackoverflow.com/questions/38987/how-do-i-merge-two-dictionaries-in-a-single-expression-in-python",
+        "independent_key": "stackoverflow:38987",
+        "published_at": "2008-09-02T07:44:30+00:00",
+        "fetched_at": "2026-11-28T22:44:28.954154+00:00",
+        "niche_tags": [
+          "developer-tools"
+        ],
+        "relevance": 0.03086,
+        "kind": "question"
+      },
+      {
+        "evidence_id": "card_4b8f9ef08afe2911#c0",
+        "card_id": "card_4b8f9ef08afe2911",
+        "name": "Is it worth using Python's re.compile?",
+        "quote": "Is it worth using Python's re.compile?\n Is there any benefit in using compile for regular expressions in Python? \n\n  h = re.compile('hello')\nh.match('hello world')\n  \n\n vs \n\n  re.match('hello', 'hello world')\nSource: Stack Overflow. License: CC BY-SA 2.5",
+        "source": "stackexchange",
+        "url": "https://stackoverflow.com/questions/452104/is-it-worth-using-pythons-re-compile",
+        "independent_key": "stackoverflow:452104",
+        "published_at": "2009-01-16T21:31:57+00:00",
+        "fetched_at": "2026-11-28T22:44:38.918969+00:00",
+        "niche_tags": [
+          "developer-tools"
+        ],
+        "relevance": 0.02995,
+        "kind": "question"
+      },
+      {
+        "evidence_id": "card_14942f488c2eb380#c0",
+        "card_id": "card_14942f488c2eb380",
+        "name": "What IDE to use for Python?",
+        "quote": "What IDE to use for Python?\n What IDEs (\"GUIs/editors\") do others use for Python coding?\nSource: Stack Overflow. License: CC BY-SA",
+        "source": "stackexchange",
+        "url": "https://stackoverflow.com/questions/81584/what-ide-to-use-for-python",
+        "independent_key": "stackoverflow:81584",
+        "published_at": "2008-09-17T09:53:15+00:00",
+        "fetched_at": "2026-11-28T22:44:32.868156+00:00",
+        "niche_tags": [
+          "developer-tools"
+        ],
+        "relevance": 0.028119,
+        "kind": "question"
+      }
+    ],
+    "human_verdict": null,
+    "human_reason": null,
+    "case_acceptance": null,
+    "provenance": "AI case draft; no human verdict or review is claimed",
+    "nearest_scorer_title": "Review and implement Patient access to chart data in portal.",
+    "title_context_jaccard": 0.0625
+  }
+]

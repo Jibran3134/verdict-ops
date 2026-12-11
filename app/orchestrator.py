@@ -10,6 +10,7 @@ from app import db
 from app.agents import call
 from app.db import BudgetExceeded, Repository, now, uid
 from app.schemas import GateInputs, IdeaInput, Profile
+from app.scoring_context import SCORING_CONTEXT_VERSION
 from app.verdict import load_config
 
 
@@ -129,6 +130,7 @@ async def validation(
                 "model": os.getenv("HOSTED_MODEL", ""),
                 "local_model": os.getenv("LOCAL_MODEL_NAME", ""),
                 "model_version": os.getenv("MODEL_VERSION", "v1"),
+                "scoring_context_version": SCORING_CONTEXT_VERSION,
             },
             sort_keys=True,
         ).encode()
@@ -312,7 +314,7 @@ async def execute(repo: Repository, run_id: str):
                 "collection": data.get("discover_collection"),
                 "empty_reason": (
                     data["discover_note"] if data.get("discover_retrieval", {}).get("evidence") and
-                    data.get("discover_debate", {}).get("mode") == "model" else
+                    data.get("discover_debate", {}).get("mode") in ("model", "features_fallback") else
                     "No relevant question or complaint evidence was found for this topic, even after a public "
                     "question search. The current collection mainly covers developer tools. Try a more specific "
                     "problem (for example, cooking ingredient substitutions), or explore a covered topic."

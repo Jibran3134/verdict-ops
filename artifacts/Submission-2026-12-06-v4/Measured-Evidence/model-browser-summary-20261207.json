@@ -1,0 +1,121 @@
+{
+  "scope": "Actual local-model-mode browser Validate/challenge/version-two/history/trace checks; not scoring-quality acceptance or a new Discover browser test",
+  "status": "passed",
+  "receipt": "docs\\validation\\model-browser-20261207-095422.json",
+  "interrupted_receipt": "docs/validation/model-browser-20261207-094336.json",
+  "interruption": "HTTP 502 while automatic Jenkins28 deployment was in progress; failed receipt and screenshots preserved",
+  "recovery": "Both persisted runs completed; final browser continuation reopened the same IDs and submitted no additional model runs",
+  "page_errors_on_continuation": [],
+  "api_failures_on_continuation": [],
+  "screenshots": [
+    "docs\\screenshots\\model-acceptance\\20261207-095422",
+    "docs/screenshots/model-acceptance/20261207-094336"
+  ],
+  "scenarios": [
+    "register_and_confirm_live_local_mode",
+    "save_profile",
+    "six_dimension_model_validation",
+    "challenge_real_source_excerpt",
+    "whatif_preserves_version_one_and_creates_version_two",
+    "persisted_idea_history",
+    "visible_trace_and_metrics"
+  ],
+  "runs": [
+    {
+      "kind": "validate",
+      "run_id": "run_082fe11d794d2f74efdb",
+      "status": "completed",
+      "verdict": "INSUFFICIENT_EVIDENCE",
+      "tokens": 7286,
+      "reported_cost_usd": 0.0,
+      "trace_span_seconds": 32962.914198,
+      "browser_reopen_wait_seconds": 0.4379579000233207,
+      "trace_event_count": 47,
+      "recorded_llm_calls_by_model": {
+        "scorer-natural-v4": 3
+      },
+      "all_kind_cache_hit_events": 1,
+      "scores": [
+        {
+          "dimension": "demand_pain",
+          "score": null,
+          "model": "scorer-natural-v4"
+        },
+        {
+          "dimension": "competition",
+          "score": null,
+          "model": "scorer-natural-v4"
+        },
+        {
+          "dimension": "differentiation",
+          "score": 0.0,
+          "model": "scorer-natural-v4"
+        },
+        {
+          "dimension": "feasibility",
+          "score": null,
+          "model": "computed-features-v1"
+        },
+        {
+          "dimension": "risk",
+          "score": null,
+          "model": "computed-features-v1"
+        },
+        {
+          "dimension": "learning",
+          "score": null,
+          "model": "computed-features-v1"
+        }
+      ]
+    },
+    {
+      "kind": "whatif",
+      "run_id": "run_26d94eb075a85a21dd93",
+      "status": "completed",
+      "verdict": "INSUFFICIENT_EVIDENCE",
+      "tokens": 51748,
+      "reported_cost_usd": 0.00610621,
+      "trace_span_seconds": 601.417645,
+      "browser_reopen_wait_seconds": 0.08816350001143292,
+      "trace_event_count": 94,
+      "recorded_llm_calls_by_model": {
+        "scorer-natural-v4": 4,
+        "openai/gpt-oss-20b": 13
+      },
+      "all_kind_cache_hit_events": 6,
+      "scores": [
+        {
+          "dimension": "demand_pain",
+          "score": null,
+          "model": "scorer-natural-v4"
+        },
+        {
+          "dimension": "competition",
+          "score": null,
+          "model": "computed-features-v1"
+        },
+        {
+          "dimension": "differentiation",
+          "score": null,
+          "model": "openai/gpt-oss-20b"
+        },
+        {
+          "dimension": "feasibility",
+          "score": null,
+          "model": "computed-features-v1"
+        },
+        {
+          "dimension": "risk",
+          "score": null,
+          "model": "computed-features-v1"
+        },
+        {
+          "dimension": "learning",
+          "score": null,
+          "model": "computed-features-v1"
+        }
+      ]
+    }
+  ],
+  "trace_span_note": "Trace span includes approval pauses and recovery, especially the original Validate run; it is not pure inference latency."
+}

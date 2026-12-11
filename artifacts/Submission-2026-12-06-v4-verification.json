@@ -1,0 +1,80 @@
+{
+  "archive": "artifacts\\VerdictOps-Submission-2026-12-06-v4.zip",
+  "sha256": "4fa6dea48d6152ff09b7180bebd8159aa83f89573c38c5ea6f2cf27a091935cd",
+  "files": 165,
+  "report_pages": 10,
+  "appendix_pages": 56,
+  "screenshot_categories_covered": 22,
+  "prior_archives_preserved": {
+    "i243134_i243176_C.zip": "50e76d798d9a3f3a6afe305ef72d69af0fa1a8a48579744d270e775fe3b8d5fa",
+    "VerdictOps-Submission-2026-12-06.zip": "5eab5b4fba690a8ef5ea0f98cbb1609cb13903d9a15e0acd06f9f2919f363d80",
+    "VerdictOps-Submission-2026-12-06-v2.zip": "df8419f2849d1cb41bab464399c6b07dae8ab9f45c3b2607794316c3ed7fcd26",
+    "VerdictOps-Submission-2026-12-06-v3.zip": "469d9aef7a19b6dca7a1e65d2ee866c8c9d3fd41e73a34cc35a7c87fff90299f"
+  },
+  "publication": {
+    "observed_at_Asia_Karachi": "2026-12-06T19:51:24.156364+05:00",
+    "repository": "https://github.com/Jibran3134/verdict-ops",
+    "main_commit": "abb8c0a86050c188ddc90dffa603adc2cdcafc30",
+    "main_required_checks": "SUCCESS",
+    "main_required_checks_run": 47843763643,
+    "required_checks": [
+      "backend",
+      "frontend",
+      "containers"
+    ],
+    "jenkins_delivery": {
+      "number": 42,
+      "result": "SUCCESS",
+      "revision": "abb8c0a86050c188ddc90dffa603adc2cdcafc30",
+      "stages": [
+        {
+          "name": "Checkout",
+          "status": "SUCCESS"
+        },
+        {
+          "name": "Backend and retrieval gate",
+          "status": "SUCCESS"
+        },
+        {
+          "name": "Frontend",
+          "status": "SUCCESS"
+        },
+        {
+          "name": "Build module images",
+          "status": "SUCCESS"
+        },
+        {
+          "name": "Image vulnerability gate",
+          "status": "SUCCESS"
+        },
+        {
+          "name": "Push immutable images",
+          "status": "SUCCESS"
+        },
+        {
+          "name": "Deploy and smoke test",
+          "status": "SUCCESS"
+        },
+        {
+          "name": "Nightly ingestion and live evaluation",
+          "status": "NOT_EXECUTED"
+        },
+        {
+          "name": "Declarative: Post Actions",
+          "status": "SUCCESS"
+        }
+      ]
+    },
+    "scope": "Verified CI/delivery checkpoint; model accuracy and browser acceptance remain separate",
+    "revision_scope": "Report reference-agreement interpretation and screenshot completeness audit; no labels/predictions/weights changed",
+    "report_pages": 10,
+    "appendix_pages": 56,
+    "covered_screenshot_categories": 22,
+    "screenshot_audit": "validation/screenshot-appendix-audit.json",
+    "current_delivery_evidence": "Measured-Evidence/report-audit-delivery",
+    "remaining_manual": [
+      "Actual student hours/signatures",
+      "Private grader repository access"
+    ]
+  }
+}

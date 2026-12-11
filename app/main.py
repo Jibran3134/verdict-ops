@@ -347,6 +347,8 @@ def create_app(repo: Repository | None = None, start_worker: bool = True) -> Fas
                 niche=payload.niche,
                 budget_usd=payload.budget_usd,
                 estimated_hours=payload.estimated_hours,
+                max_steps=80,
+                max_tokens=80000,
             )
             return make_run(repo, user["id"], "discover", idea, profile, version)
 

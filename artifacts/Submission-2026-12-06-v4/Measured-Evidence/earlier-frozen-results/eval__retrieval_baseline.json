@@ -1,0 +1,8 @@
+{
+  "minimum_recall_at_5": 0.85,
+  "queries": 20,
+  "backend": "local-lexical",
+  "benchmark": "20 student-written queries and source relevance decisions confirmed by user",
+  "evidence": "artifacts/retrieval-reviewed-evaluation.json",
+  "note": "Raises the previous 0.75 target to the measured 0.85 baseline on the new reviewed query set. Earlier AI-query metrics are a different benchmark."
+}

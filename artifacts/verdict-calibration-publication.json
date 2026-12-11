@@ -1,0 +1,19 @@
+{
+  "observed_at_Asia_Karachi": "2026-12-06T09:59:44.267506+05:00",
+  "verdict_results_pr": 54,
+  "verdict_results_main": "c4f1370437f316f4280325c3a0a94709cf390af6",
+  "verdict_results_main_ci": 47751411947,
+  "browser_evidence_pr": 52,
+  "current_main": "c51686296e653df77836553b65f84ee9d560277a",
+  "current_main_ci": 47752850594,
+  "required_checks": "backend/frontend/containers all SUCCESS on both resulting main commits",
+  "development_identity": "Jibran3134 (M11 evaluation and integration/platform)",
+  "jenkins_latest_observed": {
+    "build": 28,
+    "revision": "c4f1370437f316f4280325c3a0a94709cf390af6",
+    "status": "in progress; deployment/smoke stage",
+    "not_verified_complete": true
+  },
+  "deadline_package": "untouched",
+  "next_work": "Recheck Jenkins28 and subsequent delivery of c516862; update final report/evidence package with measured calibration and scoped browser outcomes; preserve deadline ZIP."
+}

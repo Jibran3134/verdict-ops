@@ -1,0 +1,354 @@
+{
+  "observed_at_Asia_Karachi": "2026-12-06T22:16:14.915231+05:00",
+  "command": "kubectl -n idea-validator top pods",
+  "raw_stdout": "NAME                             CPU(cores)   MEMORY(bytes)   \nagentops-7c4cbd5f59-dntg8        4m           71Mi            \nanalyst-5879d4974c-w2d9m         4m           62Mi            \ncritic-d7db9964b-w67vw           4m           62Mi            \ngateway-b98b998cb-nmqh7          4m           76Mi            \nideation-584796cb6f-mh4zp        4m           62Mi            \ningestion-5d8979b449-fplwj       4m           61Mi            \nkb-6b75bb49bc-wgcrf              5m           529Mi           \nmodel-runtime-646986d5cd-ljqzb   3m           5651Mi          \norchestrator-6595699648-kj82l    12m          64Mi            \npostgres-0                       18m          114Mi           \nprofile-5546cbc786-v4wtv         3m           64Mi            \nredis-0                          10m          22Mi            \nscorer-6bbb6db9c8-247d2          4m           71Mi            \nscouts-77f9cfc4db-6v56p          4m           62Mi            \ntools-56c976d7b4-xxllr           4m           70Mi            \nui-66b9dbd594-458p9              1m           12Mi            \nvalidators-c95669c4c-gmqk4       4m           65Mi            \nverdict-7f5fd77c8c-2hxrl         3m           60Mi            \n",
+  "samples": [
+    {
+      "pod": "agentops-7c4cbd5f59-dntg8",
+      "cpu": "4m",
+      "memory": "71Mi"
+    },
+    {
+      "pod": "analyst-5879d4974c-w2d9m",
+      "cpu": "4m",
+      "memory": "62Mi"
+    },
+    {
+      "pod": "critic-d7db9964b-w67vw",
+      "cpu": "4m",
+      "memory": "62Mi"
+    },
+    {
+      "pod": "gateway-b98b998cb-nmqh7",
+      "cpu": "4m",
+      "memory": "76Mi"
+    },
+    {
+      "pod": "ideation-584796cb6f-mh4zp",
+      "cpu": "4m",
+      "memory": "62Mi"
+    },
+    {
+      "pod": "ingestion-5d8979b449-fplwj",
+      "cpu": "4m",
+      "memory": "61Mi"
+    },
+    {
+      "pod": "kb-6b75bb49bc-wgcrf",
+      "cpu": "5m",
+      "memory": "529Mi"
+    },
+    {
+      "pod": "model-runtime-646986d5cd-ljqzb",
+      "cpu": "3m",
+      "memory": "5651Mi"
+    },
+    {
+      "pod": "orchestrator-6595699648-kj82l",
+      "cpu": "12m",
+      "memory": "64Mi"
+    },
+    {
+      "pod": "postgres-0",
+      "cpu": "18m",
+      "memory": "114Mi"
+    },
+    {
+      "pod": "profile-5546cbc786-v4wtv",
+      "cpu": "3m",
+      "memory": "64Mi"
+    },
+    {
+      "pod": "redis-0",
+      "cpu": "10m",
+      "memory": "22Mi"
+    },
+    {
+      "pod": "scorer-6bbb6db9c8-247d2",
+      "cpu": "4m",
+      "memory": "71Mi"
+    },
+    {
+      "pod": "scouts-77f9cfc4db-6v56p",
+      "cpu": "4m",
+      "memory": "62Mi"
+    },
+    {
+      "pod": "tools-56c976d7b4-xxllr",
+      "cpu": "4m",
+      "memory": "70Mi"
+    },
+    {
+      "pod": "ui-66b9dbd594-458p9",
+      "cpu": "1m",
+      "memory": "12Mi"
+    },
+    {
+      "pod": "validators-c95669c4c-gmqk4",
+      "cpu": "4m",
+      "memory": "65Mi"
+    },
+    {
+      "pod": "verdict-7f5fd77c8c-2hxrl",
+      "cpu": "3m",
+      "memory": "60Mi"
+    }
+  ],
+  "configured_workloads": {
+    "agentops": {
+      "kind": "Deployment",
+      "replicas": 1,
+      "resources": {
+        "limits": {
+          "cpu": "500m",
+          "memory": "384Mi"
+        },
+        "requests": {
+          "cpu": "50m",
+          "memory": "96Mi"
+        }
+      }
+    },
+    "analyst": {
+      "kind": "Deployment",
+      "replicas": 1,
+      "resources": {
+        "limits": {
+          "cpu": "500m",
+          "memory": "384Mi"
+        },
+        "requests": {
+          "cpu": "50m",
+          "memory": "96Mi"
+        }
+      }
+    },
+    "critic": {
+      "kind": "Deployment",
+      "replicas": 1,
+      "resources": {
+        "limits": {
+          "cpu": "500m",
+          "memory": "384Mi"
+        },
+        "requests": {
+          "cpu": "50m",
+          "memory": "96Mi"
+        }
+      }
+    },
+    "gateway": {
+      "kind": "Deployment",
+      "replicas": 1,
+      "resources": {
+        "limits": {
+          "cpu": "500m",
+          "memory": "384Mi"
+        },
+        "requests": {
+          "cpu": "50m",
+          "memory": "96Mi"
+        }
+      }
+    },
+    "ideation": {
+      "kind": "Deployment",
+      "replicas": 1,
+      "resources": {
+        "limits": {
+          "cpu": "500m",
+          "memory": "384Mi"
+        },
+        "requests": {
+          "cpu": "50m",
+          "memory": "96Mi"
+        }
+      }
+    },
+    "ingestion": {
+      "kind": "Deployment",
+      "replicas": 1,
+      "resources": {
+        "limits": {
+          "cpu": "500m",
+          "memory": "384Mi"
+        },
+        "requests": {
+          "cpu": "50m",
+          "memory": "96Mi"
+        }
+      }
+    },
+    "kb": {
+      "kind": "Deployment",
+      "replicas": 1,
+      "resources": {
+        "limits": {
+          "cpu": "2",
+          "memory": "1Gi"
+        },
+        "requests": {
+          "cpu": "500m",
+          "memory": "512Mi"
+        }
+      }
+    },
+    "model-runtime": {
+      "kind": "Deployment",
+      "replicas": 1,
+      "resources": {
+        "limits": {
+          "cpu": "4",
+          "memory": "8Gi"
+        },
+        "requests": {
+          "cpu": "1",
+          "memory": "6Gi"
+        }
+      }
+    },
+    "orchestrator": {
+      "kind": "Deployment",
+      "replicas": 1,
+      "resources": {
+        "limits": {
+          "cpu": "500m",
+          "memory": "384Mi"
+        },
+        "requests": {
+          "cpu": "50m",
+          "memory": "96Mi"
+        }
+      }
+    },
+    "profile": {
+      "kind": "Deployment",
+      "replicas": 1,
+      "resources": {
+        "limits": {
+          "cpu": "500m",
+          "memory": "384Mi"
+        },
+        "requests": {
+          "cpu": "50m",
+          "memory": "96Mi"
+        }
+      }
+    },
+    "scorer": {
+      "kind": "Deployment",
+      "replicas": 1,
+      "resources": {
+        "limits": {
+          "cpu": "500m",
+          "memory": "384Mi"
+        },
+        "requests": {
+          "cpu": "50m",
+          "memory": "96Mi"
+        }
+      }
+    },
+    "scouts": {
+      "kind": "Deployment",
+      "replicas": 1,
+      "resources": {
+        "limits": {
+          "cpu": "500m",
+          "memory": "384Mi"
+        },
+        "requests": {
+          "cpu": "50m",
+          "memory": "96Mi"
+        }
+      }
+    },
+    "tools": {
+      "kind": "Deployment",
+      "replicas": 1,
+      "resources": {
+        "limits": {
+          "cpu": "500m",
+          "memory": "384Mi"
+        },
+        "requests": {
+          "cpu": "50m",
+          "memory": "96Mi"
+        }
+      }
+    },
+    "ui": {
+      "kind": "Deployment",
+      "replicas": 1,
+      "resources": {
+        "limits": {
+          "cpu": "500m",
+          "memory": "384Mi"
+        },
+        "requests": {
+          "cpu": "50m",
+          "memory": "96Mi"
+        }
+      }
+    },
+    "validators": {
+      "kind": "Deployment",
+      "replicas": 1,
+      "resources": {
+        "limits": {
+          "cpu": "500m",
+          "memory": "384Mi"
+        },
+        "requests": {
+          "cpu": "50m",
+          "memory": "96Mi"
+        }
+      }
+    },
+    "verdict": {
+      "kind": "Deployment",
+      "replicas": 1,
+      "resources": {
+        "limits": {
+          "cpu": "500m",
+          "memory": "384Mi"
+        },
+        "requests": {
+          "cpu": "50m",
+          "memory": "96Mi"
+        }
+      }
+    },
+    "postgres": {
+      "kind": "StatefulSet",
+      "replicas": 1,
+      "resources": {
+        "limits": {
+          "cpu": "500m",
+          "memory": "512Mi"
+        },
+        "requests": {
+          "cpu": "100m",
+          "memory": "128Mi"
+        }
+      }
+    },
+    "redis": {
+      "kind": "StatefulSet",
+      "replicas": 1,
+      "resources": {
+        "limits": {
+          "cpu": "500m",
+          "memory": "512Mi"
+        },
+        "requests": {
+          "cpu": "100m",
+          "memory": "128Mi"
+        }
+      }
+    }
+  },
+  "conditions": "Point sample after successful release; no controlled load generated for this capture.",
+  "limitations": "Metrics-server samples are not peak CPU/RSS or a sustained-load/concurrency benchmark. Resource settings are observed configuration, not claimed optimal values.",
+  "resource_mutations": false
+}
