@@ -1,0 +1,30 @@
+{
+  "observed_at_Asia_Karachi": "2026-12-07T11:37:37.147454+05:00",
+  "scope": "Real deliberate Git/PR conflict, both branches Jibran-authored with AI assistance",
+  "common_base": "7dfebace02954ddadad9d4c07ea9559800f4e402",
+  "pull_request": {
+    "number": 59,
+    "html_url": "https://github.com/Jibran3134/verdict-ops/pull/59",
+    "state": "open",
+    "mergeable": false,
+    "mergeable_state": "dirty",
+    "draft": true,
+    "head": {
+      "ref": "docs/conflict-release-checks",
+      "sha": "0f5349ceeca62df84bf192ee52e406da4b2796cf"
+    },
+    "base": {
+      "ref": "docs/conflict-evidence-checks",
+      "sha": "8ffbab674267a4a4819c137058b7e6f8a8a8889b"
+    }
+  },
+  "merge_command": "git merge --no-commit docs/conflict-evidence-checks",
+  "merge_exit_code": 1,
+  "merge_stdout": "Auto-merging docs/contributions.md\nCONFLICT (content): Merge conflict in docs/contributions.md\nAutomatic merge failed; fix conflicts and then commit the result.\n",
+  "merge_stderr": "",
+  "git_status": "UU docs/contributions.md\n",
+  "conflict_diff": "diff --cc docs/contributions.md\nindex dceaae4,d1565fb..0000000\n--- a/docs/contributions.md\n+++ b/docs/contributions.md\n@@@ -32,7 -32,7 +32,11 @@@ Module count is not an estimate of effo\n  | 4 | Demonstrate a deliberate merge conflict | Both | Each authors one small branch changing the same agreed documentation lines | Resolve the conflict in a PR, preserve both intentions, retain real branch/commit/PR evidence and capture the screenshot |\n  | 5 | Finish report and submission | Both | Each reviews the other's sections | Report at most 10 pages excluding screenshots; real results/captions, grader access, AI log, at least three decision records and signed contribution table complete |\n  \n++<<<<<<< HEAD\n +Each lead opens one issue per task and links its small feature PRs. The other member records a real review using their own account. Auto-merge proceeds after the required checks pass without an approval gate, as requested by the user; peer review is still an academic deliverable. Neither signatures nor contribution counts may be generated on behalf of a student. For delivery evidence, record the tested commit alongside backend, frontend, containers and Jenkins outcomes.\n++=======\n+ Each lead opens one issue per task and links its small feature PRs. The other member records a real review using their own account. Auto-merge proceeds after the required checks pass without an approval gate, as requested by the user; peer review is still an academic deliverable. Neither signatures nor contribution counts may be generated on behalf of a student. Distinguish functional execution evidence from scoring quality, and label any rendered API-output screenshots clearly.\n++>>>>>>> docs/conflict-evidence-checks\n  \n  ## Actual contribution record \u2014 complete from evidence\n  \n",
+  "unmerged_paths": [
+    "docs/contributions.md"
+  ]
+}

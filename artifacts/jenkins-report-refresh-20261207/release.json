@@ -1,0 +1,23 @@
+{
+  "tag": "c51686296e65",
+  "registry": "localhost:5055",
+  "previous_images": {
+    "gateway": "localhost:5055/verdictops-gateway:c4f1370437f3",
+    "profile": "localhost:5055/verdictops-profile:c4f1370437f3",
+    "orchestrator": "localhost:5055/verdictops-orchestrator:c4f1370437f3",
+    "scouts": "localhost:5055/verdictops-scouts:c4f1370437f3",
+    "tools": "localhost:5055/verdictops-tools:c4f1370437f3",
+    "kb": "localhost:5055/verdictops-kb:c4f1370437f3",
+    "analyst": "localhost:5055/verdictops-analyst:c4f1370437f3",
+    "ideation": "localhost:5055/verdictops-ideation:c4f1370437f3",
+    "validators": "localhost:5055/verdictops-validators:c4f1370437f3",
+    "scorer": "localhost:5055/verdictops-scorer:c4f1370437f3",
+    "verdict": "localhost:5055/verdictops-verdict:c4f1370437f3",
+    "critic": "localhost:5055/verdictops-critic:c4f1370437f3",
+    "agentops": "localhost:5055/verdictops-agentops:c4f1370437f3",
+    "ingestion": "localhost:5055/verdictops-ingestion:c4f1370437f3",
+    "ui": "localhost:5055/verdictops-ui:c4f1370437f3",
+    "model-runtime": "localhost:5055/verdictops-model-runtime:c4f1370437f3"
+  },
+  "status": "deployed_and_smoke_passed"
+}

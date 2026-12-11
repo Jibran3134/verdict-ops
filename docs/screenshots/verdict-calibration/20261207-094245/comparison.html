@@ -1,0 +1,197 @@
+<html><meta charset="utf-8"><style>body{font:18px Arial;margin:35px}pre{font:15px Consolas;white-space:pre-wrap;background:#edf1f5;padding:22px}</style><h1>Verdict calibration: comparison</h1><p>Actual measured result file rendered for evidence. 20261207-094245 Asia/Karachi.</p><p>No new training. No measured improvement. This is fixed-evidence verdict agreement, not scorer test accuracy.</p><pre>{
+  &quot;scope&quot;: &quot;Fixed-evidence model + M11 evaluation; not full live retrieval/UI acceptance&quot;,
+  &quot;tuning&quot;: {
+    &quot;before&quot;: {
+      &quot;cases&quot;: 12,
+      &quot;confusion_matrix&quot;: {
+        &quot;GO&quot;: {
+          &quot;GO&quot;: 0,
+          &quot;PIVOT&quot;: 0,
+          &quot;NO-GO&quot;: 1,
+          &quot;INSUFFICIENT_EVIDENCE&quot;: 1
+        },
+        &quot;PIVOT&quot;: {
+          &quot;GO&quot;: 0,
+          &quot;PIVOT&quot;: 0,
+          &quot;NO-GO&quot;: 0,
+          &quot;INSUFFICIENT_EVIDENCE&quot;: 2
+        },
+        &quot;NO-GO&quot;: {
+          &quot;GO&quot;: 0,
+          &quot;PIVOT&quot;: 0,
+          &quot;NO-GO&quot;: 3,
+          &quot;INSUFFICIENT_EVIDENCE&quot;: 2
+        },
+        &quot;INSUFFICIENT_EVIDENCE&quot;: {
+          &quot;GO&quot;: 0,
+          &quot;PIVOT&quot;: 0,
+          &quot;NO-GO&quot;: 0,
+          &quot;INSUFFICIENT_EVIDENCE&quot;: 3
+        }
+      },
+      &quot;agreement&quot;: 0.5,
+      &quot;unsafe_go_count&quot;: 0
+    },
+    &quot;after&quot;: {
+      &quot;cases&quot;: 12,
+      &quot;confusion_matrix&quot;: {
+        &quot;GO&quot;: {
+          &quot;GO&quot;: 0,
+          &quot;PIVOT&quot;: 0,
+          &quot;NO-GO&quot;: 1,
+          &quot;INSUFFICIENT_EVIDENCE&quot;: 1
+        },
+        &quot;PIVOT&quot;: {
+          &quot;GO&quot;: 0,
+          &quot;PIVOT&quot;: 0,
+          &quot;NO-GO&quot;: 0,
+          &quot;INSUFFICIENT_EVIDENCE&quot;: 2
+        },
+        &quot;NO-GO&quot;: {
+          &quot;GO&quot;: 0,
+          &quot;PIVOT&quot;: 0,
+          &quot;NO-GO&quot;: 3,
+          &quot;INSUFFICIENT_EVIDENCE&quot;: 2
+        },
+        &quot;INSUFFICIENT_EVIDENCE&quot;: {
+          &quot;GO&quot;: 0,
+          &quot;PIVOT&quot;: 0,
+          &quot;NO-GO&quot;: 0,
+          &quot;INSUFFICIENT_EVIDENCE&quot;: 3
+        }
+      },
+      &quot;agreement&quot;: 0.5,
+      &quot;unsafe_go_count&quot;: 0
+    }
+  },
+  &quot;evaluation&quot;: {
+    &quot;before&quot;: {
+      &quot;cases&quot;: 12,
+      &quot;confusion_matrix&quot;: {
+        &quot;GO&quot;: {
+          &quot;GO&quot;: 0,
+          &quot;PIVOT&quot;: 0,
+          &quot;NO-GO&quot;: 0,
+          &quot;INSUFFICIENT_EVIDENCE&quot;: 3
+        },
+        &quot;PIVOT&quot;: {
+          &quot;GO&quot;: 0,
+          &quot;PIVOT&quot;: 0,
+          &quot;NO-GO&quot;: 0,
+          &quot;INSUFFICIENT_EVIDENCE&quot;: 2
+        },
+        &quot;NO-GO&quot;: {
+          &quot;GO&quot;: 0,
+          &quot;PIVOT&quot;: 0,
+          &quot;NO-GO&quot;: 2,
+          &quot;INSUFFICIENT_EVIDENCE&quot;: 2
+        },
+        &quot;INSUFFICIENT_EVIDENCE&quot;: {
+          &quot;GO&quot;: 0,
+          &quot;PIVOT&quot;: 0,
+          &quot;NO-GO&quot;: 0,
+          &quot;INSUFFICIENT_EVIDENCE&quot;: 3
+        }
+      },
+      &quot;agreement&quot;: 0.4166666666666667,
+      &quot;unsafe_go_count&quot;: 0
+    },
+    &quot;after&quot;: {
+      &quot;cases&quot;: 12,
+      &quot;confusion_matrix&quot;: {
+        &quot;GO&quot;: {
+          &quot;GO&quot;: 0,
+          &quot;PIVOT&quot;: 0,
+          &quot;NO-GO&quot;: 0,
+          &quot;INSUFFICIENT_EVIDENCE&quot;: 3
+        },
+        &quot;PIVOT&quot;: {
+          &quot;GO&quot;: 0,
+          &quot;PIVOT&quot;: 0,
+          &quot;NO-GO&quot;: 0,
+          &quot;INSUFFICIENT_EVIDENCE&quot;: 2
+        },
+        &quot;NO-GO&quot;: {
+          &quot;GO&quot;: 0,
+          &quot;PIVOT&quot;: 0,
+          &quot;NO-GO&quot;: 2,
+          &quot;INSUFFICIENT_EVIDENCE&quot;: 2
+        },
+        &quot;INSUFFICIENT_EVIDENCE&quot;: {
+          &quot;GO&quot;: 0,
+          &quot;PIVOT&quot;: 0,
+          &quot;NO-GO&quot;: 0,
+          &quot;INSUFFICIENT_EVIDENCE&quot;: 3
+        }
+      },
+      &quot;agreement&quot;: 0.4166666666666667,
+      &quot;unsafe_go_count&quot;: 0
+    }
+  },
+  &quot;invalid_model_outputs_after_retry&quot;: [
+    &quot;verdict-v1-generator-trace-a:risk&quot;,
+    &quot;verdict-v1-generator-trace-b:competition&quot;,
+    &quot;verdict-v1-generator-trace-b:risk&quot;,
+    &quot;verdict-v1-cache-lab-a:competition&quot;,
+    &quot;verdict-v1-cache-lab-a:risk&quot;,
+    &quot;verdict-v1-cache-lab-b:competition&quot;,
+    &quot;verdict-v1-cache-lab-b:risk&quot;,
+    &quot;verdict-v1-rollback-rehearsal-a:demand_pain&quot;,
+    &quot;verdict-v1-rollback-rehearsal-a:competition&quot;,
+    &quot;verdict-v1-rollback-rehearsal-a:differentiation&quot;,
+    &quot;verdict-v1-rollback-rehearsal-a:feasibility&quot;,
+    &quot;verdict-v1-rollback-rehearsal-a:risk&quot;,
+    &quot;verdict-v1-rollback-rehearsal-a:learning&quot;,
+    &quot;verdict-v1-rollback-rehearsal-b:demand_pain&quot;,
+    &quot;verdict-v1-rollback-rehearsal-b:competition&quot;,
+    &quot;verdict-v1-rollback-rehearsal-b:differentiation&quot;,
+    &quot;verdict-v1-rollback-rehearsal-b:feasibility&quot;,
+    &quot;verdict-v1-rollback-rehearsal-b:risk&quot;,
+    &quot;verdict-v1-rollback-rehearsal-b:learning&quot;,
+    &quot;verdict-v1-csv-preview-a:risk&quot;,
+    &quot;verdict-v1-csv-preview-b:competition&quot;,
+    &quot;verdict-v1-csv-preview-b:feasibility&quot;,
+    &quot;verdict-v1-csv-preview-b:risk&quot;,
+    &quot;verdict-v1-csv-preview-b:learning&quot;,
+    &quot;verdict-v1-line-ending-a:demand_pain&quot;,
+    &quot;verdict-v1-line-ending-a:risk&quot;,
+    &quot;verdict-v1-line-ending-a:learning&quot;,
+    &quot;verdict-v1-line-ending-b:competition&quot;,
+    &quot;verdict-v1-line-ending-b:risk&quot;,
+    &quot;verdict-v1-line-ending-b:learning&quot;,
+    &quot;verdict-v1-cron-explainer-a:differentiation&quot;,
+    &quot;verdict-v1-cron-explainer-a:risk&quot;,
+    &quot;verdict-v1-merge-conflict-a:risk&quot;,
+    &quot;verdict-v1-merge-conflict-b:risk&quot;,
+    &quot;verdict-v1-datetime-lab-a:risk&quot;,
+    &quot;verdict-v1-datetime-lab-b:risk&quot;,
+    &quot;verdict-v1-explain-lab-a:competition&quot;,
+    &quot;verdict-v1-explain-lab-a:differentiation&quot;,
+    &quot;verdict-v1-explain-lab-a:feasibility&quot;,
+    &quot;verdict-v1-explain-lab-a:risk&quot;,
+    &quot;verdict-v1-explain-lab-b:competition&quot;,
+    &quot;verdict-v1-explain-lab-b:risk&quot;,
+    &quot;verdict-v1-docker-cache-a:competition&quot;,
+    &quot;verdict-v1-docker-cache-a:risk&quot;,
+    &quot;verdict-v1-docker-cache-b:competition&quot;,
+    &quot;verdict-v1-docker-cache-b:risk&quot;,
+    &quot;verdict-v1-encoding-lab-a:risk&quot;,
+    &quot;verdict-v1-encoding-lab-b:competition&quot;,
+    &quot;verdict-v1-encoding-lab-b:risk&quot;,
+    &quot;verdict-v1-port-scan-lab-a:competition&quot;,
+    &quot;verdict-v1-port-scan-lab-a:differentiation&quot;,
+    &quot;verdict-v1-port-scan-lab-a:feasibility&quot;,
+    &quot;verdict-v1-port-scan-lab-a:risk&quot;,
+    &quot;verdict-v1-port-scan-lab-a:learning&quot;,
+    &quot;verdict-v1-port-scan-lab-b:competition&quot;,
+    &quot;verdict-v1-port-scan-lab-b:differentiation&quot;,
+    &quot;verdict-v1-port-scan-lab-b:risk&quot;
+  ],
+  &quot;weight_fitting_performed&quot;: false,
+  &quot;limitations&quot;: [
+    &quot;Small case bank; candidate-source counts are not semantic corroboration.&quot;,
+    &quot;Human references include intentional disagreement with evidence-first gating.&quot;,
+    &quot;Some human rationales use starting-rule score estimates; labels are not fully independent of those presets.&quot;,
+    &quot;Unavailable sources were omitted transparently; GPU arithmetic differs from CPU serving.&quot;
+  ]
+}</pre></html>

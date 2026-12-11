@@ -1,0 +1,10 @@
+{
+  "archive_sha256": "4beb65cf5c1f3da19016d83d96c0b7e21ffcf6094fe1df28ba780780e9d4937b",
+  "files": {
+    "predictions.jsonl": "6f45916e27645a6cc51a84ea2ff8bffb4afd1a684314e23464bef8e4ebf0836a",
+    "predictions.settings.json": "384d3389a8a396bb69efa6eeaf93fa92e2c62b5fc74a7a7f2c65a21fbe802a34",
+    "process-status.json": "794191ae3ffe6f470d0778214cb408a5956ac2cd45ff2875bf7beec08aedc466"
+  },
+  "unique_expected_records": 144,
+  "archive_crc_valid": true
+}

@@ -1,0 +1,283 @@
+{
+  "observed_at_Asia_Karachi": "20261207-192612",
+  "method": "Actual kubectl JSON inventory rendered in Chrome",
+  "all_long_running_pods_running_and_ready": true,
+  "pods": [
+    {
+      "name": "agentops-6bb6c6c69c-vhxpn",
+      "phase": "Running",
+      "ready": 1,
+      "containers": 1
+    },
+    {
+      "name": "analyst-84cddb8f89-hmj48",
+      "phase": "Running",
+      "ready": 1,
+      "containers": 1
+    },
+    {
+      "name": "critic-6bcc86b96-9xlqg",
+      "phase": "Running",
+      "ready": 1,
+      "containers": 1
+    },
+    {
+      "name": "gateway-87b486d6-d8gz4",
+      "phase": "Running",
+      "ready": 1,
+      "containers": 1
+    },
+    {
+      "name": "ideation-6989c76c47-pz7pm",
+      "phase": "Running",
+      "ready": 1,
+      "containers": 1
+    },
+    {
+      "name": "ingestion-59f8c8f9bc-5w25j",
+      "phase": "Running",
+      "ready": 1,
+      "containers": 1
+    },
+    {
+      "name": "kb-65cb98996f-6sz75",
+      "phase": "Running",
+      "ready": 1,
+      "containers": 1
+    },
+    {
+      "name": "model-runtime-7f9fb6cbfb-tjtpv",
+      "phase": "Running",
+      "ready": 1,
+      "containers": 1
+    },
+    {
+      "name": "orchestrator-9b557c78b-5tptf",
+      "phase": "Running",
+      "ready": 1,
+      "containers": 1
+    },
+    {
+      "name": "postgres-0",
+      "phase": "Running",
+      "ready": 1,
+      "containers": 1
+    },
+    {
+      "name": "profile-6bddb6884d-gm98d",
+      "phase": "Running",
+      "ready": 1,
+      "containers": 1
+    },
+    {
+      "name": "redis-0",
+      "phase": "Running",
+      "ready": 1,
+      "containers": 1
+    },
+    {
+      "name": "scorer-bdc5d6dcb-8cmpx",
+      "phase": "Running",
+      "ready": 1,
+      "containers": 1
+    },
+    {
+      "name": "scouts-5698fb844d-8rrxl",
+      "phase": "Running",
+      "ready": 1,
+      "containers": 1
+    },
+    {
+      "name": "tools-98699c654-8tnnz",
+      "phase": "Running",
+      "ready": 1,
+      "containers": 1
+    },
+    {
+      "name": "ui-7469bd965b-7lbnm",
+      "phase": "Running",
+      "ready": 1,
+      "containers": 1
+    },
+    {
+      "name": "validators-5fc449594f-mh22z",
+      "phase": "Running",
+      "ready": 1,
+      "containers": 1
+    },
+    {
+      "name": "verdict-5f6f74894f-bxvhs",
+      "phase": "Running",
+      "ready": 1,
+      "containers": 1
+    }
+  ],
+  "workloads": [
+    {
+      "kind": "Deployment",
+      "name": "agentops",
+      "desired": 1,
+      "ready": 1
+    },
+    {
+      "kind": "Deployment",
+      "name": "analyst",
+      "desired": 1,
+      "ready": 1
+    },
+    {
+      "kind": "Deployment",
+      "name": "critic",
+      "desired": 1,
+      "ready": 1
+    },
+    {
+      "kind": "Deployment",
+      "name": "gateway",
+      "desired": 1,
+      "ready": 1
+    },
+    {
+      "kind": "Deployment",
+      "name": "ideation",
+      "desired": 1,
+      "ready": 1
+    },
+    {
+      "kind": "Deployment",
+      "name": "ingestion",
+      "desired": 1,
+      "ready": 1
+    },
+    {
+      "kind": "Deployment",
+      "name": "kb",
+      "desired": 1,
+      "ready": 1
+    },
+    {
+      "kind": "Deployment",
+      "name": "model-runtime",
+      "desired": 1,
+      "ready": 1
+    },
+    {
+      "kind": "Deployment",
+      "name": "orchestrator",
+      "desired": 1,
+      "ready": 1
+    },
+    {
+      "kind": "Deployment",
+      "name": "profile",
+      "desired": 1,
+      "ready": 1
+    },
+    {
+      "kind": "Deployment",
+      "name": "scorer",
+      "desired": 1,
+      "ready": 1
+    },
+    {
+      "kind": "Deployment",
+      "name": "scouts",
+      "desired": 1,
+      "ready": 1
+    },
+    {
+      "kind": "Deployment",
+      "name": "tools",
+      "desired": 1,
+      "ready": 1
+    },
+    {
+      "kind": "Deployment",
+      "name": "ui",
+      "desired": 1,
+      "ready": 1
+    },
+    {
+      "kind": "Deployment",
+      "name": "validators",
+      "desired": 1,
+      "ready": 1
+    },
+    {
+      "kind": "Deployment",
+      "name": "verdict",
+      "desired": 1,
+      "ready": 1
+    },
+    {
+      "kind": "StatefulSet",
+      "name": "postgres",
+      "desired": 1,
+      "ready": 1
+    },
+    {
+      "kind": "StatefulSet",
+      "name": "redis",
+      "desired": 1,
+      "ready": 1
+    }
+  ],
+  "historical_job_pods": [
+    {
+      "name": "nightly-evaluation-15-5dwjq",
+      "phase": "Succeeded",
+      "ready": 0,
+      "containers": 1
+    },
+    {
+      "name": "nightly-evaluation-26-55kwf",
+      "phase": "Succeeded",
+      "ready": 0,
+      "containers": 1
+    },
+    {
+      "name": "nightly-ingest-15-7szzz",
+      "phase": "Succeeded",
+      "ready": 0,
+      "containers": 1
+    },
+    {
+      "name": "nightly-ingest-26-nghp6",
+      "phase": "Succeeded",
+      "ready": 0,
+      "containers": 1
+    },
+    {
+      "name": "scorer-model-import-57d730be5875-dlkln",
+      "phase": "Failed",
+      "ready": 0,
+      "containers": 1
+    },
+    {
+      "name": "scorer-model-import-57d730be5875-memory-v2-qm56h",
+      "phase": "Succeeded",
+      "ready": 0,
+      "containers": 1
+    },
+    {
+      "name": "source-ingestion-29943360-vl5x4",
+      "phase": "Succeeded",
+      "ready": 0,
+      "containers": 1
+    },
+    {
+      "name": "source-ingestion-29943720-44nbk",
+      "phase": "Succeeded",
+      "ready": 0,
+      "containers": 1
+    },
+    {
+      "name": "source-ingestion-29944080-76jc2",
+      "phase": "Succeeded",
+      "ready": 0,
+      "containers": 1
+    }
+  ],
+  "resource_mutations": false,
+  "scope": "Job pods are reported separately; no failed or completed resources were deleted"
+}

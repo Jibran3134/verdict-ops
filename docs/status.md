@@ -1,4 +1,33 @@
+Report interpretation and screenshot audit: updated report10 pages, separate appendix56 pages. All22 requested screenshot categories are represented, with source/image/page checks and provenance in docs/screenshot-coverage.md. Fresh inventory confirms18 long-running pods/workloads ready; historical Jobs retained. Labels/predictions unchanged; reference disagreement is unadjudicated, not proof of model error.
+
+Current verified Discover completion: run_1c9e9e35a195284d5448, 3 ideas; real browser checks passed on main0a7ff42 / Jenkins40 SUCCESS. PR62/65 recovery fixes preserve guards. Actual hours/signatures and grader access remain manual. Older quota-blocked entries below are historical.
+
 # Implementation status
+
+Current follow-up: PR57 repaired the missing M8-to-M5 internal route and preserved direct-egress isolation. PR59/60 completed the actual two-branch conflict exercise. Jibran's authorized review is posted; Alishba's relayed finding was explicitly authorized and posted under her account; both reviews are labelled post-merge. Names/rolls are user-confirmed; hours/signatures stay blank. Current Discover browser attempts remain quota-blocked (Groq200k/day observed limit); no successful new run or accuracy improvement is claimed. See artifacts/discover-browser-followup-v1/summary.json.
+
+Latest verified delivery checkpoint (7 December): main3369f65 passed backend/frontend/containers and Jenkins36 SUCCESS. Current report is ten pages, separate appendix49 pages, contribution declaration one page. Both actual reviews and the deliberate conflict are recorded. Remaining: adequate provider quota for complete current Discover browser acceptance, actual hours/signatures and grader access. Older dated entries below are historical snapshots and do not override this status.
+
+Latest browser update (7 December): actual Validate, exact-source challenge, version-two, history and trace checks passed after resuming persisted runs. Both verdicts are INSUFFICIENT_EVIDENCE; version two uses hosted fallback and all six scores are null. An earlier HTTP502 during Jenkins28 rollout remains recorded. This is functional acceptance of those screens, not scorer-quality acceptance or fresh Discover browser coverage. See `docs/validation/model-browser-summary-20261207.json`.
+
+## Measured verdict calibration update: 7 December 2026
+
+The user-completed review produced 24 accepted cases, split by idea family into
+12 tuning and 12 evaluation cases. The saved adapter completed 144 T4 inference
+requests without retraining. All 27 calibration candidates tied at 6/12 tuning
+agreement; minimum-change selection retained the existing rules. Held-out
+agreement stayed at 5/12 (41.7%), with 10 INSUFFICIENT_EVIDENCE and 2 NO-GO outputs.
+No GO or PIVOT was predicted. The zero unsafe-GO count is therefore not evidence
+of good discrimination. Strict output validity was 87/144; 57 failed after retry.
+
+Actual raw predictions, settings, input/archive hashes, tuning selection, before/
+after confusion matrices and case outcomes are in `artifacts/verdict-calibration-v1/`.
+`eval/verdict_labels.json` contains the 12 held-out model-derived inputs only.
+No human labels, scorer training data, weights, gate order or thresholds changed.
+This completes the calibration experiment requirement with documented poor
+results; fresh browser acceptance, real teammate evidence/signatures and the
+updated final report remain separate tasks. Older checklist entries below may
+describe the pre-experiment state; see the continuation brief for the full handoff.
 
 Latest delivery result: Jenkins build 13 passed tests, retrieval gate, frontend checks, module builds, vulnerability scanning, registry push, Kubernetes rollout and real application smoke. The job tracks main, its agent is online, corrected bootstrap refreshed scoped credentials in place, and normal polling/scheduling is enabled. See artifacts/jenkins-main-restoration/delivery-build-13.json. This releases the baseline application; final trained-model Kubernetes serving, human verdict calibration, retrieval human review and final submission evidence are still pending. Earlier failed delivery and unavailable-cluster notes below describe prior states.
 
@@ -20,7 +49,7 @@ Latest review confirmation: the user confirms all dataset labels were reviewed a
 
 6 December 2026 freeze audit: **dataset not frozen for final training**. A title-suffix-only lookup learned from v3 training labels predicts 115/144 final-test labels (79.86%) and 100% competition/differentiation, so balance and family separation alone are insufficient. The user reports manual review of v3; its files and review metadata are preserved. New [natural-source curation material](../data/curation/natural-proposals-v4/README.txt) contains 162 candidates (126 public problem/feature requests + 36 existing YC concepts) and 972 **unlabeled** tasks with 289 selected YC/GitHub/Stack Exchange source/context cards. Proposed new-only splits are 678 train / 144 validation / 150 final-test tasks across 76 connected source groups. This is an expansion pool, not a corrected training-ready bank: case design, semantic source review, actual labels, selective abstentions, independent test review and a final audit remain. No training or improved accuracy is claimed.
 
-Balanced v3 follow-up: [the review bank](../data/training/scorer-balanced-v3/README.txt) now has **1,152 AI draft rows: 864 train / 144 validation / 144 test**, with 192 proposed scenarios grouped into 24 independent research families. Each dimension in every split contains 0–5, low/middle/high cases and 12.5% abstention; no class exceeds 35%. It uses the selected YC/GitHub/Stack Exchange sources, with 265 selected source/provenance records and explicit hypothetical scope/profile conditions. High competition-room cases are bounded inventory exercises, not verified global competitor absence. Train/validation/test share neither families nor source cards. The [workbook](../artifacts/Scorer-Balanced-v3-Review.xlsx), 60-row independent-review queue and [GPU bundle](../artifacts/scorer-balanced-v3-gpu.zip) are prepared. All rows fit 3,072 tokens (maximum 2,660). Counts/structural coverage now exceed project minimums, but **zero genuine human checks**, source-use/relevance review and empirical model evaluation remain blockers. The trainer now keeps final-test data out of fitting and validation loss. Old pilots and HN banks remain untouched.
+Balanced v3 follow-up: [the review bank](../data/training/scorer-balanced-v3/README.txt) now has **1,152 AI draft rows: 864 train / 144 validation / 144 test**, with 192 proposed scenarios grouped into 24 independent research families. Each dimension in every split contains 0â€“5, low/middle/high cases and 12.5% abstention; no class exceeds 35%. It uses the selected YC/GitHub/Stack Exchange sources, with 265 selected source/provenance records and explicit hypothetical scope/profile conditions. High competition-room cases are bounded inventory exercises, not verified global competitor absence. Train/validation/test share neither families nor source cards. The [workbook](../artifacts/Scorer-Balanced-v3-Review.xlsx), 60-row independent-review queue and [GPU bundle](../artifacts/scorer-balanced-v3-gpu.zip) are prepared. All rows fit 3,072 tokens (maximum 2,660). Counts/structural coverage now exceed project minimums, but **zero genuine human checks**, source-use/relevance review and empirical model evaluation remain blockers. The trainer now keeps final-test data out of fitting and validation loss. Old pilots and HN banks remain untouched.
 
 Dataset AI audit follow-up: the original 60-row pilot is insufficient for training (48 train / 12 evaluation, zero human checks and missing numeric coverage). All 59 saved excerpts matched cached sanitized M5 responses, but 17/19 issues were closed, 16/20 questions answered, and 35/39 dated sources older than two years. The original had 54 examples over 2,048 tokens (maximum 2,618). A separate [audited workbook](../artifacts/YC-Pilot-Audited-Review.xlsx) and [audited dataset](../data/training/yc-pilot-audited-v2/README.txt) correct context/citations and fit all 60 examples within 2,048 (maximum 1,860). Numeric judgments still need manual review. Minimum count expansion: 50 additional complete idea cases; practical plan: 100 distinct cases / 600 rows with separate train, validation and final-test families. No model training or human checking is claimed.
 

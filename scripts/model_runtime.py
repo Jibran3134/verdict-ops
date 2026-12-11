@@ -34,7 +34,7 @@ def activate():
     finally:
         patch_path.unlink()
     config = {"MODEL_MODE": "local", "LOCAL_MODEL_URL": "http://model-runtime:8080/v1",
-              "LOCAL_MODEL_NAME": "scorer-natural-v4", "MODEL_VERSION": "scorer-natural-v4-reviewed",
+              "LOCAL_MODEL_NAME": "scorer-natural-v4", "MODEL_VERSION": "scorer-natural-v4-reviewed-serving-v3",
               "IDEATION_MODEL_MODE": "hosted", "HOSTED_BASE_URL": values.get("HOSTED_BASE_URL", "https://api.groq.com/openai/v1"),
               "TOKEN_PRICE_INPUT_PER_MILLION": values.get("TOKEN_PRICE_INPUT_PER_MILLION", "0.17"),
               "TOKEN_PRICE_OUTPUT_PER_MILLION": values.get("TOKEN_PRICE_OUTPUT_PER_MILLION", "0.36")}
@@ -98,7 +98,9 @@ def main():
     text = (ROOT / "k8s/model-runtime.yaml").read_text().replace("MODEL_TAG", model_tag).replace("CODE_TAG", args.tag)
     objects = list(yaml.safe_load_all(text))
     importer = next(o for o in objects if o["kind"] == "Job")
-    importer["metadata"]["name"] += "-" + model_tag
+    # Import Jobs have immutable pod templates; include the resource revision.
+    import_revision = hashlib.sha256(yaml.safe_dump(importer["spec"]).encode()).hexdigest()[:8]
+    importer["metadata"]["name"] += "-" + model_tag + "-" + import_revision
     for obj in objects:
         if obj["kind"] in ("PersistentVolumeClaim", "Job"):
             kubectl("apply", "-f", "-", input=yaml.safe_dump(obj), text=True)

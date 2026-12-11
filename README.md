@@ -1,5 +1,17 @@
 # VerdictOps
 
+The refreshed [project report](docs/report.pdf) is ten pages; the [captioned screenshot appendix](docs/screenshot-appendix.pdf) is separate. [Editable report source](docs/report-source.json) and [evidence index](docs/screenshots/README.md) preserve measured results and scope limits. Main47c7a1f passed required CI and Jenkins41 full delivery. Current Discover/Validate browser checks passed; student hours/signatures and grader access remain manual.
+
+## Latest verdict evaluation: 7 December 2026
+
+The reviewed verdict calibration experiment is complete. On 12 held-out cases,
+agreement stayed at 5/12 (41.7%) before and after tuning; the existing rules were
+retained. Model output failures and frequent abstentions limit quality. See
+[the reviewed-case results](data/evaluation/verdict-reviewed-v1/README.md) and
+`artifacts/verdict-calibration-v1/` for actual outputs and confusion matrices.
+Older progress descriptions below are historical; use the continuation brief
+for outstanding integration and submission work.
+
 Evidence-backed project discovery and validation for CS4032 Software Construction and Development.
 
 ## What works
@@ -26,7 +38,7 @@ The default scorer is an explicitly labeled, **uncalibrated computed baseline**.
 
 The first deployed version passed 61 backend tests, 2 component tests and 12 real browser workflows, including a three-source refresh with repeated budget approvals. Saved [verification receipts](docs/validation/README.md) and [interface screenshots](docs/screenshots/README.md) document the result. The application is running locally at http://localhost:8088.
 
-Remaining academic work: human-check the retrieval labels; create and review scoring labels; run GPU training; compare base/fine-tuned/hosted models; independently label verdict cases and tune thresholds; complete both students' PR/review history and submission evidence. See [docs/status.md](docs/status.md).
+Completed measurements include reviewed retrieval/scorer data, actual QLoRA, the frozen three-model comparison and verdict calibration. Both authorized post-merge reviews, the real conflict and current Discover/Validate browser acceptance are recorded. Functional completion does not establish score accuracy. Student hours/signatures and grader access remain; see [docs/status.md](docs/status.md).
 
 The [eight-page report draft](docs/report.pdf) and [captioned screenshot appendix](docs/screenshot-appendix.pdf) are assembled from existing evidence, with missing experiments explicitly marked. Edit `docs/report-source.json` and regenerate with `python -m scripts.build_report` after installing `requirements-report.txt`.
 
@@ -100,7 +112,7 @@ Set `MODEL_MODE=hosted`, `HOSTED_API_KEY`, and `HOSTED_MODEL` in `.env` for loca
 
 Kubernetes defaults remain baseline mode until its ConfigMap and Secret are updated and affected Deployments restarted. A local `.env` change alone does not change a running cluster. No provider calls are needed in automated tests.
 
-Configured hosted/local modes also enable M8's single-round Discover debate: proposals, citation-checked skeptical objections, and a final keep/revise/drop decision. A drop requires a critic-supported objection; survivors go through the ordinary verdict engine. Model stages retry once, local failures can fall back to hosted mode, and completed stages are reused after budget approval. This follow-up has recorded-response tests; it is not yet deployed or evaluated with a live model.
+Configured hosted/local modes also enable M8's single-round Discover debate: proposals, citation-checked objections and a final keep/revise/drop decision. A drop requires a critic-supported objection; survivors enter ordinary validation. Model stages retry once with fixed server-owned validation feedback; completed stages are reused within the same run after approval. M5 permits at most three provider attempts and60s cumulative short-quota waiting. Real browser acceptance passed on the deployed model, including history, generated-idea prefill and trace; see artifacts/discover-browser-followup-v2/acceptance-summary.json. This establishes functional execution, not scorer accuracy.
 
 For local model serving, see [jobs/finetune/README.md](jobs/finetune/README.md). Local mode requires a separately deployed model runtime and the corresponding internal network permission. Model weights belong in a release/registry or model volume, never ordinary Git.
 
@@ -155,7 +167,7 @@ M1 UI/gateway; M2 profile/database/cache; M3 orchestrator; M4 scouts; M5 tools; 
 
 GitHub Actions checks the backend, interface, retrieval baseline, image build/scan and manifest structure. The private local Jenkins service at http://localhost:8090 uses a separate agent, read-only repository access, an authenticated registry, and namespace-scoped deployment credentials. It builds commit-SHA images, scans, pushes, rolls out, smoke-tests, and restores previous images on failure. The nightly path ingests a bounded public-source sample and evaluates the actual cluster KB. See [setup, access and operating instructions](docs/ci-cd.md).
 
-`main` is protected with required backend, frontend and container checks. At the user's request, GitHub review approval is no longer a merge condition; feature PRs can merge automatically after green checks. Each student must still author real commits and reviews for the academic requirements. Jenkins currently targets the implementation branch; switch it to `main` after the initial merge when Docker/Jenkins are available. Schema-changing releases need an explicit migration/rollback strategy. The [5 December audit](docs/status.md) lists verified work and remaining submission requirements.
+`main` is protected with required backend, frontend and container checks. At the user's request, review approval is not a merge condition; feature PRs auto-merge after green checks. Genuine teammate reviews remain separately recorded academic evidence. Jenkins tracks main with normal release and nightly gates; full delivery40 passed on main0a7ff42. Schema-changing releases need an explicit migration/rollback strategy. See [status](docs/status.md) for scoped evidence and manual submission items.
 
 ## Sources and limitations
 
@@ -166,3 +178,5 @@ An explicit evidence refresh uses a cache scoped to its run. It retrieves curren
 Stack Exchange is the third accessible public source in this implementation rather than Reddit/Product Hunt, which require access arrangements. This is an architecture/source choice to disclose in the report. Q&A questions are candidate problem evidence, not automatically proof of market demand. The corpus is biased toward Python and developer tools. Independent-source identity is conservative but not a complete syndicated-content/entity resolution system.
 
 The critic currently verifies exact excerpts and citation validity. It does not establish the truth of arbitrary paraphrases. Discover baseline proposals are evidence-derived templates; configured model mode uses a bounded debate whose actual quality still needs evaluation. Plain replay reproduces the deterministic verdict from recorded scorer/tool outputs, rather than rerunning every workflow transition. See the status checklist before submission.
+
+Report interpretation: score percentages measure agreement with frozen reviewed references, not independently established correctness. The [screenshot coverage index](docs/screenshot-coverage.md) maps all22 requested categories to the56-page appendix, including evidence provenance and historical scopes.

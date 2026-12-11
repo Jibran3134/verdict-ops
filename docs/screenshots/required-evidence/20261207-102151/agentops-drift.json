@@ -1,0 +1,27 @@
+{
+  "latest": {
+    "ts": "2026-12-07T00:03:46.603837+00:00",
+    "total_cards": 1936,
+    "source_counts": {
+      "hackernews": 293,
+      "github": 931,
+      "stackexchange": 712
+    },
+    "fresh_cards": 1936,
+    "niche_coverage": {
+      "developer-tools": 987,
+      "general": 634,
+      "ai-tools": 423,
+      "data-tools": 236,
+      "productivity": 122,
+      "education": 72,
+      "cooking": 12
+    },
+    "verdict_distribution": {
+      "INSUFFICIENT_EVIDENCE": 1.0
+    },
+    "distribution_total_variation": 0.0,
+    "baseline_available": true
+  },
+  "recorded_reports": 38
+}

@@ -15,3 +15,7 @@ data/training/scorer-natural-v4-draft/* -text
 data/training/scorer-natural-v4-reviewed/** -text
 artifacts/scorer-natural-v4-evaluation/** -text
 artifacts/scorer-validation-diagnosis-v1/** -text
+data/evaluation/verdict-reviewed-v1/** -text
+artifacts/verdict-calibration-v1/** -text
+artifacts/discover-browser-followup-v1/** -text
+artifacts/discover-browser-followup-v2/** -text

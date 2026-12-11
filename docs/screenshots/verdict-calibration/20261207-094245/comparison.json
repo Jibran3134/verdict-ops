@@ -1,0 +1,197 @@
+{
+  "scope": "Fixed-evidence model + M11 evaluation; not full live retrieval/UI acceptance",
+  "tuning": {
+    "before": {
+      "cases": 12,
+      "confusion_matrix": {
+        "GO": {
+          "GO": 0,
+          "PIVOT": 0,
+          "NO-GO": 1,
+          "INSUFFICIENT_EVIDENCE": 1
+        },
+        "PIVOT": {
+          "GO": 0,
+          "PIVOT": 0,
+          "NO-GO": 0,
+          "INSUFFICIENT_EVIDENCE": 2
+        },
+        "NO-GO": {
+          "GO": 0,
+          "PIVOT": 0,
+          "NO-GO": 3,
+          "INSUFFICIENT_EVIDENCE": 2
+        },
+        "INSUFFICIENT_EVIDENCE": {
+          "GO": 0,
+          "PIVOT": 0,
+          "NO-GO": 0,
+          "INSUFFICIENT_EVIDENCE": 3
+        }
+      },
+      "agreement": 0.5,
+      "unsafe_go_count": 0
+    },
+    "after": {
+      "cases": 12,
+      "confusion_matrix": {
+        "GO": {
+          "GO": 0,
+          "PIVOT": 0,
+          "NO-GO": 1,
+          "INSUFFICIENT_EVIDENCE": 1
+        },
+        "PIVOT": {
+          "GO": 0,
+          "PIVOT": 0,
+          "NO-GO": 0,
+          "INSUFFICIENT_EVIDENCE": 2
+        },
+        "NO-GO": {
+          "GO": 0,
+          "PIVOT": 0,
+          "NO-GO": 3,
+          "INSUFFICIENT_EVIDENCE": 2
+        },
+        "INSUFFICIENT_EVIDENCE": {
+          "GO": 0,
+          "PIVOT": 0,
+          "NO-GO": 0,
+          "INSUFFICIENT_EVIDENCE": 3
+        }
+      },
+      "agreement": 0.5,
+      "unsafe_go_count": 0
+    }
+  },
+  "evaluation": {
+    "before": {
+      "cases": 12,
+      "confusion_matrix": {
+        "GO": {
+          "GO": 0,
+          "PIVOT": 0,
+          "NO-GO": 0,
+          "INSUFFICIENT_EVIDENCE": 3
+        },
+        "PIVOT": {
+          "GO": 0,
+          "PIVOT": 0,
+          "NO-GO": 0,
+          "INSUFFICIENT_EVIDENCE": 2
+        },
+        "NO-GO": {
+          "GO": 0,
+          "PIVOT": 0,
+          "NO-GO": 2,
+          "INSUFFICIENT_EVIDENCE": 2
+        },
+        "INSUFFICIENT_EVIDENCE": {
+          "GO": 0,
+          "PIVOT": 0,
+          "NO-GO": 0,
+          "INSUFFICIENT_EVIDENCE": 3
+        }
+      },
+      "agreement": 0.4166666666666667,
+      "unsafe_go_count": 0
+    },
+    "after": {
+      "cases": 12,
+      "confusion_matrix": {
+        "GO": {
+          "GO": 0,
+          "PIVOT": 0,
+          "NO-GO": 0,
+          "INSUFFICIENT_EVIDENCE": 3
+        },
+        "PIVOT": {
+          "GO": 0,
+          "PIVOT": 0,
+          "NO-GO": 0,
+          "INSUFFICIENT_EVIDENCE": 2
+        },
+        "NO-GO": {
+          "GO": 0,
+          "PIVOT": 0,
+          "NO-GO": 2,
+          "INSUFFICIENT_EVIDENCE": 2
+        },
+        "INSUFFICIENT_EVIDENCE": {
+          "GO": 0,
+          "PIVOT": 0,
+          "NO-GO": 0,
+          "INSUFFICIENT_EVIDENCE": 3
+        }
+      },
+      "agreement": 0.4166666666666667,
+      "unsafe_go_count": 0
+    }
+  },
+  "invalid_model_outputs_after_retry": [
+    "verdict-v1-generator-trace-a:risk",
+    "verdict-v1-generator-trace-b:competition",
+    "verdict-v1-generator-trace-b:risk",
+    "verdict-v1-cache-lab-a:competition",
+    "verdict-v1-cache-lab-a:risk",
+    "verdict-v1-cache-lab-b:competition",
+    "verdict-v1-cache-lab-b:risk",
+    "verdict-v1-rollback-rehearsal-a:demand_pain",
+    "verdict-v1-rollback-rehearsal-a:competition",
+    "verdict-v1-rollback-rehearsal-a:differentiation",
+    "verdict-v1-rollback-rehearsal-a:feasibility",
+    "verdict-v1-rollback-rehearsal-a:risk",
+    "verdict-v1-rollback-rehearsal-a:learning",
+    "verdict-v1-rollback-rehearsal-b:demand_pain",
+    "verdict-v1-rollback-rehearsal-b:competition",
+    "verdict-v1-rollback-rehearsal-b:differentiation",
+    "verdict-v1-rollback-rehearsal-b:feasibility",
+    "verdict-v1-rollback-rehearsal-b:risk",
+    "verdict-v1-rollback-rehearsal-b:learning",
+    "verdict-v1-csv-preview-a:risk",
+    "verdict-v1-csv-preview-b:competition",
+    "verdict-v1-csv-preview-b:feasibility",
+    "verdict-v1-csv-preview-b:risk",
+    "verdict-v1-csv-preview-b:learning",
+    "verdict-v1-line-ending-a:demand_pain",
+    "verdict-v1-line-ending-a:risk",
+    "verdict-v1-line-ending-a:learning",
+    "verdict-v1-line-ending-b:competition",
+    "verdict-v1-line-ending-b:risk",
+    "verdict-v1-line-ending-b:learning",
+    "verdict-v1-cron-explainer-a:differentiation",
+    "verdict-v1-cron-explainer-a:risk",
+    "verdict-v1-merge-conflict-a:risk",
+    "verdict-v1-merge-conflict-b:risk",
+    "verdict-v1-datetime-lab-a:risk",
+    "verdict-v1-datetime-lab-b:risk",
+    "verdict-v1-explain-lab-a:competition",
+    "verdict-v1-explain-lab-a:differentiation",
+    "verdict-v1-explain-lab-a:feasibility",
+    "verdict-v1-explain-lab-a:risk",
+    "verdict-v1-explain-lab-b:competition",
+    "verdict-v1-explain-lab-b:risk",
+    "verdict-v1-docker-cache-a:competition",
+    "verdict-v1-docker-cache-a:risk",
+    "verdict-v1-docker-cache-b:competition",
+    "verdict-v1-docker-cache-b:risk",
+    "verdict-v1-encoding-lab-a:risk",
+    "verdict-v1-encoding-lab-b:competition",
+    "verdict-v1-encoding-lab-b:risk",
+    "verdict-v1-port-scan-lab-a:competition",
+    "verdict-v1-port-scan-lab-a:differentiation",
+    "verdict-v1-port-scan-lab-a:feasibility",
+    "verdict-v1-port-scan-lab-a:risk",
+    "verdict-v1-port-scan-lab-a:learning",
+    "verdict-v1-port-scan-lab-b:competition",
+    "verdict-v1-port-scan-lab-b:differentiation",
+    "verdict-v1-port-scan-lab-b:risk"
+  ],
+  "weight_fitting_performed": false,
+  "limitations": [
+    "Small case bank; candidate-source counts are not semantic corroboration.",
+    "Human references include intentional disagreement with evidence-first gating.",
+    "Some human rationales use starting-rule score estimates; labels are not fully independent of those presets.",
+    "Unavailable sources were omitted transparently; GPU arithmetic differs from CPU serving."
+  ]
+}

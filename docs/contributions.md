@@ -1,8 +1,8 @@
 # Two-person work allocation and contribution record
 
-Assigned on 5 December 2026. Member 1 is Jibran (`Jibran3134`); Member 2 is Alishba (`AlishbaNasir-eng`). Full submission names and roll numbers remain to be entered by the students. These are responsibilities for development, verification and explanation, not claims of past authorship. The existing implementation and AI assistance remain recorded in the AI-usage log.
+Assigned on 5 December 2026. Member 1 is Jibran (`Jibran3134`); Member 2 is Alishba (`AlishbaNasir-eng`). The user confirmed the registered names/rolls: Muhammad Jibran (i24-3134) and Alishba Nasir (i24-3176). Actual hours and signatures remain for the students to enter. These are responsibilities for development, verification and explanation, not claims of past authorship. The existing implementation and AI assistance remain recorded in the AI-usage log.
 
-Both students share this laptop and assistant. Select the relevant GitHub login and commit author for each person's work, as detailed in `AGENTS.md`. Both credentials were verified on 5 December. Alishba initially lacked repository access; a write-access invitation (ID `348907525`) was then sent with the user's approval. Her first push requires acceptance and a fresh permission check. Existing commits are not reassigned.
+Both students share this laptop and assistant. Select the relevant GitHub login and commit author for each person's work, as detailed in `AGENTS.md`. Both credentials were verified on 5 December. Alishba initially lacked repository access; a write-access invitation (ID `348907525`) was then sent with the user's approval. She accepted the invitation and write access was verified; each later push still requires checking the selected account. Existing commits are not reassigned.
 
 ## Ownership
 
@@ -17,32 +17,32 @@ Both students share this laptop and assistant. Select the relevant GitHub login 
 
 Module count is not an estimate of effort. GPU training/model evaluation dominates Member 2's work; application integration, verdict calibration and platform verification dominate Member 1's. Both must understand and explain the entire system.
 
-## Remaining tasks and acceptance evidence
+## Work status and acceptance evidence
+
+This table supersedes the initial allocation checklist; assignment requirements do not add review dates or per-student row quotas.
 
 | Order | Task | Lead | Other member's role | Done when |
 | --- | --- | --- | --- | --- |
-| 1 | Confirm annotation context, repair missing score coverage, retain at least 300 training rows after family-level holdout | Member 2 | Member 1 reviews context and leakage checks | Reviewed dataset, provenance and disjoint splits pass export validation; draft flags are changed only after actual inspection |
-| 1 | Complete at least 60 genuine checked evaluation rows | Both | Each checks the other's assigned cases | Split held-out families into two balanced sets of at least 30 rows, covering all dimensions; one annotates and the other independently reviews each row; record identities, corrections and dates |
-| 1 | Human-check/write the 20-query retrieval set and relevance labels | Member 2 | Member 1 independently reviews 10 queries; Member 2 reviews Member 1's 10 | All 20 queries have genuine student authorship/review; reproduce lexical and semantic metrics and justify the CI quality floor |
-| 2 | Run GPU LoRA/QLoRA and prepare the model runtime | Member 2 | Member 1 reviews reproducibility and integrates runtime networking/resources | Actual training settings/losses and model artifact reference saved; weights excluded from Git; serving health/schema/fallback verified |
-| 2 | Compare base, fine-tuned and hosted models | Member 2 | Member 1 checks held-out isolation and reproduces the comparison | Report MAE, within-one accuracy, JSON/citation validity, latency/cost and one case where fine-tuning did not help |
-| 3 | Build separate human verdict labels and calibrate rules | Member 1 | Both label the same cases independently, then reconcile disagreements | Separate tuning/test cases, before/after confusion matrices, false-GO errors and justified final configuration saved; cases never enter scorer training |
-| 3 | Integrate and evaluate final Discover/Validate flows | Member 1 | Member 2 owns model/debate/critic fixes | Live model runs and UI tests demonstrate citations, bounded debate, abstention, challenge, approvals and what-if version 2 |
-| 4 | Restore local delivery and track main in Jenkins | Member 1 | Member 2 reviews deployment/model settings | Docker/Jenkins/cluster available; Jenkins follows main; actual green release/nightly, smoke, rollback, egress and resource evidence saved |
-| 4 | Demonstrate a deliberate merge conflict | Both | Each authors one small branch changing the same agreed documentation lines | Resolve the conflict in a PR, preserve both intentions, retain real branch/commit/PR evidence and capture the screenshot |
+| 1 | Reviewed scorer dataset | Alishba | Both students reported review | Complete: 672 train / 156 validation / 144 test, idea/source isolation; both students confirmed final-test checks. User attestation is provenance; no invented dates or row allocation. |
+| 1 | Twenty retrieval queries | Alishba | User completed workbook | Complete: human-written queries imported; lexical Recall@5 .85 / MRR .550833, live semantic Recall@5 .85 / MRR .791667. |
+| 2 | GPU training and model comparison | Alishba | Jibran integrated serving/platform | Complete: saved QLoRA adapter, training settings and frozen base/fine-tuned/hosted measurements. Low quality and abstention remain documented. |
+| 3 | Reviewed verdict bank and calibration | Jibran | User completed review | Complete: 12 tuning / 12 held-out cases; 27 candidates tied, rules unchanged, held-out agreement 5/12 (41.7%). |
+| 3 | Final Discover/Validate integration | Jibran | Alishba owns model/debate modules | Validate/challenge/version2/history/trace passed. M8-to-M5 network repaired in PR57. Current Discover browser acceptance passed on main0a7ff42 / Jenkins40 after PR62/65; all failure and passing receipts retained. |
+| 4 | Jenkins delivery tracking main | Jibran | Model settings remain separately attributed | Complete through verified main0a7ff42 / Jenkins40 SUCCESS; final publication checkpoints are recorded separately. |
+| 4 | Demonstrate a deliberate merge conflict | Jibran (M14) | Alishba may inspect the resolution; no participation is assumed | Actual two-branch conflict resolved in [PR59](https://github.com/Jibran3134/verdict-ops/pull/59); both useful changes retained; raw before/after evidence in docs/screenshots/conflict/20261207-113845/ |
 | 5 | Finish report and submission | Both | Each reviews the other's sections | Report at most 10 pages excluding screenshots; real results/captions, grader access, AI log, at least three decision records and signed contribution table complete |
 
-Each lead opens one issue per task and links its small feature PRs. The other member records a real review using their own account. Auto-merge proceeds after the required checks pass without an approval gate, as requested by the user; peer review is still an academic deliverable. Neither signatures nor contribution counts may be generated on behalf of a student.
+Each lead opens one issue per task and links its small feature PRs. The other member records a real review using their own account. Auto-merge proceeds after the required checks pass without an approval gate, as requested by the user; peer review is still an academic deliverable. Neither signatures nor contribution counts may be generated on behalf of a student. Distinguish functional execution evidence from scoring quality, and label any rendered API-output screenshots clearly. For delivery evidence, record the tested commit alongside backend, frontend, containers and Jenkins outcomes.
 
-## Actual contribution record — complete from evidence
+## Actual contribution record â€” complete from evidence
 
-| Area | Member 1: Jibran / roll number pending | Member 2: full name / roll number pending |
+| Area | Muhammad Jibran / i24-3134 | Alishba Nasir / i24-3176 |
 | --- | --- | --- |
 | Assigned modules | M1, M2, M3, M11, M13, M14 | M4, M5, M6, M6i, M7, M8, M9, M10, M10t, M12 |
-| Modules actually implemented/reviewed | Pending evidence | Pending evidence |
-| PRs authored | Pending evidence | Pending evidence |
-| PRs reviewed | Pending evidence | Pending evidence |
-| Annotation/review case IDs | Pending genuine checks | Pending genuine checks |
+| Modules actually implemented/reviewed | See per-file Git history and contribution-source.json; assigned ownership is not proof of unaided human work | See per-file Git history and contribution-source.json; disclosed AI assistance applies |
+| PRs authored | 25 through PR65, all states; links in contribution-source.json | 29 through PR65, all states; links in contribution-source.json |
+| PRs reviewed | [PR51](https://github.com/Jibran3134/verdict-ops/pull/51#pullrequestreview-6216619263): Jibran confirmed reading it and finding no issues; actual authorized post-merge review recorded | [PR57](https://github.com/Jibran3134/verdict-ops/pull/57#pullrequestreview-6217910646): her finding was relayed by Jibran and posted after explicit authorization, honestly labelled post-merge |
+| Dataset review | User confirms both students reviewed final-test cases; see reviewed dataset attestation | Same user-confirmed review; no independent timing or case allocation invented |
 | Approximate hours | Enter actual hours | Enter actual hours |
 | Signature | Student to sign | Student to sign |
 

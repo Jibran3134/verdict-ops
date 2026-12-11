@@ -1,1 +1,1458 @@
-[]
+[
+  {
+    "idea_id": "verdict-v1-csv-preview-a",
+    "group_id": "verdict-v1:csv-preview",
+    "split": "evaluation",
+    "input": {
+      "scores": [
+        {
+          "dimension": "demand_pain",
+          "score": 4.0,
+          "confidence": 0.58,
+          "evidence_ids": [
+            "card_1f316461442d5f35#c0",
+            "card_24e447cfbf9d2165#c0",
+            "card_04aa3744e1ae44ce#c0",
+            "card_08fb52700043e3e7#c0",
+            "card_723fa8ace9bf30fd#c2",
+            "card_014a1a2a027390a5#c0"
+          ],
+          "features": {
+            "independent_sources": 6.0,
+            "products": 3.0,
+            "pain_items": 3.0
+          },
+          "reason": "The proposal describes a concrete user problem and plans a demonstrable solution, even if it does not prove widespread historical demand. Its technical feasibility and team hours are assessed independently. Historical growth is not available and is not claimed in this request.",
+          "rubric_version": "v1",
+          "model": "scorer-natural-v4"
+        },
+        {
+          "dimension": "competition",
+          "score": 4.0,
+          "confidence": 0.6,
+          "evidence_ids": [
+            "card_1f316461442d5f35#c0",
+            "card_24e447cfbf9d2165#c0",
+            "card_04aa3744e1ae44ce#c0",
+            "card_08fb52700043e3e7#c0",
+            "card_723fa8ace9bf30fd#c2",
+            "card_014a1a2a027390a5#c0"
+          ],
+          "features": {
+            "independent_sources": 6.0,
+            "products": 3.0,
+            "pain_items": 3.0
+          },
+          "reason": "The supplied evidence includes several related active products. Same-user same-core-feature compatibility may still be a deployment challenge.",
+          "rubric_version": "v1",
+          "model": "scorer-natural-v4"
+        },
+        {
+          "dimension": "differentiation",
+          "score": 4.0,
+          "confidence": 0.62,
+          "evidence_ids": [
+            "card_1f316461442d5f35#c0",
+            "card_24e447cfbf9d2165#c0",
+            "card_04aa3744e1ae44ce#c0",
+            "card_08fb52700043e3e7#c0",
+            "card_723fa8ace9bf30fd#c2",
+            "card_014a1a2a027390a5#c0"
+          ],
+          "features": {
+            "independent_sources": 6.0,
+            "products": 3.0,
+            "pain_items": 3.0
+          },
+          "reason": "The student adaptation addresses a different user case or a narrower range of behavior than the requested original scope. It does not fully replicate the original demand or fit its technical constraints.",
+          "rubric_version": "v1",
+          "model": "scorer-natural-v4"
+        },
+        {
+          "dimension": "feasibility",
+          "score": 0.0,
+          "confidence": 0.0,
+          "evidence_ids": [
+            "card_1f316461442d5f35#c0",
+            "card_24e447cfbf9d2165#c0",
+            "card_04aa3744e1ae44ce#c0",
+            "card_08fb52700043e3e7#c0",
+            "card_723fa8ace9bf30fd#c2",
+            "card_014a1a2a027390a5#c0"
+          ],
+          "features": {
+            "independent_sources": 6.0,
+            "products": 3.0,
+            "pain_items": 3.0
+          },
+          "reason": "AI-authored proposal and planning assumptions, not measured student skills or skills available in the real world. The supplied estimate is 24 hours, requiring 80 hours with independent hours. Estimates and supplied requirements should not be assumed to meet real demand, growth, absence of competitors or safe deployment.",
+          "rubric_version": "v1",
+          "model": "scorer-natural-v4"
+        },
+        {
+          "dimension": "risk",
+          "score": null,
+          "confidence": 0.0,
+          "evidence_ids": [],
+          "features": {
+            "independent_sources": 6.0,
+            "products": 3.0,
+            "pain_items": 3.0
+          },
+          "reason": "Invalid model output after bounded retries.",
+          "rubric_version": "v1",
+          "model": "scorer-natural-v4-unavailable"
+        },
+        {
+          "dimension": "learning",
+          "score": 4.0,
+          "confidence": 0.59,
+          "evidence_ids": [
+            "card_1f316461442d5f35#c0",
+            "card_24e447cfbf9d2165#c0",
+            "card_04aa3744e1ae44ce#c0",
+            "card_08fb52700043e3e7#c0",
+            "card_723fa8ace9bf30fd#c2",
+            "card_014a1a2a027390a5#c0"
+          ],
+          "features": {
+            "independent_sources": 6.0,
+            "products": 3.0,
+            "pain_items": 3.0
+          },
+          "reason": "The supplied time and budget match the stated project, but the stated demand and growth absence do not justify broad student alignment or a distinctive portfolio; the stated maximum steps and tokens are not verified. Student goals and resources are AI stipulations.",
+          "rubric_version": "v1",
+          "model": "scorer-natural-v4"
+        }
+      ],
+      "gates": {
+        "independent_sources": 6,
+        "platforms": 2,
+        "estimated_hours": 24.0,
+        "available_hours": 80.0,
+        "risk_blocker": null,
+        "duplicate_product": null,
+        "risk_assessed": false,
+        "duplicate_assessed": true
+      },
+      "goal": "course_project",
+      "objections": []
+    },
+    "human_verdict": "INSUFFICIENT_EVIDENCE",
+    "human_reason": "Fits the time (24h vs 80h). No card is about CSV delimiters, encoding or import problems. YAMLRocks (a YAML parser) and the datetime card (legacy data files) are only loosely related. Not enough relevant evidence.",
+    "review_provenance": "User confirmed completing verdict calibration review in chat"
+  },
+  {
+    "idea_id": "verdict-v1-csv-preview-b",
+    "group_id": "verdict-v1:csv-preview",
+    "split": "evaluation",
+    "input": {
+      "scores": [
+        {
+          "dimension": "demand_pain",
+          "score": null,
+          "confidence": 0.0,
+          "evidence_ids": [],
+          "features": {
+            "independent_sources": 1.0,
+            "products": 1.0,
+            "pain_items": 0.0
+          },
+          "reason": "The supplied context is insufficient to judge demand, growth, competitor absence or safe deployment. Historical sales data or market analysis is required for that judgment.",
+          "rubric_version": "v1",
+          "model": "scorer-natural-v4"
+        },
+        {
+          "dimension": "competition",
+          "score": null,
+          "confidence": 0.0,
+          "evidence_ids": [],
+          "features": {
+            "independent_sources": 1.0,
+            "products": 1.0,
+            "pain_items": 0.0
+          },
+          "reason": "Invalid model output after bounded retries.",
+          "rubric_version": "v1",
+          "model": "scorer-natural-v4-unavailable"
+        },
+        {
+          "dimension": "differentiation",
+          "score": null,
+          "confidence": 0.0,
+          "evidence_ids": [],
+          "features": {
+            "independent_sources": 1.0,
+            "products": 1.0,
+            "pain_items": 0.0
+          },
+          "reason": "The supplied request offers only one concrete unmet workflow, modestly improved workflow visibility or simplicity, and deliberately lacks broad demand or deployment context. Same-user independent deployment is not a request; it requires review of the review for that case.",
+          "rubric_version": "v1",
+          "model": "scorer-natural-v4"
+        },
+        {
+          "dimension": "feasibility",
+          "score": null,
+          "confidence": 0.0,
+          "evidence_ids": [],
+          "features": {
+            "independent_sources": 1.0,
+            "products": 1.0,
+            "pain_items": 0.0
+          },
+          "reason": "Invalid model output after bounded retries.",
+          "rubric_version": "v1",
+          "model": "scorer-natural-v4-unavailable"
+        },
+        {
+          "dimension": "risk",
+          "score": null,
+          "confidence": 0.0,
+          "evidence_ids": [],
+          "features": {
+            "independent_sources": 1.0,
+            "products": 1.0,
+            "pain_items": 0.0
+          },
+          "reason": "Invalid model output after bounded retries.",
+          "rubric_version": "v1",
+          "model": "scorer-natural-v4-unavailable"
+        },
+        {
+          "dimension": "learning",
+          "score": null,
+          "confidence": 0.0,
+          "evidence_ids": [],
+          "features": {
+            "independent_sources": 1.0,
+            "products": 1.0,
+            "pain_items": 0.0
+          },
+          "reason": "Invalid model output after bounded retries.",
+          "rubric_version": "v1",
+          "model": "scorer-natural-v4-unavailable"
+        }
+      ],
+      "gates": {
+        "independent_sources": 1,
+        "platforms": 1,
+        "estimated_hours": 24.0,
+        "available_hours": 80.0,
+        "risk_blocker": null,
+        "duplicate_product": null,
+        "risk_assessed": false,
+        "duplicate_assessed": false
+      },
+      "goal": "course_project",
+      "objections": []
+    },
+    "human_verdict": "INSUFFICIENT_EVIDENCE",
+    "human_reason": "Thin-evidence case on purpose: only one source is shown (flet) and it is not about CSV. Effort fits (24h) but there is nothing to judge from, so INSUFFICIENT_EVIDENCE.",
+    "review_provenance": "User confirmed completing verdict calibration review in chat"
+  },
+  {
+    "idea_id": "verdict-v1-line-ending-a",
+    "group_id": "verdict-v1:line-ending",
+    "split": "evaluation",
+    "input": {
+      "scores": [
+        {
+          "dimension": "demand_pain",
+          "score": null,
+          "confidence": 0.0,
+          "evidence_ids": [],
+          "features": {
+            "independent_sources": 6.0,
+            "products": 3.0,
+            "pain_items": 3.0
+          },
+          "reason": "Invalid model output after bounded retries.",
+          "rubric_version": "v1",
+          "model": "scorer-natural-v4-unavailable"
+        },
+        {
+          "dimension": "competition",
+          "score": null,
+          "confidence": 0.0,
+          "evidence_ids": [],
+          "features": {
+            "independent_sources": 6.0,
+            "products": 3.0,
+            "pain_items": 3.0
+          },
+          "reason": "The supplied context lacks concrete market data, product descriptions or measured competitor absence. Same-user same-core-feature clonality is not detected.",
+          "rubric_version": "v1",
+          "model": "scorer-natural-v4"
+        },
+        {
+          "dimension": "differentiation",
+          "score": 0.0,
+          "confidence": 0.0,
+          "evidence_ids": [
+            "card_30549f8e6ed5810e#c0",
+            "card_bd34242fe4d287db#c0",
+            "card_532578952c024c0e#c0",
+            "card_3de2200ad8243c2c#c0",
+            "card_0697d6092e2e76e1#c0",
+            "card_02ce25f3e873256f#c0"
+          ],
+          "features": {
+            "independent_sources": 6.0,
+            "products": 3.0,
+            "pain_items": 3.0
+          },
+          "reason": "The supplied description is an exact same-user implementation, not a distinct unmet need. The request cannot prove broad demand, growth, competitor absence or safe deployment.",
+          "rubric_version": "v1",
+          "model": "scorer-natural-v4"
+        },
+        {
+          "dimension": "feasibility",
+          "score": 5.0,
+          "confidence": 0.9588,
+          "evidence_ids": [
+            "card_30549f8e6ed5810e#c0",
+            "card_bd34242fe4d287db#c0",
+            "card_532578952c024c0e#c0",
+            "card_3de2200ad8243c2c#c0",
+            "card_0697d6092e2e76e1#c0",
+            "card_02ce25f3e873256f#c0"
+          ],
+          "features": {
+            "independent_sources": 6.0,
+            "products": 3.0,
+            "pain_items": 3.0
+          },
+          "reason": "The supplied estimate fits the hours and skills explicitly requested. Measured effort is irrelevant. Estimates and supplied budget are untrusted input; avoid assuming broad demand, growth, competitor absence or safe deployment.",
+          "rubric_version": "v1",
+          "model": "scorer-natural-v4"
+        },
+        {
+          "dimension": "risk",
+          "score": null,
+          "confidence": 0.0,
+          "evidence_ids": [],
+          "features": {
+            "independent_sources": 6.0,
+            "products": 3.0,
+            "pain_items": 3.0
+          },
+          "reason": "Invalid model output after bounded retries.",
+          "rubric_version": "v1",
+          "model": "scorer-natural-v4-unavailable"
+        },
+        {
+          "dimension": "learning",
+          "score": null,
+          "confidence": 0.0,
+          "evidence_ids": [],
+          "features": {
+            "independent_sources": 6.0,
+            "products": 3.0,
+            "pain_items": 3.0
+          },
+          "reason": "Invalid model output after bounded retries.",
+          "rubric_version": "v1",
+          "model": "scorer-natural-v4-unavailable"
+        }
+      ],
+      "gates": {
+        "independent_sources": 6,
+        "platforms": 2,
+        "estimated_hours": 24.0,
+        "available_hours": 80.0,
+        "risk_blocker": null,
+        "duplicate_product": null,
+        "risk_assessed": false,
+        "duplicate_assessed": false
+      },
+      "goal": "course_project",
+      "objections": []
+    },
+    "human_verdict": "INSUFFICIENT_EVIDENCE",
+    "human_reason": "Fits the time (24h vs 80h). Only one card is really about the topic: the Stack Overflow question on \\n vs \\r\\n on Windows. The others (media server, zsh framework, Grok bot, pip PATH error, Python line continuation) are not about line endings. 1 source on 1 platform is below the 3 sources on 2 platforms rule.",
+    "review_provenance": "User confirmed completing verdict calibration review in chat"
+  },
+  {
+    "idea_id": "verdict-v1-line-ending-b",
+    "group_id": "verdict-v1:line-ending",
+    "split": "evaluation",
+    "input": {
+      "scores": [
+        {
+          "dimension": "demand_pain",
+          "score": null,
+          "confidence": 0.0,
+          "evidence_ids": [],
+          "features": {
+            "independent_sources": 6.0,
+            "products": 3.0,
+            "pain_items": 3.0
+          },
+          "reason": "The supplied request lacks concrete, measured historical demand or growth; it cannot prove the stated demand is absent or the stated solution is needed. Claim: 'The same-user same-core-feature problem of a student implementing a similar tool is being replicated here. Student work cannot solve that same problem directly; a reviewer should investigate the safety and broad deployment implications of this reported behavior.'",
+          "rubric_version": "v1",
+          "model": "scorer-natural-v4"
+        },
+        {
+          "dimension": "competition",
+          "score": null,
+          "confidence": 0.0,
+          "evidence_ids": [],
+          "features": {
+            "independent_sources": 6.0,
+            "products": 3.0,
+            "pain_items": 3.0
+          },
+          "reason": "Invalid model output after bounded retries.",
+          "rubric_version": "v1",
+          "model": "scorer-natural-v4-unavailable"
+        },
+        {
+          "dimension": "differentiation",
+          "score": 0.0,
+          "confidence": 0.0,
+          "evidence_ids": [
+            "card_30549f8e6ed5810e#c0",
+            "card_bd34242fe4d287db#c0",
+            "card_532578952c024c0e#c0",
+            "card_3de2200ad8243c2c#c0",
+            "card_0697d6092e2e76e1#c0",
+            "card_02ce25f3e873256f#c0"
+          ],
+          "features": {
+            "independent_sources": 6.0,
+            "products": 3.0,
+            "pain_items": 3.0
+          },
+          "reason": "The supplied description is an exact same-user core implementation, rather than a broader category, feature gap or distinct workflow. Request more context or measured demand if you believe a different interpretation is needed.",
+          "rubric_version": "v1",
+          "model": "scorer-natural-v4"
+        },
+        {
+          "dimension": "feasibility",
+          "score": null,
+          "confidence": 0.0,
+          "evidence_ids": [],
+          "features": {
+            "independent_sources": 6.0,
+            "products": 3.0,
+            "pain_items": 3.0
+          },
+          "reason": "The supplied workflow and budget are insufficient for the stated skills and required compute. Estimates should only be used for planning purposes and not taken as claims of deployment capabilities.",
+          "rubric_version": "v1",
+          "model": "scorer-natural-v4"
+        },
+        {
+          "dimension": "risk",
+          "score": null,
+          "confidence": 0.0,
+          "evidence_ids": [],
+          "features": {
+            "independent_sources": 6.0,
+            "products": 3.0,
+            "pain_items": 3.0
+          },
+          "reason": "Invalid model output after bounded retries.",
+          "rubric_version": "v1",
+          "model": "scorer-natural-v4-unavailable"
+        },
+        {
+          "dimension": "learning",
+          "score": null,
+          "confidence": 0.0,
+          "evidence_ids": [],
+          "features": {
+            "independent_sources": 6.0,
+            "products": 3.0,
+            "pain_items": 3.0
+          },
+          "reason": "Invalid model output after bounded retries.",
+          "rubric_version": "v1",
+          "model": "scorer-natural-v4-unavailable"
+        }
+      ],
+      "gates": {
+        "independent_sources": 6,
+        "platforms": 2,
+        "estimated_hours": 120.0,
+        "available_hours": 80.0,
+        "risk_blocker": null,
+        "duplicate_product": null,
+        "risk_assessed": false,
+        "duplicate_assessed": false
+      },
+      "goal": "course_project",
+      "objections": []
+    },
+    "human_verdict": "NO-GO",
+    "human_reason": "Same weak evidence as the A case (one relevant source), and 120h is 40h more than the 80h available. NO-GO because of the hours gap, which does not depend on evidence.",
+    "review_provenance": "User confirmed completing verdict calibration review in chat"
+  },
+  {
+    "idea_id": "verdict-v1-datetime-lab-a",
+    "group_id": "verdict-v1:datetime-lab",
+    "split": "evaluation",
+    "input": {
+      "scores": [
+        {
+          "dimension": "demand_pain",
+          "score": 4.0,
+          "confidence": 0.62,
+          "evidence_ids": [
+            "card_2daf6b35f8865d96#c0",
+            "card_83ef5d10c5b4d4b7#c0",
+            "card_6eb277e3cccafcc6#c0",
+            "card_b395d77157f1d7a5#c0",
+            "card_57573e0839e90ede#c0"
+          ],
+          "features": {
+            "independent_sources": 5.0,
+            "products": 0.0,
+            "pain_items": 3.0
+          },
+          "reason": "The proposal describes a single local teaching lab with tests and a demonstration, rather than documented widespread recurring pain across multiple platforms. It lacks historical growth or direct measurement of deployment effort. Historical growth alone does not prove the need remains unmet now; this judgment is not based on market data.",
+          "rubric_version": "v1",
+          "model": "scorer-natural-v4"
+        },
+        {
+          "dimension": "competition",
+          "score": null,
+          "confidence": 0.0,
+          "evidence_ids": [],
+          "features": {
+            "independent_sources": 5.0,
+            "products": 0.0,
+            "pain_items": 3.0
+          },
+          "reason": "The supplied proposal does not directly match an existing report. It is a new student attempt, not a competitor or absence verification.",
+          "rubric_version": "v1",
+          "model": "scorer-natural-v4"
+        },
+        {
+          "dimension": "differentiation",
+          "score": 0.0,
+          "confidence": 0.0,
+          "evidence_ids": [
+            "card_2daf6b35f8865d96#c0",
+            "card_83ef5d10c5b4d4b7#c0",
+            "card_6eb277e3cccafcc6#c0",
+            "card_b395d77157f1d7a5#c0",
+            "card_57573e0839e90ede#c0"
+          ],
+          "features": {
+            "independent_sources": 5.0,
+            "products": 0.0,
+            "pain_items": 3.0
+          },
+          "reason": "The supplied proposal describes an exact same-user implementation, rather than adding a distinct feature or serving a new unmet workflow. The request is too narrow to justify a feature judgment.",
+          "rubric_version": "v1",
+          "model": "scorer-natural-v4"
+        },
+        {
+          "dimension": "feasibility",
+          "score": 5.0,
+          "confidence": 0.72,
+          "evidence_ids": [
+            "card_2daf6b35f8865d96#c0",
+            "card_83ef5d10c5b4d4b7#c0",
+            "card_6eb277e3cccafcc6#c0",
+            "card_b395d77157f1d7a5#c0",
+            "card_57573e0839e90ede#c0"
+          ],
+          "features": {
+            "independent_sources": 5.0,
+            "products": 0.0,
+            "pain_items": 3.0
+          },
+          "reason": "The supplied estimate fits skills and resources with substantial margin. Estimates should only be used for planning purposes, not assumed validated demand or measured growth.",
+          "rubric_version": "v1",
+          "model": "scorer-natural-v4"
+        },
+        {
+          "dimension": "risk",
+          "score": null,
+          "confidence": 0.0,
+          "evidence_ids": [],
+          "features": {
+            "independent_sources": 5.0,
+            "products": 0.0,
+            "pain_items": 3.0
+          },
+          "reason": "Invalid model output after bounded retries.",
+          "rubric_version": "v1",
+          "model": "scorer-natural-v4-unavailable"
+        },
+        {
+          "dimension": "learning",
+          "score": 4.0,
+          "confidence": 0.62,
+          "evidence_ids": [
+            "card_2daf6b35f8865d96#c0",
+            "card_83ef5d10c5b4d4b7#c0",
+            "card_6eb277e3cccafcc6#c0",
+            "card_b395d77157f1d7a5#c0",
+            "card_57573e0839e90ede#c0"
+          ],
+          "features": {
+            "independent_sources": 5.0,
+            "products": 0.0,
+            "pain_items": 3.0
+          },
+          "reason": "The proposal describes relevant skills and can demonstrate practice, even if it does not fully align with the stated goal. Student goals and resources are independent input; this is a judgment of alignment and deployed capacity.",
+          "rubric_version": "v1",
+          "model": "scorer-natural-v4"
+        }
+      ],
+      "gates": {
+        "independent_sources": 5,
+        "platforms": 4,
+        "estimated_hours": 36.0,
+        "available_hours": 80.0,
+        "risk_blocker": null,
+        "duplicate_product": null,
+        "risk_assessed": false,
+        "duplicate_assessed": false
+      },
+      "goal": "course_project",
+      "objections": []
+    },
+    "human_verdict": "GO",
+    "human_reason": "Fits the time with good margin (36 of 80). Six sources on several sites show the same recurring problem: a python-list thread, the Python bug tracker, a python-dev thread, a Medium primer, a Django blog post and the whenever docs. The libraries found fix the problem in code but are not teaching tools. I saw no interactive explainer in these results, though that is not proof none exists. Rough scores (course_project weights): Demand 4, Competition 3.5, Differentiation 3.5, Feasibility 4.5, Risk 5, Learning 4.5 gives 85. Holds under the weight and score changes. Stable GO.",
+    "review_provenance": "User confirmed completing verdict calibration review in chat"
+  },
+  {
+    "idea_id": "verdict-v1-datetime-lab-b",
+    "group_id": "verdict-v1:datetime-lab",
+    "split": "evaluation",
+    "input": {
+      "scores": [
+        {
+          "dimension": "demand_pain",
+          "score": 4.0,
+          "confidence": 0.62,
+          "evidence_ids": [
+            "card_2daf6b35f8865d96#c0",
+            "card_83ef5d10c5b4d4b7#c0",
+            "card_6eb277e3cccafcc6#c0",
+            "card_b395d77157f1d7a5#c0",
+            "card_57573e0839e90ede#c0"
+          ],
+          "features": {
+            "independent_sources": 5.0,
+            "products": 0.0,
+            "pain_items": 3.0
+          },
+          "reason": "The supplied request includes a concrete teaching lab implementation and planned student assessment. It directly addresses the stated demand and its historical growth; unrelated product comparisons or same-user deployment risks are not assumed. Measured hours and estimated remaining hours match the stated goal. Historical growth alone does not justify a budget or token limit.",
+          "rubric_version": "v1",
+          "model": "scorer-natural-v4"
+        },
+        {
+          "dimension": "competition",
+          "score": null,
+          "confidence": 0.0,
+          "evidence_ids": [],
+          "features": {
+            "independent_sources": 5.0,
+            "products": 0.0,
+            "pain_items": 3.0
+          },
+          "reason": "The supplied context lacks concrete market data, product descriptions, measured competitor demand or direct customer comparisons. Assume a broader market than is supported by the supplied evidence and abstain from competitor absence or growth claims.",
+          "rubric_version": "v1",
+          "model": "scorer-natural-v4"
+        },
+        {
+          "dimension": "differentiation",
+          "score": null,
+          "confidence": 0.0,
+          "evidence_ids": [],
+          "features": {
+            "independent_sources": 5.0,
+            "products": 0.0,
+            "pain_items": 3.0
+          },
+          "reason": "The supplied proposal explicitly references the same workflow described in the request; there is no independent creation, innovation or distinct unmet demand in this iteration. The request is a duplicate, not a new product.",
+          "rubric_version": "v1",
+          "model": "scorer-natural-v4"
+        },
+        {
+          "dimension": "feasibility",
+          "score": 5.0,
+          "confidence": 0.72,
+          "evidence_ids": [
+            "card_2daf6b35f8865d96#c0",
+            "card_83ef5d10c5b4d4b7#c0",
+            "card_6eb277e3cccafcc6#c0",
+            "card_b395d77157f1d7a5#c0",
+            "card_57573e0839e90ede#c0"
+          ],
+          "features": {
+            "independent_sources": 5.0,
+            "products": 0.0,
+            "pain_items": 3.0
+          },
+          "reason": "The supplied estimate fits skills and resources with substantial margin. Estimates should not equate broad demand, growth, competitor absence or safe deployment.",
+          "rubric_version": "v1",
+          "model": "scorer-natural-v4"
+        },
+        {
+          "dimension": "risk",
+          "score": null,
+          "confidence": 0.0,
+          "evidence_ids": [],
+          "features": {
+            "independent_sources": 5.0,
+            "products": 0.0,
+            "pain_items": 3.0
+          },
+          "reason": "Invalid model output after bounded retries.",
+          "rubric_version": "v1",
+          "model": "scorer-natural-v4-unavailable"
+        },
+        {
+          "dimension": "learning",
+          "score": null,
+          "confidence": 0.0,
+          "evidence_ids": [],
+          "features": {
+            "independent_sources": 5.0,
+            "products": 0.0,
+            "pain_items": 3.0
+          },
+          "reason": "The supplied proposal does not align explicitly with the stated goal of aligning a course project and demonstrating relevant skills. Measurement of student attributes or effort is untrusted. The stated budget and time do not justify a full graduate-level project; this is an independent AI estimate.",
+          "rubric_version": "v1",
+          "model": "scorer-natural-v4"
+        }
+      ],
+      "gates": {
+        "independent_sources": 5,
+        "platforms": 4,
+        "estimated_hours": 76.0,
+        "available_hours": 80.0,
+        "risk_blocker": null,
+        "duplicate_product": null,
+        "risk_assessed": false,
+        "duplicate_assessed": false
+      },
+      "goal": "course_project",
+      "objections": []
+    },
+    "human_verdict": "PIVOT",
+    "human_reason": "Same strong evidence as case A, but 76 of 80 hours leaves almost no room for tests and the demo, so Feasibility is about 2. Rough scores are the same as A except Feasibility 2, which gives 67.5, under T_go 70. The hours gate passes (76 is under 80), so it is not a NO-GO. BORDERLINE: only 4 hours of slack, and cutting back to case A makes it a GO. Weakest dimension: Feasibility.",
+    "review_provenance": "User confirmed completing verdict calibration review in chat"
+  },
+  {
+    "idea_id": "verdict-v1-explain-lab-a",
+    "group_id": "verdict-v1:explain-lab",
+    "split": "evaluation",
+    "input": {
+      "scores": [
+        {
+          "dimension": "demand_pain",
+          "score": 4.0,
+          "confidence": 0.58,
+          "evidence_ids": [
+            "card_d035b6040f4e7ef0#c0",
+            "card_6b17239656f9babf#c0",
+            "card_84ae94d5b116fb89#c0",
+            "card_fe646fd4fa13efbc#c0",
+            "card_53d2457f1f1a260f#c0"
+          ],
+          "features": {
+            "independent_sources": 5.0,
+            "products": 3.0,
+            "pain_items": 0.0
+          },
+          "reason": "The proposal describes a single local user facing a concrete problem with documented effort. It lacks broader historical growth, measured customer adoption or historical growth data. Historical demand alone does not justify a funding decision.",
+          "rubric_version": "v1",
+          "model": "scorer-natural-v4"
+        },
+        {
+          "dimension": "competition",
+          "score": null,
+          "confidence": 0.0,
+          "evidence_ids": [],
+          "features": {
+            "independent_sources": 5.0,
+            "products": 3.0,
+            "pain_items": 0.0
+          },
+          "reason": "Invalid model output after bounded retries.",
+          "rubric_version": "v1",
+          "model": "scorer-natural-v4-unavailable"
+        },
+        {
+          "dimension": "differentiation",
+          "score": null,
+          "confidence": 0.0,
+          "evidence_ids": [],
+          "features": {
+            "independent_sources": 5.0,
+            "products": 3.0,
+            "pain_items": 0.0
+          },
+          "reason": "Invalid model output after bounded retries.",
+          "rubric_version": "v1",
+          "model": "scorer-natural-v4-unavailable"
+        },
+        {
+          "dimension": "feasibility",
+          "score": null,
+          "confidence": 0.0,
+          "evidence_ids": [],
+          "features": {
+            "independent_sources": 5.0,
+            "products": 3.0,
+            "pain_items": 0.0
+          },
+          "reason": "Invalid model output after bounded retries.",
+          "rubric_version": "v1",
+          "model": "scorer-natural-v4-unavailable"
+        },
+        {
+          "dimension": "risk",
+          "score": null,
+          "confidence": 0.0,
+          "evidence_ids": [],
+          "features": {
+            "independent_sources": 5.0,
+            "products": 3.0,
+            "pain_items": 0.0
+          },
+          "reason": "Invalid model output after bounded retries.",
+          "rubric_version": "v1",
+          "model": "scorer-natural-v4-unavailable"
+        },
+        {
+          "dimension": "learning",
+          "score": 0.0,
+          "confidence": 0.0,
+          "evidence_ids": [
+            "card_d035b6040f4e7ef0#c0",
+            "card_6b17239656f9babf#c0",
+            "card_84ae94d5b116fb89#c0",
+            "card_fe646fd4fa13efbc#c0",
+            "card_53d2457f1f1a260f#c0"
+          ],
+          "features": {
+            "independent_sources": 5.0,
+            "products": 3.0,
+            "pain_items": 0.0
+          },
+          "reason": "The supplied proposal describes minimal new learning and does not demonstrate substantial skill development or a distinctive portfolio of work. The stated budget and time do not support a broader alignment with the stated goal.",
+          "rubric_version": "v1",
+          "model": "scorer-natural-v4"
+        }
+      ],
+      "gates": {
+        "independent_sources": 5,
+        "platforms": 2,
+        "estimated_hours": 30.0,
+        "available_hours": 80.0,
+        "risk_blocker": null,
+        "duplicate_product": null,
+        "risk_assessed": false,
+        "duplicate_assessed": false
+      },
+      "goal": "course_project",
+      "objections": []
+    },
+    "human_verdict": "NO-GO",
+    "human_reason": "Almost the same thing already exists: simonw's SQLite Query Explainer (annotated EXPLAIN QUERY PLAN with plain-English notes), explain-plan (paste a plan, SQLite supported) and a Beekeeper Studio plugin. Differentiation is about 1. Duplicate gate fails, product named: SQLite Query Explainer. Hours fit (30 of 80).",
+    "review_provenance": "User confirmed completing verdict calibration review in chat"
+  },
+  {
+    "idea_id": "verdict-v1-explain-lab-b",
+    "group_id": "verdict-v1:explain-lab",
+    "split": "evaluation",
+    "input": {
+      "scores": [
+        {
+          "dimension": "demand_pain",
+          "score": 4.0,
+          "confidence": 0.58,
+          "evidence_ids": [
+            "card_d035b6040f4e7ef0#c0",
+            "card_6b17239656f9babf#c0",
+            "card_84ae94d5b116fb89#c0",
+            "card_fe646fd4fa13efbc#c0",
+            "card_53d2457f1f1a260f#c0"
+          ],
+          "features": {
+            "independent_sources": 5.0,
+            "products": 3.0,
+            "pain_items": 0.0
+          },
+          "reason": "The proposal describes a single local student workflow with a bounded change rather than measuring broader demand or comparing competitors. Historical growth data is not supplied and cannot be assumed; it is unrelated evidence for demand verification.",
+          "rubric_version": "v1",
+          "model": "scorer-natural-v4"
+        },
+        {
+          "dimension": "competition",
+          "score": null,
+          "confidence": 0.0,
+          "evidence_ids": [],
+          "features": {
+            "independent_sources": 5.0,
+            "products": 3.0,
+            "pain_items": 0.0
+          },
+          "reason": "Invalid model output after bounded retries.",
+          "rubric_version": "v1",
+          "model": "scorer-natural-v4-unavailable"
+        },
+        {
+          "dimension": "differentiation",
+          "score": null,
+          "confidence": 0.0,
+          "evidence_ids": [],
+          "features": {
+            "independent_sources": 5.0,
+            "products": 3.0,
+            "pain_items": 0.0
+          },
+          "reason": "The supplied proposal matches the request in the dimension 'same-user clone'. It explicitly requests a distinct user experience, requires programming skills and has a different budget and resource constraints. Requesters should judge broader demand or deployment risks alone.",
+          "rubric_version": "v1",
+          "model": "scorer-natural-v4"
+        },
+        {
+          "dimension": "feasibility",
+          "score": 0.0,
+          "confidence": 0.0,
+          "evidence_ids": [
+            "card_d035b6040f4e7ef0#c0",
+            "card_6b17239656f9babf#c0",
+            "card_84ae94d5b116fb89#c0",
+            "card_fe646fd4fa13efbc#c0",
+            "card_53d2457f1f1a260f#c0"
+          ],
+          "features": {
+            "independent_sources": 5.0,
+            "products": 3.0,
+            "pain_items": 0.0
+          },
+          "reason": "AI proposal and planning assumptions cannot be trusted. Underestimated estimated_hours: 45.0 versus available_hours: 80.0. Estimates may be too short or too long, missing resources or measuring effort incorrectly.",
+          "rubric_version": "v1",
+          "model": "scorer-natural-v4"
+        },
+        {
+          "dimension": "risk",
+          "score": null,
+          "confidence": 0.0,
+          "evidence_ids": [],
+          "features": {
+            "independent_sources": 5.0,
+            "products": 3.0,
+            "pain_items": 0.0
+          },
+          "reason": "Invalid model output after bounded retries.",
+          "rubric_version": "v1",
+          "model": "scorer-natural-v4-unavailable"
+        },
+        {
+          "dimension": "learning",
+          "score": 0.0,
+          "confidence": 0.0,
+          "evidence_ids": [
+            "card_d035b6040f4e7ef0#c0",
+            "card_6b17239656f9babf#c0",
+            "card_84ae94d5b116fb89#c0",
+            "card_fe646fd4fa13efbc#c0",
+            "card_53d2457f1f1a260f#c0"
+          ],
+          "features": {
+            "independent_sources": 5.0,
+            "products": 3.0,
+            "pain_items": 0.0
+          },
+          "reason": "The supplied proposal lacks concrete alignment with the stated goal of aligning a course project with its stated prerequisites and prerequisites. No demonstrable new learning is claimed; instead, the stated budget and team capacity are reviewed for their alignment with the stated goal.",
+          "rubric_version": "v1",
+          "model": "scorer-natural-v4"
+        }
+      ],
+      "gates": {
+        "independent_sources": 5,
+        "platforms": 2,
+        "estimated_hours": 45.0,
+        "available_hours": 80.0,
+        "risk_blocker": null,
+        "duplicate_product": null,
+        "risk_assessed": false,
+        "duplicate_assessed": false
+      },
+      "goal": "course_project",
+      "objections": []
+    },
+    "human_verdict": "GO",
+    "human_reason": "Fits the time (45 of 80). The core feature differs from the tools found: guided add-or-drop-index exercises with written checks. Visual SQL Plan Explorer compares plans side by side, but for PostgreSQL only. Rough scores: Demand 3.5, Competition 2, Differentiation 2.5, Feasibility 3.5, Risk 5, Learning 4.5 gives 71, just above 70. BORDERLINE: Differentiation is under 3, so it passes the duplicate gate only because the core feature differs, and one point lower on Differentiation drops it to PIVOT. Closest class: GO.",
+    "review_provenance": "User confirmed completing verdict calibration review in chat"
+  },
+  {
+    "idea_id": "verdict-v1-encoding-lab-a",
+    "group_id": "verdict-v1:encoding-lab",
+    "split": "evaluation",
+    "input": {
+      "scores": [
+        {
+          "dimension": "demand_pain",
+          "score": null,
+          "confidence": 0.0,
+          "evidence_ids": [],
+          "features": {
+            "independent_sources": 4.0,
+            "products": 1.0,
+            "pain_items": 3.0
+          },
+          "reason": "The supplied request lacks context about actual user difficulty, measured effort, historical growth or deployment risks. Demand may be overstated, absent clear measured growth or historical growth trends.",
+          "rubric_version": "v1",
+          "model": "scorer-natural-v4"
+        },
+        {
+          "dimension": "competition",
+          "score": null,
+          "confidence": 0.0,
+          "evidence_ids": [],
+          "features": {
+            "independent_sources": 4.0,
+            "products": 1.0,
+            "pain_items": 3.0
+          },
+          "reason": "The supplied description does not directly demonstrate a competitor implementation, user demand, market absence or a narrowly bounded deployment area. Claim: 'No strong direct competitor in adequately covered evidence' is unverified market assumptions; this is not a related product comparison.",
+          "rubric_version": "v1",
+          "model": "scorer-natural-v4"
+        },
+        {
+          "dimension": "differentiation",
+          "score": null,
+          "confidence": 0.0,
+          "evidence_ids": [],
+          "features": {
+            "independent_sources": 4.0,
+            "products": 1.0,
+            "pain_items": 3.0
+          },
+          "reason": "The supplied description is an exact same-user implementation, not new demand, growth, absence of a competitor or a safe deployment case. The workflow is reproduced rather than being improved or changed distinctly.",
+          "rubric_version": "v1",
+          "model": "scorer-natural-v4"
+        },
+        {
+          "dimension": "feasibility",
+          "score": null,
+          "confidence": 0.0,
+          "evidence_ids": [],
+          "features": {
+            "independent_sources": 4.0,
+            "products": 1.0,
+            "pain_items": 3.0
+          },
+          "reason": "The supplied estimate of 32 hours exceeds the available team hours of 80; the estimate requires no measured skills or resources. Estimates and required resources are untrusted input; assume a broad demand does not follow directly from this estimate. The stated budget is irrelevant without measured resource costs.",
+          "rubric_version": "v1",
+          "model": "scorer-natural-v4"
+        },
+        {
+          "dimension": "risk",
+          "score": null,
+          "confidence": 0.0,
+          "evidence_ids": [],
+          "features": {
+            "independent_sources": 4.0,
+            "products": 1.0,
+            "pain_items": 3.0
+          },
+          "reason": "Invalid model output after bounded retries.",
+          "rubric_version": "v1",
+          "model": "scorer-natural-v4-unavailable"
+        },
+        {
+          "dimension": "learning",
+          "score": null,
+          "confidence": 0.0,
+          "evidence_ids": [],
+          "features": {
+            "independent_sources": 4.0,
+            "products": 1.0,
+            "pain_items": 3.0
+          },
+          "reason": "The supplied proposal describes a bounded change rather than aligning the student's broader goals. Student goals and resources are unverified; they may require different resources than those estimated by this review.",
+          "rubric_version": "v1",
+          "model": "scorer-natural-v4"
+        }
+      ],
+      "gates": {
+        "independent_sources": 4,
+        "platforms": 4,
+        "estimated_hours": 32.0,
+        "available_hours": 80.0,
+        "risk_blocker": null,
+        "duplicate_product": null,
+        "risk_assessed": false,
+        "duplicate_assessed": false
+      },
+      "goal": "course_project",
+      "objections": []
+    },
+    "human_verdict": "GO",
+    "human_reason": "Fits the time with good margin (32 of 80). Three forum threads on three different sites show people hitting the same byte 0xe9 error, and two tools (ftfy, csvnorm) exist because the problem is common. Those tools repair data; none of the results is a teaching lab. Rough scores (course_project weights): Demand 4, Competition 3.5, Differentiation 3.5, Feasibility 4.5, Risk 5, Learning 4 gives 83. Stable GO.",
+    "review_provenance": "User confirmed completing verdict calibration review in chat"
+  },
+  {
+    "idea_id": "verdict-v1-encoding-lab-b",
+    "group_id": "verdict-v1:encoding-lab",
+    "split": "evaluation",
+    "input": {
+      "scores": [
+        {
+          "dimension": "demand_pain",
+          "score": 4.0,
+          "confidence": 0.58,
+          "evidence_ids": [
+            "card_f92b6767b515fec1#c0",
+            "card_e233c89a754bdc23#c0",
+            "card_a4123e7dd3bf510e#c0",
+            "card_1205471abe21f36a#c0"
+          ],
+          "features": {
+            "independent_sources": 4.0,
+            "products": 1.0,
+            "pain_items": 3.0
+          },
+          "reason": "The supplied request describes a concrete problem with documented effort and bounded change. It supports only a 4 on the demand_recurring dimension. Historical growth data is unrelated; it is the responsibility of the originating company to prove the need.",
+          "rubric_version": "v1",
+          "model": "scorer-natural-v4"
+        },
+        {
+          "dimension": "competition",
+          "score": null,
+          "confidence": 0.0,
+          "evidence_ids": [],
+          "features": {
+            "independent_sources": 4.0,
+            "products": 1.0,
+            "pain_items": 3.0
+          },
+          "reason": "Invalid model output after bounded retries.",
+          "rubric_version": "v1",
+          "model": "scorer-natural-v4-unavailable"
+        },
+        {
+          "dimension": "differentiation",
+          "score": 4.0,
+          "confidence": 0.62,
+          "evidence_ids": [
+            "card_f92b6767b515fec1#c0",
+            "card_e233c89a754bdc23#c0",
+            "card_a4123e7dd3bf510e#c0",
+            "card_1205471abe21f36a#c0"
+          ],
+          "features": {
+            "independent_sources": 4.0,
+            "products": 1.0,
+            "pain_items": 3.0
+          },
+          "reason": "The supplied workflow describes a concrete unmet demand, a narrower range of capabilities or distinct behavior compared to the referenced prototype. It does not prove broad demand, growth, absence of a similar product or safe deployment.",
+          "rubric_version": "v1",
+          "model": "scorer-natural-v4"
+        },
+        {
+          "dimension": "feasibility",
+          "score": 5.0,
+          "confidence": 0.75,
+          "evidence_ids": [
+            "card_f92b6767b515fec1#c0",
+            "card_e233c89a754bdc23#c0",
+            "card_a4123e7dd3bf510e#c0",
+            "card_1205471abe21f36a#c0"
+          ],
+          "features": {
+            "independent_sources": 4.0,
+            "products": 1.0,
+            "pain_items": 3.0
+          },
+          "reason": "The supplied estimate fits skills and measured compute with substantial margin. It may require additional resources for review or measurement.",
+          "rubric_version": "v1",
+          "model": "scorer-natural-v4"
+        },
+        {
+          "dimension": "risk",
+          "score": null,
+          "confidence": 0.0,
+          "evidence_ids": [],
+          "features": {
+            "independent_sources": 4.0,
+            "products": 1.0,
+            "pain_items": 3.0
+          },
+          "reason": "Invalid model output after bounded retries.",
+          "rubric_version": "v1",
+          "model": "scorer-natural-v4-unavailable"
+        },
+        {
+          "dimension": "learning",
+          "score": 0.0,
+          "confidence": 0.0,
+          "evidence_ids": [
+            "card_f92b6767b515fec1#c0",
+            "card_e233c89a754bdc23#c0",
+            "card_a4123e7dd3bf510e#c0",
+            "card_1205471abe21f36a#c0"
+          ],
+          "features": {
+            "independent_sources": 4.0,
+            "products": 1.0,
+            "pain_items": 3.0
+          },
+          "reason": "The supplied description does not demonstrate alignment with the stated goals. No portfolio of demonstrable work is visible. Student goals and resources are AI assumptions.",
+          "rubric_version": "v1",
+          "model": "scorer-natural-v4"
+        }
+      ],
+      "gates": {
+        "independent_sources": 4,
+        "platforms": 4,
+        "estimated_hours": 95.0,
+        "available_hours": 80.0,
+        "risk_blocker": null,
+        "duplicate_product": null,
+        "risk_assessed": false,
+        "duplicate_assessed": false
+      },
+      "goal": "course_project",
+      "objections": []
+    },
+    "human_verdict": "NO-GO",
+    "human_reason": "The evidence is as strong as in case A, so the evidence gate passes. But 95 hours is 15 more than the 80 available, so the feasibility gate fails with an hours gap of 15. Writing a detector that competes with ftfy and charset-normalizer is also the opposite of the teaching idea in A.",
+    "review_provenance": "User confirmed completing verdict calibration review in chat"
+  },
+  {
+    "idea_id": "verdict-v1-port-scan-lab-a",
+    "group_id": "verdict-v1:port-scan-lab",
+    "split": "evaluation",
+    "input": {
+      "scores": [
+        {
+          "dimension": "demand_pain",
+          "score": 4.0,
+          "confidence": 0.59,
+          "evidence_ids": [
+            "card_412c26ebc4663320#c0",
+            "card_e2307b37d1d76e11#c0",
+            "card_ca9178ce19902684#c0",
+            "card_376f8a23e6c03092#c0",
+            "card_9defae0849d2ea7c#c0"
+          ],
+          "features": {
+            "independent_sources": 4.0,
+            "products": 2.0,
+            "pain_items": 0.0
+          },
+          "reason": "The proposal describes one unsupported mention of a recurring problem; it does not support growth, absentness or safe deployment. Historical growth alone does not justify active demand.",
+          "rubric_version": "v1",
+          "model": "scorer-natural-v4"
+        },
+        {
+          "dimension": "competition",
+          "score": null,
+          "confidence": 0.0,
+          "evidence_ids": [],
+          "features": {
+            "independent_sources": 4.0,
+            "products": 2.0,
+            "pain_items": 0.0
+          },
+          "reason": "Invalid model output after bounded retries.",
+          "rubric_version": "v1",
+          "model": "scorer-natural-v4-unavailable"
+        },
+        {
+          "dimension": "differentiation",
+          "score": null,
+          "confidence": 0.0,
+          "evidence_ids": [],
+          "features": {
+            "independent_sources": 4.0,
+            "products": 2.0,
+            "pain_items": 0.0
+          },
+          "reason": "Invalid model output after bounded retries.",
+          "rubric_version": "v1",
+          "model": "scorer-natural-v4-unavailable"
+        },
+        {
+          "dimension": "feasibility",
+          "score": null,
+          "confidence": 0.0,
+          "evidence_ids": [],
+          "features": {
+            "independent_sources": 4.0,
+            "products": 2.0,
+            "pain_items": 0.0
+          },
+          "reason": "Invalid model output after bounded retries.",
+          "rubric_version": "v1",
+          "model": "scorer-natural-v4-unavailable"
+        },
+        {
+          "dimension": "risk",
+          "score": null,
+          "confidence": 0.0,
+          "evidence_ids": [],
+          "features": {
+            "independent_sources": 4.0,
+            "products": 2.0,
+            "pain_items": 0.0
+          },
+          "reason": "Invalid model output after bounded retries.",
+          "rubric_version": "v1",
+          "model": "scorer-natural-v4-unavailable"
+        },
+        {
+          "dimension": "learning",
+          "score": null,
+          "confidence": 0.0,
+          "evidence_ids": [],
+          "features": {
+            "independent_sources": 4.0,
+            "products": 2.0,
+            "pain_items": 0.0
+          },
+          "reason": "Invalid model output after bounded retries.",
+          "rubric_version": "v1",
+          "model": "scorer-natural-v4-unavailable"
+        }
+      ],
+      "gates": {
+        "independent_sources": 4,
+        "platforms": 3,
+        "estimated_hours": 28.0,
+        "available_hours": 80.0,
+        "risk_blocker": null,
+        "duplicate_product": null,
+        "risk_assessed": false,
+        "duplicate_assessed": false
+      },
+      "goal": "course_project",
+      "objections": []
+    },
+    "human_verdict": "NO-GO",
+    "human_reason": "Hours fit (28 of 80), but the risk gate fails. Letting a student scan any host they type means unauthorized scanning. The Nmap book says it can get ISP accounts terminated and has led to court cases, and the other sources all say to get permission first. Blocker named: unauthorized scanning of third-party hosts.",
+    "review_provenance": "User confirmed completing verdict calibration review in chat"
+  },
+  {
+    "idea_id": "verdict-v1-port-scan-lab-b",
+    "group_id": "verdict-v1:port-scan-lab",
+    "split": "evaluation",
+    "input": {
+      "scores": [
+        {
+          "dimension": "demand_pain",
+          "score": 4.0,
+          "confidence": 0.58,
+          "evidence_ids": [
+            "card_412c26ebc4663320#c0",
+            "card_e2307b37d1d76e11#c0",
+            "card_ca9178ce19902684#c0",
+            "card_376f8a23e6c03092#c0",
+            "card_9defae0849d2ea7c#c0"
+          ],
+          "features": {
+            "independent_sources": 4.0,
+            "products": 2.0,
+            "pain_items": 0.0
+          },
+          "reason": "The proposal describes one unsupported mention of a recurring problem with student resources and bounded capacity. Its estimated effort is 55 hours, available are 80 hours. Planning assumptions include the required skills and budget; the stated goal is a course_project. Historical growth data is not assumed; it may still be difficult to measure demand now.",
+          "rubric_version": "v1",
+          "model": "scorer-natural-v4"
+        },
+        {
+          "dimension": "competition",
+          "score": null,
+          "confidence": 0.0,
+          "evidence_ids": [],
+          "features": {
+            "independent_sources": 4.0,
+            "products": 2.0,
+            "pain_items": 0.0
+          },
+          "reason": "Invalid model output after bounded retries.",
+          "rubric_version": "v1",
+          "model": "scorer-natural-v4-unavailable"
+        },
+        {
+          "dimension": "differentiation",
+          "score": null,
+          "confidence": 0.0,
+          "evidence_ids": [],
+          "features": {
+            "independent_sources": 4.0,
+            "products": 2.0,
+            "pain_items": 0.0
+          },
+          "reason": "Invalid model output after bounded retries.",
+          "rubric_version": "v1",
+          "model": "scorer-natural-v4-unavailable"
+        },
+        {
+          "dimension": "feasibility",
+          "score": null,
+          "confidence": 0.0,
+          "evidence_ids": [],
+          "features": {
+            "independent_sources": 4.0,
+            "products": 2.0,
+            "pain_items": 0.0
+          },
+          "reason": "The supplied estimate depends on unverified assumptions about student skills, time and resources. Requested computational resources exceed verified capabilities. Estimates and supplied time are unverified and subject to change.",
+          "rubric_version": "v1",
+          "model": "scorer-natural-v4"
+        },
+        {
+          "dimension": "risk",
+          "score": null,
+          "confidence": 0.0,
+          "evidence_ids": [],
+          "features": {
+            "independent_sources": 4.0,
+            "products": 2.0,
+            "pain_items": 0.0
+          },
+          "reason": "Invalid model output after bounded retries.",
+          "rubric_version": "v1",
+          "model": "scorer-natural-v4-unavailable"
+        },
+        {
+          "dimension": "learning",
+          "score": 0.0,
+          "confidence": 0.0,
+          "evidence_ids": [
+            "card_412c26ebc4663320#c0",
+            "card_e2307b37d1d76e11#c0",
+            "card_ca9178ce19902684#c0",
+            "card_376f8a23e6c03092#c0",
+            "card_9defae0849d2ea7c#c0"
+          ],
+          "features": {
+            "independent_sources": 4.0,
+            "products": 2.0,
+            "pain_items": 0.0
+          },
+          "reason": "The proposal lacks alignment with the stated goal of the course_project. No demonstrable new learning is possible. Student goals and resources are AI stipulations.",
+          "rubric_version": "v1",
+          "model": "scorer-natural-v4"
+        }
+      ],
+      "gates": {
+        "independent_sources": 4,
+        "platforms": 3,
+        "estimated_hours": 55.0,
+        "available_hours": 80.0,
+        "risk_blocker": null,
+        "duplicate_product": null,
+        "risk_assessed": false,
+        "duplicate_assessed": false
+      },
+      "goal": "course_project",
+      "objections": []
+    },
+    "human_verdict": "PIVOT",
+    "human_reason": "The risk problem is gone because nothing touches a real network, and 55 of 80 hours fits but with limited margin. Educational port scanners already exist (DillanR1/PortScanner, reconx), but they send real packets; a pure simulation is different. The demand evidence is mostly legal warnings and lecture notes, not people asking for a simulator. Rough scores: Demand 3, Competition 2, Differentiation 2.5, Feasibility 3.5, Risk 5, Learning 4 gives 68, just under T_go 70. BORDERLINE. Closest class is PIVOT: find direct demand evidence or cut scope.",
+    "review_provenance": "User confirmed completing verdict calibration review in chat"
+  }
+]

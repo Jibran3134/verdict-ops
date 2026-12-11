@@ -1,0 +1,108 @@
+{
+  "scope": "Actual completed Jenkins checkpoint; later commits require separate verification",
+  "builds": [
+    {
+      "number": 28,
+      "result": "SUCCESS",
+      "building": false,
+      "url": "http://localhost:8090/job/verdictops/28/",
+      "revisions": [
+        "c4f1370437f316f4280325c3a0a94709cf390af6"
+      ],
+      "stages": [
+        {
+          "name": "Checkout",
+          "status": "SUCCESS"
+        },
+        {
+          "name": "Backend and retrieval gate",
+          "status": "SUCCESS"
+        },
+        {
+          "name": "Frontend",
+          "status": "SUCCESS"
+        },
+        {
+          "name": "Build module images",
+          "status": "SUCCESS"
+        },
+        {
+          "name": "Image vulnerability gate",
+          "status": "SUCCESS"
+        },
+        {
+          "name": "Push immutable images",
+          "status": "SUCCESS"
+        },
+        {
+          "name": "Deploy and smoke test",
+          "status": "SUCCESS"
+        },
+        {
+          "name": "Nightly ingestion and live evaluation",
+          "status": "NOT_EXECUTED"
+        },
+        {
+          "name": "Declarative: Post Actions",
+          "status": "SUCCESS"
+        }
+      ]
+    },
+    {
+      "number": 29,
+      "result": "FAILURE",
+      "building": false,
+      "url": "http://localhost:8090/job/verdictops/29/",
+      "revisions": [],
+      "stages": []
+    },
+    {
+      "number": 30,
+      "result": "SUCCESS",
+      "building": false,
+      "url": "http://localhost:8090/job/verdictops/30/",
+      "revisions": [
+        "c51686296e653df77836553b65f84ee9d560277a"
+      ],
+      "stages": [
+        {
+          "name": "Checkout",
+          "status": "SUCCESS"
+        },
+        {
+          "name": "Backend and retrieval gate",
+          "status": "SUCCESS"
+        },
+        {
+          "name": "Frontend",
+          "status": "SUCCESS"
+        },
+        {
+          "name": "Build module images",
+          "status": "SUCCESS"
+        },
+        {
+          "name": "Image vulnerability gate",
+          "status": "SUCCESS"
+        },
+        {
+          "name": "Push immutable images",
+          "status": "SUCCESS"
+        },
+        {
+          "name": "Deploy and smoke test",
+          "status": "SUCCESS"
+        },
+        {
+          "name": "Nightly ingestion and live evaluation",
+          "status": "NOT_EXECUTED"
+        },
+        {
+          "name": "Declarative: Post Actions",
+          "status": "SUCCESS"
+        }
+      ]
+    }
+  ],
+  "build29_failure": "GitHub SSH fetch disconnected (early EOF) before stages; automatic successor30 checked out the same current main and passed all delivery stages."
+}

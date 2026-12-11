@@ -477,7 +477,7 @@ def main():
         "tools": ["postgres"],
         "kb": ["postgres", "redis"],
         "analyst": ["postgres"],
-        "ideation": ["postgres", "critic"],
+        "ideation": ["postgres", "critic", "tools"],
         "verdict": [],
         "critic": ["postgres"],
         "agentops": ["postgres"],
