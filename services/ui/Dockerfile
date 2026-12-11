@@ -8,7 +8,7 @@ FROM nginxinc/nginx-unprivileged:stable-alpine@sha256:f5116ed4606f3eb015dd4a8e28
 USER root
 # Patch fixable critical findings while retaining the verified upstream base.
 RUN apk del nginx-module-geoip nginx-module-image-filter nginx-module-njs nginx-module-xslt \
-    && apk add --no-cache --upgrade nginx=1.30.8-r2 brotli-libs=1.2.1-r0
+    && apk add --no-cache --upgrade nginx brotli-libs
 USER 101:101
 COPY --from=build /ui/dist /usr/share/nginx/html
 COPY services/ui/default.conf.template /etc/nginx/templates/default.conf.template
